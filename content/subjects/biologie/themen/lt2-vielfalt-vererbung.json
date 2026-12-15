@@ -1,0 +1,204 @@
+{
+  "id": "lt2-vielfalt-vererbung",
+  "titel": "Vielfalt und Vererbung",
+  "bereich": "Leitthema 2 · Genetische Grundlagen des Lebens",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 36",
+    "inhalte": [
+      {
+        "text": "Genetische Biodiversität",
+        "unter": [
+          "Meiose – intra- und interchromosomale Rekombination",
+          "Gen-, Chromosomen- und Genommutationen",
+          "Nur LF: Modifikation"
+        ]
+      },
+      {
+        "text": "Humangenetik",
+        "unter": [
+          "Genetik menschlicher Erkrankungen",
+          "Familienstammbäume",
+          "gentherapeutische Verfahren – somatische Gentherapie, Keimbahntherapie",
+          "Gentest und Beratung",
+          "Nur LF: polygene Vererbung",
+          "Nur LF: Stammzellenforschung",
+          "Nur LF: Krebs – Krebszellen, Onkogene, Anti-Onkogene, personalisierte Medizin"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Basiskonzepte: individuelle und evolutive Entwicklung (Rekombination); Steuerung und Regelung (Regulation auf molekularer Ebene)",
+      "Anregungen: Bedeutung der Meiose für die Evolution, Präimplantationsdiagnostik"
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt2-vielfalt-vererbung-k01",
+      "frage": "Wozu dient die Meiose?",
+      "antwort": "Zur Bildung von Keimzellen. Aus einer diploiden Zelle entstehen in zwei Reifeteilungen vier haploide Zellen mit unterschiedlichem Erbgut (bei der Eizellbildung eine Eizelle und Polkörperchen).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 17"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k02",
+      "frage": "Was passiert in der Prophase 1 der Meiose?",
+      "antwort": "Die Chromosomen kondensieren, homologe Chromosomen paaren sich zu Bivalenten (Tetraden aus vier Chromatiden). Beim Crossing-over tauschen Nicht-Schwesterchromatiden Stücke aus; Chiasmen sind die sichtbaren Überkreuzungsstellen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 18"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k03",
+      "frage": "Was ist intrachromosomale Rekombination?",
+      "antwort": "Die Neukombination von Allelen innerhalb eines Chromosoms durch Crossing-over in der Prophase 1.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 18"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k04",
+      "frage": "Was ist interchromosomale Rekombination?",
+      "antwort": "Die zufällige Anordnung der homologen Paare in der Metaphase 1 und damit zufällige Verteilung mütterlicher und väterlicher Chromosomen. Beim Menschen 2²³ ≈ 8,4 Millionen Kombinationen pro Gamete.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 18"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k05",
+      "frage": "Was passiert in Anaphase 1 und Telophase 1?",
+      "antwort": "Die homologen Chromosomen werden getrennt und zu entgegengesetzten Polen gezogen; sie bleiben 2-Chromatid-Chromosomen. Es entstehen zwei haploide Zellen mit nicht identischem Erbgut. Danach folgt keine DNA-Replikation.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 18"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k06",
+      "frage": "Warum heißt die 1. Reifeteilung Reduktionsteilung?",
+      "antwort": "Weil der Chromosomensatz von diploid (2n) auf haploid (n) reduziert wird, indem die homologen Chromosomen getrennt werden.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 18"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k07",
+      "frage": "Was passiert in der 2. Reifeteilung?",
+      "antwort": "Wie bei einer Mitose werden die Schwesterchromatiden getrennt. Ergebnis: vier haploide Zellen mit 1-Chromatid-Chromosomen und unterschiedlichem Erbgut (Äquationsteilung).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 19"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k08",
+      "frage": "Was ist der wichtigste Unterschied zwischen Mitose und Meiose?",
+      "antwort": "Mitose: eine Teilung, zwei genetisch identische diploide Zellen. Meiose: zwei Teilungen, vier genetisch verschiedene haploide Zellen; Paarung der Homologen und Crossing-over nur in der Meiose.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 19"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k09",
+      "frage": "Was unterscheidet ungeschlechtliche und geschlechtliche Fortpflanzung?",
+      "antwort": "Ungeschlechtlich (vegetativ): beruht auf Mitose, Nachkommen sind Klone (z. B. Ausläufer, Brutzwiebeln). Geschlechtlich: Meiose und Befruchtung; genetische Variabilität durch inter- und intrachromosomale Rekombination und zufällige Befruchtung.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 20"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k10",
+      "frage": "Welche Rolle spielt das Y-Chromosom bei der Geschlechtsbestimmung?",
+      "antwort": "Es trägt das SRY-Gen, das die Entwicklung der Gonadenanlage zum Hoden auslöst. Die weitere Ausbildung der männlichen Merkmale wird hormonell (Testosteron) gesteuert.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 14"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k11",
+      "frage": "Was bedeutet hemizygot?",
+      "antwort": "Ein Gen liegt nur einmal vor, z. B. X-chromosomale Gene bei Männern (XY). Ein rezessives Allel wirkt sich dann direkt im Phänotyp aus.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 14"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k12",
+      "frage": "Was sind Allele, und was bedeuten homozygot und heterozygot?",
+      "antwort": "Allele sind Varianten eines Gens am selben Genort homologer Chromosomen. Homozygot: zwei gleiche Allele. Heterozygot: zwei verschiedene Allele.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 28"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k13",
+      "frage": "Was bedeuten dominant und rezessiv?",
+      "antwort": "Ein dominantes Allel setzt sich im heterozygoten Zustand im Phänotyp durch; ein rezessives wird nur im homozygoten Zustand sichtbar.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 29"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k14",
+      "frage": "Was ist ein intermediärer Erbgang?",
+      "antwort": "Kein Allel ist dominant, beide wirken gleichermaßen (unvollständige Dominanz), z. B. rot × weiß → rosa. In der F₂ spalten die Phänotypen 1 : 2 : 1.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 29"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k15",
+      "frage": "Was ist ein kodominanter Erbgang?",
+      "antwort": "Beide Allele werden im heterozygoten Zustand vollständig nebeneinander ausgeprägt, z. B. Blutgruppe AB.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 29"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k16",
+      "frage": "Was besagt die 1. Mendelsche Regel (Uniformitätsregel)?",
+      "antwort": "Kreuzt man zwei reinerbige Individuen, die sich in einem Merkmal unterscheiden, sind alle Nachkommen der F₁ gleich (uniform).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 29"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k17",
+      "frage": "Was besagt die 2. Mendelsche Regel (Spaltungsregel)?",
+      "antwort": "Kreuzt man die F₁ untereinander, spaltet die F₂ auf: dominant-rezessiv im Phänotyp 3 : 1, im Genotyp 1 : 2 : 1.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 30"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt2-vielfalt-vererbung-a01",
+      "titel": "Kreuzung über zwei Generationen",
+      "schwierigkeit": 1,
+      "aufgabe": "Eine reinerbig grün blühende Pflanze (GG, grün dominant) wird mit einer reinerbig rosa blühenden (gg) gekreuzt. Bestimme Geno- und Phänotypen der F₁ und F₂.",
+      "schritte": [
+        {
+          "titel": "F₁",
+          "inhalt": "Gameten G und g: alle Gg, alle grün (Uniformitätsregel)."
+        },
+        {
+          "titel": "F₂",
+          "inhalt": "Gg × Gg: Kombinationsquadrat ergibt GG, Gg, Gg, gg."
+        },
+        {
+          "titel": "Verhältnisse",
+          "inhalt": "Genotypen 1 : 2 : 1, Phänotypen 3 grün : 1 rosa (Spaltungsregel)."
+        }
+      ],
+      "ergebnis": "F₁: alle Gg (grün). F₂: GG : Gg : gg = 1 : 2 : 1; grün : rosa = 3 : 1",
+      "quelle": "Bio-LK-Zusammenfassung, S. 30"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-a02",
+      "titel": "Mitose oder Meiose?",
+      "schwierigkeit": 2,
+      "aufgabe": "Eine Zelle zeigt gepaarte homologe Chromosomen mit Überkreuzungsstellen in der Äquatorialebene. Welche Teilung und Phase liegen vor? Begründe.",
+      "schritte": [
+        {
+          "titel": "Merkmal",
+          "inhalt": "Paarung homologer Chromosomen (Bivalente) und Chiasmen gibt es nur in der 1. Reifeteilung der Meiose."
+        },
+        {
+          "titel": "Phase",
+          "inhalt": "Anordnung in der Äquatorialebene: Metaphase 1."
+        }
+      ],
+      "ergebnis": "Meiose, Metaphase 1",
+      "quelle": "Bio-LK-Zusammenfassung, S. 18"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-a03",
+      "titel": "Chromosomenzahlen in der Meiose",
+      "schwierigkeit": 2,
+      "aufgabe": "Gib für eine menschliche Urkeimzelle die Zahl der Chromosomen und Chromatiden an: nach der S-Phase, nach der Telophase 1 (je Zelle) und nach der Telophase 2 (je Zelle).",
+      "schritte": [
+        {
+          "titel": "Nach S-Phase",
+          "inhalt": "46 Chromosomen als 2-C-C: 92 Chromatiden."
+        },
+        {
+          "titel": "Nach Telophase 1",
+          "inhalt": "Homologe getrennt: 23 Chromosomen als 2-C-C, 46 Chromatiden."
+        },
+        {
+          "titel": "Nach Telophase 2",
+          "inhalt": "Schwesterchromatiden getrennt: 23 Chromosomen, 23 Chromatiden."
+        }
+      ],
+      "ergebnis": "46/92 → 23/46 → 23/23",
+      "quelle": "Bio-LK-Zusammenfassung, S. 19"
+    }
+  ]
+}

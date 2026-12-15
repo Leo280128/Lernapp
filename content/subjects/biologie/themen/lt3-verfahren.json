@@ -1,0 +1,147 @@
+{
+  "id": "lt3-verfahren",
+  "titel": "Fachliche Verfahren und Arbeitsweisen",
+  "bereich": "Leitthema 3 · Entstehung und Entwicklung des Lebens",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 46",
+    "inhalte": [
+      {
+        "text": "Abstammung und Verwandtschaft",
+        "unter": [
+          "vergleichende morphologische Untersuchungen",
+          "Vergleich von DNA-Sequenzen",
+          "Nur LF: Konstruktion von Stammbäumen"
+        ]
+      },
+      {
+        "text": "Entstehung von Biodiversität",
+        "unter": [
+          "Modelle und Simulationen zur Selektion"
+        ]
+      },
+      {
+        "text": "Verhalten als Ergebnis von Evolution",
+        "unter": [
+          "Nur LF: Verhaltensbeobachtungen"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Die Verfahren gehören jeweils zu den anderen Pflichtbausteinen dieses Leitthemas.",
+      "Anregungen: Vergleich von Skelettmerkmalen, z. B. Schädel, Vordergliedmaßen"
+    ]
+  },
+  "karten": [],
+  "aufgaben": [
+    {
+      "id": "lt3-verfahren-a01",
+      "titel": "Stammbaum aus Merkmalstabelle konstruieren",
+      "schwierigkeit": 3,
+      "aufgabe": "Gegeben sind fünf Arten und Merkmale: Haifisch (Wirbelsäule), Frosch (Wirbelsäule, vier Beine), Eidechse (Wirbelsäule, vier Beine, amniotisches Ei), Maus (Wirbelsäule, vier Beine, amniotisches Ei, Haare), Mensch (wie Maus). Konstruiere einen Stammbaum.",
+      "schritte": [
+        {
+          "titel": "Merkmale nach Häufigkeit ordnen",
+          "inhalt": "Wirbelsäule: alle (ältestes Merkmal). Vier Beine: Frosch bis Mensch. Amniotisches Ei: Eidechse, Maus, Mensch. Haare: Maus, Mensch."
+        },
+        {
+          "titel": "Verzweigungen",
+          "inhalt": "Haifisch spaltet zuerst ab, dann der Frosch, dann die Eidechse; Maus und Mensch bilden die jüngste Gruppe."
+        },
+        {
+          "titel": "Apomorphien eintragen",
+          "inhalt": "Vier Beine, amniotisches Ei und Haare werden an der jeweiligen Verzweigung als neue Merkmale eingetragen; jede Verzweigung hat zwei Äste."
+        }
+      ],
+      "ergebnis": "Haifisch – (Frosch – (Eidechse – (Maus, Mensch)))",
+      "quelle": "Evolution-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt3-verfahren-a02",
+      "titel": "Selektion mit Modell simulieren",
+      "schwierigkeit": 2,
+      "aufgabe": "Wie könnte man mit farbigen Papierschnipseln auf farbigem Untergrund natürliche Selektion simulieren?",
+      "schritte": [
+        {
+          "titel": "Aufbau",
+          "inhalt": "Gleich viele Schnipsel in mehreren Farben (Beutetiere) auf einen Untergrund legen."
+        },
+        {
+          "titel": "Selektion",
+          "inhalt": "Schüler als Fressfeinde nehmen in begrenzter Zeit die auffälligsten Schnipsel weg."
+        },
+        {
+          "titel": "Vermehrung",
+          "inhalt": "Die übrigen Schnipsel verdoppeln sich und werden neu verteilt; mehrere Runden wiederholen."
+        },
+        {
+          "titel": "Auswertung",
+          "inhalt": "Die Farbe, die zum Untergrund passt, nimmt zu: Selektion verschiebt die Häufigkeit."
+        }
+      ],
+      "ergebnis": "Modell zeigt Selektion, Variabilität und Änderung der Häufigkeit über Generationen.",
+      "quelle": "Evolution-Zusammenfassung, S. 8"
+    }
+  ],
+  "versuche": [
+    {
+      "id": "lt3-verfahren-v01",
+      "titel": "Sanger-Sequenzierung (Kettenabbruchmethode)",
+      "ziel": "Die Basensequenz eines DNA-Abschnitts bestimmen, etwa um Arten zu vergleichen.",
+      "aufbau": [
+        "DNA-Probe",
+        "Hitzestabile Polymerase, Puffer, Primer",
+        "dNTPs",
+        "Je ein Ansatz mit ddATP, ddCTP, ddGTP bzw. ddTTP (Stopp-Nucleotide ohne OH an C3')",
+        "Gelelektrophorese mit Detektion (Radioaktivität oder Fluoreszenz)"
+      ],
+      "ablauf": [
+        "Reaktionsansatz mit DNA, Polymerase, Puffer, dNTPs und Primer vorbereiten.",
+        "Auf vier Ansätze aufteilen, in jeden eine Sorte ddNTP geben.",
+        "Etwa 30 Zyklen wie bei der PCR durchführen; der zufällige Einbau der ddNTPs erzeugt unterschiedlich lange Fragmente.",
+        "Gelelektrophorese: Kurze Fragmente wandern weiter.",
+        "Vom kürzesten Fragment aufwärts ablesen; die Sequenz ist komplementär zur Probe."
+      ],
+      "beobachtung": "In jedem Ansatz enden die Fragmente immer mit derselben Base; es entsteht ein Bandenmuster, das man als Sequenz ablesen kann.",
+      "ergebnis": "Nach dem Einbau eines ddNTPs kann die Polymerase nicht weiter verlängern (Kettenabbruch). Moderne Automaten nutzen vier Fluoreszenzfarbstoffe in einem Gefäß und lesen mit einem Laser.",
+      "quelle": "Evolution-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt3-verfahren-v02",
+      "titel": "DNA-Hybridisierung zum Verwandtschaftsvergleich",
+      "ziel": "Die Ähnlichkeit der DNA zweier Arten über die Schmelztemperatur bestimmen.",
+      "aufbau": [
+        "DNA beider Arten",
+        "Wasserbad bzw. Heizblock mit Temperaturmessung",
+        "Photometer zur Messung der Einzelstranganteile"
+      ],
+      "ablauf": [
+        "Beide DNA-Proben auf ca. 95 °C erhitzen, damit Einzelstränge entstehen.",
+        "Einzelstränge mischen und abkühlen lassen; Hybrid-Doppelstränge bilden sich.",
+        "Hybrid-DNA langsam erhitzen und die Temperatur bestimmen, bei der 50 % einzelsträngig sind (T₅₀)."
+      ],
+      "beobachtung": "Je ähnlicher die Basensequenzen, desto höher die Schmelztemperatur der Hybrid-DNA.",
+      "ergebnis": "Viele komplementäre Basenpaare bedeuten viele H-Brücken und eine hohe Schmelztemperatur; das spricht für nahe Verwandtschaft.",
+      "quelle": "Evolution-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt3-verfahren-v03",
+      "titel": "Serum-Präzipitin-Test",
+      "ziel": "Die Verwandtschaft zweier Arten über die Ähnlichkeit von Serumproteinen bestimmen.",
+      "aufbau": [
+        "Blutserum der Testart",
+        "Kaninchen (zur Antikörperbildung)",
+        "Seren anderer Arten"
+      ],
+      "ablauf": [
+        "Serum der Testart gewinnen und einem Kaninchen injizieren.",
+        "Nach einigen Tagen antikörperreiches Serum aus dem Kaninchen gewinnen (Antiserum).",
+        "Antiserum mit Seren anderer Arten mischen und die Menge des Präzipitats vergleichen."
+      ],
+      "beobachtung": "Je ähnlicher die Proteine, desto mehr Präzipitat; die eigene Art ergibt 100 %.",
+      "ergebnis": "Je mehr Präzipitat, desto näher verwandt. Nur ein grober Hinweis, für nahe Verwandtschaft zu ungenau.",
+      "quelle": "Evolution-Zusammenfassung, S. 4"
+    }
+  ]
+}

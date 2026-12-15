@@ -1,0 +1,27 @@
+{
+  "id": "biologie",
+  "titel": "Biologie",
+  "themen": [
+    "lt1-biosysteme",
+    "lt1-biomembranen",
+    "lt1-biochemie-enzyme",
+    "lt1-zellatmung-gaerung",
+    "lt1-verfahren",
+    "lt2-molekulargenetik",
+    "lt2-gentechnik",
+    "lt2-vielfalt-vererbung",
+    "lt2-verfahren",
+    "lt3-abstammung",
+    "lt3-biodiversitaet",
+    "lt3-verhalten",
+    "lt3-verfahren",
+    "lt4-umweltfaktoren",
+    "lt4-oekosysteme",
+    "lt4-angewandte-oekologie",
+    "lt4-fotosynthese",
+    "lt4-verfahren",
+    "lt5-neuronen-hormone",
+    "lt5-gehirn",
+    "lt5-verfahren"
+  ]
+}

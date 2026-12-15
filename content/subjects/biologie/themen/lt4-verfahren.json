@@ -1,0 +1,45 @@
+{
+  "id": "lt4-verfahren",
+  "titel": "Fachliche Verfahren und Arbeitsweisen",
+  "bereich": "Leitthema 4 · Lebewesen in ihrer Umwelt",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 56",
+    "inhalte": [
+      {
+        "text": "Umweltfaktoren, Ressourcen und Populationen",
+        "unter": [
+          "Modellierung von Populationsentwicklungen",
+          "Nur LF: Modellversuche zu tiergeographischen Regeln"
+        ]
+      },
+      {
+        "text": "Dynamik von Ökosystemen",
+        "unter": [
+          "Erfassung abiotischer Faktoren",
+          "qualitative Erfassung von Arten in einem Areal",
+          "Nur LF: quantitative Erfassung von Arten in einem Areal"
+        ]
+      },
+      {
+        "text": "Fotosynthese",
+        "unter": [
+          "Mikroskopie des Laubblattes",
+          "Isolierung und Chromatographie von Blattfarbstoffen",
+          "qualitativer Nachweis der Fotosyntheseprodukte",
+          "Nur LF: Mikroskopie von Pflanzengeweben",
+          "Nur LF: Absorptionsspektren verschiedener Fotosynthesepigmente",
+          "Nur LF: Experimente zur Abhängigkeit der Fotosyntheserate von abiotischen Faktoren",
+          "Nur LF: Tracer-Methode (Autoradiographie)"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Die Verfahren gehören jeweils zu den anderen Pflichtbausteinen dieses Leitthemas.",
+      "Anregungen: Bestimmungsschlüssel und Apps, Zeigerwerte nach Ellenberg, Bodenuntersuchung"
+    ]
+  },
+  "karten": [],
+  "aufgaben": []
+}

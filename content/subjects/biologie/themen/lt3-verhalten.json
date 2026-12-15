@@ -1,0 +1,97 @@
+{
+  "id": "lt3-verhalten",
+  "titel": "Verhalten als Ergebnis von Evolution",
+  "bereich": "Leitthema 3 · Entstehung und Entwicklung des Lebens",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 45",
+    "inhalte": [
+      {
+        "text": "Grundlagen und Ursachen von Verhalten",
+        "unter": [
+          "adaptiver Wert von Verhalten – reproduktive Fitness, Kosten-Nutzen-Analyse",
+          "proximate und ultimate Erklärungsformen",
+          "Nur LF: exogene und endogene Verhaltensursachen"
+        ]
+      },
+      {
+        "text": "Kulturelle Evolution (nur LF)",
+        "unter": [
+          "Nur LF: Werkzeuggebrauch",
+          "Nur LF: Sprachentwicklung"
+        ]
+      },
+      {
+        "text": "Sozialverhalten",
+        "unter": [
+          "Sozialverhalten bei Primaten",
+          "Kooperation und Altruismus",
+          "Nur LF: Fortpflanzungsverhalten – Paarungsstrategien, sexuelle Selektion"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Voller Titel: Verhalten als Ergebnis von Evolution – Verhaltensökologie",
+      "Basiskonzepte: Information und Kommunikation (Codierung und Decodierung von Information)",
+      "Anregungen: evolutionäre Spieltheorie, z. B. Falke-Taube-Modell"
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt3-verhalten-k01",
+      "frage": "Was ist sexuelle Selektion?",
+      "antwort": "Selektion auf Merkmale, die zu Unterschieden in der sexuellen Fitness führen, also im Fortpflanzungserfolg durch Partnerwahl oder Konkurrenz um Partner.",
+      "quelle": "Evolution (Pages), S. 2",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-verhalten-k02",
+      "frage": "Was ist intrasexuelle Selektion?",
+      "antwort": "Konkurrenz innerhalb eines Geschlechts (meist unter Männchen) um Zugang zu Partnern. Beispiel: Das Hirschgeweih; der Sieger des Kampfes bekommt das Weibchen.",
+      "quelle": "Evolution (Pages), S. 2",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-verhalten-k03",
+      "frage": "Was ist intersexuelle Selektion?",
+      "antwort": "Partnerwahl durch das andere Geschlecht (meist wählen Weibchen). Beispiel: Guppyweibchen bevorzugen bunte Männchen. Merke: intra = innerhalb, inter = zwischen den Geschlechtern.",
+      "quelle": "Evolution (Pages), S. 2",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-verhalten-k04",
+      "frage": "Was ist Sexualdimorphismus?",
+      "antwort": "Männchen und Weibchen einer Art haben eine unterschiedliche Gestalt (z. B. Geweih, Färbung).",
+      "quelle": "Evolution (Pages), S. 2",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-verhalten-k05",
+      "frage": "Warum wählen meist die Weibchen?",
+      "antwort": "Weibchen investieren mehr in die Fortpflanzung (Eizellen, Brutpflege), daher wählen sie die Männchen aus. Die Merkmale sind meist Signale für Stärke und Gesundheit.",
+      "quelle": "Evolution (Pages), S. 2",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-verhalten-k06",
+      "frage": "Wie zeigt das Guppy-Beispiel das Zusammenspiel von sexueller und natürlicher Selektion?",
+      "antwort": "Weibchen bevorzugen bunte Männchen, aber Fressfeinde entdecken bunte Männchen leichter. Bei vielen Fressfeinden sind Männchen daher unscheinbarer: Sexuelle und natürliche Selektion wirken gegeneinander.",
+      "quelle": "Evolution-Zusammenfassung, S. 11",
+      "tags": [
+        "LF"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

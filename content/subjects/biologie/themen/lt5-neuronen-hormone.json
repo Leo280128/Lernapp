@@ -1,0 +1,48 @@
+{
+  "id": "lt5-neuronen-hormone",
+  "titel": "Neuronale und hormonelle Kommunikation",
+  "bereich": "Leitthema 5 · Informationsverarbeitung in Lebewesen",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 63",
+    "inhalte": [
+      {
+        "text": "Struktur und Funktion von Nervensystemen",
+        "unter": [
+          "ZNS, peripheres und autonomes Nervensystem",
+          "Bau und Funktion von Neuronen und Gliazellen"
+        ]
+      },
+      {
+        "text": "Signalübertragung innerhalb von Neuronen",
+        "unter": [
+          "Ruhepotenzial, Aktionspotenzial",
+          "kontinuierliche und saltatorische Erregungsleitung"
+        ]
+      },
+      {
+        "text": "Signalübertragung zwischen Neuronen",
+        "unter": [
+          "erregende chemische und neuromuskuläre Synapse",
+          "Stoffeinwirkung an Synapsen und Neuronen",
+          "Nur LF: Verrechnung – hemmende und erregende Synapse, räumliche und zeitliche Summation"
+        ]
+      },
+      {
+        "text": "Hormonsystem (nur LF)",
+        "unter": [
+          "Nur LF: Hormonwirkung",
+          "Nur LF: Verschränkung hormoneller und neuronaler Steuerung",
+          "Nur LF: Second-Messenger-Übertragungsweg"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Voller Titel: Anatomie und Physiologie neuronaler und hormoneller Kommunikation",
+      "Basiskonzepte: Struktur und Funktion (Kompartimentierung, Schlüssel-Schloss-Prinzip); Steuerung und Regelung (Rückkopplung, Homöostase, Boten-Prinzip)"
+    ]
+  },
+  "karten": [],
+  "aufgaben": []
+}

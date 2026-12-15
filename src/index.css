@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+/* Farben liegen als CSS-Variablen vor und werden hier für Tailwind nutzbar
+   gemacht ("bg-bg", "text-muted", "border-line", ...). Dark Mode schaltet
+   nur die Variablen um, nicht die Klassen. */
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-surface);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-line: var(--c-line);
+  --color-accent: var(--c-accent);
+  --color-accent-soft: var(--c-accent-soft);
+  --color-s1: var(--c-s1);
+  --color-s2: var(--c-s2);
+  --color-s3: var(--c-s3);
+  --color-s0: var(--c-s0);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+:root {
+  --c-bg: #fbfbfc;
+  --c-surface: #ffffff;
+  --c-ink: #18181b;
+  --c-muted: #71717a;
+  --c-line: #e5e5e8;
+  --c-accent: #2563eb;
+  --c-accent-soft: #eff4ff;
+  --c-s1: #e11d48; /* kann ich nicht */
+  --c-s2: #d97706; /* mittelmäßig */
+  --c-s3: #059669; /* sicher */
+  --c-s0: #d4d4d8; /* noch nicht bewertet */
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --c-bg: #0f1012;
+    --c-surface: #17181b;
+    --c-ink: #ededf0;
+    --c-muted: #8b8b94;
+    --c-line: #27272b;
+    --c-accent: #60a5fa;
+    --c-accent-soft: #16203a;
+    --c-s1: #fb7185;
+    --c-s2: #fbbf24;
+    --c-s3: #34d399;
+    --c-s0: #3f3f46;
+    color-scheme: dark;
+  }
+}
+
+/* Grundregeln im base-Layer, damit Tailwind-Klassen sie überschreiben können.
+   (Schriftart/Farbe für Buttons setzt Tailwinds Preflight schon selbst.) */
+@layer base {
+  html {
+    background: var(--c-bg);
+  }
+
+  body {
+    margin: 0;
+    background: var(--c-bg);
+    color: var(--c-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  /* Sichtbarer Fokus nur bei Tastaturbedienung. */
+  :focus-visible {
+    outline: 2px solid var(--c-accent);
+    outline-offset: 2px;
+  }
+}
+
+/* KaTeX soll sich in die Textgröße einfügen, nicht herausragen. */
+.katex {
+  font-size: 1.05em;
+}
+.katex-display {
+  margin: 0.5rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}

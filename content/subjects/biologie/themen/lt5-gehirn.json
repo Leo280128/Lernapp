@@ -1,0 +1,50 @@
+{
+  "id": "lt5-gehirn",
+  "titel": "Leistungen des Gehirns",
+  "bereich": "Leitthema 5 · Informationsverarbeitung in Lebewesen",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 64",
+    "inhalte": [
+      {
+        "text": "Sensorische Systeme",
+        "unter": [
+          "Bau und Funktionsweise eines Sinnesorgans",
+          "Rezeptorpotenzial",
+          "Signaltransduktion",
+          "Nur LF: primäre und sekundäre Sinneszelle",
+          "Nur LF: phasische, tonische und phasisch-tonische Sinneszellen"
+        ]
+      },
+      {
+        "text": "Motorische Systeme (nur LF)",
+        "unter": [
+          "Nur LF: Bau und Funktion der Skelettmuskulatur",
+          "Nur LF: Reflexe"
+        ]
+      },
+      {
+        "text": "Neuronale Plastizität",
+        "unter": [
+          "Bau und Funktion des Gehirns",
+          "Lernen – Gedächtnissysteme, Gedächtniskonsolidierung",
+          "Nur LF: zelluläre Prozesse des Lernens und Vergessens"
+        ]
+      },
+      {
+        "text": "Störungen des neuronalen Systems (nur LF)",
+        "unter": [
+          "Nur LF: neurodegenerative Erkrankungen"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Voller Titel: Leistungen des Gehirns – Wahrnehmung, Bewegung, Lernen",
+      "Basiskonzepte: Struktur und Funktion (Schlüssel-Schloss-Prinzip); Steuerung und Regelung (Kaskaden-Prinzip, Plastizität); Information und Kommunikation (Codierung, Signaltransduktion)",
+      "Anregungen: deklaratives und nichtdeklaratives Gedächtnis, Alzheimer, Parkinson, Multiple Sklerose"
+    ]
+  },
+  "karten": [],
+  "aufgaben": []
+}

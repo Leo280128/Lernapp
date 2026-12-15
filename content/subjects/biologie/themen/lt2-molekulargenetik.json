@@ -1,0 +1,463 @@
+{
+  "id": "lt2-molekulargenetik",
+  "titel": "Grundlagen der Molekulargenetik",
+  "bereich": "Leitthema 2 · Genetische Grundlagen des Lebens",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 34",
+    "inhalte": [
+      {
+        "text": "Struktur und Funktion der Nucleinsäuren",
+        "unter": [
+          "Bau und Funktion der DNA",
+          "semikonservative Replikation der DNA",
+          "Bau und Funktion der RNA"
+        ]
+      },
+      {
+        "text": "Zusammenhänge zwischen genetischem Material, Genprodukten und Merkmal",
+        "unter": [
+          "Proteinbiosynthese – Transkription, Translation",
+          "Genmutationen",
+          "Nur LF: Vergleich der Proteinbiosynthese von Pro- und Eukaryoten",
+          "Nur LF: Prozessierung"
+        ]
+      },
+      {
+        "text": "Regulation der Genaktivität",
+        "unter": [
+          "Regulationsmechanismen bei Eukaryoten: Transkriptionsfaktoren",
+          "Regulationsmechanismen bei Eukaryoten: Modifikationen des Epigenoms durch Methylierung",
+          "Nur LF: Regulationsmechanismen bei Prokaryoten – Operon-Modell",
+          "Nur LF: Regulationsmechanismen bei Eukaryoten: Histonmodifikation, RNA-Interferenz"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Basiskonzepte: Struktur und Funktion (Komplementarität, Kompartimentierung); Steuerung und Regelung (Regulation auf molekularer Ebene)"
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt2-molekulargenetik-k01",
+      "frage": "Wie ist ein Nukleotid gebaut?",
+      "antwort": "Aus einem Zucker (Desoxyribose bei DNA), einem Phosphatrest und einer Base. Purinbasen: Adenin und Guanin; Pyrimidinbasen: Cytosin und Thymin (bei RNA Uracil).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt2-molekulargenetik-k02",
+      "frage": "Wie ist das Rückgrat der DNA aufgebaut?",
+      "antwort": "Abwechselnd Desoxyribose und Phosphatrest, verknüpft über Phosphodiesterbindungen zwischen dem 3'-C-Atom einer Desoxyribose und dem 5'-C-Atom der nächsten. Die Base hängt am 1'-C-Atom.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 20"
+    },
+    {
+      "id": "lt2-molekulargenetik-k03",
+      "frage": "Welche Basen paaren in der DNA, und wie viele H-Brücken bilden sie?",
+      "antwort": "A mit T über zwei Wasserstoffbrücken, G mit C über drei. Es paart immer ein Purin mit einem Pyrimidin (komplementäre Basenpaarung).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 20"
+    },
+    {
+      "id": "lt2-molekulargenetik-k04",
+      "frage": "Was bedeutet antiparallel bei der DNA?",
+      "antwort": "Die beiden Stränge laufen entgegengesetzt: Ein Strang verläuft 5'→3', der Gegenstrang 3'→5'.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 20"
+    },
+    {
+      "id": "lt2-molekulargenetik-k05",
+      "frage": "Wie wird die DNA im Zellkern verpackt?",
+      "antwort": "Die negativ geladene DNA wickelt sich um positiv geladene Histon-Oktamere (Nukleosomen, Perlschnurstruktur). Weitere Spiralisierung führt zur Kondensation. DNA + Protein = Chromatin.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 20"
+    },
+    {
+      "id": "lt2-molekulargenetik-k06",
+      "frage": "Wie unterscheidet sich RNA von DNA?",
+      "antwort": "RNA ist meist einzelsträngig, enthält Ribose statt Desoxyribose und Uracil statt Thymin.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 20"
+    },
+    {
+      "id": "lt2-molekulargenetik-k07",
+      "frage": "Welche RNA-Typen gibt es, und was machen sie?",
+      "antwort": "mRNA: Kopie eines Gens, bringt die Information zu den Ribosomen. tRNA: kleeblattförmig, trägt am 3'-Ende eine Aminosäure und hat ein Anticodon. rRNA: Hauptbestandteil der Ribosomen, katalysiert die Peptidbindung. siRNA/miRNA: Genregulation.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 21"
+    },
+    {
+      "id": "lt2-molekulargenetik-k08",
+      "frage": "Welche drei Replikationsmodelle wurden diskutiert?",
+      "antwort": "Semikonservativ: jede Tochterhelix aus einem alten und einem neuen Strang. Konservativ: Elternhelix bleibt ganz erhalten, daneben eine ganz neue. Dispersiv: alte und neue Abschnitte wechseln sich in beiden Strängen ab.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 21"
+    },
+    {
+      "id": "lt2-molekulargenetik-k09",
+      "frage": "Wie bewies das Meselson-Stahl-Experiment die semikonservative Replikation?",
+      "antwort": "E. coli wuchs erst in ¹⁵N-, dann in ¹⁴N-Medium; die DNA wurde per Dichtegradientenzentrifugation getrennt. Nach 1 Generation nur eine mittlere Bande (widerlegt konservativ), nach 2 Generationen eine mittlere und eine leichte Bande (widerlegt dispersiv).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 21"
+    },
+    {
+      "id": "lt2-molekulargenetik-k10",
+      "frage": "Wie startet die Replikation?",
+      "antwort": "Initiatorproteine binden am Replikationsursprung (ori, AT-reich) und öffnen die Doppelhelix. Es entsteht ein Replikationsauge mit zwei Replikationsgabeln; Eukaryoten haben viele Ursprünge gleichzeitig.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 21"
+    },
+    {
+      "id": "lt2-molekulargenetik-k11",
+      "frage": "Welche Aufgaben haben Helicase, Topoisomerase und Einzelstrang-bindende Proteine?",
+      "antwort": "Helicase entwindet die Doppelhelix und trennt die H-Brücken (ATP-Verbrauch). Topoisomerase entspannt die Überspiralisierung vor der Gabel durch Schneiden und Wiederverknüpfen. Einzelstrang-bindende Proteine stabilisieren die Einzelstränge.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 21"
+    },
+    {
+      "id": "lt2-molekulargenetik-k12",
+      "frage": "Wozu braucht man einen Primer, und wer bildet ihn?",
+      "antwort": "Die DNA-Polymerase braucht ein freies 3'-OH-Ende. Die Primase synthetisiert dafür einen kurzen RNA-Primer: am Leitstrang einmal, am Folgestrang vor jedem Okazaki-Fragment.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 22"
+    },
+    {
+      "id": "lt2-molekulargenetik-k13",
+      "frage": "In welche Richtung arbeitet die DNA-Polymerase?",
+      "antwort": "Sie liest den Matrizenstrang von 3' nach 5' und synthetisiert den neuen Strang von 5' nach 3'. Die Energie liefert die Abspaltung von Pyrophosphat aus den Desoxyribonukleosidtriphosphaten. Sie hat eine Korrekturlesefunktion.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 22"
+    },
+    {
+      "id": "lt2-molekulargenetik-k14",
+      "frage": "Was unterscheidet Leit- und Folgestrang?",
+      "antwort": "Der Leitstrang wird kontinuierlich in Richtung der Replikationsgabel synthetisiert. Der Folgestrang läuft entgegen der Gabel und wird daher stückweise in Okazaki-Fragmenten synthetisiert, jedes mit eigenem Primer.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 22"
+    },
+    {
+      "id": "lt2-molekulargenetik-k15",
+      "frage": "Wie wird die Replikation abgeschlossen?",
+      "antwort": "Eine DNA-Polymerase entfernt die RNA-Primer und ersetzt sie durch DNA; die Ligase verknüpft die Fragmente durch Phosphodiesterbindungen. Ergebnis: zwei identische Doppelhelices aus je einem Eltern- und einem Tochterstrang.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 22"
+    },
+    {
+      "id": "lt2-molekulargenetik-k16",
+      "frage": "Welche Eigenschaften hat der genetische Code?",
+      "antwort": "Triplett-Code (Codon = 3 Basen pro Aminosäure), universell, eindeutig, degeneriert (mehrere Codons pro Aminosäure), kommafrei und nicht überlappend.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 22"
+    },
+    {
+      "id": "lt2-molekulargenetik-k17",
+      "frage": "Wie viele Codons gibt es, und welche sind Start- und Stoppcodons?",
+      "antwort": "64 Codons: 61 codieren Aminosäuren, 3 sind Stoppcodons (UAA, UAG, UGA). Startcodon ist AUG (Methionin). Die Code-Sonne wird von innen (5') nach außen (3') gelesen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 22"
+    },
+    {
+      "id": "lt2-molekulargenetik-k18",
+      "frage": "Was ist Codogen, Codon und Anticodon?",
+      "antwort": "Codogen: Basentriplett auf dem codogenen DNA-Strang. Codon: das komplementäre Triplett auf der mRNA. Anticodon: das dazu komplementäre Triplett auf der tRNA.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 23"
+    },
+    {
+      "id": "lt2-molekulargenetik-k19",
+      "frage": "Wie läuft die Initiation der Transkription ab?",
+      "antwort": "Die RNA-Polymerase bindet an den Promotor (Prokaryoten über den Sigma-Faktor, Eukaryoten über allgemeine Transkriptionsfaktoren) und entwindet die DNA lokal (Transkriptionsblase).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 23"
+    },
+    {
+      "id": "lt2-molekulargenetik-k20",
+      "frage": "Wie läuft Elongation und Termination der Transkription ab?",
+      "antwort": "Die RNA-Polymerase liest den codogenen Strang 3'→5' und synthetisiert RNA 5'→3' aus komplementären Ribonukleotiden (A–U, T–A, G–C, C–G). Hinter ihr schließt sich die Helix. Am Terminator lösen sich Polymerase und RNA. Produkt bei Eukaryoten: prä-mRNA.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 23"
+    },
+    {
+      "id": "lt2-molekulargenetik-k21",
+      "frage": "Welche Funktion haben A-, P- und E-Stelle des Ribosoms?",
+      "antwort": "A-Stelle: Eintritt der beladenen tRNA. P-Stelle: tRNA mit der wachsenden Polypeptidkette. E-Stelle: Austritt der entladenen tRNA.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 24"
+    },
+    {
+      "id": "lt2-molekulargenetik-k22",
+      "frage": "Wie werden tRNAs beladen?",
+      "antwort": "Aminoacyl-tRNA-Synthetasen binden unter ATP-Verbrauch jeweils die passende Aminosäure an die tRNA.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 24"
+    },
+    {
+      "id": "lt2-molekulargenetik-k23",
+      "frage": "Wie läuft die Initiation der Translation ab?",
+      "antwort": "Die kleine Untereinheit bindet an die mRNA und sucht das Startcodon AUG. Die Initiator-tRNA mit Methionin paart in der P-Stelle, dann lagert sich die große Untereinheit an.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 24"
+    },
+    {
+      "id": "lt2-molekulargenetik-k24",
+      "frage": "Wie läuft die Elongation der Translation ab?",
+      "antwort": "Eine beladene tRNA paart in der A-Stelle mit dem Codon. Die Kette wird von der tRNA in der P-Stelle auf die Aminosäure in der A-Stelle übertragen (Peptidbindung, katalysiert von rRNA). Dann rückt das Ribosom ein Codon weiter (Translokation); die leere tRNA verlässt es über die E-Stelle.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 24"
+    },
+    {
+      "id": "lt2-molekulargenetik-k25",
+      "frage": "Wie endet die Translation?",
+      "antwort": "An einem Stoppcodon bindet keine tRNA, sondern ein Release-Faktor. Die Polypeptidkette (Primärstruktur) wird freigesetzt und faltet sich danach.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 24"
+    },
+    {
+      "id": "lt2-molekulargenetik-k26",
+      "frage": "Wie unterscheidet sich die Proteinbiosynthese bei Pro- und Eukaryoten (Ort, Kopplung)?",
+      "antwort": "Prokaryoten: alles im Cytoplasma, Transkription und Translation laufen gleichzeitig. Eukaryoten: Transkription im Kern, Translation im Cytoplasma bzw. am RER, räumlich und zeitlich getrennt.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 24",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k27",
+      "frage": "Wie unterscheiden sich Gene, Prozessierung und Ribosomen bei Pro- und Eukaryoten?",
+      "antwort": "Prokaryoten: keine Introns, oft mehrere Gene auf einer mRNA (polycistronisch), keine Prozessierung, 70S-Ribosomen. Eukaryoten: Gene mit Introns, meist ein Gen pro mRNA, Capping/Spleißen/Poly-A, 80S-Ribosomen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 24",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k28",
+      "frage": "Was passiert beim Capping und beim Poly-A-Schwanz?",
+      "antwort": "Am 5'-Ende wird eine Kappe aus 7-Methylguanosin angehängt (Schutz vor Abbau, Anheften ans Ribosom). Am 3'-Ende kommen ca. 100–250 Adenin-Nukleotide ohne Matrize dazu (Schutz vor Abbau, Export, längere Lebensdauer).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 25",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k29",
+      "frage": "Was ist Spleißen, und was ist alternatives Spleißen?",
+      "antwort": "Spleißosomen schneiden die Introns aus der prä-mRNA heraus und verknüpfen die Exons. Beim alternativen Spleißen werden Exons unterschiedlich kombiniert, sodass aus einem Gen verschiedene Proteine entstehen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 25",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k30",
+      "frage": "Was richtet UV-Strahlung an der DNA an?",
+      "antwort": "Benachbarte Thyminbasen werden kovalent zum Thymin-Dimer verbunden. Das verformt die Doppelhelix und blockiert Replikation und Transkription.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 25"
+    },
+    {
+      "id": "lt2-molekulargenetik-k31",
+      "frage": "Welche DNA-Reparaturmechanismen gibt es?",
+      "antwort": "Fotoreaktivierung (Fotolyasen trennen Thymin-Dimere, fehlen beim Menschen), Mismatch-Reparatur (Fehlpaarungen im neuen Strang) und Exzisionsreparatur.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 25"
+    },
+    {
+      "id": "lt2-molekulargenetik-k32",
+      "frage": "Wie läuft die Exzisionsreparatur ab?",
+      "antwort": "Eine Endonuklease erkennt den Schaden und schneidet den Strang ein, der Abschnitt wird herausgeschnitten, die DNA-Polymerase füllt die Lücke nach dem Gegenstrang, die Ligase schließt sie.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 25"
+    },
+    {
+      "id": "lt2-molekulargenetik-k33",
+      "frage": "Warum verkürzen sich Telomere bei jeder Zellteilung?",
+      "antwort": "Am Ende des Folgestrangs fehlt nach Entfernen des letzten Primers ein freies 3'-OH-Ende; dieser Abschnitt wird nicht repliziert. Telomere (beim Menschen TTAGGG-Wiederholungen) werden kürzer, die Teilungszahl ist begrenzt. Telomerase kann sie verlängern (Keimbahn-, Stamm-, Krebszellen).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 25"
+    },
+    {
+      "id": "lt2-molekulargenetik-k34",
+      "frage": "Was besagt die Radikaltheorie des Alterns?",
+      "antwort": "Bei der Zellatmung entstehen freie Radikale, die mtDNA, Proteine und Membranlipide schädigen. Geschädigte Atmungskettenproteine bilden noch mehr Radikale (Teufelskreis), es kommt zu ATP-Mangel.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 25"
+    },
+    {
+      "id": "lt2-molekulargenetik-k35",
+      "frage": "Wie ist ein Operon aufgebaut?",
+      "antwort": "Promotor (Ansatz der RNA-Polymerase), Operator (Bindestelle des Repressors) und gemeinsam regulierte Strukturgene. Das Regulatorgen liegt außerhalb und codiert den Repressor, ein allosterisches Protein.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 25",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k36",
+      "frage": "Wie funktioniert die Substratinduktion am lac-Operon?",
+      "antwort": "Ohne Lactose blockiert der aktive Repressor den Operator. Lactose (Allolactose) bindet allosterisch an den Repressor, er löst sich ab, und die Gene für den Lactoseabbau werden transkribiert. Ist die Lactose verbraucht, wird der Repressor wieder aktiv.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 26",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k37",
+      "frage": "Wie funktioniert die Endproduktrepression am trp-Operon?",
+      "antwort": "Der Repressor ist zunächst inaktiv, die Gene werden abgelesen. Das Endprodukt Tryptophan bindet als Corepressor, aktiviert den Repressor, der dann den Operator blockiert.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 26",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k38",
+      "frage": "Auf welchen Ebenen wird die Genexpression bei Eukaryoten reguliert?",
+      "antwort": "Chromatin, Transkription, RNA-Prozessierung, mRNA-Abbau, Translation und Proteinabbau. Differenzielle Genexpression ermöglicht Zelldifferenzierung.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 26"
+    },
+    {
+      "id": "lt2-molekulargenetik-k39",
+      "frage": "Wie wirkt DNA-Methylierung?",
+      "antwort": "Methylgruppen werden an Cytosin angehängt, v. a. in Promotorbereichen. Die betroffenen Gene werden abgeschaltet. Solche epigenetischen Muster können bei Zellteilungen weitergegeben werden, ohne die Basensequenz zu ändern.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 26"
+    },
+    {
+      "id": "lt2-molekulargenetik-k40",
+      "frage": "Wie wirkt Histonmodifikation?",
+      "antwort": "Acetylierung lockert das Chromatin, Transkription wird möglich. Deacetylierung und bestimmte Methylierungen verdichten es, die DNA wird unzugänglich.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 26",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k41",
+      "frage": "Was sind Enhancer und Silencer?",
+      "antwort": "DNA-Regionen, an die spezifische Transkriptionsfaktoren binden: Aktivatoren an Enhancer, Repressoren an Silencer. Sie können weit vom Promotor liegen und gelangen durch Schleifenbildung in seine Nähe; ein Mediator überträgt das Signal auf die RNA-Polymerase.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 26"
+    },
+    {
+      "id": "lt2-molekulargenetik-k42",
+      "frage": "Welche Rolle spielt die TATA-Box?",
+      "antwort": "Sie ist Teil des Promotors und Bindestelle für allgemeine Transkriptionsfaktoren. Die RNA-Polymerase II kann erst binden, wenn diese den Präinitiationskomplex gebildet haben.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 27"
+    },
+    {
+      "id": "lt2-molekulargenetik-k43",
+      "frage": "Wie läuft die RNA-Interferenz ab?",
+      "antwort": "Der Dicer schneidet doppelsträngige RNA in siRNAs. Diese werden auf den Komplex RISC übertragen; Ago2 entfernt den passenger-Strang. Über den Leitstrang bindet RISC an die komplementäre mRNA, Ago2 zerschneidet sie. Das Gen wird nach der Transkription stillgelegt.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 27",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k44",
+      "frage": "Was unterscheidet miRNA von siRNA?",
+      "antwort": "siRNA stammt meist von außen (z. B. RNA-Viren). miRNA wird vom eigenen Genom codiert und reguliert körpereigene Gene, oft durch Hemmung der Translation.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 28",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k45",
+      "frage": "Welche Folgen kann eine Substitution haben?",
+      "antwort": "Missense: anderes Codon, andere Aminosäure (z. B. Sichelzellanämie). Nonsense: ein Stoppcodon entsteht, das Protein wird verkürzt. Stumm: gleiche Aminosäure wegen der Degeneriertheit des Codes.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 28"
+    },
+    {
+      "id": "lt2-molekulargenetik-k46",
+      "frage": "Was ist eine Rasterschubmutation?",
+      "antwort": "Durch Deletion oder Insertion von Basenpaaren (Anzahl nicht durch drei teilbar) verschiebt sich das Leseraster; alle folgenden Codons ändern sich.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 28"
+    },
+    {
+      "id": "lt2-molekulargenetik-k47",
+      "frage": "Was sind Mutagene? Nenne Beispiele.",
+      "antwort": "Physikalische oder chemische Faktoren, die die Erbinformation verändern, z. B. UV- und Röntgenstrahlung, Basenanaloga und Inhaltsstoffe des Tabakrauchs. Daneben gibt es spontane Mutationen, z. B. Replikationsfehler.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 28"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt2-molekulargenetik-a01",
+      "titel": "Vom Gen zum Protein",
+      "schwierigkeit": 2,
+      "aufgabe": "Ein Ausschnitt des codogenen Strangs lautet 3'-TAC GGA CTT ATC-5'. Gib die mRNA, die Anticodons der tRNAs und die Aminosäuresequenz an (Code-Sonne).",
+      "schritte": [
+        {
+          "titel": "mRNA bilden",
+          "inhalt": "Komplementär, mit U statt T: 5'-AUG CCU GAA UAG-3'."
+        },
+        {
+          "titel": "Anticodons",
+          "inhalt": "Komplementär zur mRNA: UAC, GGA, CUU (zum Stoppcodon UAG passt keine tRNA)."
+        },
+        {
+          "titel": "Übersetzen",
+          "inhalt": "AUG = Met, CCU = Pro, GAA = Glu, UAG = Stopp."
+        }
+      ],
+      "ergebnis": "mRNA 5'-AUG CCU GAA UAG-3' → Met – Pro – Glu (Stopp)",
+      "quelle": "Bio-LK-Zusammenfassung, S. 22"
+    },
+    {
+      "id": "lt2-molekulargenetik-a02",
+      "titel": "Mutation einordnen",
+      "schwierigkeit": 2,
+      "aufgabe": "In der mRNA 5'-AUG CCU GAA GGC-3' wird (a) das erste A von GAA durch U ersetzt, (b) das C an Position 5 deletiert. Beschreibe die Folgen.",
+      "schritte": [
+        {
+          "titel": "(a) Substitution",
+          "inhalt": "GAA (Glu) wird zu UAA, einem Stoppcodon: Nonsense-Mutation, das Protein endet nach Met – Pro."
+        },
+        {
+          "titel": "(b) Deletion",
+          "inhalt": "Neue Sequenz AUG CUG AAG GC…: Das Leseraster verschiebt sich, ab dem zweiten Codon entstehen andere Aminosäuren (Met – Leu – Lys …): Rasterschub."
+        }
+      ],
+      "ergebnis": "(a) Nonsense-Mutation, verkürztes Protein. (b) Rasterschubmutation.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 28"
+    },
+    {
+      "id": "lt2-molekulargenetik-a03",
+      "titel": "Meselson-Stahl vorhersagen",
+      "schwierigkeit": 2,
+      "aufgabe": "Welche Banden würde man im Meselson-Stahl-Experiment nach einer und nach zwei Generationen in ¹⁴N-Medium sehen, wenn die Replikation konservativ wäre?",
+      "schritte": [
+        {
+          "titel": "1. Generation",
+          "inhalt": "Die schwere Eltern-Doppelhelix bliebe erhalten, daneben eine leichte: eine schwere und eine leichte Bande, keine mittlere."
+        },
+        {
+          "titel": "2. Generation",
+          "inhalt": "Weiterhin eine schwere Bande, dazu eine stärkere leichte Bande."
+        },
+        {
+          "titel": "Vergleich",
+          "inhalt": "Beobachtet wurde nach einer Generation nur eine mittlere Bande; das widerlegt das konservative Modell."
+        }
+      ],
+      "ergebnis": "Konservativ: immer eine schwere und eine leichte Bande, nie eine mittlere.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 21"
+    },
+    {
+      "id": "lt2-molekulargenetik-a04",
+      "titel": "lac-Operon und Mutationen",
+      "schwierigkeit": 3,
+      "aufgabe": "Sage vorher, ob die Gene des lac-Operons abgelesen werden, wenn (a) das Regulatorgen so mutiert ist, dass kein funktionsfähiger Repressor entsteht, (b) der Operator so verändert ist, dass der Repressor nicht mehr bindet, (c) der Repressor keine Lactose mehr binden kann.",
+      "schritte": [
+        {
+          "titel": "(a)",
+          "inhalt": "Ohne Repressor ist der Operator immer frei: Die Gene werden ständig abgelesen, mit und ohne Lactose."
+        },
+        {
+          "titel": "(b)",
+          "inhalt": "Gleiches Ergebnis: ständige Transkription, da der Operator nicht blockiert werden kann."
+        },
+        {
+          "titel": "(c)",
+          "inhalt": "Der Repressor bleibt immer am Operator: Die Gene werden nie abgelesen, auch nicht bei Lactose."
+        }
+      ],
+      "ergebnis": "(a) und (b) dauerhaft an, (c) dauerhaft aus.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 26"
+    }
+  ],
+  "versuche": [
+    {
+      "id": "lt2-molekulargenetik-v01",
+      "titel": "Meselson-Stahl-Experiment (1958)",
+      "ziel": "Klären, nach welchem Modell die DNA repliziert wird.",
+      "aufbau": [
+        "E. coli-Kultur",
+        "Nährmedium mit schwerem Stickstoff ¹⁵N",
+        "Nährmedium mit normalem Stickstoff ¹⁴N",
+        "Ultrazentrifuge mit Cäsiumchlorid-Dichtegradient"
+      ],
+      "ablauf": [
+        "Bakterien über viele Generationen in ¹⁵N-Medium wachsen lassen (DNA ist schwer).",
+        "In ¹⁴N-Medium überführen.",
+        "Nach einer und nach zwei Generationen DNA isolieren.",
+        "DNA im Dichtegradienten zentrifugieren und Banden vergleichen."
+      ],
+      "beobachtung": "Nach einer Generation eine Bande mittlerer Dichte; nach zwei Generationen eine mittlere und eine leichte Bande.",
+      "ergebnis": "Die Replikation ist semikonservativ: Jede neue Doppelhelix enthält einen alten und einen neuen Strang.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 21"
+    }
+  ]
+}

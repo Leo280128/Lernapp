@@ -1,0 +1,204 @@
+import { Link, useParams, useSearchParams } from 'react-router-dom'
+import { Formel, Text } from '../components/Mathe'
+import { VersuchListe, WebLinks } from '../components/Versuch'
+import {
+  Balken,
+  BausteinMarke,
+  Bild,
+  Kopf,
+  knopfPrimaer,
+  knopfSekundaer,
+  Legende,
+  NichtGefunden,
+  Punkt,
+  Quelle,
+  SchwierigkeitsPunkte,
+  Seite,
+} from '../components/ui'
+import { findeFach, findeThema } from '../lib/content'
+import { stufeVon, useProgress, verteilung } from '../lib/progress'
+import type { Lehrplan } from '../types'
+
+type Tab = 'karten' | 'aufgaben' | 'versuche' | 'lehrplan'
+
+export default function ThemaSeite() {
+  const params = useParams()
+  const fach = findeFach(params.fach)
+  const thema = findeThema(fach, params.thema)
+  const [sp, setSp] = useSearchParams()
+  const progress = useProgress()
+  if (!fach || !thema) return <NichtGefunden />
+
+  // Ohne Inhalte ist der Lehrplan das Einzige, was es zu sehen gibt.
+  const standard: Tab = thema.karten.length === 0 && thema.aufgaben.length === 0 ? 'lehrplan' : 'karten'
+  const gewuenscht = sp.get('tab')
+  const versuche = thema.versuche ?? []
+  const tabs: [Tab, string, number | null][] = [
+    ['karten', 'Karten', thema.karten.length],
+    ['aufgaben', 'Aufgaben', thema.aufgaben.length],
+    ...(versuche.length > 0 ? [['versuche', 'Versuche', versuche.length] as [Tab, string, number]] : []),
+    ['lehrplan', 'Lehrplan', null],
+  ]
+  const tab: Tab = tabs.find(([id]) => id === gewuenscht)?.[0] ?? standard
+  const vKarten = verteilung(progress, thema.karten.map((k) => k.id))
+  const vAufgaben = verteilung(progress, thema.aufgaben.map((a) => a.id))
+  const schwacheKarten = vKarten[1] + vKarten[2]
+  const basis = `/${fach.id}/lernen?thema=${thema.id}`
+
+  return (
+    <Seite>
+      <Kopf
+        zurueck={`/${fach.id}`}
+        zurueckText={fach.titel}
+        titel={thema.titel}
+        unter={
+          <>
+            {thema.bereich} · {thema.baustein === 'pflicht' ? 'Pflichtbaustein' : <BausteinMarke className="align-[0.1em]" />}
+          </>
+        }
+      />
+
+      <div role="tablist" className="mb-6 flex gap-1 rounded-xl bg-s0/40 p-1">
+        {tabs.map(([id, label, n]) => (
+          <button
+            key={id}
+            role="tab"
+            type="button"
+            aria-selected={tab === id}
+            onClick={() => setSp(id === standard ? {} : { tab: id }, { replace: true })}
+            className={`h-9 min-w-0 flex-1 truncate rounded-lg px-1 text-sm font-medium transition ${
+              tab === id ? 'bg-surface shadow-[0_0_0_1px_var(--c-line)]' : 'text-muted hover:text-ink'
+            }`}
+          >
+            {label}
+            {n !== null && <span className="ml-1 hidden text-muted tabular-nums min-[420px]:inline">{n}</span>}
+          </button>
+        ))}
+      </div>
+
+      {tab === 'lehrplan' ? (
+        <LehrplanAnsicht lehrplan={thema.lehrplan} />
+      ) : tab === 'versuche' ? (
+        <VersuchListe versuche={versuche} />
+      ) : tab === 'karten' ? (
+        <>
+          {thema.karten.length > 0 ? (
+            <>
+              <Balken v={vKarten} />
+              <Legende v={vKarten} className="mt-2.5" />
+              <div className="mt-5 flex flex-wrap gap-2">
+                <Link to={basis} className={knopfPrimaer}>
+                  Karten lernen
+                </Link>
+                {schwacheKarten > 0 && (
+                  <Link to={`${basis}&nur=schwach`} className={knopfSekundaer}>
+                    Nur Schwache ({schwacheKarten})
+                  </Link>
+                )}
+              </div>
+            </>
+          ) : (
+            <p className="text-muted">Zu diesem Thema gibt es noch keine Karten.</p>
+          )}
+
+          <ul className="mt-8">
+            {thema.karten.map((k) => (
+              <li key={k.id} className="border-b border-line last:border-0">
+                <details className="group py-3.5">
+                  <summary className="flex cursor-pointer list-none items-start gap-3 [&::-webkit-details-marker]:hidden">
+                    <Punkt stufe={stufeVon(progress, k.id)} className="mt-[0.45rem]" />
+                    <Text className="flex-1">{k.frage}</Text>
+                    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" className="mt-1 shrink-0 text-muted transition group-open:rotate-180">
+                      <path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </summary>
+                  <div className="pt-3 pl-5 text-muted">
+                    <Text>{k.antwort}</Text>
+                    {k.formel && <Formel tex={k.formel} className="text-ink" />}
+                    <Bild pfad={k.bild} />
+                    <WebLinks links={k.links} />
+                    <Quelle>{k.quelle}</Quelle>
+                  </div>
+                </details>
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : (
+        <>
+          {thema.aufgaben.length > 0 ? (
+            <>
+              <Balken v={vAufgaben} />
+              <Legende v={vAufgaben} className="mt-2.5" />
+            </>
+          ) : (
+            <p className="text-muted">Zu diesem Thema gibt es noch keine Aufgaben.</p>
+          )}
+          <ul className="mt-6">
+            {thema.aufgaben.map((a, i) => (
+              <li key={a.id} className="border-b border-line last:border-0">
+                <Link
+                  to={`/${fach.id}/${thema.id}/aufgabe/${a.id}`}
+                  className="group flex items-center gap-3 py-4"
+                >
+                  <Punkt stufe={stufeVon(progress, a.id)} />
+                  <span className="w-5 shrink-0 text-sm text-muted tabular-nums">{i + 1}</span>
+                  <span className="flex-1 group-hover:text-accent">{a.titel}</span>
+                  <SchwierigkeitsPunkte wert={a.schwierigkeit} />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </Seite>
+  )
+}
+
+function LehrplanAnsicht({ lehrplan }: { lehrplan?: Lehrplan }) {
+  if (!lehrplan) {
+    return <p className="text-muted">Zu diesem Thema stehen in deinen Unterlagen keine Lehrplan-Details.</p>
+  }
+  return (
+    <div className="leading-relaxed">
+      <h2 className="text-xs font-medium tracking-wider text-muted uppercase">Das musst du können</h2>
+      <ul className="mt-3 space-y-2.5">
+        {lehrplan.inhalte.map((p, i) => {
+          const text = typeof p === 'string' ? p : p.text
+          return (
+            <li key={i} className="flex gap-3">
+              <span className="mt-[0.6rem] size-1.5 shrink-0 rounded-full bg-ink" aria-hidden="true" />
+              <div>
+                <Text>{text}</Text>
+                {typeof p !== 'string' && (
+                  <ul className="mt-1.5 space-y-1 text-muted">
+                    {p.unter.map((u, j) => (
+                      <li key={j} className="flex gap-2.5">
+                        <span aria-hidden="true">–</span>
+                        <Text>{u}</Text>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </li>
+          )
+        })}
+      </ul>
+      {lehrplan.hinweise && lehrplan.hinweise.length > 0 && (
+        <>
+          <h2 className="mt-10 text-xs font-medium tracking-wider text-muted uppercase">Worauf es ankommt</h2>
+          <ul className="mt-3 space-y-2.5 text-muted">
+            {lehrplan.hinweise.map((h, i) => (
+              <li key={i} className="flex gap-3">
+                <span className="mt-[0.6rem] size-1.5 shrink-0 rounded-full bg-s0" aria-hidden="true" />
+                <Text>{h}</Text>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      <Quelle>{lehrplan.quelle}</Quelle>
+    </div>
+  )
+}

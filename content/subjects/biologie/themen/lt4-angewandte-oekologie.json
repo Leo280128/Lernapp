@@ -1,0 +1,93 @@
+{
+  "id": "lt4-angewandte-oekologie",
+  "titel": "Angewandte Aspekte der Ökologie",
+  "bereich": "Leitthema 4 · Lebewesen in ihrer Umwelt",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 54",
+    "inhalte": [
+      {
+        "text": "Folgen des anthropogenen Handelns",
+        "unter": [
+          "Treibhauseffekt und Klimawandel",
+          "Land-, Forst- und Wasserwirtschaft",
+          "Ver- und Entsorgung",
+          "Bevölkerungswachstum",
+          "Nur LF: Umweltgifte und hormonartig wirkende Substanzen in der Umwelt"
+        ]
+      },
+      {
+        "text": "Nachhaltige Entwicklung",
+        "unter": [
+          "ökologischer Fußabdruck",
+          "Ökosystemmanagement – Ursache-Wirkungszusammenhänge: Erhaltungs- und Renaturierungsmaßnahmen, nachhaltige Nutzung, Bedeutung und Erhalt der Biodiversität",
+          "Nur LF: Naturschutz – lokal und global"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Voller Titel: Angewandte Aspekte der Ökologie (BNE)",
+      "Basiskonzepte: Steuerung und Regelung (positive und negative Rückkopplung)",
+      "Anregungen: eigenes Konsumverhalten, Trinkwasser vs. Bewässerung, Kultur- vs. Naturlandschaft"
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt4-angewandte-oekologie-k01",
+      "frage": "Was zeigt die Keeling-Kurve?",
+      "antwort": "Die CO₂-Konzentration der Luft, gemessen seit 1958 auf dem Mauna Loa. Sie stieg von ca. 320 auf über 400 ppm, und der Anstieg beschleunigt sich.",
+      "quelle": "Ökologie-Zusammenfassung, S. 19"
+    },
+    {
+      "id": "lt4-angewandte-oekologie-k02",
+      "frage": "Warum zeigt die Keeling-Kurve eine jährliche Zickzack-Schwankung?",
+      "antwort": "Im Nordwinter überwiegt die Zellatmung, CO₂ steigt bis etwa April. Im Sommer überwiegt die Fotosynthese, CO₂ sinkt bis etwa Oktober. Grund ist die große Landmasse der Nordhalbkugel.",
+      "quelle": "Ökologie-Zusammenfassung, S. 19"
+    },
+    {
+      "id": "lt4-angewandte-oekologie-k03",
+      "frage": "Was sind die Hauptursachen für den CO₂-Anstieg?",
+      "antwort": "Verbrennung fossiler Energieträger und Brandrodung; durch Rodung geht zusätzlich eine CO₂-Senke verloren.",
+      "quelle": "Ökologie-Zusammenfassung, S. 19"
+    },
+    {
+      "id": "lt4-angewandte-oekologie-k04",
+      "frage": "Wie funktioniert der Treibhauseffekt?",
+      "antwort": "Der Boden strahlt Infrarotstrahlung ab; Treibhausgase wie CO₂ absorbieren sie und strahlen sie teilweise zurück. Natürlich ergibt das ca. +15 °C statt −18 °C. Mehr Treibhausgase verstärken den Effekt (anthropogener Treibhauseffekt).",
+      "quelle": "Ökologie-Zusammenfassung, S. 19"
+    },
+    {
+      "id": "lt4-angewandte-oekologie-k05",
+      "frage": "Welche weiteren Treibhausgase gibt es, und woher stammen sie?",
+      "antwort": "Methan wirkt etwa 25-mal stärker als CO₂ (Wiederkäuer, Reisfelder), Lachgas etwa 300-mal stärker (Düngung).",
+      "quelle": "Ökologie-Zusammenfassung, S. 19"
+    },
+    {
+      "id": "lt4-angewandte-oekologie-k06",
+      "frage": "Was zeigt das Hockeyschläger-Diagramm?",
+      "antwort": "Die Temperatur war rund 1000 Jahre lang nahezu konstant und steigt im 20. Jahrhundert steil an.",
+      "quelle": "Ökologie-Zusammenfassung, S. 19"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt4-angewandte-oekologie-a01",
+      "titel": "Keeling-Kurve auswerten",
+      "schwierigkeit": 2,
+      "aufgabe": "Die Keeling-Kurve steigt langfristig an und zeigt zusätzlich jährliche Schwankungen mit einem Maximum im Frühjahr. Erkläre beide Merkmale.",
+      "schritte": [
+        {
+          "titel": "Langfristiger Anstieg",
+          "inhalt": "Mehr CO₂ wird durch fossile Brennstoffe und Brandrodung freigesetzt, als Senken aufnehmen."
+        },
+        {
+          "titel": "Jahresgang",
+          "inhalt": "Im Winter der Nordhalbkugel überwiegt Zellatmung (CO₂ steigt bis April); im Sommer überwiegt Fotosynthese (CO₂ sinkt bis Oktober)."
+        }
+      ],
+      "ergebnis": "Trend: menschliche Emissionen. Schwankung: Wechsel von Fotosynthese und Zellatmung im Jahreslauf.",
+      "quelle": "Ökologie-Zusammenfassung, S. 19"
+    }
+  ]
+}

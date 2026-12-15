@@ -1,0 +1,48 @@
+{
+  "id": "lt1-verfahren",
+  "titel": "Fachliche Verfahren und Arbeitsweisen",
+  "bereich": "Leitthema 1 · Leben und Energie",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 28",
+    "inhalte": [
+      {
+        "text": "Biosysteme und ihre Eigenschaften",
+        "unter": [
+          "Anfertigung mikroskopischer Präparate und Zeichnung mikroskopischer Objekte",
+          "Nur LF: Mikroskopie von Plastidentypen"
+        ]
+      },
+      {
+        "text": "Biomembranen und Stofftransport",
+        "unter": [
+          "Membranmodelle – Modellkritik",
+          "Experimente zu Diffusion und Osmose",
+          "Nur LF: historische Entwicklung der Modellvorstellung der Biomembran"
+        ]
+      },
+      {
+        "text": "Biochemische Grundlagen und Enzymatik",
+        "unter": [
+          "einfache Experimente zur Enzymaktivität und Substratspezifität",
+          "Nur LF: Modelle der Strukturebenen von Proteinen",
+          "Nur LF: qualitative und quantitative Experimente zur Enzymaktivität und Substratspezifität"
+        ]
+      },
+      {
+        "text": "Zellatmung und Gärung",
+        "unter": [
+          "qualitativer Nachweis der Produkte der Gäransätze",
+          "Nur LF: Temperatur- und Substratabhängigkeit von Gärungen"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Die Verfahren gehören jeweils zu den anderen Pflichtbausteinen dieses Leitthemas.",
+      "Anregungen: Mikroskopie von Mitosestadien, Kontrollansätze bei Versuchen"
+    ]
+  },
+  "karten": [],
+  "aufgaben": []
+}

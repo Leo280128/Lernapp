@@ -1,0 +1,41 @@
+{
+  "id": "lt2-verfahren",
+  "titel": "Fachliche Verfahren und Arbeitsweisen",
+  "bereich": "Leitthema 2 · Genetische Grundlagen des Lebens",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 37",
+    "inhalte": [
+      {
+        "text": "Grundlagen der Molekulargenetik",
+        "unter": [
+          "DNA-Isolierung",
+          "Modellierung der Struktur der DNA",
+          "PCR als Vervielfältigungsverfahren",
+          "Gelelektrophorese als Trennverfahren",
+          "Nur LF: DNA-Sequenzierung"
+        ]
+      },
+      {
+        "text": "Gentechnik und ihre Anwendung",
+        "unter": [
+          "Arbeitsweise von Restriktionsenzymen und Ligasen im Modell",
+          "Nur LF: Verfahren zur Herstellung gentechnisch veränderter Organismen"
+        ]
+      },
+      {
+        "text": "Vielfalt und Vererbung",
+        "unter": [
+          "Stammbaumanalyse"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Die Verfahren gehören jeweils zu den anderen Pflichtbausteinen dieses Leitthemas.",
+      "Anregungen: genetischer Fingerabdruck, Nachweis von Erregern, Riesenchromosomen"
+    ]
+  },
+  "karten": [],
+  "aufgaben": []
+}

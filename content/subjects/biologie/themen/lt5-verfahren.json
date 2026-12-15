@@ -1,0 +1,34 @@
+{
+  "id": "lt5-verfahren",
+  "titel": "Fachliche Verfahren und Arbeitsweisen",
+  "bereich": "Leitthema 5 · Informationsverarbeitung in Lebewesen",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 65",
+    "inhalte": [
+      {
+        "text": "Neuronale und hormonelle Kommunikation",
+        "unter": [
+          "Potenzialmessungen",
+          "Nur LF: Modellierung der Erregungsweiterleitung oder der synaptischen Verrechnung"
+        ]
+      },
+      {
+        "text": "Leistungen des Gehirns",
+        "unter": [
+          "Untersuchung von Reflexen",
+          "Lernstrategien",
+          "Nur LF: neurophysiologische Verfahren",
+          "Nur LF: Versuche zu Sinnesleistungen"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Die Verfahren gehören jeweils zu den anderen Pflichtbausteinen dieses Leitthemas.",
+      "Anregungen: bildgebende Verfahren (CT, MRT, EEG), Präparationen"
+    ]
+  },
+  "karten": [],
+  "aufgaben": []
+}

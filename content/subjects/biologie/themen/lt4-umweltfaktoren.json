@@ -1,0 +1,378 @@
+{
+  "id": "lt4-umweltfaktoren",
+  "titel": "Umweltfaktoren, Ressourcen und Populationen",
+  "bereich": "Leitthema 4 · Lebewesen in ihrer Umwelt",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 52",
+    "inhalte": [
+      {
+        "text": "Einfluss abiotischer Umweltfaktoren auf Organismen",
+        "unter": [
+          "Toleranzkurven, physiologische und ökologische Potenz",
+          "Licht, Temperatur, Wasser",
+          "Nur LF: Euryökie und Stenökie",
+          "Nur LF: Zeigerarten",
+          "Nur LF: multifaktorielle Vernetzung"
+        ]
+      },
+      {
+        "text": "Biotische Umweltfaktoren und Populationen",
+        "unter": [
+          "intraspezifische Beziehungen: Dynamik von Populationen, dichteabhängige und dichteunabhängige Regulation, intraspezifische Konkurrenz",
+          "interspezifische Beziehungen: Konkurrenz, Konkurrenzausschlussprinzip, ökologische Nische",
+          "interspezifische Beziehungen: Parasitismus, Symbiose",
+          "Räuber-Beute-Beziehungen – Lotka-Volterra-Modell",
+          "Nur LF: idealisierte Populationsentwicklung: exponentielles und logistisches Wachstum",
+          "Nur LF: Fortpflanzungsstrategien: r- und K-Strategien"
+        ]
+      },
+      {
+        "text": "Verfügbarkeit von Ressourcen für autotrophe und heterotrophe Organismen",
+        "unter": [
+          "Gesetz vom Minimum"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Basiskonzepte: Struktur und Funktion (Kompartimentierung); Steuerung und Regelung (positive und negative Rückkopplung)",
+      "Anregungen: Borkenkäfer, Nutzen ökologischer Potenzen in Land- und Waldwirtschaft"
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt4-umweltfaktoren-k01",
+      "frage": "Was unterscheidet abiotische und biotische Umweltfaktoren?",
+      "antwort": "Abiotisch: unbelebte Faktoren wie Temperatur, Licht, Wasser, pH, O₂. Biotisch: belebte Faktoren wie Konkurrenten, Räuber, Parasiten, Nahrung. Beide schwanken in ihrer Intensität.",
+      "quelle": "Ökologie-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k02",
+      "frage": "Was zeigt eine Toleranzkurve?",
+      "antwort": "Die Vitalität (z. B. Wachstumsrate, Fortpflanzungserfolg) in Abhängigkeit von der Intensität eines Umweltfaktors: Minimum, Pessimum, Präferenzbereich mit Optimum, Pessimum, Maximum.",
+      "quelle": "Ökologie-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k03",
+      "frage": "Was ist der Pessimumbereich?",
+      "antwort": "Der Bereich am Rand der Toleranz, in dem ein Lebewesen zwar überlebt, sich aber nicht mehr fortpflanzt.",
+      "quelle": "Ökologie-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k04",
+      "frage": "Was ist die physiologische Potenz?",
+      "antwort": "Die Reaktionsbreite gegenüber einem abiotischen Faktor ohne Konkurrenz, also der Bereich, in dem eine Art theoretisch langfristig überleben und sich fortpflanzen kann.",
+      "quelle": "Ökologie-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k05",
+      "frage": "Was ist die ökologische Potenz?",
+      "antwort": "Die Reaktionsbreite unter natürlichen Bedingungen mit Konkurrenz; sie zeigt das tatsächliche Vorkommen. Konkurrenzstarke Arten liegen nahe an ihrer physiologischen Potenz, konkurrenzschwache weichen stark davon ab.",
+      "quelle": "Ökologie-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k06",
+      "frage": "Was bedeuten euryök und stenök?",
+      "antwort": "Euryök: weiter Toleranzbereich gegenüber einem Faktor. Stenök: enger Toleranzbereich.",
+      "quelle": "Ökologie-Zusammenfassung, S. 1",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-umweltfaktoren-k07",
+      "frage": "Was sind Zeigerarten?",
+      "antwort": "Stenöke Arten, deren Vorkommen Rückschlüsse auf bestimmte Umweltbedingungen erlaubt. Beispiel: Die Bachforelle zeigt sauberes, kühles, sauerstoffreiches Fließgewässer an.",
+      "quelle": "Ökologie-Zusammenfassung, S. 7",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-umweltfaktoren-k08",
+      "frage": "Was besagt das Gesetz vom Minimum?",
+      "antwort": "Der Faktor, der im Verhältnis zum Bedarf am knappsten vorhanden ist (limitierender Faktor), bestimmt das Wachstum. Die Pflanze wächst nur so schnell, wie es die knappste Ressource erlaubt.",
+      "quelle": "Ökologie-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k09",
+      "frage": "Was besagt die Bergmannsche Regel, und wie wird sie erklärt?",
+      "antwort": "Gleichwarme Tiere sind in kälteren Gebieten größer als nahe verwandte Arten in wärmeren. Das Volumen (Wärmeproduktion) wächst mit der dritten Potenz, die Oberfläche (Wärmeabgabe) nur mit der zweiten; große Tiere verlieren relativ weniger Wärme.",
+      "quelle": "Ökologie-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k10",
+      "frage": "Was besagt die Allensche Regel?",
+      "antwort": "Bei gleichwarmen Tieren sind Körperanhänge (Ohren, Schwanz, Beine) in kälteren Gebieten kleiner, um Wärmeverlust zu verringern.",
+      "quelle": "Ökologie-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k11",
+      "frage": "Wie regulieren gleichwarme Tiere ihre Körpertemperatur?",
+      "antwort": "Durch Stoffwechselwärme, Zittern bei Kälte und Schwitzen (Verdunstungskälte) bei Hitze. Sie sind weitgehend unabhängig von der Außentemperatur, brauchen aber viel Energie.",
+      "quelle": "Ökologie-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k12",
+      "frage": "Wie hängen wechselwarme Tiere von der Temperatur ab?",
+      "antwort": "Ihre Körpertemperatur folgt der Umgebung (RGT-Regel). Sie regulieren über Verhalten. Zu kalt: geringe Enzymaktivität, Kältestarre, Eiskristalle zerstören Zellen. Zu warm: Hitzestarre, Denaturierung.",
+      "quelle": "Ökologie-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k13",
+      "frage": "Wie verringern Tiere in Trockengebieten den Wasserverlust?",
+      "antwort": "Durch Verhalten (z. B. Nachtaktivität), geringe Transpiration, stark konzentrierten Harn und trockenen Kot.",
+      "quelle": "Ökologie-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k14",
+      "frage": "Was unterscheidet poikilohydre und homoiohydre Pflanzen?",
+      "antwort": "Poikilohydre Pflanzen (z. B. Moose) regulieren ihren Wasserhaushalt nicht und trocknen mit der Umgebung aus. Homoiohydre Pflanzen regulieren ihn, z. B. über Spaltöffnungen und Cuticula.",
+      "quelle": "Ökologie-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k15",
+      "frage": "Wie teilt man Pflanzen nach ihrem Wasserbedarf ein?",
+      "antwort": "Xerophyten (Trockenpflanzen), Mesophyten (wechselfeuchte Standorte), Hygrophyten (Feuchtpflanzen) und Hydrophyten (Wasserpflanzen).",
+      "quelle": "Ökologie-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k16",
+      "frage": "Welche Angepasstheiten haben Xerophyten?",
+      "antwort": "Dicke Cuticula und Epidermis, eingesenkte Spaltöffnungen, Haare (weniger Luftbewegung), Wasserspeichergewebe (Sukkulenten) und Öffnen der Stomata nur bei geringer Einstrahlung.",
+      "quelle": "Ökologie-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k17",
+      "frage": "Wie reagieren Pflanzen auf Stress?",
+      "antwort": "Da sie nicht ausweichen können: Stressor wird erkannt → Signaltransduktion → enzymatische Reaktion, z. B. Schließen der Spaltöffnungen bei Wassermangel.",
+      "quelle": "Ökologie-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k18",
+      "frage": "Wie passen sich Waldpflanzen an begrenztes Licht an?",
+      "antwort": "Durch Höhenwachstum, frühes Blühen vor dem Laubaustrieb der Bäume (Frühblüher) oder als Schattenpflanzen mit geringem Lichtbedarf.",
+      "quelle": "Ökologie-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k19",
+      "frage": "Was sind Kurztag-, Langtag- und tagneutrale Pflanzen?",
+      "antwort": "Die Tageslänge steuert die Blütezeit: Kurztagpflanzen blühen bei kurzen, Langtagpflanzen bei langen Tagen; bei tagneutralen spielt die Tageslänge keine Rolle.",
+      "quelle": "Ökologie-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k20",
+      "frage": "Was ist multifaktorielle Vernetzung? Nenne ein Beispiel.",
+      "antwort": "Organismen werden von vielen Faktoren gleichzeitig beeinflusst, die sich gegenseitig verändern. Beispiel See: Temperatur ↑ → O₂-Löslichkeit ↓, Stoffwechsel der Fische ↑, Zersetzung ↑ → O₂-Mangel → Fischsterben.",
+      "quelle": "Ökologie-Zusammenfassung, S. 7",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-umweltfaktoren-k21",
+      "frage": "Was unterscheidet intra- und interspezifische Konkurrenz?",
+      "antwort": "Intraspezifisch: Konkurrenz zwischen Individuen derselben Art (z. B. um Raum, Nahrung, Partner). Interspezifisch: Konkurrenz zwischen verschiedenen Arten um begrenzte Ressourcen.",
+      "quelle": "Ökologie-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k22",
+      "frage": "Wie vermeiden Arten Konkurrenz?",
+      "antwort": "Konkurrenz kostet Energie. Arten und sogar Entwicklungsstadien einer Art nutzen unterschiedliche Nahrung, Orte oder Zeiten (z. B. Raupe und Schmetterling).",
+      "quelle": "Ökologie-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k23",
+      "frage": "Was ist eine ökologische Nische?",
+      "antwort": "Die Gesamtheit aller Wechselwirkungen einer Art mit ihrer Umwelt (abiotisch und biotisch). Sie ist kein Ort, sondern eine Rolle bzw. ein Beziehungsgefüge.",
+      "quelle": "Ökologie-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k24",
+      "frage": "Was besagt das Konkurrenzausschlussprinzip?",
+      "antwort": "Zwei Arten mit exakt gleicher ökologischer Nische können nicht dauerhaft im gleichen Lebensraum koexistieren; eine verdrängt die andere.",
+      "quelle": "Ökologie-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k25",
+      "frage": "Was ist Einnischung (ökologische Sonderung)?",
+      "antwort": "Konkurrierende Arten nutzen ihre Ressourcen im Lauf der Evolution immer unterschiedlicher (nach Nahrung, Ort oder Zeit). So vermeiden sie Konkurrenz und können koexistieren.",
+      "quelle": "Ökologie-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k26",
+      "frage": "Was ist Symbiose (Mutualismus)?",
+      "antwort": "Eine Beziehung zwischen zwei Arten, bei der beide profitieren. Fakultativ: nicht voneinander abhängig. Obligat: zeitlebens voneinander abhängig.",
+      "quelle": "Ökologie-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k27",
+      "frage": "Was ist Parasitismus?",
+      "antwort": "Ein Parasit lebt in (Endoparasit) oder auf (Ektoparasit) einem artfremden Wirt und bezieht zu dessen Nachteil Nahrung, ohne ihn meist zu töten. Etwa 40 % aller Arten sind Parasiten.",
+      "quelle": "Ökologie-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k28",
+      "frage": "Was ist exponentielles Wachstum?",
+      "antwort": "Die Population vermehrt sich pro Zeitabschnitt um einen konstanten Faktor (J-Kurve). Es ist nur bei unbegrenzten Ressourcen möglich und daher nur kurzfristig.",
+      "quelle": "Ökologie-Zusammenfassung, S. 6",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-umweltfaktoren-k29",
+      "frage": "Was ist logistisches Wachstum?",
+      "antwort": "Mit knapper werdenden Ressourcen verlangsamt sich das Wachstum, bis die Population um die Kapazität (Tragfähigkeit K) schwankt; S-förmige (sigmoide) Kurve.",
+      "quelle": "Ökologie-Zusammenfassung, S. 6",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-umweltfaktoren-k30",
+      "frage": "Was ist die Kapazität (Tragfähigkeit) eines Lebensraums?",
+      "antwort": "Die größte Populationsgröße, die ein Lebensraum dauerhaft versorgen kann.",
+      "quelle": "Ökologie-Zusammenfassung, S. 6",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-umweltfaktoren-k31",
+      "frage": "Was unterscheidet dichteabhängige und dichteunabhängige Faktoren?",
+      "antwort": "Dichteabhängige Faktoren wirken umso stärker, je dichter die Population ist (z. B. Konkurrenz, Räuber, Parasiten, Krankheiten). Dichteunabhängige wirken unabhängig von der Dichte (z. B. Wetter, Kälteeinbruch, Naturkatastrophen).",
+      "quelle": "Ökologie-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k32",
+      "frage": "Was bedeuten Populationsgleichgewicht, Fluktuation und Oszillation?",
+      "antwort": "Gleichgewicht: Dichte weitgehend konstant. Fluktuation: unregelmäßige Schwankungen. Oszillation: regelmäßige zyklische Schwankungen.",
+      "quelle": "Ökologie-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k33",
+      "frage": "Was kennzeichnet r- und K-Strategen?",
+      "antwort": "r-Strategen: viele Nachkommen, kaum Brutpflege, kurze Lebensdauer, schnelle Besiedlung instabiler Lebensräume. K-Strategen: wenige Nachkommen, intensive Brutpflege, lange Lebensdauer, Population nahe der Kapazität. Reale Arten liegen meist dazwischen.",
+      "quelle": "Ökologie-Zusammenfassung, S. 7",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-umweltfaktoren-k34",
+      "frage": "Welche Funktionen haben Räuber-Beute-Beziehungen?",
+      "antwort": "Übertragung energiereicher Stoffe (Nahrung) und Regulation der Populationsgrößen. Räuber sind oft auf ihre Beute spezialisiert, es kommt zur Koevolution.",
+      "quelle": "Ökologie-Zusammenfassung, S. 8"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k35",
+      "frage": "Was ist koevolutives Wettrüsten?",
+      "antwort": "Räuber erzeugen Selektionsdruck auf die Beute, die Beute passt sich an; das erhöht den Druck auf den Räuber, der sich wiederum anpasst, usw.",
+      "quelle": "Ökologie-Zusammenfassung, S. 8"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k36",
+      "frage": "Wie lautet die 1. Lotka-Volterra-Regel?",
+      "antwort": "Die Dichten von Räuber und Beute schwanken bei konstanten Bedingungen periodisch und zeitlich versetzt; das Maximum der Beute geht dem des Räubers voraus.",
+      "quelle": "Ökologie-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k37",
+      "frage": "Wie lautet die 2. Lotka-Volterra-Regel?",
+      "antwort": "Über längere Zeit bleiben die mittleren Populationsdichten von Räuber und Beute konstant.",
+      "quelle": "Ökologie-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k38",
+      "frage": "Wie lautet die 3. Lotka-Volterra-Regel?",
+      "antwort": "Werden Räuber und Beute gleich stark dezimiert, erholt sich die Beutepopulation schneller.",
+      "quelle": "Ökologie-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k39",
+      "frage": "Was ist die Kritik am Lotka-Volterra-Modell?",
+      "antwort": "Es kennt nur einen Räuber und eine Beute; Nahrung, Klima und Krankheiten fehlen. Die Luchs-Hase-Daten sind Fellzahlen, keine Zählungen, und Hasen schwanken auch ohne Luchse. Das Prinzip stimmt, der Räuber ist aber nicht die alleinige Ursache.",
+      "quelle": "Ökologie-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt4-umweltfaktoren-k40",
+      "frage": "Warum wirkt die Räuber-Beute-Beziehung als negative Rückkopplung?",
+      "antwort": "Viel Beute → Räuber vermehren sich → Beute nimmt ab → Räuber konkurrieren stärker und nehmen ab → Beute erholt sich.",
+      "quelle": "Ökologie-Zusammenfassung, S. 5"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt4-umweltfaktoren-a01",
+      "titel": "Physiologisches und ökologisches Optimum",
+      "schwierigkeit": 2,
+      "aufgabe": "Kiefern wachsen im Experiment am besten auf frischen, nährstoffreichen Böden, in der Natur aber vor allem auf trockenen Sandböden oder in Mooren. Erkläre.",
+      "schritte": [
+        {
+          "titel": "Physiologisch",
+          "inhalt": "Ohne Konkurrenz liegt das Optimum bei mittleren Bedingungen (physiologische Potenz)."
+        },
+        {
+          "titel": "Konkurrenz",
+          "inhalt": "Dort sind Buchen und andere Bäume konkurrenzstärker und verdrängen die Kiefer."
+        },
+        {
+          "titel": "Ökologisch",
+          "inhalt": "Die Kiefer weicht an extreme Standorte aus, die sie toleriert, ihre Konkurrenten aber nicht."
+        }
+      ],
+      "ergebnis": "Das ökologische Optimum ist durch interspezifische Konkurrenz vom physiologischen verschoben.",
+      "quelle": "Ökologie-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt4-umweltfaktoren-a02",
+      "titel": "Lotka-Volterra anwenden",
+      "schwierigkeit": 2,
+      "aufgabe": "In einem Gebiet werden Füchse und Feldmäuse gleichermaßen durch ein Pflanzenschutzmittel stark dezimiert. Beschreibe die Entwicklung beider Populationen in den Folgejahren.",
+      "schritte": [
+        {
+          "titel": "Regel 3",
+          "inhalt": "Die Beute (Mäuse) erholt sich schneller als der Räuber, da sie sich schneller vermehrt und weniger gefressen wird."
+        },
+        {
+          "titel": "Folge",
+          "inhalt": "Zunächst steigen die Mäusezahlen stark an, mit Verzögerung auch die Füchse."
+        },
+        {
+          "titel": "Langfristig",
+          "inhalt": "Die Populationen schwingen wieder zeitversetzt um ihre Mittelwerte (Regeln 1 und 2)."
+        }
+      ],
+      "ergebnis": "Mäuse erholen sich zuerst, Füchse folgen verzögert; danach wieder versetzte Schwankungen.",
+      "quelle": "Ökologie-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt4-umweltfaktoren-a03",
+      "titel": "Wachstumskurve deuten",
+      "schwierigkeit": 2,
+      "aufgabe": "Hefezellen werden in eine Nährlösung gegeben und täglich gezählt. Beschreibe den erwarteten Verlauf und begründe jede Phase.",
+      "schritte": [
+        {
+          "titel": "Anlaufphase",
+          "inhalt": "Zellen passen sich an, kaum Zunahme."
+        },
+        {
+          "titel": "Exponentielle Phase",
+          "inhalt": "Viele Ressourcen, die Zahl verdoppelt sich in gleichen Zeitabständen."
+        },
+        {
+          "titel": "Übergang und stationäre Phase",
+          "inhalt": "Nährstoffe werden knapp, Abfallstoffe (Ethanol) steigen; Geburten und Todesfälle gleichen sich aus, die Zahl erreicht die Kapazität."
+        },
+        {
+          "titel": "Absterbephase",
+          "inhalt": "Im geschlossenen Gefäß wird die Lösung verbraucht und vergiftet, die Zahl sinkt."
+        }
+      ],
+      "ergebnis": "Sigmoide (logistische) Kurve, im geschlossenen System gefolgt von einer Absterbephase.",
+      "quelle": "Ökologie-Zusammenfassung, S. 6"
+    }
+  ]
+}

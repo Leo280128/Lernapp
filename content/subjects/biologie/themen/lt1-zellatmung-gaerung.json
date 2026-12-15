@@ -1,0 +1,306 @@
+{
+  "id": "lt1-zellatmung-gaerung",
+  "titel": "Zellatmung und Gärung",
+  "bereich": "Leitthema 1 · Leben und Energie",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 27",
+    "inhalte": [
+      {
+        "text": "Energiebereitstellung und Energienutzung",
+        "unter": [
+          "Redoxreaktionen",
+          "ATP-/ADP-System",
+          "Energieumwandlung und -entwertung",
+          "Nur LF: Kopplung exergonischer und endergonischer Reaktionen"
+        ]
+      },
+      {
+        "text": "Zellatmung – ein aerober Stoffwechselprozess",
+        "unter": [
+          "Zusammenhang von anabolem und katabolem Stoffwechsel",
+          "Feinbau der Mitochondrien",
+          "Ablauf und Orte der Zellatmung – Glykolyse, oxidative Decarboxylierung, Tricarbonsäurezyklus, Atmungskette",
+          "chemiosmotische ATP-Bildung",
+          "Stoffwechselregulation auf Enzymebene",
+          "Stoff- und Energiebilanz",
+          "Nur LF: energetisches Modell der Atmungskette"
+        ]
+      },
+      {
+        "text": "Gärungen – anaerobe Stoffwechselprozesse",
+        "unter": [
+          "alkoholische Gärung",
+          "Nur LF: Milchsäuregärung"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Voller Titel: Zellatmung und Gärung – abbauende Stoffwechselprozesse",
+      "Basiskonzepte: Struktur und Funktion (Oberflächenvergrößerung, Kompartimentierung); Stoff- und Energieumwandlung (Energieentwertung, energetische Kopplung); Steuerung und Regelung (Rückkopplung, Homöostase)",
+      "Anregungen: Endprodukthemmung, Sport und Ernährung, Lebensmittelherstellung"
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt1-zellatmung-gaerung-k01",
+      "frage": "Was unterscheidet anabolen und katabolen Stoffwechsel?",
+      "antwort": "Anabol: Aufbau körpereigener Stoffe, endergonisch (z. B. Proteinbiosynthese, Fotosynthese). Katabol: Abbau, exergonisch (z. B. Zellatmung, Gärung). Beide sind über ATP gekoppelt.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k02",
+      "frage": "Wie ist ATP gebaut, und warum ist es der Energieüberträger der Zelle?",
+      "antwort": "Adenin + Ribose + drei Phosphatgruppen. ATP + H₂O → ADP + P liefert ΔG ≈ −30 kJ/mol. ATP ist der universelle, kurzfristige Energieüberträger und wird ständig regeneriert.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k03",
+      "frage": "Wie können endergonische Reaktionen ablaufen?",
+      "antwort": "Durch Kopplung an eine stärker exergonische Reaktion, meist die ATP-Hydrolyse, z. B. indem das Substrat phosphoryliert wird.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k04",
+      "frage": "Was bedeutet Energieentwertung bei der Zellatmung?",
+      "antwort": "Nur etwa 40 % der Energie der Glucose werden in ATP gespeichert; der Rest wird als Wärme frei und ist für die Zelle nicht mehr nutzbar.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 10"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k05",
+      "frage": "Was wird bei der Zellatmung oxidiert, was reduziert?",
+      "antwort": "Oxidation = Elektronenabgabe, Reduktion = Elektronenaufnahme. Glucose wird zu CO₂ oxidiert, O₂ wird zu H₂O reduziert.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 10"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k06",
+      "frage": "Welche Rolle spielt NAD⁺?",
+      "antwort": "NAD⁺ ist ein Protonen- und Elektronenträger (Reduktionsäquivalent): NAD⁺ + 2 H⁺ + 2 e⁻ → NADH + H⁺. Es überträgt Energie zwischen Stoffwechselschritten, ebenso FAD → FADH₂.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 10"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k07",
+      "frage": "Wie ist ein Mitochondrium im Feinbau gegliedert?",
+      "antwort": "Äußere Membran (glatt, durchlässig für kleine Moleküle), Intermembranraum (Aufbau des Protonengradienten), innere Membran mit Cristae (Atmungskette, ATP-Synthase) und Matrix (oxidative Decarboxylierung, Citratzyklus, eigene DNA, 70S-Ribosomen).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 10",
+      "tags": [
+        "Basiskonzept"
+      ]
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k08",
+      "frage": "Nenne die vier Schritte der Zellatmung mit ihren Orten.",
+      "antwort": "Glykolyse (Cytoplasma), oxidative Decarboxylierung (Matrix), Citratzyklus (Matrix), Atmungskette (innere Mitochondrienmembran).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 10"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k09",
+      "frage": "Wie lautet die Gesamtgleichung der Zellatmung?",
+      "antwort": "C₆H₁₂O₆ + 6 O₂ + 6 H₂O → 6 CO₂ + 12 H₂O; ΔG ≈ −2870 kJ/mol.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 10"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k10",
+      "frage": "Was passiert in der Energieinvestitionsphase der Glykolyse?",
+      "antwort": "Glucose wird zweimal unter ATP-Verbrauch phosphoryliert (Hexokinase, Phosphofructokinase) und zwischendurch zu Fructose-6-phosphat umgebaut. Das Fructose-1,6-bisphosphat wird in zwei C₃-Moleküle (G3P) gespalten. Verbrauch: 2 ATP.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 10"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k11",
+      "frage": "Was passiert in der Energiefreisetzungsphase der Glykolyse?",
+      "antwort": "G3P wird oxidiert, dabei werden 2 NAD⁺ zu NADH + H⁺ reduziert. Über Zwischenstufen entsteht Pyruvat, und 4 ADP werden durch Substratkettenphosphorylierung zu ATP.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k12",
+      "frage": "Wie lautet die Bilanz der Glykolyse pro Glucose?",
+      "antwort": "2 Pyruvat, netto 2 ATP (4 gebildet, 2 verbraucht) und 2 NADH + H⁺.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k13",
+      "frage": "Wie wird die Glykolyse reguliert?",
+      "antwort": "Die Phosphofructokinase ist das Schlüsselenzym. Sie wird allosterisch durch ATP (und Citrat) gehemmt und durch ADP bzw. AMP aktiviert. Bei hohem ATP-Bedarf läuft die Glykolyse schneller.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k14",
+      "frage": "Was passiert bei der oxidativen Decarboxylierung?",
+      "antwort": "Pyruvat (C₃) gelangt in die Matrix, wird decarboxyliert (CO₂-Abspaltung) und oxidiert (NAD⁺ → NADH + H⁺). Der Acetylrest wird an Coenzym A gebunden: Acetyl-CoA (C₂). Pro Glucose zweimal.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 12"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k15",
+      "frage": "Wie läuft der Citratzyklus grob ab?",
+      "antwort": "Acetyl-CoA (C₂) + Oxalacetat (C₄) → Citrat (C₆). In mehreren Schritten werden zwei CO₂ abgespalten und Reduktionsäquivalente gebildet, bis Oxalacetat regeneriert ist (Kreisprozess).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 12"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k16",
+      "frage": "Was ist die Bilanz des Citratzyklus pro Glucose?",
+      "antwort": "Zwei Durchläufe: 4 CO₂, 6 NADH + H⁺, 2 FADH₂ und 2 GTP (≙ ATP).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 12"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k17",
+      "frage": "Wie ist die Atmungskette aufgebaut?",
+      "antwort": "Vier Proteinkomplexe (I–IV), Ubichinon und Cytochrom c in der inneren Mitochondrienmembran, dazu die ATP-Synthase.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 13"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k18",
+      "frage": "Wie fließen die Elektronen in der Atmungskette?",
+      "antwort": "NADH gibt Elektronen an Komplex I, FADH₂ an Komplex II. Über Ubichinon → Komplex III → Cytochrom c → Komplex IV. Die Komplexe I, III und IV pumpen dabei Protonen in den Intermembranraum.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 13"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k19",
+      "frage": "Was ist die Endoxidation?",
+      "antwort": "An Komplex IV reagieren die Elektronen mit H⁺ und O₂ zu Wasser: 2 e⁻ + 2 H⁺ + ½ O₂ → H₂O. Sauerstoff ist der Endakzeptor.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 13"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k20",
+      "frage": "Wie entsteht ATP an der ATP-Synthase (Chemiosmose)?",
+      "antwort": "Der elektrochemische Protonengradient zwischen Intermembranraum und Matrix treibt Protonen zurück durch die ATP-Synthase. Deren Rotation liefert die Energie, um ADP zu ATP zu phosphorylieren (oxidative Phosphorylierung).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 13"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k21",
+      "frage": "Was beschreibt das energetische Modell der Atmungskette?",
+      "antwort": "Elektronen fließen von Redoxsystemen mit negativem Redoxpotenzial (NADH, ca. −0,32 V) zu positiverem (O₂, ca. +0,82 V). Die Energie wird stufenweise frei und kann zum Protonenpumpen genutzt werden, statt wie bei der Knallgasreaktion auf einmal als Wärme.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 13",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k22",
+      "frage": "Wie viel ATP liefert die vollständige Zellatmung?",
+      "antwort": "Theoretisch 38 ATP pro Glucose (2 Glykolyse + 2 Citratzyklus + 34 Atmungskette). Tatsächlich etwa 30–32, weil Protonen ungenutzt zurückfließen und Transporte Energie kosten.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 13"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k23",
+      "frage": "Wie läuft die alkoholische Gärung ab?",
+      "antwort": "Pyruvat wird decarboxyliert (Pyruvatdecarboxylase) zu Acetaldehyd + CO₂. Acetaldehyd wird durch NADH + H⁺ zu Ethanol reduziert (Alkoholdehydrogenase); dabei wird NAD⁺ regeneriert. Gesamt: Glucose → 2 Ethanol + 2 CO₂ + 2 ATP.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k24",
+      "frage": "Wie läuft die Milchsäuregärung ab?",
+      "antwort": "Pyruvat wird durch NADH + H⁺ direkt zu Lactat reduziert (Lactatdehydrogenase); NAD⁺ wird regeneriert. Gesamt: Glucose → 2 Lactat + 2 ATP.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 11",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k25",
+      "frage": "Wozu dient die Gärung?",
+      "antwort": "Sie regeneriert NAD⁺, damit die Glykolyse auch ohne Sauerstoff weiterlaufen kann. Ort: Cytoplasma, anaerob.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k26",
+      "frage": "Warum liefert Gärung so wenig Energie? Nenne Beispiele für Gärer.",
+      "antwort": "Nur 2 ATP pro Glucose, da die Endprodukte Ethanol bzw. Lactat noch energiereich sind. Beispiele: Hefe (alkoholisch), Muskelzellen bei O₂-Mangel und Milchsäurebakterien (Milchsäuregärung).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 11"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt1-zellatmung-gaerung-a01",
+      "titel": "ATP-Bilanz berechnen",
+      "schwierigkeit": 2,
+      "aufgabe": "Berechne die theoretische ATP-Ausbeute der Zellatmung pro Glucose. Rechne mit 3 ATP pro NADH + H⁺ und 2 ATP pro FADH₂ in der Atmungskette.",
+      "schritte": [
+        {
+          "titel": "Reduktionsäquivalente zählen",
+          "inhalt": "NADH + H⁺: 2 (Glykolyse) + 2 (ox. Decarboxylierung) + 6 (Citratzyklus) = 10. FADH₂: 2 (Citratzyklus)."
+        },
+        {
+          "titel": "Atmungskette",
+          "inhalt": "10 · 3 + 2 · 2 = 34 ATP."
+        },
+        {
+          "titel": "Substratkettenphosphorylierung",
+          "inhalt": "Glykolyse 2 ATP + Citratzyklus 2 GTP ≙ 2 ATP."
+        },
+        {
+          "titel": "Summe",
+          "inhalt": "34 + 2 + 2 = 38 ATP."
+        }
+      ],
+      "ergebnis": "38 ATP (theoretisch); real etwa 30–32 ATP",
+      "quelle": "Bio-LK-Zusammenfassung, S. 13"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-a02",
+      "titel": "Hefe mit und ohne Sauerstoff",
+      "schwierigkeit": 2,
+      "aufgabe": "Hefe wird in zwei Ansätzen mit Traubenzucker gehalten: einer belüftet, einer luftdicht. Vergleiche Wachstum und Produkte und erkläre.",
+      "schritte": [
+        {
+          "titel": "Mit O₂",
+          "inhalt": "Hefe betreibt Zellatmung: Glucose wird vollständig zu CO₂ und H₂O abgebaut, bis zu 38 ATP. Viel Energie, starkes Wachstum, kein Ethanol."
+        },
+        {
+          "titel": "Ohne O₂",
+          "inhalt": "Hefe gärt: nur 2 ATP pro Glucose, Produkte Ethanol und CO₂. Wenig Wachstum, mehr Glucoseverbrauch."
+        }
+      ],
+      "ergebnis": "Belüftet: mehr Wachstum, CO₂ + H₂O. Luftdicht: wenig Wachstum, Ethanol + CO₂.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-a03",
+      "titel": "Blausäure-Vergiftung",
+      "schwierigkeit": 3,
+      "aufgabe": "Cyanid blockiert Komplex IV der Atmungskette. Erkläre, warum dadurch auch Glykolyse und Citratzyklus in vielen Zellen zum Erliegen kommen.",
+      "schritte": [
+        {
+          "titel": "Direkte Folge",
+          "inhalt": "Elektronen können nicht mehr auf O₂ übertragen werden, die Atmungskette staut sich zurück."
+        },
+        {
+          "titel": "NAD⁺-Mangel",
+          "inhalt": "NADH + H⁺ und FADH₂ werden nicht mehr oxidiert; es fehlt NAD⁺ für oxidative Decarboxylierung, Citratzyklus und Glykolyse."
+        },
+        {
+          "titel": "ATP",
+          "inhalt": "Kein Protonengradient, kaum ATP. Nur Gärung kann noch etwas NAD⁺ regenerieren, das reicht für Nerven- und Herzzellen nicht."
+        }
+      ],
+      "ergebnis": "Ohne Endakzeptor fehlt NAD⁺; der gesamte aerobe Abbau stoppt.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 13"
+    }
+  ],
+  "versuche": [
+    {
+      "id": "lt1-zellatmung-gaerung-v01",
+      "titel": "Gärung von Hefe nachweisen",
+      "ziel": "Zeigen, dass Hefe Zucker unter Bildung von CO₂ und Ethanol vergärt.",
+      "aufbau": [
+        "Bäckerhefe, Traubenzuckerlösung",
+        "Erlenmeyerkolben mit Gärröhrchen oder Luftballon",
+        "Kalkwasser",
+        "Wasserbad (ca. 30 °C)",
+        "Kontrollansatz ohne Zucker"
+      ],
+      "ablauf": [
+        "Hefe in Zuckerlösung aufschwemmen, Kolben mit Gärröhrchen verschließen.",
+        "Kontrollansatz mit Hefe ohne Zucker ansetzen.",
+        "Beide Ansätze ins warme Wasserbad stellen.",
+        "Entstehendes Gas durch Kalkwasser leiten; nach einigen Stunden am Ansatz riechen."
+      ],
+      "beobachtung": "Im Ansatz mit Zucker steigen Gasblasen auf, Kalkwasser trübt sich, es riecht nach Alkohol. Im Kontrollansatz passiert kaum etwas.",
+      "ergebnis": "Die Hefe vergärt Glucose zu Ethanol und CO₂ (Trübung des Kalkwassers als CO₂-Nachweis).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 11 (Durchführung ergänzt)"
+    }
+  ]
+}

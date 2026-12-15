@@ -1,0 +1,357 @@
+{
+  "id": "lt1-biosysteme",
+  "titel": "Biosysteme und ihre Eigenschaften",
+  "bereich": "Leitthema 1 · Leben und Energie",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 24",
+    "inhalte": [
+      {
+        "text": "Systeme des Lebendigen",
+        "unter": [
+          "Kennzeichen des Lebendigen",
+          "biologische Systeme und Systemebenen",
+          "Nur LF: Einteilung des Lebendigen in systematische Gruppen"
+        ]
+      },
+      {
+        "text": "Strukturen der Zelle und ihre Funktionen",
+        "unter": [
+          "licht- und elektronenmikroskopischer Bau",
+          "Zusammenwirken von Zellbestandteilen",
+          "Vergleich von Tier-, Pflanzen- und Pilzzellen",
+          "Pro- und Eukaryoten",
+          "Nur LF: Zellwachstum und -differenzierung",
+          "Nur LF: Evolution der eukaryotischen Zelle – Endosymbiontentheorie"
+        ]
+      },
+      {
+        "text": "Zellzyklus",
+        "unter": [
+          "Mitose und Cytokinese",
+          "Interphase"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Basiskonzepte: Struktur und Funktion (Kompartimentierung); individuelle und evolutive Entwicklung (Zelldifferenzierung)",
+      "Im Lehrplan der Einführungsphase zugeordnet, aber wie alle Pflichtbausteine abiturrelevant."
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt1-biosysteme-k01",
+      "frage": "Welche Kennzeichen des Lebendigen gibt es?",
+      "antwort": "Zellulärer Aufbau, Stoff- und Energiewechsel, Wachstum und Entwicklung, Fortpflanzung und Vererbung, Reizbarkeit und Reaktion auf die Umwelt, Bewegung sowie Regulation (Homöostase).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt1-biosysteme-k02",
+      "frage": "Nenne die biologischen Systemebenen von klein nach groß.",
+      "antwort": "Molekül → Organell → Zelle → Gewebe → Organ → Organsystem → Organismus → Population → Ökosystem → Biosphäre.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt1-biosysteme-k03",
+      "frage": "Was bedeutet Emergenz bei biologischen Systemen?",
+      "antwort": "Jede Systemebene hat Eigenschaften, die sich nicht allein aus ihren Teilen ergeben. Ein Organ kann z. B. mehr als die Summe seiner Zellen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt1-biosysteme-k04",
+      "frage": "In welche drei Domänen teilt man das Lebendige ein?",
+      "antwort": "Bakterien und Archaeen (beide prokaryotisch) sowie Eukaryoten (Tiere, Pflanzen, Pilze, Protisten).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 1",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biosysteme-k05",
+      "frage": "Wie unterscheiden sich Prokaryoten und Eukaryoten beim Erbgut?",
+      "antwort": "Prokaryoten: kein Zellkern, ringförmiges Bakterienchromosom frei im Cytoplasma (Nucleoid), oft zusätzlich Plasmide. Eukaryoten: Zellkern, lineare DNA mit Histonen verpackt in Chromosomen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt1-biosysteme-k06",
+      "frage": "Nenne weitere Unterschiede zwischen Prokaryoten und Eukaryoten (Organellen, Ribosomen, Größe).",
+      "antwort": "Prokaryoten haben keine membranumhüllten Organellen, 70S-Ribosomen und sind ca. 1–10 µm groß. Eukaryoten haben Zellorganellen, 80S-Ribosomen und sind ca. 10–100 µm groß.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt1-biosysteme-k07",
+      "frage": "Was versteht man unter Kompartimentierung?",
+      "antwort": "Die Gliederung der eukaryotischen Zelle in getrennte Reaktionsräume durch Biomembranen. So können verschiedene Stoffwechselprozesse gleichzeitig und ungestört nebeneinander ablaufen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 1",
+      "tags": [
+        "Basiskonzept"
+      ]
+    },
+    {
+      "id": "lt1-biosysteme-k08",
+      "frage": "Wie ist der Zellkern gebaut und welche Funktion hat er?",
+      "antwort": "Kernhülle (Doppelmembran mit Kernporen), Chromatin und Nucleolus. Er speichert die Erbinformation und steuert die Zelle; der Nucleolus bildet die ribosomalen Untereinheiten.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt1-biosysteme-k09",
+      "frage": "Wie ist ein Mitochondrium gebaut und wozu dient es?",
+      "antwort": "Doppelmembran, innere Membran zu Cristae gefaltet, Matrix, eigene DNA. Ort der Zellatmung und ATP-Bildung.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt1-biosysteme-k10",
+      "frage": "Wie ist ein Chloroplast gebaut und wozu dient er?",
+      "antwort": "Doppelmembran, Thylakoide (gestapelt zu Grana), Stroma, eigene DNA. Ort der Fotosynthese; nur bei Pflanzen und Algen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt1-biosysteme-k11",
+      "frage": "Was unterscheidet raues und glattes ER?",
+      "antwort": "Raues ER trägt Ribosomen und synthetisiert Membran- und Exportproteine. Glattes ER hat keine Ribosomen und dient der Lipidsynthese, Entgiftung und als Ca²⁺-Speicher.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt1-biosysteme-k12",
+      "frage": "Welche Aufgabe hat der Golgi-Apparat?",
+      "antwort": "Er besteht aus Stapeln flacher Membransäckchen (Dictyosomen) und modifiziert, sortiert und verpackt Proteine in Vesikel.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt1-biosysteme-k13",
+      "frage": "Was sind Lysosomen?",
+      "antwort": "Vesikel mit Verdauungsenzymen; sie dienen der intrazellulären Verdauung.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt1-biosysteme-k14",
+      "frage": "Welche Aufgaben hat die Vakuole der Pflanzenzelle?",
+      "antwort": "Ein vom Tonoplasten umgebener Raum; bei Pflanzen Speicher und Erzeugung des Turgors (Innendruck).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt1-biosysteme-k15",
+      "frage": "Wie sind Ribosomen gebaut und was machen sie?",
+      "antwort": "Große und kleine Untereinheit aus rRNA und Proteinen. Sie führen die Translation (Proteinbiosynthese) durch.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt1-biosysteme-k16",
+      "frage": "Woraus besteht das Cytoskelett und welche Funktionen hat es?",
+      "antwort": "Aus Mikrotubuli, Aktinfilamenten und Intermediärfilamenten. Es sorgt für Form, Stabilität, Bewegung, Transport und bildet den Spindelapparat.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt1-biosysteme-k17",
+      "frage": "Was kann man im Licht-, was im Elektronenmikroskop sehen?",
+      "antwort": "Lichtmikroskop (Auflösung ca. 0,2 µm): z. B. Zellwand, Zellkern, Vakuole, Chloroplasten. Elektronenmikroskop (Auflösung unter 1 nm): Feinbau wie Membranen, ER, Ribosomen, Cristae.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt1-biosysteme-k18",
+      "frage": "Wie unterscheiden sich Tier-, Pflanzen- und Pilzzelle bei Zellwand und Speicherstoff?",
+      "antwort": "Zellwand: Tier keine, Pflanze Cellulose, Pilz Chitin. Speicherstoff: Tier Glykogen, Pflanze Stärke, Pilz Glykogen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt1-biosysteme-k19",
+      "frage": "Wie unterscheiden sich Tier-, Pflanzen- und Pilzzelle bei Plastiden, Vakuole und Ernährung?",
+      "antwort": "Nur die Pflanzenzelle hat Chloroplasten und eine große Zentralvakuole und ernährt sich autotroph. Tier- und Pilzzellen sind heterotroph; Tierzellen haben höchstens kleine Vakuolen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt1-biosysteme-k20",
+      "frage": "Wie wächst ein Organismus, und was ist bei Pflanzen besonders?",
+      "antwort": "Durch Zellteilung (Mitose) und Zellwachstum. Pflanzenzellen wachsen vor allem durch Zellstreckung, indem die Vakuole Wasser aufnimmt.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biosysteme-k21",
+      "frage": "Warum können Zellen verschieden sein, obwohl alle Körperzellen dieselbe DNA haben?",
+      "antwort": "Durch differenzielle Genexpression: Je nach Zelltyp werden unterschiedliche Gene abgelesen. Gleich differenzierte Zellen bilden Gewebe.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biosysteme-k22",
+      "frage": "Was sind Stammzellen?",
+      "antwort": "Noch nicht differenzierte Zellen, die sich teilen und zu verschiedenen Zelltypen entwickeln können.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biosysteme-k23",
+      "frage": "Was besagt die Endosymbiontentheorie?",
+      "antwort": "Eine Ur-Eukaryotenzelle nahm Prokaryoten durch Phagocytose auf, ohne sie zu verdauen. Aus aeroben Bakterien (α-Proteobakterien) wurden Mitochondrien, aus Cyanobakterien später Chloroplasten. Viele Gene wanderten in den Zellkern.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 3",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biosysteme-k24",
+      "frage": "Nenne Belege für die Endosymbiontentheorie.",
+      "antwort": "Doppelmembran (innere = Bakterienmembran, äußere = von der Wirtszelle), eigene ringförmige DNA ohne Histone, 70S-Ribosomen, Vermehrung durch Teilung, Bakteriengröße und DNA-Sequenzen ähnlich heutigen Bakterien.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 3",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biosysteme-k25",
+      "frage": "Aus welchen Phasen besteht der Zellzyklus?",
+      "antwort": "Interphase (G₁, S, G₂) und M-Phase (Mitose = Kernteilung, danach Cytokinese = Zellteilung). Die M-Phase dauert nur ca. 1 h von ca. 24 h.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 15"
+    },
+    {
+      "id": "lt1-biosysteme-k26",
+      "frage": "Was passiert in der G₁-, S- und G₂-Phase?",
+      "antwort": "G₁: Synthese von Proteinen und Organellen, Zelle wächst. S: DNA-Replikation, aus 1-Chromatid- werden 2-Chromatid-Chromosomen. G₂: Wachstum und Vorbereitung der Teilung (z. B. Tubulin), Kontrolle der replizierten DNA.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 15"
+    },
+    {
+      "id": "lt1-biosysteme-k27",
+      "frage": "Was ist die G₀-Phase?",
+      "antwort": "Austritt aus dem Zellzyklus: Die Zelle teilt sich nicht, ist aber voll stoffwechselaktiv und übernimmt durch Differenzierung eine Aufgabe; permanent (z. B. Nervenzellen) oder temporär (z. B. Leberzellen).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 15"
+    },
+    {
+      "id": "lt1-biosysteme-k28",
+      "frage": "Wozu dienen Kontrollpunkte im Zellzyklus?",
+      "antwort": "Sie prüfen (G₁/S, G₂/M, Spindelkontrollpunkt), ob die Zelle in die nächste Phase übergehen darf.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 15"
+    },
+    {
+      "id": "lt1-biosysteme-k29",
+      "frage": "Was ist der Unterschied zwischen 1-Chromatid- und 2-Chromatid-Chromosom?",
+      "antwort": "In G₁ besteht ein Chromosom aus einem DNA-Doppelstrang (1-C-C). Nach der Replikation in der S-Phase besteht es aus zwei identischen Schwesterchromatiden, die am Centromer verbunden sind (2-C-C).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 14"
+    },
+    {
+      "id": "lt1-biosysteme-k30",
+      "frage": "Was ist Chromatin, und warum kondensiert es zur Mitose?",
+      "antwort": "Chromatin ist DNA mit Proteinen (vor allem Histonen) in dekondensierter Arbeitsform, die Transkription und Replikation erlaubt. Zur Mitose kondensiert es zur Transportform, damit die Chromosomen sauber verteilt werden können.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 14"
+    },
+    {
+      "id": "lt1-biosysteme-k31",
+      "frage": "Was sind homologe Chromosomen, und was ist ein Karyogramm?",
+      "antwort": "Homologe Chromosomen stimmen in Länge, Centromerlage, Bandenmuster und Genorten überein (eins von der Mutter, eins vom Vater). Ein Karyogramm ist die nach diesen Merkmalen geordnete Darstellung der Metaphase-Chromosomen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 14"
+    },
+    {
+      "id": "lt1-biosysteme-k32",
+      "frage": "Was bedeuten haploid und diploid? Wie viele Chromosomen hat der Mensch?",
+      "antwort": "Haploid (n): einfacher Chromosomensatz, in Gameten. Diploid (2n): doppelter Satz, in Körperzellen. Mensch: 2n = 46 (22 Autosomenpaare + 1 Gonosomenpaar), n = 23.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 14"
+    },
+    {
+      "id": "lt1-biosysteme-k33",
+      "frage": "Was passiert in der Prophase der Mitose?",
+      "antwort": "Chromosomen kondensieren und werden als 2-Chromatid-Chromosomen sichtbar, Kernhülle und Nucleolus lösen sich auf, Centrosomen wandern zu den Polen, Spindelfasern entstehen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 16"
+    },
+    {
+      "id": "lt1-biosysteme-k34",
+      "frage": "Was passiert in der Metaphase der Mitose?",
+      "antwort": "Die maximal kondensierten Chromosomen ordnen sich in der Äquatorialebene an. Spindelfasern setzen an den Kinetochoren an; die Schwesterchromatiden sind mit entgegengesetzten Polen verbunden.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 16"
+    },
+    {
+      "id": "lt1-biosysteme-k35",
+      "frage": "Was passiert in der Anaphase der Mitose?",
+      "antwort": "Die Chromatiden werden am Centromer getrennt und durch Verkürzung der Spindelfasern zu den Polen gezogen. Jeder Pol erhält einen vollständigen Satz von 1-Chromatid-Chromosomen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 16"
+    },
+    {
+      "id": "lt1-biosysteme-k36",
+      "frage": "Was passiert in der Telophase der Mitose?",
+      "antwort": "Neue Kernhüllen und Nucleoli bilden sich, die Chromosomen dekondensieren, der Spindelapparat wird abgebaut.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 16"
+    },
+    {
+      "id": "lt1-biosysteme-k37",
+      "frage": "Wie läuft die Cytokinese bei Tier- und Pflanzenzellen ab?",
+      "antwort": "Cytoplasma und Organellen werden aufgeteilt. Tierzellen schnüren sich durch (Teilungsfurche), Pflanzenzellen bilden eine Zellplatte, aus der die neue Zellwand entsteht.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 17"
+    },
+    {
+      "id": "lt1-biosysteme-k38",
+      "frage": "Was ist das Ergebnis der Mitose?",
+      "antwort": "Zwei genetisch identische Tochterzellen mit demselben Chromosomensatz wie die Mutterzelle (2n, als 1-Chromatid-Chromosomen).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 15"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt1-biosysteme-a01",
+      "titel": "Zelltyp bestimmen",
+      "schwierigkeit": 1,
+      "aufgabe": "Im Lichtmikroskop siehst du eine Zelle mit Zellwand, grünen Organellen und einer großen Vakuole in der Mitte. Um welchen Zelltyp handelt es sich? Begründe.",
+      "schritte": [
+        {
+          "titel": "Merkmale ordnen",
+          "inhalt": "Zellwand: Pflanze oder Pilz. Chloroplasten (grün) und große Zentralvakuole: nur Pflanzenzelle."
+        },
+        {
+          "titel": "Ausschließen",
+          "inhalt": "Tierzellen haben keine Zellwand, Pilzzellen keine Chloroplasten."
+        }
+      ],
+      "ergebnis": "Pflanzenzelle (Eukaryot), erkennbar an Chloroplasten und Zentralvakuole.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt1-biosysteme-a02",
+      "titel": "Rätselhaftes Organell",
+      "schwierigkeit": 2,
+      "aufgabe": "In einer Zelle findet man ein Organell mit Doppelmembran, ringförmiger DNA ohne Histone und 70S-Ribosomen. Erkläre diesen Befund.",
+      "schritte": [
+        {
+          "titel": "Merkmale vergleichen",
+          "inhalt": "Ringförmige DNA ohne Histone und 70S-Ribosomen sind typisch für Bakterien."
+        },
+        {
+          "titel": "Theorie anwenden",
+          "inhalt": "Laut Endosymbiontentheorie wurde ein Bakterium durch Phagocytose aufgenommen; die äußere Membran stammt von der Wirtszelle."
+        },
+        {
+          "titel": "Einordnen",
+          "inhalt": "Das Organell ist ein Mitochondrium oder ein Chloroplast."
+        }
+      ],
+      "ergebnis": "Es ist ein ehemaliges Bakterium (Mitochondrium oder Chloroplast); der Befund belegt die Endosymbiontentheorie.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt1-biosysteme-a03",
+      "titel": "Chromosomen und Chromatiden zählen",
+      "schwierigkeit": 2,
+      "aufgabe": "Eine menschliche Körperzelle durchläuft den Zellzyklus. Gib jeweils die Zahl der Chromosomen und Chromatiden an: in G₁, in G₂, in der Metaphase und in jeder Tochterzelle nach der Telophase.",
+      "schritte": [
+        {
+          "titel": "G₁",
+          "inhalt": "46 Chromosomen als 1-Chromatid-Chromosomen: 46 Chromatiden."
+        },
+        {
+          "titel": "G₂ und Metaphase",
+          "inhalt": "Nach der Replikation 46 Chromosomen als 2-Chromatid-Chromosomen: 92 Chromatiden."
+        },
+        {
+          "titel": "Nach der Telophase",
+          "inhalt": "Die Schwesterchromatiden wurden getrennt: je Tochterzelle 46 Chromosomen mit 46 Chromatiden."
+        }
+      ],
+      "ergebnis": "G₁: 46/46 – G₂: 46/92 – Metaphase: 46/92 – Tochterzelle: 46/46",
+      "quelle": "Bio-LK-Zusammenfassung, S. 15"
+    }
+  ]
+}

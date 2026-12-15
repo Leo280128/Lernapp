@@ -1,0 +1,184 @@
+{
+  "id": "lt4-oekosysteme",
+  "titel": "Dynamik von Ökosystemen",
+  "bereich": "Leitthema 4 · Lebewesen in ihrer Umwelt",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 53",
+    "inhalte": [
+      {
+        "text": "Strukturen von Ökosystemen",
+        "unter": [
+          "Biotop und Biozönose",
+          "räumliche und jahreszeitliche Struktur",
+          "trophische Struktur – Trophieebenen in Nahrungsketten und Nahrungsnetzen",
+          "Nur LF: Nahrungspyramiden"
+        ]
+      },
+      {
+        "text": "Stoff- und Energiefluss",
+        "unter": [
+          "Stoffkreislauf am Beispiel des Kohlenstoffkreislaufs",
+          "Energiefluss",
+          "Nur LF: Stickstoffkreislauf"
+        ]
+      },
+      {
+        "text": "Entwicklung",
+        "unter": [
+          "offenes System",
+          "Nur LF: Stabilität und Dynamik – Sukzession und Klimax"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Basiskonzepte: Stoff- und Energieumwandlung (Stoffkreislauf, Energieentwertung)",
+      "Anregungen: ein Ökosystem exemplarisch betrachten"
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt4-oekosysteme-k01",
+      "frage": "Was sind Biotop, Biozönose und Ökosystem?",
+      "antwort": "Biotop: der Lebensraum mit seinen abiotischen Faktoren. Biozönose: die Gemeinschaft aller Lebewesen darin. Ökosystem: Biotop + Biozönose mit ihren Wechselwirkungen. Alle Ökosysteme zusammen bilden die Biosphäre.",
+      "quelle": "Ökologie-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt4-oekosysteme-k02",
+      "frage": "Was sind Trophieebenen?",
+      "antwort": "Ernährungsstufen in einer Nahrungskette: Produzenten → Konsumenten 1. Ordnung (Pflanzenfresser) → Konsumenten 2. Ordnung usw.; Destruenten zersetzen tote Biomasse. Verknüpfte Nahrungsketten bilden ein Nahrungsnetz.",
+      "quelle": "Ökologie-Zusammenfassung, S. 10"
+    },
+    {
+      "id": "lt4-oekosysteme-k03",
+      "frage": "Warum gehen von einer Trophieebene zur nächsten ca. 90 % der Energie verloren?",
+      "antwort": "Nicht alle Teile werden gefressen oder verwertet, und ein großer Teil der Energie wird bei der Zellatmung als Wärme frei und ist nicht mehr nutzbar (Energieentwertung). Deshalb gibt es selten mehr als 4–5 Ebenen.",
+      "quelle": "Ökologie-Zusammenfassung, S. 10"
+    },
+    {
+      "id": "lt4-oekosysteme-k04",
+      "frage": "Was zeigen Energie- und Biomassepyramiden?",
+      "antwort": "Energiepyramide: die Abnahme der nutzbaren Energie von Ebene zu Ebene. Biomassepyramide: die Masse der einzelnen Ebenen; an Land gleicht sie meist der Energiepyramide.",
+      "quelle": "Ökologie-Zusammenfassung, S. 10",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-oekosysteme-k05",
+      "frage": "Was ist der Unterschied zwischen Energiefluss und Stoffkreislauf?",
+      "antwort": "Energie fließt nur in eine Richtung durch das Ökosystem und geht als Wärme verloren; sie muss ständig durch Sonnenlicht nachgeliefert werden. Chemische Elemente sind begrenzt und werden im Kreislauf wiederverwertet.",
+      "quelle": "Ökologie-Zusammenfassung, S. 10"
+    },
+    {
+      "id": "lt4-oekosysteme-k06",
+      "frage": "Welche Prozesse nehmen CO₂ aus der Atmosphäre auf, welche geben es ab?",
+      "antwort": "Aufnahme: Fotosynthese, Lösung im Ozean. Abgabe: Zellatmung von Pflanzen, Tieren und Destruenten, Verbrennung fossiler Energieträger und Brandrodung, Ausgasung aus dem Meer.",
+      "quelle": "Ökologie-Zusammenfassung, S. 12"
+    },
+    {
+      "id": "lt4-oekosysteme-k07",
+      "frage": "Was sind Kohlenstoffsenken?",
+      "antwort": "Speicher, die Kohlenstoff lange dem Kreislauf entziehen: Holz und Wälder, Moore, Meereslebewesen, Kalkstein durch Sedimentation sowie fossile Energieträger.",
+      "quelle": "Ökologie-Zusammenfassung, S. 12"
+    },
+    {
+      "id": "lt4-oekosysteme-k08",
+      "frage": "Wie gelangt Kohlenstoff aus Gestein zurück in den Kreislauf?",
+      "antwort": "Durch Verwitterung (Erosion) von Kalkstein sowie Vulkanismus; außerdem durch Verbrennung fossiler Energieträger.",
+      "quelle": "Ökologie-Zusammenfassung, S. 12"
+    },
+    {
+      "id": "lt4-oekosysteme-k09",
+      "frage": "Warum ist der Stickstoffkreislauf wichtig, und warum können Pflanzen N₂ nicht nutzen?",
+      "antwort": "Stickstoff ist Bestandteil von Aminosäuren und Nukleinsäuren. Pflanzen können elementaren Stickstoff (N₂) wegen der stabilen Dreifachbindung nicht aufnehmen, nur Ammonium oder Nitrat.",
+      "quelle": "Ökologie-Zusammenfassung, S. 11",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-oekosysteme-k10",
+      "frage": "Was ist Stickstofffixierung?",
+      "antwort": "Umwandlung von N₂ in Ammonium (NH₄⁺) durch Bodenbakterien und symbiotische Knöllchenbakterien (z. B. bei Hülsenfrüchtlern) sowie in geringem Maß durch Blitze und Vulkane.",
+      "quelle": "Ökologie-Zusammenfassung, S. 11",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-oekosysteme-k11",
+      "frage": "Was ist Nitrifikation?",
+      "antwort": "Nitrifizierende Bakterien oxidieren unter aeroben Bedingungen Ammonium (NH₄⁺) zu Nitrit (NO₂⁻) und dann zu Nitrat (NO₃⁻), das Pflanzen gut aufnehmen.",
+      "quelle": "Ökologie-Zusammenfassung, S. 11",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-oekosysteme-k12",
+      "frage": "Was sind Stickstoffassimilation und Ammonifikation?",
+      "antwort": "Assimilation: Pflanzen bauen aufgenommenes Nitrat bzw. Ammonium in organische Verbindungen ein. Ammonifikation: Destruenten setzen aus toter Biomasse wieder Ammonium frei.",
+      "quelle": "Ökologie-Zusammenfassung, S. 11",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-oekosysteme-k13",
+      "frage": "Was ist Denitrifikation?",
+      "antwort": "Denitrifizierende Bakterien reduzieren unter anaeroben Bedingungen Nitrat bzw. Nitrit zu molekularem Stickstoff (N₂), der in die Atmosphäre entweicht.",
+      "quelle": "Ökologie-Zusammenfassung, S. 11",
+      "tags": [
+        "LF"
+      ]
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt4-oekosysteme-a01",
+      "titel": "Energie in der Nahrungskette",
+      "schwierigkeit": 1,
+      "aufgabe": "Die Pflanzen einer Wiese legen 100 000 kJ Energie in Biomasse fest. Wie viel Energie steht etwa den Konsumenten 1., 2. und 3. Ordnung zur Verfügung (10-%-Regel)?",
+      "schritte": [
+        {
+          "titel": "K1",
+          "inhalt": "10 % von 100 000 kJ = 10 000 kJ."
+        },
+        {
+          "titel": "K2",
+          "inhalt": "10 % von 10 000 kJ = 1 000 kJ."
+        },
+        {
+          "titel": "K3",
+          "inhalt": "10 % von 1 000 kJ = 100 kJ."
+        }
+      ],
+      "ergebnis": "K1: 10 000 kJ, K2: 1 000 kJ, K3: 100 kJ",
+      "quelle": "Ökologie-Zusammenfassung, S. 10"
+    },
+    {
+      "id": "lt4-oekosysteme-a02",
+      "titel": "Hülsenfrüchte als Gründünger",
+      "schwierigkeit": 2,
+      "aufgabe": "Landwirte säen Klee oder Lupinen und pflügen sie später unter, statt Stickstoffdünger zu streuen. Erkläre mithilfe des Stickstoffkreislaufs.",
+      "schritte": [
+        {
+          "titel": "Fixierung",
+          "inhalt": "In den Wurzelknöllchen leben symbiotische Bakterien, die N₂ aus der Luft zu Ammonium fixieren."
+        },
+        {
+          "titel": "Einbau",
+          "inhalt": "Die Pflanze baut den Stickstoff in Proteine und Nukleinsäuren ein."
+        },
+        {
+          "titel": "Freisetzung",
+          "inhalt": "Nach dem Unterpflügen setzen Destruenten Ammonium frei, Nitrifizierer bilden daraus Nitrat für die nächste Kultur."
+        }
+      ],
+      "ergebnis": "Die Symbionten fixieren Luftstickstoff, der nach der Zersetzung als Nitrat im Boden verfügbar wird.",
+      "quelle": "Ökologie-Zusammenfassung, S. 11"
+    }
+  ]
+}

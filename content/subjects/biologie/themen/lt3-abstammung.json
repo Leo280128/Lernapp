@@ -1,0 +1,322 @@
+{
+  "id": "lt3-abstammung",
+  "titel": "Abstammung und Verwandtschaft",
+  "bereich": "Leitthema 3 · Entstehung und Entwicklung des Lebens",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 43",
+    "inhalte": [
+      {
+        "text": "Darstellung stammesgeschichtlicher Verwandtschaft",
+        "unter": [
+          "Stammbäume: ursprüngliche und abgeleitete Merkmale",
+          "zeitliche Dimension von Stammbäumen"
+        ]
+      },
+      {
+        "text": "Belege für die Evolution",
+        "unter": [
+          "molekularbiologische Homologien",
+          "Morphologie und Anatomie: Homologie, Analogie, Konvergenz",
+          "Nur LF: Paläontologie",
+          "Nur LF: Biogeographie"
+        ]
+      },
+      {
+        "text": "Evolution des Menschen (nur LF)",
+        "unter": [
+          "Nur LF: Ursprung",
+          "Nur LF: Fossilgeschichte",
+          "Nur LF: Stammbäume und Verbreitung des heutigen Menschen"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Basiskonzepte: individuelle und evolutive Entwicklung (Reproduktion)",
+      "Anregungen: Archäo- und Paläogenetik, warum eine Einteilung der Menschen in Rassen wissenschaftlich nicht haltbar ist"
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt3-abstammung-k01",
+      "frage": "Wie ordnet man Lebewesen nach Linné in ein System ein?",
+      "antwort": "Hierarchisch von groß nach klein: Reich → Stamm → Klasse → Ordnung → Familie → Gattung → Art. Beispiel Wildkatze: Animalia → Chordata → Mammalia → Carnivora → Felidae → Felis → Felis silvestris. Je höher die Ebene, desto weniger gemeinsame Merkmale.",
+      "quelle": "Evolution-Zusammenfassung, S. 1",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k02",
+      "frage": "Was ist die binäre Nomenklatur?",
+      "antwort": "Der wissenschaftliche Name einer Art besteht aus zwei Teilen: Gattungsname + Artname (z. B. Homo sapiens). Sie wurde von Carl von Linné eingeführt.",
+      "quelle": "Evolution-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt3-abstammung-k03",
+      "frage": "Was besagt der morphologische Artbegriff, und was ist seine Schwäche?",
+      "antwort": "Eine Art umfasst alle Individuen mit übereinstimmenden wesentlichen Merkmalen. Schwäche: Ähnlichkeit bedeutet nicht nahe Verwandtschaft, und stark verschieden aussehende Tiere einer Art (z. B. Männchen und Weibchen) könnten als zwei Arten gelten.",
+      "quelle": "Evolution-Zusammenfassung, S. 1",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k04",
+      "frage": "Was besagt der biologische Artbegriff?",
+      "antwort": "Zu einer Art gehören alle Individuen, die miteinander fruchtbare Nachkommen hervorbringen können.",
+      "quelle": "Evolution-Zusammenfassung, S. 1"
+    },
+    {
+      "id": "lt3-abstammung-k05",
+      "frage": "Was besagt der populationsgenetische Artbegriff?",
+      "antwort": "Eine Art ist eine Gruppe von Populationen, deren Genpool von dem anderer Gruppen getrennt ist (kein Genfluss).",
+      "quelle": "Evolution (Pages), S. 1",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k06",
+      "frage": "Was ist das natürliche System der Lebewesen?",
+      "antwort": "Ein System, das die tatsächlichen Verwandtschaftsbeziehungen (Stammbäume) abbildet. Moderne Systematik nutzt dazu DNA- und Aminosäuresequenzen: Je ähnlicher, desto näher verwandt.",
+      "quelle": "Evolution-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt3-abstammung-k07",
+      "frage": "Was ist eine Homologie?",
+      "antwort": "Ähnlichkeit von Merkmalen oder Organen, die auf der Abstammung von gemeinsamen Vorfahren beruht (gleicher Grundbauplan, auch bei verschiedener Funktion), z. B. die Vordergliedmaßen der Wirbeltiere.",
+      "quelle": "Evolution-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt3-abstammung-k08",
+      "frage": "Was ist eine Analogie, und was bedeutet Konvergenz?",
+      "antwort": "Analoge Organe sind äußerlich ähnlich und erfüllen dieselbe Funktion, haben aber einen anderen Bauplan und entstanden unabhängig (Flügel von Insekt, Vogel und Fledermaus). Konvergenz: Nicht näher verwandte Arten mit ähnlichen ökologischen Nischen entwickeln unabhängig analoge Merkmale.",
+      "quelle": "Evolution-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt3-abstammung-k09",
+      "frage": "Was ist Divergenz?",
+      "antwort": "Die Auseinanderentwicklung homologer Organe durch veränderte Lebensweise, genetische Variabilität, Selektion und oft räumliche Trennung der Populationen; es kommt zu einem Funktionswandel.",
+      "quelle": "Evolution-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt3-abstammung-k10",
+      "frage": "Welche drei Homologiekriterien gibt es?",
+      "antwort": "Lage (gleiche Lage im Gefügesystem), Kontinuität (Zwischenformen, auch in der Embryonalentwicklung) und spezifische Qualität (übereinstimmende Teilstrukturen). Ein erfülltes Kriterium genügt.",
+      "quelle": "Evolution-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt3-abstammung-k11",
+      "frage": "Nenne je ein Beispiel für die drei Homologiekriterien.",
+      "antwort": "Lage: Vordergliedmaßen der Säugetiere. Kontinuität: Halsschlagader der Säugetiere ↔ Kiemenbogenarterien der Fische. Spezifische Qualität: Dentin in Zähnen und Haifischschuppen.",
+      "quelle": "Evolution-Zusammenfassung, S. 2",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k12",
+      "frage": "Was sind Universalhomologien?",
+      "antwort": "Übereinstimmungen aller heute lebenden Organismen, z. B. DNA-Aufbau, genetischer Code, Lipiddoppelschicht, ATP als Energieträger. Sie belegen die Verwandtschaft aller Lebewesen.",
+      "quelle": "Evolution-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt3-abstammung-k13",
+      "frage": "Was sind plesiomorphe und apomorphe Merkmale?",
+      "antwort": "Plesiomorph = ursprünglich: schon beim gemeinsamen Vorfahren vorhanden (z. B. Wirbelsäule bei Säugetieren). Apomorph = abgeleitet: in einer Stammlinie neu entstanden (z. B. Haare und Milchdrüsen der Säugetiere).",
+      "quelle": "Evolution-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt3-abstammung-k14",
+      "frage": "Warum sind plesiomorphe Merkmale nicht zur Stammbaumrekonstruktion geeignet?",
+      "antwort": "Sie kommen auch bei Gruppen außerhalb vor und grenzen daher keine engere Verwandtschaft ab (Mensch und Fisch haben beide eine Wirbelsäule). Nur gemeinsame apomorphe Merkmale (Synapomorphien) belegen eine Abstammungsgemeinschaft.",
+      "quelle": "Evolution (Pages), S. 1",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k15",
+      "frage": "Was ist eine monophyletische Gruppe?",
+      "antwort": "Eine geschlossene Abstammungsgemeinschaft: eine Stammart und alle ihre Nachfahren. Nachweisbar nur über gemeinsame Apomorphien. Beispiel: Die Reptilien sind keine monophyletische Gruppe, weil die Vögel nicht dazugezählt werden.",
+      "quelle": "Evolution-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt3-abstammung-k16",
+      "frage": "Ist ein Merkmal immer plesiomorph oder apomorph?",
+      "antwort": "Nein, das hängt von der betrachteten Gruppe ab. Das amniotische Ei ist für die Amniota apomorph, innerhalb der Säugetiere aber plesiomorph.",
+      "quelle": "Evolution-Zusammenfassung, S. 3",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k17",
+      "frage": "Wie liest man einen Stammbaum?",
+      "antwort": "Jede Verzweigung hat genau zwei Äste. Je weiter oben eine Aufspaltung, desto kürzer liegt sie zurück. Jeder Ast ist eine monophyletische Gruppe. Die heute lebenden Arten stehen oben. Astlängen können Zeit bzw. Divergenz darstellen.",
+      "quelle": "Evolution-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt3-abstammung-k18",
+      "frage": "Wie belegt der Vergleich von Proteinen die Verwandtschaft? Nenne ein Beispiel.",
+      "antwort": "Proteine wie Cytochrom c (Atmungskette aller Eukaryoten) unterscheiden sich durch Mutationen von Art zu Art. Je weniger Unterschiede, desto näher verwandt: Mensch und Schimpanse gleich, Mensch und Rhesusaffe eine Aminosäure Unterschied. Funktionelle Abschnitte sind konserviert.",
+      "quelle": "Evolution (Pages), S. 1",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k19",
+      "frage": "Wie läuft der Serum-Präzipitin-Test ab?",
+      "antwort": "Serum der Testart wird einem entfernt verwandten Tier (Kaninchen) injiziert, das Antikörper bildet. Dieses Antiserum wird mit Seren anderer Arten gemischt: Je ähnlicher die Proteine, desto mehr Präzipitat; die eigene Art ergibt 100 %.",
+      "quelle": "Evolution-Zusammenfassung, S. 4",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k20",
+      "frage": "Was ist der Nachteil des Serum-Präzipitin-Tests?",
+      "antwort": "Er liefert nur grobe Hinweise und ist für nahe Verwandtschaft zu ungenau; heute wird er nicht mehr genutzt.",
+      "quelle": "Evolution-Zusammenfassung, S. 5",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k21",
+      "frage": "Wie funktioniert die DNA-Hybridisierung?",
+      "antwort": "DNA zweier Arten wird auf ca. 95 °C erhitzt (Einzelstränge), gemischt und abgekühlt (Hybrid-Doppelstränge). Beim langsamen Erhitzen zeigt die Schmelztemperatur (T₅₀) die Übereinstimmung: viele komplementäre Basenpaare = viele H-Brücken = hohe Schmelztemperatur = nahe Verwandtschaft.",
+      "quelle": "Evolution-Zusammenfassung, S. 5",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k22",
+      "frage": "Was ist der Vorteil molekularer Vergleiche gegenüber morphologischen?",
+      "antwort": "Sie sind sehr objektiv und funktionieren auch dort, wo keine morphologischen Ähnlichkeiten mehr erkennbar sind. DNA-Sequenzen sind noch präziser als Aminosäuresequenzen. Annahme: Je entfernter verwandt, desto größer die Sequenzunterschiede.",
+      "quelle": "Evolution-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt3-abstammung-k23",
+      "frage": "Was ist Paläontologie, und wie entsteht ein Fossil?",
+      "antwort": "Die Paläontologie nutzt Fossilien zur Erforschung der Evolution. Fossilien finden sich fast nur in Sedimentgestein; Knochen werden von den Sedimenten mit Mineralien ausgetauscht (Versteinerung). Der Vergleich mit rezenten (heutigen) Arten erlaubt die Rekonstruktion fossiler Skelette.",
+      "quelle": "Evolution (Pages), S. 1",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k24",
+      "frage": "Wie bestimmt man das Alter eines Fossils?",
+      "antwort": "Relativ durch die Gesteinsschicht (Stratigraphie). Absolut über radioaktive Isotope: Aus der verbleibenden Menge z. B. von ¹⁴C (Halbwertszeit ca. 5700 Jahre) lässt sich das Alter bestimmen.",
+      "quelle": "Evolution (Pages), S. 1",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k25",
+      "frage": "Wie erklärt die Biogeographie die heutige Verbreitung der Arten?",
+      "antwort": "Die Kontinente bildeten den Superkontinent Pangaea und drifteten auseinander (Plattentektonik). Dadurch wurden Populationen getrennt und entwickelten sich unabhängig weiter; verwandte Arten leben daher weit entfernt. Auf Inseln entstehen durch geographische Isolation endemische Arten.",
+      "quelle": "Evolution (Pages), S. 1",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-abstammung-k26",
+      "frage": "Was sind endemische Arten?",
+      "antwort": "Arten, die nur in einem begrenzten Gebiet vorkommen, z. B. auf Inseln durch geographische Isolation.",
+      "quelle": "Evolution (Pages), S. 1",
+      "tags": [
+        "LF"
+      ]
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt3-abstammung-a01",
+      "titel": "Merkmale in Stammbaum einordnen",
+      "schwierigkeit": 2,
+      "aufgabe": "Ein Merkmal M kommt bei Hai, Frosch, Maus und Mensch vor, ein Merkmal N nur bei Maus und Mensch. Welches Merkmal ist für die Gruppe aller vier Arten, welches für Maus und Mensch plesiomorph bzw. apomorph? Was lässt sich damit begründen?",
+      "schritte": [
+        {
+          "titel": "Merkmal M",
+          "inhalt": "Bei allen vier Arten vorhanden, also schon beim gemeinsamen Vorfahren: plesiomorph. Es belegt keine engere Verwandtschaft innerhalb der Gruppe."
+        },
+        {
+          "titel": "Merkmal N",
+          "inhalt": "Nur bei Maus und Mensch, in dieser Stammlinie neu entstanden: apomorph (Synapomorphie)."
+        },
+        {
+          "titel": "Schluss",
+          "inhalt": "Nur N belegt, dass Maus und Mensch eine monophyletische Gruppe bilden."
+        }
+      ],
+      "ergebnis": "M ist plesiomorph, N apomorph; N belegt die Schwestergruppe Maus + Mensch.",
+      "quelle": "Evolution-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt3-abstammung-a02",
+      "titel": "Analogie oder Homologie?",
+      "schwierigkeit": 1,
+      "aufgabe": "Grabbein des Maulwurfs und Grabbein der Maulwurfsgrille sehen ähnlich aus. Der Menschenarm und die Flosse eines Wals haben ähnliche Knochen. Ordne jeweils ein.",
+      "schritte": [
+        {
+          "titel": "Maulwurf und Grille",
+          "inhalt": "Unterschiedlicher Bauplan, unabhängig entstanden, gleiche Funktion (Graben): Analogie, Konvergenz."
+        },
+        {
+          "titel": "Arm und Flosse",
+          "inhalt": "Gleiche Lage und gleicher Grundbauplan (Kriterium der Lage), trotz unterschiedlicher Funktion: Homologie, Divergenz."
+        }
+      ],
+      "ergebnis": "Maulwurf/Grille: analog (Konvergenz). Arm/Flosse: homolog (Divergenz).",
+      "quelle": "Evolution-Zusammenfassung, S. 2"
+    },
+    {
+      "id": "lt3-abstammung-a03",
+      "titel": "DNA-Hybridisierung auswerten",
+      "schwierigkeit": 2,
+      "aufgabe": "Hybrid-DNA aus Mensch und Schimpanse hat eine Schmelztemperatur von 93 °C, Mensch und Gorilla 91 °C, Mensch und Orang-Utan 88 °C. Welche Verwandtschaft ergibt sich?",
+      "schritte": [
+        {
+          "titel": "Prinzip",
+          "inhalt": "Höhere Schmelztemperatur = mehr komplementäre Basenpaare = größere Übereinstimmung."
+        },
+        {
+          "titel": "Rangfolge",
+          "inhalt": "Schimpanse (93) > Gorilla (91) > Orang-Utan (88)."
+        }
+      ],
+      "ergebnis": "Der Mensch ist mit dem Schimpansen am nächsten verwandt, dann Gorilla, dann Orang-Utan.",
+      "quelle": "Evolution-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt3-abstammung-a04",
+      "titel": "Aminosäureunterschiede in einen Stammbaum übersetzen",
+      "schwierigkeit": 3,
+      "aufgabe": "Cytochrom c von Mensch und Schimpanse ist identisch, von Mensch und Rhesusaffe unterscheidet es sich in 1 Aminosäure, von Mensch und Hund in 11, von Mensch und Hefe in 44. Zeichne daraus einen Stammbaum und erkläre, warum Cytochrom c geeignet ist.",
+      "schritte": [
+        {
+          "titel": "Rangfolge",
+          "inhalt": "Schimpanse (0) – Rhesusaffe (1) – Hund (11) – Hefe (44) nach zunehmenden Unterschieden."
+        },
+        {
+          "titel": "Stammbaum",
+          "inhalt": "Zuerst zweigt die Hefe ab, dann der Hund, dann der Rhesusaffe; Mensch und Schimpanse sind Schwestergruppe."
+        },
+        {
+          "titel": "Eignung",
+          "inhalt": "Cytochrom c kommt in der Atmungskette aller Eukaryoten vor, ist funktionell konserviert und verändert sich langsam durch Mutation, daher auch für weit entfernte Arten brauchbar."
+        }
+      ],
+      "ergebnis": "Je mehr Unterschiede, desto früher zweigt die Linie ab.",
+      "quelle": "Evolution (Pages), S. 1"
+    }
+  ]
+}

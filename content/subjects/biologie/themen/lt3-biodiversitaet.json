@@ -1,0 +1,371 @@
+{
+  "id": "lt3-biodiversitaet",
+  "titel": "Entstehung von Biodiversität",
+  "bereich": "Leitthema 3 · Entstehung und Entwicklung des Lebens",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 44",
+    "inhalte": [
+      {
+        "text": "Evolutionsmechanismen",
+        "unter": [
+          "Mutation, Rekombination, genetische Variabilität",
+          "phänotypische Variabilität, Selektion, Fitness",
+          "Gendrift, Isolationsmechanismen, Artbildung",
+          "biologischer Artbegriff",
+          "Koevolution",
+          "Nur LF: unterschiedliche Artkonzepte",
+          "Nur LF: allopatrische und sympatrische Artbildung"
+        ]
+      },
+      {
+        "text": "Evolutionstheorien",
+        "unter": [
+          "Evolutionstheorie nach Darwin",
+          "synthetische Evolutionstheorie",
+          "Abgrenzung von nicht-naturwissenschaftlichen Vorstellungen"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Basiskonzepte: individuelle und evolutive Entwicklung (Reproduktion, Selektion)",
+      "Anregungen: Antibiotikaresistenzen"
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt3-biodiversitaet-k01",
+      "frage": "Was besagt Lamarcks Theorie, und wo liegt ihr Fehler?",
+      "antwort": "Lamarck: Ein innerer Drang zur Vervollkommnung und Gebrauch bzw. Nichtgebrauch von Organen verändert das Individuum; die erworbenen Eigenschaften werden vererbt. Fehler: Erworbene Eigenschaften sind nicht erblich; es verändert sich nicht das Individuum, sondern die Population.",
+      "quelle": "Evolution-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt3-biodiversitaet-k02",
+      "frage": "Wie erklärt Darwin die Entstehung der Angepasstheiten?",
+      "antwort": "Durch zufällige erbliche Variabilität und natürliche Selektion: Besser angepasste Individuen überleben eher und pflanzen sich häufiger fort. Über viele Generationen verändert sich die Population.",
+      "quelle": "Evolution-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt3-biodiversitaet-k03",
+      "frage": "Wie unterscheiden sich Lamarck und Darwin am Beispiel Giraffenhals?",
+      "antwort": "Lamarck: Giraffen strecken sich nach Blättern, der längere Hals wird vererbt. Darwin: Giraffen mit zufällig längerem Hals erreichen mehr Nahrung, überleben und vermehren sich häufiger.",
+      "quelle": "Evolution-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt3-biodiversitaet-k04",
+      "frage": "Was ist eine finale Begründung, und warum ist sie falsch?",
+      "antwort": "Die Vorstellung, Anpassung erfolge absichtlich auf ein Ziel hin („die Giraffen wollten die Blätter erreichen“). Evolution hat kein Ziel und folgt nicht dem Willen; Variation entsteht zufällig und wird durch Selektion bewertet. Typischer Klausurfehler.",
+      "quelle": "Evolution-Zusammenfassung, S. 6",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-biodiversitaet-k05",
+      "frage": "Wie lauten Darwins Beobachtungen und Schlussfolgerungen?",
+      "antwort": "Beobachtungen: Es werden mehr Nachkommen erzeugt als nötig; die Populationsgröße bleibt etwa konstant; Ressourcen sind begrenzt; Individuen unterscheiden sich, großteils erblich. Schluss I: Konkurrenz um Ressourcen. Schluss II: Besser angepasste überleben eher und pflanzen sich häufiger fort (natürliche Selektion). Schluss III: Angepasstheiten entstehen über viele Generationen.",
+      "quelle": "Evolution-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt3-biodiversitaet-k06",
+      "frage": "Welche Lücke hat Darwins Theorie?",
+      "antwort": "Er konnte die Ursache der Variabilität nicht erklären; die Genetik liefert sie.",
+      "quelle": "Evolution (Pages), S. 2"
+    },
+    {
+      "id": "lt3-biodiversitaet-k07",
+      "frage": "Was besagt die Synthetische Evolutionstheorie?",
+      "antwort": "Darwins Theorie, erweitert um Genetik und Zellbiologie. Evolutionseinheit ist die Population; Evolution ist die Veränderung der Genfrequenzen (Allelhäufigkeiten) im Genpool über Generationen.",
+      "quelle": "Evolution-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt3-biodiversitaet-k08",
+      "frage": "Was sind Genpool und Genfrequenz?",
+      "antwort": "Genpool: die Gesamtheit aller Allele einer Population. Genfrequenz (Allelhäufigkeit): die Häufigkeit einer Genvariante im Genpool.",
+      "quelle": "Evolution-Zusammenfassung, S. 7"
+    },
+    {
+      "id": "lt3-biodiversitaet-k09",
+      "frage": "Welche fünf Evolutionsfaktoren gibt es?",
+      "antwort": "Mutation, Rekombination, natürliche Selektion, Genfluss und Gendrift.",
+      "quelle": "Evolution-Zusammenfassung, S. 7"
+    },
+    {
+      "id": "lt3-biodiversitaet-k10",
+      "frage": "Welche Rolle spielen Mutation und Rekombination?",
+      "antwort": "Mutation: zufällige, ungerichtete Veränderung, erzeugt neue Allele (evolutiv wirksam v. a. in Keimzellen). Rekombination: neue Kombinationen vorhandener Allele (Meiose, Crossing-over, zufällige Befruchtung). Beide erzeugen genetische Variabilität.",
+      "quelle": "Evolution-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt3-biodiversitaet-k11",
+      "frage": "Was ist Selektion, und was sind Selektionsfaktoren?",
+      "antwort": "Selektionsfaktoren sind abiotische und biotische Umweltfaktoren (Licht, Temperatur, Fressfeinde, Konkurrenz). Wegen der Variabilität wirken sie unterschiedlich auf Individuen und beeinflussen deren reproduktive Fitness. Selektion ist der einzige gerichtete Evolutionsfaktor; die Gesamtheit der Faktoren heißt Selektionsdruck.",
+      "quelle": "Evolution-Zusammenfassung, S. 8"
+    },
+    {
+      "id": "lt3-biodiversitaet-k12",
+      "frage": "Was ist reproduktive Fitness?",
+      "antwort": "Der Fortpflanzungserfolg eines Individuums, also sein Beitrag an Nachkommen zur nächsten Generation.",
+      "quelle": "Evolution-Zusammenfassung, S. 7"
+    },
+    {
+      "id": "lt3-biodiversitaet-k13",
+      "frage": "Wie läuft Selektion ab?",
+      "antwort": "Genetische Variabilität → Umweltfaktoren wirken als Selektionsdruck → Unterschiede in Überlebens- und Fortpflanzungswahrscheinlichkeit (Fitness) → förderliche Gene werden häufiger weitergegeben.",
+      "quelle": "Evolution (Pages), S. 2"
+    },
+    {
+      "id": "lt3-biodiversitaet-k14",
+      "frage": "Was ist der Unterschied zwischen genetischer Variabilität und Modifikation?",
+      "antwort": "Genetische Variabilität ist erblich (Mutation, Rekombination). Modifikation ist eine Änderung des Phänotyps durch Umweltbedingungen ohne Änderung der genetischen Information, nicht erblich (z. B. Chinesische Primel: rot bei 25 °C, weiß über 35 °C).",
+      "quelle": "Evolution-Zusammenfassung, S. 7",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-biodiversitaet-k15",
+      "frage": "Was sind fließende und umschlagende Modifikationen?",
+      "antwort": "Fließend: stufenlose Abwandlung innerhalb der Reaktionsnorm (Licht- und Schattenblätter der Rotbuche). Umschlagend: Das Merkmal wechselt je nach Umweltfaktor zwischen zwei Ausprägungen (Primelfarbe).",
+      "quelle": "Evolution-Zusammenfassung, S. 7",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-biodiversitaet-k16",
+      "frage": "Wie wirkt stabilisierende Selektion?",
+      "antwort": "Bei gleichbleibenden Umweltbedingungen werden mittlere Ausprägungen bevorzugt, Extreme verschwinden, die Verteilung wird schmaler. Beispiel: Geburtsgewicht beim Menschen.",
+      "quelle": "Evolution-Zusammenfassung, S. 8"
+    },
+    {
+      "id": "lt3-biodiversitaet-k17",
+      "frage": "Wie wirkt gerichtete (transformierende) Selektion?",
+      "antwort": "Selektionsfaktoren ändern sich oder kommen neu hinzu, eine Richtung wird bevorzugt, der Mittelwert verschiebt sich. Beispiel: Birkenspanner, dunkle Falter auf rußgeschwärzten Stämmen.",
+      "quelle": "Evolution-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt3-biodiversitaet-k18",
+      "frage": "Wie wirkt aufspaltende (disruptive) Selektion?",
+      "antwort": "Der Selektionsdruck richtet sich gegen die mittlere Ausprägung, zwei Extreme nehmen zu; es können zwei Teilpopulationen entstehen. Beispiel: Purpurastrilde, breite und schmale Schnäbel bei harten bzw. weichen Samen.",
+      "quelle": "Evolution-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt3-biodiversitaet-k19",
+      "frage": "Was ist Gendrift?",
+      "antwort": "Zufällige Änderung der Allelhäufigkeit, vor allem in kleinen Populationen; sie verringert die genetische Variabilität und ist nicht gerichtet.",
+      "quelle": "Evolution-Zusammenfassung, S. 7"
+    },
+    {
+      "id": "lt3-biodiversitaet-k20",
+      "frage": "Was ist der Flaschenhalseffekt?",
+      "antwort": "Durch eine Katastrophe überleben nur wenige Individuen. Der Genpool wird verkleinert, und seltene Allele können zufällig verloren gehen.",
+      "quelle": "Evolution (Pages), S. 2"
+    },
+    {
+      "id": "lt3-biodiversitaet-k21",
+      "frage": "Was ist der Gründereffekt?",
+      "antwort": "Wenige Individuen gründen eine neue, räumlich getrennte Population mit einem zufälligen Ausschnitt des Genpools. Verschiedene Umweltfaktoren führen zu divergenter Entwicklung.",
+      "quelle": "Evolution (Pages), S. 2"
+    },
+    {
+      "id": "lt3-biodiversitaet-k22",
+      "frage": "Was ist Genfluss?",
+      "antwort": "Der Austausch von Genen zwischen Populationen einer Art (z. B. durch Pollenübertragung oder Wanderung). Zwischen zwei Arten gibt es keinen Genfluss.",
+      "quelle": "Evolution-Zusammenfassung, S. 7"
+    },
+    {
+      "id": "lt3-biodiversitaet-k23",
+      "frage": "Wie wirkt sich die Fortpflanzungsart auf das Evolutionspotenzial aus?",
+      "antwort": "Sexuelle Fortpflanzung erhöht die genetische Variabilität durch Rekombination und damit das Evolutionspotenzial. Bei asexueller Fortpflanzung fällt die Rekombination weg, das Potenzial ist geringer.",
+      "quelle": "Evolution (Pages), S. 2"
+    },
+    {
+      "id": "lt3-biodiversitaet-k24",
+      "frage": "Was ist reproduktive Isolation?",
+      "antwort": "Zwei Populationen haben keinen Genfluss mehr und bringen keine gemeinsamen fruchtbaren Nachkommen hervor. Sie ist das wesentliche Kriterium, um zwei Arten zu unterscheiden.",
+      "quelle": "Evolution-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt3-biodiversitaet-k25",
+      "frage": "Was sind Isolationsmechanismen, und wie teilt man sie ein?",
+      "antwort": "Hindernisse, die eine erfolgreiche Fortpflanzung zwischen Populationen verhindern. Präzygotisch: vor der Befruchtung; postzygotisch: nach der Befruchtung.",
+      "quelle": "Evolution-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt3-biodiversitaet-k26",
+      "frage": "Welche präzygotischen Isolationsmechanismen gibt es?",
+      "antwort": "Geografisch (Gebirge, Landmassen), zeitlich (verschiedene Paarungszeiten), ökologisch (verschiedene Nischen, z. B. Maiszünsler-Varianten), verhaltensbedingt (Rufe, Balz), mechanisch (Bau der Fortpflanzungsorgane, z. B. Akelei) und gametisch (keine Zygotenbildung).",
+      "quelle": "Evolution-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt3-biodiversitaet-k27",
+      "frage": "Welcher Isolationsmechanismus ist postzygotisch?",
+      "antwort": "Die gestörte Embryonalentwicklung, etwa wegen veränderter Chromosomenzahl.",
+      "quelle": "Evolution-Zusammenfassung, S. 10"
+    },
+    {
+      "id": "lt3-biodiversitaet-k28",
+      "frage": "Wie läuft die allopatrische Artbildung ab?",
+      "antwort": "Eine Population wird räumlich getrennt (Separation). Unterschiedliche Umweltfaktoren führen zu unterschiedlicher Selektion; dazu kommen Mutation und Gendrift: divergente Entwicklung. Fällt die Barriere weg, sind die Teilpopulationen reproduktiv isoliert und damit eigene Arten.",
+      "quelle": "Evolution-Zusammenfassung, S. 10",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-biodiversitaet-k29",
+      "frage": "Wie läuft die sympatrische Artbildung ab?",
+      "antwort": "Artbildung im selben Verbreitungsgebiet ohne räumliche Trennung. Spontan: z. B. durch Polyploidisierung (v. a. Pflanzen). Langsam: durch Selektionsdruck, z. B. bei der Partnerwahl.",
+      "quelle": "Evolution-Zusammenfassung, S. 10",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-biodiversitaet-k30",
+      "frage": "Wie entsteht durch Polyploidisierung sofort eine neue Art?",
+      "antwort": "Beim Gefleckten Knabenkraut entstand eine tetraploide Form. Kreuzt sie sich mit der diploiden, entstehen triploide Nachkommen, deren Meiose nicht funktioniert: sofortige reproduktive Isolation.",
+      "quelle": "Evolution-Zusammenfassung, S. 10",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-biodiversitaet-k31",
+      "frage": "Wie kann sympatrische Artbildung durch Partnerwahl entstehen?",
+      "antwort": "Fruchtfliegen paaren sich bevorzugt mit Partnern, die auf derselben Fruchtart aufgewachsen sind. Die Teilpopulationen entwickeln sich auseinander, bis sie reproduktiv isoliert sind.",
+      "quelle": "Evolution-Zusammenfassung, S. 10",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt3-biodiversitaet-k32",
+      "frage": "Was ist adaptive Radiation?",
+      "antwort": "Die meist rasche Auffächerung einer Art in viele Arten. Ursache: Neubesiedlung eines Gebiets mit vielen unbesetzten ökologischen Nischen; Selektion und genetische Variabilität, begünstigt durch räumliche Trennung. Sie kann sympatrisch und allopatrisch ablaufen.",
+      "quelle": "Evolution-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt3-biodiversitaet-k33",
+      "frage": "Wie lief die adaptive Radiation der Darwinfinken ab?",
+      "antwort": "Eine Ursprungspopulation vom Festland besiedelte die Galapagosinseln (keine Beutegreifer, viel Nahrung, keine Konkurrenz). Isolation auf verschiedenen Inseln → Anpassung an verschiedene Nischen (Schnabelform) → Rückwanderung, nun reproduktiv isoliert → 14 Arten nebeneinander.",
+      "quelle": "Evolution-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt3-biodiversitaet-k34",
+      "frage": "Was ist Koevolution?",
+      "antwort": "Artverschiedene Organismen beeinflussen sich über lange Zeiträume durch wechselseitige Anpassungen in ihrer Evolution gegenseitig.",
+      "quelle": "Evolution-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt3-biodiversitaet-k35",
+      "frage": "Nenne Beispiele für Koevolution zwischen Blüten und Bestäubern.",
+      "antwort": "Taubenschwänzchen: Pflanzen mit längeren Blüten werden besser bestäubt, Blüten und Rüssel werden gemeinsam länger. Vorteil für beide, aber starke Abhängigkeit.",
+      "quelle": "Evolution-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt3-biodiversitaet-k36",
+      "frage": "Was ist ein koevolutives Wettrüsten?",
+      "antwort": "Räuber und Beute (oder Wirt und Parasit) erzeugen gegenseitig Selektionsdruck. Beispiel: Kohl bildet giftige Senföle, Kohlmotten-Raupen haben ein Enzym zur Entgiftung, das den Selektionsdruck auf bessere Abwehr beim Kohl erhöht.",
+      "quelle": "Evolution-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt3-biodiversitaet-k37",
+      "frage": "Was ist Mimikry?",
+      "antwort": "Täuschende Nachahmung von Signalen. Beispiel: Die ungiftige Art A. zaparo ahmt die mäßig giftige E. bilinguis nach, weil das mäßig giftige Vorbild in mehr Fällen schützt.",
+      "quelle": "Evolution-Zusammenfassung, S. 11"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt3-biodiversitaet-a01",
+      "titel": "Selektionstyp erkennen",
+      "schwierigkeit": 2,
+      "aufgabe": "Bei Purpurastrilden gibt es harte und weiche Samen. Die Schnabelgröße verteilt sich zunächst um einen Mittelwert, nach einigen Generationen treten vor allem breite und schmale Schnäbel auf. Welcher Selektionstyp wirkt? Begründe.",
+      "schritte": [
+        {
+          "titel": "Verteilung vorher",
+          "inhalt": "Eingipflig um den Mittelwert."
+        },
+        {
+          "titel": "Verteilung nachher",
+          "inhalt": "Zweigipflig, die Mitte wird seltener."
+        },
+        {
+          "titel": "Selektionsdruck",
+          "inhalt": "Mittlere Schnäbel sind bei beiden Samenarten im Nachteil."
+        }
+      ],
+      "ergebnis": "Aufspaltende (disruptive) Selektion",
+      "quelle": "Evolution-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt3-biodiversitaet-a02",
+      "titel": "Birkenspanner",
+      "schwierigkeit": 2,
+      "aufgabe": "Vor der Industrialisierung überwogen helle Birkenspanner, später dunkle. Erkläre mit Darwin und mit Lamarck und beurteile.",
+      "schritte": [
+        {
+          "titel": "Darwin",
+          "inhalt": "Variabilität (helle und dunkle Allele) war schon vorhanden. Auf rußgeschwärzten Stämmen werden dunkle Falter von Fressfeinden seltener gefressen, haben höhere Fitness, ihr Allel wird häufiger."
+        },
+        {
+          "titel": "Lamarck",
+          "inhalt": "Die Falter hätten sich durch Gebrauch angepasst und die dunkle Farbe vererbt. Das ist falsch, erworbene Eigenschaften sind nicht erblich."
+        },
+        {
+          "titel": "Einordnung",
+          "inhalt": "Gerichtete Selektion durch den neuen Selektionsfaktor Ruß; Evolution als Änderung der Allelfrequenz in der Population."
+        }
+      ],
+      "ergebnis": "Gerichtete Selektion, keine Vererbung erworbener Eigenschaften.",
+      "quelle": "Evolution-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt3-biodiversitaet-a03",
+      "titel": "Artbildung auf Inseln",
+      "schwierigkeit": 3,
+      "aufgabe": "Eine Vogelart besiedelt von einem Festland aus mehrere Inseln eines Archipels. Nach langer Zeit leben auf einer Insel zwei sehr ähnliche, sich nicht kreuzende Arten. Beschreibe die möglichen Schritte.",
+      "schritte": [
+        {
+          "titel": "Besiedlung",
+          "inhalt": "Wenige Einwanderer: Gründereffekt, neue Umweltfaktoren."
+        },
+        {
+          "titel": "Isolation",
+          "inhalt": "Die Inseln trennen Populationen räumlich (allopatrisch); kein Genfluss, unterschiedliche Selektion, Mutation, Gendrift."
+        },
+        {
+          "titel": "Rückwanderung",
+          "inhalt": "Eine Population kehrt zurück, ist aber reproduktiv isoliert (z. B. Gesang, Schnabelform). Beide Arten koexistieren in verschiedenen ökologischen Nischen."
+        }
+      ],
+      "ergebnis": "Allopatrische Artbildung mit anschließender Rückwanderung; adaptive Radiation, wenn viele Nischen besetzt werden.",
+      "quelle": "Evolution-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt3-biodiversitaet-a04",
+      "titel": "Isolationsmechanismen zuordnen",
+      "schwierigkeit": 1,
+      "aufgabe": "Ordne jeweils einen Isolationsmechanismus zu: (a) Zwei Froscharten rufen mit verschiedenen Rufen, (b) zwei Pflanzenarten blühen in verschiedenen Monaten, (c) ein Maulesel ist unfruchtbar.",
+      "schritte": [
+        {
+          "titel": "(a)",
+          "inhalt": "Verhaltensbedingte Isolation, präzygotisch."
+        },
+        {
+          "titel": "(b)",
+          "inhalt": "Zeitliche Isolation, präzygotisch."
+        },
+        {
+          "titel": "(c)",
+          "inhalt": "Gestörte Entwicklung bzw. Meiose wegen unterschiedlicher Chromosomenzahlen, postzygotisch."
+        }
+      ],
+      "ergebnis": "(a) verhaltensbedingt, (b) zeitlich, (c) postzygotisch",
+      "quelle": "Evolution-Zusammenfassung, S. 10"
+    }
+  ]
+}

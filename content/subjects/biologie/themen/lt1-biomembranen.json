@@ -1,0 +1,268 @@
+{
+  "id": "lt1-biomembranen",
+  "titel": "Biomembranen und Stofftransport",
+  "bereich": "Leitthema 1 · Leben und Energie",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 25",
+    "inhalte": [
+      {
+        "text": "Bau, Eigenschaften und Funktionen der Biomembran",
+        "unter": [
+          "Fluid-Mosaik-Modell",
+          "Kommunikation zwischen Zellen bzw. zwischen Zellen und ihrer Umwelt",
+          "Nur LF: aktuelle Biomembran-Modelle"
+        ]
+      },
+      {
+        "text": "Stofftransport in und zwischen Kompartimenten",
+        "unter": [
+          "selektive Permeabilität",
+          "aktive und passive Transportvorgänge",
+          "Endo- und Exocytose",
+          "Nur LF: sekundär aktiver Transport",
+          "Nur LF: Kanalproteine"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Basiskonzepte: Struktur und Funktion (Kompartimentierung, Schlüssel-Schloss-Prinzip)",
+      "Anregungen: Diffusion und Osmose im Alltag, Lipide beim Membranaufbau, Aquaporine",
+      "Im Lehrplan der Einführungsphase zugeordnet, aber wie alle Pflichtbausteine abiturrelevant."
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt1-biomembranen-k01",
+      "frage": "Wie ist ein Phospholipid gebaut?",
+      "antwort": "Glycerin mit zwei Fettsäuren und einer Phosphatgruppe (mit weiterem polaren Rest, z. B. Cholin). Es hat einen hydrophilen Kopf und zwei hydrophobe Schwänze, ist also amphiphil.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt1-biomembranen-k02",
+      "frage": "Warum bilden Phospholipide in Wasser spontan Doppelschichten?",
+      "antwort": "Die polaren Köpfe gehen Dipol-Wechselwirkungen und H-Brücken mit Wasser ein, die unpolaren Schwänze lagern sich über Van-der-Waals-Kräfte zusammen (hydrophobe Wechselwirkungen) und meiden das Wasser.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt1-biomembranen-k03",
+      "frage": "Was besagt das Flüssig-Mosaik-Modell (Fluid-Mosaik-Modell)?",
+      "antwort": "Die Membran ist eine Phospholipid-Doppelschicht mit eingelagerten Proteinen (Singer und Nicolson, 1972). Lipide und Proteine können sich seitlich bewegen (laterale Diffusion); die Membran ist also flüssig und veränderlich.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt1-biomembranen-k04",
+      "frage": "Was unterscheidet integrale und periphere Membranproteine?",
+      "antwort": "Integrale Proteine durchspannen die Membran, periphere Proteine sind nur auf- bzw. angelagert.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt1-biomembranen-k05",
+      "frage": "Welche Rolle spielt Cholesterin in der Membran?",
+      "antwort": "Es kommt in tierischen Membranen vor, stabilisiert die Membran und reguliert ihre Fluidität.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt1-biomembranen-k06",
+      "frage": "Was ist die Glykokalyx?",
+      "antwort": "Kohlenhydratketten von Glykoproteinen und Glykolipiden auf der Außenseite der Membran. Sie dient der Zellerkennung (z. B. Blutgruppen, Immunsystem: eigen oder fremd).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt1-biomembranen-k07",
+      "frage": "Welche Funktionen hat die Biomembran?",
+      "antwort": "Selektive Permeabilität, Kompartimentierung, Haftung des Cytoskeletts, Erkennung (Glykoproteine) und Rezeptoraktivität.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 3"
+    },
+    {
+      "id": "lt1-biomembranen-k08",
+      "frage": "Wie sehen aktuelle Membranmodelle aus, und was ist die Kritik am Fluid-Mosaik-Modell?",
+      "antwort": "Membranen sind asymmetrisch, viel dichter mit Proteinen besetzt und in Domänen (Lipid Rafts) gegliedert. Es gibt unbewegliche Bereiche, z. B. am Cytoskelett verankerte Proteine. Jedes Modell bildet nur Teilaspekte ab.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 3",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biomembranen-k09",
+      "frage": "Wie empfängt eine Zelle Signale über die Membran?",
+      "antwort": "Signalstoffe (z. B. Hormone, Neurotransmitter) binden nach dem Schlüssel-Schloss-Prinzip an Rezeptorproteine. Deren Konformationsänderung leitet das Signal ins Zellinnere weiter (Signaltransduktion, z. B. über second messenger).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt1-biomembranen-k10",
+      "frage": "Wie stehen Zellen direkt miteinander in Verbindung?",
+      "antwort": "Tierzellen über Gap Junctions, Pflanzenzellen über Plasmodesmen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt1-biomembranen-k11",
+      "frage": "Welchen Weg nimmt ein Exportprotein durch die Zelle?",
+      "antwort": "Synthese an Ribosomen des RER → Transportvesikel → Golgi-Apparat (cis-Seite rein, Modifizierung z. B. Glykosylierung, Sortierung, trans-Seite raus) → Sekretionsvesikel → Exocytose.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt1-biomembranen-k12",
+      "frage": "Was passiert bei der Exocytose?",
+      "antwort": "Sekretionsvesikel verschmelzen mit der Zellmembran, ihr Inhalt wird nach außen abgegeben und die Vesikelmembran wird Teil der Zellmembran.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt1-biomembranen-k13",
+      "frage": "Welche Formen der Endocytose gibt es?",
+      "antwort": "Phagocytose (feste Partikel), Pinocytose (Flüssigkeit) und rezeptorvermittelte Endocytose (gezielte Aufnahme nach Bindung an Rezeptoren). Immer stülpt sich die Membran ein und schnürt ein Vesikel nach innen ab.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt1-biomembranen-k14",
+      "frage": "Was ist Membranfluss?",
+      "antwort": "Der ständige Austausch von Membranmaterial zwischen ER, Golgi-Apparat, Vesikeln und Zellmembran.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt1-biomembranen-k15",
+      "frage": "Was ist Diffusion?",
+      "antwort": "Die Verteilung von Teilchen durch zufällige Eigenbewegung (Brownsche Molekularbewegung). Netto wandern Teilchen vom Ort höherer zum Ort geringerer Konzentration, bis zum Konzentrationsausgleich (dynamisches Gleichgewicht). Wärme beschleunigt sie.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt1-biomembranen-k16",
+      "frage": "Was ist Osmose?",
+      "antwort": "Die Diffusion von Wasser durch eine selektiv permeable Membran. Wasser strömt zur Seite mit der höheren Konzentration gelöster Teilchen; es passiert die Membran vor allem durch Aquaporine.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt1-biomembranen-k17",
+      "frage": "Was bedeuten hypoton, hyperton und isoton?",
+      "antwort": "Hypoton: weniger gelöste Teilchen; hyperton: mehr gelöste Teilchen; isoton: gleiche Konzentration, kein Nettowasserstrom.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt1-biomembranen-k18",
+      "frage": "Welche Stoffe passieren die Membran durch einfache Diffusion?",
+      "antwort": "Kleine, unpolare Moleküle wie O₂ und CO₂ diffundieren direkt durch die Lipiddoppelschicht.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 4"
+    },
+    {
+      "id": "lt1-biomembranen-k19",
+      "frage": "Was ist erleichterte Diffusion? Unterscheide Kanal und Carrier.",
+      "antwort": "Passiver Transport entlang des Gefälles durch spezifische Membranproteine. Kanalproteine bilden Poren (z. B. Ionenkanäle, Aquaporine); Carrier transportieren durch Konformationsänderung.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biomembranen-k20",
+      "frage": "Was ist primär aktiver Transport? Nenne ein Beispiel.",
+      "antwort": "Transport gegen das Konzentrationsgefälle mit direktem Energieeinsatz (ATP oder Licht). Beispiel Na⁺/K⁺-Pumpe: pro ATP 3 Na⁺ aus der Zelle und 2 K⁺ in die Zelle.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt1-biomembranen-k21",
+      "frage": "Was ist sekundär aktiver Transport (Cotransport)?",
+      "antwort": "Zwei Stoffe werden gekoppelt transportiert: Einer fließt entlang seines Gefälles, der andere wird dadurch gegen sein Gefälle mitgenommen. Den treibenden Gradienten hat zuvor ein primär aktiver Transport aufgebaut, z. B. Na⁺-Glucose-Symport im Darm.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biomembranen-k22",
+      "frage": "Was unterscheidet Symport und Antiport?",
+      "antwort": "Symport: beide Stoffe in die gleiche Richtung. Antiport: in entgegengesetzte Richtungen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biomembranen-k23",
+      "frage": "Was passiert bei der Plasmolyse?",
+      "antwort": "In hypertoner Lösung strömt Wasser aus der Vakuole, der Turgor sinkt und der Protoplast löst sich von der Zellwand.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt1-biomembranen-k24",
+      "frage": "Was passiert bei der Deplasmolyse, und warum platzen Pflanzenzellen dabei nicht?",
+      "antwort": "In hypotoner Lösung strömt Wasser in die Zelle, Volumen und Turgor steigen. Die Zellwand hält dem Turgor stand; rote Blutzellen ohne Zellwand platzen dagegen (Hämolyse).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt1-biomembranen-k25",
+      "frage": "Was passiert mit roten Blutzellen in hypertoner Lösung?",
+      "antwort": "Sie verlieren Wasser, schrumpfen und bekommen eine Stechapfelform.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt1-biomembranen-a01",
+      "titel": "Rote Blutzellen in Salzlösungen",
+      "schwierigkeit": 1,
+      "aufgabe": "Rote Blutzellen werden in drei Kochsalzlösungen gegeben: 0,3 %, 0,9 % (isoton zum Blut) und 3 %. Sage jeweils voraus, was passiert, und begründe mit Osmose.",
+      "schritte": [
+        {
+          "titel": "0,9 %",
+          "inhalt": "Isoton: kein Nettowasserstrom, die Zellen bleiben unverändert."
+        },
+        {
+          "titel": "0,3 %",
+          "inhalt": "Hypoton: Wasser strömt in die Zellen, sie schwellen an und platzen (Hämolyse), da keine Zellwand vorhanden ist."
+        },
+        {
+          "titel": "3 %",
+          "inhalt": "Hyperton: Wasser strömt aus den Zellen, sie schrumpfen (Stechapfelform)."
+        }
+      ],
+      "ergebnis": "0,3 %: Hämolyse – 0,9 %: unverändert – 3 %: Stechapfelform",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt1-biomembranen-a02",
+      "titel": "Glucoseaufnahme ohne Natriumpumpe",
+      "schwierigkeit": 3,
+      "aufgabe": "Ein Gift hemmt die Na⁺/K⁺-Pumpe der Darmzellen. Erkläre, warum die Zellen danach auch kaum noch Glucose aus dem Darm aufnehmen, obwohl Glucose über einen Na⁺-Glucose-Symporter aufgenommen wird.",
+      "schritte": [
+        {
+          "titel": "Gradient",
+          "inhalt": "Die Na⁺/K⁺-Pumpe hält die Na⁺-Konzentration in der Zelle niedrig (primär aktiv, ATP)."
+        },
+        {
+          "titel": "Kopplung",
+          "inhalt": "Der Symporter nutzt den Einstrom von Na⁺ entlang seines Gefälles, um Glucose gegen ihr Gefälle mitzunehmen."
+        },
+        {
+          "titel": "Folge",
+          "inhalt": "Ohne Pumpe gleicht sich der Na⁺-Gradient aus; die treibende Kraft für den Glucosetransport fehlt."
+        }
+      ],
+      "ergebnis": "Der sekundär aktive Glucosetransport hängt vom Na⁺-Gradienten ab, den nur die Pumpe aufbaut.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    }
+  ],
+  "versuche": [
+    {
+      "id": "lt1-biomembranen-v01",
+      "titel": "Plasmolyse und Deplasmolyse an der roten Zwiebel",
+      "ziel": "Osmose an lebenden Pflanzenzellen sichtbar machen.",
+      "aufbau": [
+        "Rote Küchenzwiebel (Epidermis der Schuppenblätter)",
+        "Mikroskop, Objektträger, Deckglas, Pipette",
+        "Konzentrierte Kochsalz- oder Zuckerlösung",
+        "Leitungswasser",
+        "Filterpapier"
+      ],
+      "ablauf": [
+        "Ein Stück Epidermis abziehen und in Wasser mikroskopieren.",
+        "Salzlösung an eine Seite des Deckglases geben und mit Filterpapier von der anderen Seite durchsaugen.",
+        "Zellen einige Minuten beobachten.",
+        "Anschließend Wasser durchsaugen und erneut beobachten."
+      ],
+      "beobachtung": "In der Salzlösung schrumpft die rote Vakuole, der Protoplast löst sich von der Zellwand. Nach Wasserzugabe dehnt er sich wieder aus.",
+      "ergebnis": "Hypertone Lösung entzieht der Vakuole Wasser (Plasmolyse), hypotone Lösung führt Wasser zu (Deplasmolyse). Die Zellwand verhindert das Platzen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5 (Durchführung ergänzt)"
+    }
+  ]
+}

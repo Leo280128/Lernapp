@@ -1,0 +1,308 @@
+{
+  "id": "lt4-fotosynthese",
+  "titel": "Fotosynthese",
+  "bereich": "Leitthema 4 · Lebewesen in ihrer Umwelt",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 55",
+    "inhalte": [
+      {
+        "text": "Funktionale Angepasstheiten",
+        "unter": [
+          "Blattaufbau",
+          "Feinbau Chloroplasten",
+          "Absorptionsspektrum von Chlorophyll",
+          "Wirkungsspektrum",
+          "Nur LF: Licht- und Schattenblatt",
+          "Nur LF: Lichtsammelkomplex"
+        ]
+      },
+      {
+        "text": "Ablauf der Fotosynthese",
+        "unter": [
+          "lichtabhängige Reaktion",
+          "lichtunabhängige Reaktion – Calvin-Zyklus (Fixierung, Reduktion, Regeneration)",
+          "Zusammenhang von Primär- und Sekundärreaktionen",
+          "Nur LF: energetisches Modell der Lichtreaktionen",
+          "Nur LF: Fotosynthesespezialisten – C4-Pflanzen"
+        ]
+      },
+      {
+        "text": "Beeinflussung der Fotosynthese",
+        "unter": [
+          "Abhängigkeit der Fotosyntheserate von abiotischen Faktoren"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Voller Titel: Fotosynthese – ein aufbauender Stoffwechselprozess",
+      "Basiskonzepte: Struktur und Funktion (Oberflächenvergrößerung, Kompartimentierung); Stoff- und Energieumwandlung (energetische Kopplung)",
+      "Anregungen: Bilanzrechnungen, ATP-Bildung in Mitochondrien und Chloroplasten vergleichen, Assimilation vs. Dissimilation"
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt4-fotosynthese-k01",
+      "frage": "Wie lautet die Gesamtgleichung der Fotosynthese?",
+      "antwort": "6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 O₂ + 6 H₂O (mit Lichtenergie).",
+      "quelle": "Ökologie-Zusammenfassung, S. 16"
+    },
+    {
+      "id": "lt4-fotosynthese-k02",
+      "frage": "Wie ist ein bifaziales Laubblatt von oben nach unten aufgebaut?",
+      "antwort": "Cuticula, obere Epidermis, Palisadenparenchym, Schwammparenchym mit Leitbündel, untere Epidermis mit Spaltöffnungen, Cuticula.",
+      "quelle": "Ökologie-Zusammenfassung, S. 13"
+    },
+    {
+      "id": "lt4-fotosynthese-k03",
+      "frage": "Welche Funktion haben Cuticula und obere Epidermis?",
+      "antwort": "Die wachsige Cuticula schützt vor Verdunstung. Die Epidermis schließt das Blatt ab, ist lichtdurchlässig und chloroplastenfrei.",
+      "quelle": "Ökologie-Zusammenfassung, S. 13"
+    },
+    {
+      "id": "lt4-fotosynthese-k04",
+      "frage": "Welche Funktion haben Palisaden- und Schwammparenchym?",
+      "antwort": "Palisadenparenchym: reich an Chloroplasten, Hauptort der Fotosynthese. Schwammparenchym: luftgefüllte Zwischenräume für den Gasaustausch.",
+      "quelle": "Ökologie-Zusammenfassung, S. 13"
+    },
+    {
+      "id": "lt4-fotosynthese-k05",
+      "frage": "Welche Funktion haben Stomata und Leitbündel?",
+      "antwort": "Stomata regulieren Gasaustausch und Transpiration. Im Leitbündel transportiert das Xylem Wasser und Mineralstoffe, das Phloem organische Stoffe.",
+      "quelle": "Ökologie-Zusammenfassung, S. 13"
+    },
+    {
+      "id": "lt4-fotosynthese-k06",
+      "frage": "Wie gelangt Wasser von der Wurzel in die Blätter?",
+      "antwort": "Transpiration an den Stomata erzeugt einen Transpirationssog. Durch Kohäsion bilden die Wassermoleküle eine durchgehende Wassersäule im Xylem von der Wurzel bis zum Blatt. In der Wurzel strömt Wasser osmotisch nach.",
+      "quelle": "Ökologie-Zusammenfassung, S. 13"
+    },
+    {
+      "id": "lt4-fotosynthese-k07",
+      "frage": "Wie ist ein Chloroplast gebaut?",
+      "antwort": "Doppelmembran (Beleg für die Endosymbiontentheorie), Stroma (Ort des Calvin-Zyklus), Thylakoide mit Chlorophyll (Ort der Lichtreaktion), gestapelt zu Grana; dazu Thylakoidlumen, eigene DNA und Ribosomen.",
+      "quelle": "Ökologie-Zusammenfassung, S. 13"
+    },
+    {
+      "id": "lt4-fotosynthese-k08",
+      "frage": "Warum sind Blätter grün?",
+      "antwort": "Chlorophyll a und b (und weitere Pigmente) absorbieren vor allem blaues und rotes Licht; grünes Licht wird reflektiert.",
+      "quelle": "Ökologie-Zusammenfassung, S. 15"
+    },
+    {
+      "id": "lt4-fotosynthese-k09",
+      "frage": "Was unterscheidet Absorptions- und Wirkungsspektrum?",
+      "antwort": "Das Absorptionsspektrum zeigt, wie stark ein Pigment Licht welcher Wellenlänge absorbiert. Das Wirkungsspektrum zeigt die Fotosyntheserate je Wellenlänge. Es ähnelt dem Absorptionsspektrum des Chlorophylls, ist aber breiter, weil Hilfspigmente beitragen.",
+      "quelle": "Ökologie-Zusammenfassung, S. 15"
+    },
+    {
+      "id": "lt4-fotosynthese-k10",
+      "frage": "Was ist ein Lichtsammelkomplex?",
+      "antwort": "Proteine mit Chlorophyll und Hilfspigmenten (Antennen) rund um das Reaktionszentrum. Sie absorbieren Licht und leiten die Energie an das Reaktionszentrum (P680 bzw. P700) weiter, das Elektronen abgibt.",
+      "quelle": "Ökologie-Zusammenfassung, S. 14",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-fotosynthese-k11",
+      "frage": "Woher stammt der bei der Fotosynthese freigesetzte Sauerstoff?",
+      "antwort": "Aus dem Wasser. Bei der Fotolyse am Fotosystem II gilt: 2 H₂O → 4 H⁺ + 4 e⁻ + O₂. Die Elektronen ersetzen die vom angeregten Chlorophyll abgegebenen, die Protonen verstärken den Gradienten.",
+      "quelle": "Ökologie-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt4-fotosynthese-k12",
+      "frage": "Wie läuft der Elektronentransport in der Lichtreaktion ab?",
+      "antwort": "Licht regt das Fotosystem II an, Elektronen werden über eine Elektronentransportkette zum Fotosystem I weitergegeben. Dieses wird erneut angeregt und überträgt die Elektronen auf NADP⁺: NADP⁺ + 2 H⁺ + 2 e⁻ → NADPH + H⁺.",
+      "quelle": "Ökologie-Zusammenfassung, S. 14"
+    },
+    {
+      "id": "lt4-fotosynthese-k13",
+      "frage": "Wie entsteht ATP in der Lichtreaktion (Chemiosmose)?",
+      "antwort": "Beim Elektronentransport werden Protonen in das Thylakoidlumen gepumpt; dazu kommen Protonen aus der Fotolyse. Sie fließen entlang des Gradienten durch die ATP-Synthase ins Stroma zurück, dabei entsteht ATP.",
+      "quelle": "Ökologie-Zusammenfassung, S. 14"
+    },
+    {
+      "id": "lt4-fotosynthese-k14",
+      "frage": "Was beschreibt das energetische Modell (Z-Schema) der Lichtreaktion?",
+      "antwort": "Elektronen werden zweimal durch Licht auf ein negativeres Redoxpotenzial angehoben (an P680 und P700) und fließen dazwischen bergab über die Transportkette. So reicht die Energie, um Wasser zu spalten und NADP⁺ zu reduzieren.",
+      "quelle": "Ökologie-Zusammenfassung, S. 14",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-fotosynthese-k15",
+      "frage": "Was passiert in der Fixierungsphase des Calvin-Zyklus?",
+      "antwort": "Rubisco bindet 6 CO₂ an 6 Ribulose-1,5-bisphosphat (C₅). Die entstehenden C₆-Moleküle zerfallen sofort zu 12 Phosphoglycerinsäure (C₃).",
+      "quelle": "Ökologie-Zusammenfassung, S. 16"
+    },
+    {
+      "id": "lt4-fotosynthese-k16",
+      "frage": "Was passiert in der Reduktionsphase des Calvin-Zyklus?",
+      "antwort": "12 Phosphoglycerinsäure werden mit 12 ATP zu 1,3-Bisphosphoglycerinsäure phosphoryliert und mit 12 NADPH + H⁺ zu 12 G3P reduziert. 2 G3P werden zu Glucose.",
+      "quelle": "Ökologie-Zusammenfassung, S. 16"
+    },
+    {
+      "id": "lt4-fotosynthese-k17",
+      "frage": "Was passiert in der Regenerationsphase des Calvin-Zyklus?",
+      "antwort": "10 G3P werden unter Einsatz von 6 ATP zu 6 Ribulose-1,5-bisphosphat umgebaut, damit der Zyklus weiterlaufen kann.",
+      "quelle": "Ökologie-Zusammenfassung, S. 16"
+    },
+    {
+      "id": "lt4-fotosynthese-k18",
+      "frage": "Wie lautet die Bilanz des Calvin-Zyklus?",
+      "antwort": "6 CO₂ + 18 ATP + 12 (NADPH + H⁺) → C₆H₁₂O₆ + 18 ADP + 18 P + 12 NADP⁺ + 6 H₂O. ADP, P und NADP⁺ gehen zurück zur Lichtreaktion.",
+      "quelle": "Ökologie-Zusammenfassung, S. 16"
+    },
+    {
+      "id": "lt4-fotosynthese-k19",
+      "frage": "Wie hängen Licht- und Dunkelreaktion zusammen?",
+      "antwort": "Die Lichtreaktion liefert ATP und NADPH + H⁺ für den Calvin-Zyklus; dieser gibt ADP, P und NADP⁺ zurück. Ohne Licht kommt der Calvin-Zyklus deshalb bald zum Erliegen.",
+      "quelle": "Ökologie-Zusammenfassung, S. 16"
+    },
+    {
+      "id": "lt4-fotosynthese-k20",
+      "frage": "Was ist Fotorespiration?",
+      "antwort": "Rubisco bindet statt CO₂ Sauerstoff. Das passiert vor allem bei Hitze mit geschlossenen Stomata, wenn CO₂ im Blatt sinkt und O₂ steigt. Es entsteht kein Zucker, die Fotosyntheseleistung sinkt.",
+      "quelle": "Ökologie-Zusammenfassung, S. 17"
+    },
+    {
+      "id": "lt4-fotosynthese-k21",
+      "frage": "Wie hängt die Fotosyntheserate von Licht, Temperatur und CO₂ ab?",
+      "antwort": "Licht: Anstieg bis zur Sättigung, dann limitiert CO₂. Temperatur: Optimumkurve, weil Enzyme beteiligt sind. CO₂: ist mit ca. 0,04 % in der Luft oft der begrenzende Faktor.",
+      "quelle": "Ökologie-Zusammenfassung, S. 17"
+    },
+    {
+      "id": "lt4-fotosynthese-k22",
+      "frage": "Was ist der Lichtkompensationspunkt?",
+      "antwort": "Die Lichtstärke, bei der die Fotosyntheserate genau der Zellatmungsrate entspricht: Es wird so viel Glucose gebildet wie verbraucht, die Nettofotosynthese ist null.",
+      "quelle": "Ökologie-Zusammenfassung, S. 17"
+    },
+    {
+      "id": "lt4-fotosynthese-k23",
+      "frage": "Wie unterscheiden sich Sonnen- und Schattenblatt?",
+      "antwort": "Sonnenblatt: dicker, dickere Epidermis, mehrschichtiges Palisadenparenchym, mehr Chloroplasten und Stomata, hohe Fotosyntheseleistung bei viel Licht. Schattenblatt: dünner, größere Chloroplasten, weniger Stomata, nutzt schwaches Licht besser, niedrigerer Kompensationspunkt.",
+      "quelle": "Ökologie-Zusammenfassung, S. 17",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-fotosynthese-k24",
+      "frage": "Welches Problem haben C₃-Pflanzen bei Hitze?",
+      "antwort": "Um Wasser zu sparen, schließen sie die Stomata. Dann sinkt CO₂ im Blatt, O₂ steigt, und Rubisco betreibt verstärkt Fotorespiration; die Fotosyntheseleistung sinkt drastisch.",
+      "quelle": "Ökologie-Zusammenfassung, S. 18"
+    },
+    {
+      "id": "lt4-fotosynthese-k25",
+      "frage": "Wie lösen C₄-Pflanzen dieses Problem?",
+      "antwort": "Die PEP-Carboxylase fixiert CO₂ auch bei geringer Konzentration an PEP; erstes Produkt ist Oxalacetat (C₄), transportiert als Malat. Räumliche Trennung: Vorfixierung in den Mesophyllzellen, Calvin-Zyklus in den Bündelscheidenzellen (Kranzanatomie).",
+      "quelle": "Ökologie-Zusammenfassung, S. 18",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt4-fotosynthese-k26",
+      "frage": "Wie arbeiten CAM-Pflanzen?",
+      "antwort": "Zeitliche Trennung: Nachts sind die Stomata offen, die PEP-Carboxylase fixiert CO₂ und speichert es als Malat in der Vakuole. Tagsüber bleiben die Stomata zu, CO₂ wird aus Malat freigesetzt und geht in den Calvin-Zyklus.",
+      "quelle": "Ökologie-Zusammenfassung, S. 18",
+      "tags": [
+        "LF"
+      ]
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt4-fotosynthese-a01",
+      "titel": "Calvin-Zyklus nachrechnen",
+      "schwierigkeit": 2,
+      "aufgabe": "Zeige mithilfe einer C-Atom-Bilanz, warum pro Glucose 6 Runden des Calvin-Zyklus nötig sind und 10 von 12 G3P zurückgeführt werden.",
+      "schritte": [
+        {
+          "titel": "Eingang",
+          "inhalt": "6 Ribulose-1,5-bisphosphat (6 · 5 C = 30 C) + 6 CO₂ (6 C) = 36 C."
+        },
+        {
+          "titel": "Produkt",
+          "inhalt": "36 C ergeben 12 G3P (je 3 C)."
+        },
+        {
+          "titel": "Aufteilung",
+          "inhalt": "2 G3P (6 C) werden zu einer Glucose; 10 G3P (30 C) regenerieren die 6 Ribulose-1,5-bisphosphat."
+        }
+      ],
+      "ergebnis": "36 C = 12 G3P; 6 C → Glucose, 30 C → Regeneration",
+      "quelle": "Ökologie-Zusammenfassung, S. 16"
+    },
+    {
+      "id": "lt4-fotosynthese-a02",
+      "titel": "Licht aus",
+      "schwierigkeit": 2,
+      "aufgabe": "Eine Pflanze wird plötzlich verdunkelt. Wie ändern sich kurz danach die Konzentrationen von Phosphoglycerinsäure (PGS) und Ribulose-1,5-bisphosphat (RuBP)? Begründe.",
+      "schritte": [
+        {
+          "titel": "Fehlende Produkte",
+          "inhalt": "Ohne Licht fehlen ATP und NADPH + H⁺."
+        },
+        {
+          "titel": "PGS",
+          "inhalt": "Die Fixierung läuft noch weiter, die Reduktion von PGS stoppt: PGS reichert sich an."
+        },
+        {
+          "titel": "RuBP",
+          "inhalt": "Die Regeneration stoppt (braucht ATP), RuBP wird aber weiter verbraucht: RuBP sinkt."
+        }
+      ],
+      "ergebnis": "PGS steigt, RuBP fällt.",
+      "quelle": "Ökologie-Zusammenfassung, S. 16"
+    },
+    {
+      "id": "lt4-fotosynthese-a03",
+      "titel": "Mais im Hochsommer",
+      "schwierigkeit": 3,
+      "aufgabe": "An einem heißen, trockenen Tag sinkt die Fotosyntheserate von Weizen (C₃) deutlich, die von Mais (C₄) kaum. Erkläre.",
+      "schritte": [
+        {
+          "titel": "Weizen",
+          "inhalt": "Stomata schließen, CO₂ im Blatt sinkt, Rubisco bindet zunehmend O₂ (Fotorespiration)."
+        },
+        {
+          "titel": "Mais",
+          "inhalt": "Die PEP-Carboxylase hat eine hohe Affinität zu CO₂ und bindet kein O₂; sie fixiert auch bei wenig CO₂."
+        },
+        {
+          "titel": "Kranzanatomie",
+          "inhalt": "Das als Malat in die Bündelscheidenzellen gebrachte CO₂ wird dort angereichert, sodass Rubisco kaum Fotorespiration betreibt."
+        }
+      ],
+      "ergebnis": "Mais konzentriert CO₂ durch Vorfixierung und räumliche Trennung; Weizen leidet unter Fotorespiration.",
+      "quelle": "Ökologie-Zusammenfassung, S. 18"
+    }
+  ],
+  "versuche": [
+    {
+      "id": "lt4-fotosynthese-v01",
+      "titel": "Chromatographie von Blattfarbstoffen",
+      "ziel": "Die Blattpigmente trennen und identifizieren.",
+      "aufbau": [
+        "Frische Blätter (z. B. Spinat)",
+        "Mörser, Quarzsand, Aceton oder Ethanol",
+        "Filterpapier- oder DC-Streifen",
+        "Laufmittel (z. B. Petroleumbenzin mit etwas Aceton)",
+        "Becherglas mit Deckel"
+      ],
+      "ablauf": [
+        "Blätter mit Sand und Lösungsmittel zerreiben und filtrieren.",
+        "Extrakt als Strich auf die Startlinie des Streifens auftragen und trocknen lassen.",
+        "Streifen in das Laufmittel stellen (Startlinie über der Flüssigkeit), abdecken.",
+        "Nach dem Laufen die Farbbanden markieren."
+      ],
+      "beobachtung": "Es erscheinen getrennte Banden: oben gelb-orange (Carotine), darunter gelb (Xanthophylle), blaugrün (Chlorophyll a) und gelbgrün (Chlorophyll b).",
+      "ergebnis": "Blätter enthalten mehrere Pigmente mit unterschiedlicher Löslichkeit; sie erweitern gemeinsam das nutzbare Lichtspektrum.",
+      "quelle": "Ökologie-Zusammenfassung, S. 15 (Durchführung ergänzt)"
+    }
+  ]
+}

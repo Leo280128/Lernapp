@@ -1,0 +1,371 @@
+{
+  "id": "lt1-biochemie-enzyme",
+  "titel": "Biochemische Grundlagen und Enzymatik",
+  "bereich": "Leitthema 1 · Leben und Energie",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 26",
+    "inhalte": [
+      {
+        "text": "Molekulare Strukturen und ihre Funktionen im Organismus",
+        "unter": [
+          "Wasser als Reaktionspartner, Transport- und Lösungsmittel",
+          "Struktur, Eigenschaften, Bedeutung und Vorkommen von Proteinen, Kohlenhydraten, Lipiden",
+          "Beeinflussung der räumlichen Struktur von Proteinen",
+          "Nur LF: Zusammenhang zwischen Struktur und Eigenschaften polarer und unpolarer Moleküle",
+          "Nur LF: Verknüpfung der Grundbausteine durch Kondensation"
+        ]
+      },
+      {
+        "text": "Enzyme als Biokatalysatoren",
+        "unter": [
+          "Merkmale von Katalysatoren",
+          "Bau und Wirkungsweise von Enzymen",
+          "Abhängigkeit der Enzymaktivität von der Temperatur",
+          "Nur LF: Abhängigkeit der Enzymaktivität von pH-Wert, Substrat- und Enzymkonzentration",
+          "Nur LF: Enzymhemmung und -aktivierung"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Basiskonzepte: Struktur und Funktion (Schlüssel-Schloss-Prinzip); Steuerung und Regelung (Regulation auf molekularer Ebene)",
+      "Anregungen: Enzyme im Alltag (Waschmittel, Lebensmittel, Arzneimittel), Lotuseffekt",
+      "Im Lehrplan der Einführungsphase zugeordnet, aber wie alle Pflichtbausteine abiturrelevant."
+    ]
+  },
+  "karten": [
+    {
+      "id": "lt1-biochemie-enzyme-k01",
+      "frage": "Welche Bindungsarten unterscheidet man?",
+      "antwort": "Unpolare Elektronenpaarbindung, polare Elektronenpaarbindung (mit Partialladungen) und Ionenbindung.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k02",
+      "frage": "Welche besonderen Eigenschaften hat Wasser?",
+      "antwort": "Wasser ist ein Dipol und bildet Wasserstoffbrücken. Dichteanomalie: Eis ist leichter als flüssiges Wasser, das Dichtemaximum liegt bei 4 °C. Wasser hat eine hohe Wärmekapazität.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k03",
+      "frage": "Welche Bedeutung hat Wasser für Lebewesen?",
+      "antwort": "Lösungsmittel für polare Stoffe und Ionen (Hydrathülle), Transportmittel (Blut, Xylem), Reaktionspartner (Hydrolyse, Kondensation, Fotosynthese) und Temperaturpuffer.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k04",
+      "frage": "Welche Stoffe lösen sich in Wasser, welche nicht?",
+      "antwort": "Polare Stoffe sind hydrophil und lösen sich in Wasser, unpolare sind hydrophob bzw. lipophil. Ähnliches löst sich in Ähnlichem.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k05",
+      "frage": "Wie ist eine Aminosäure gebaut?",
+      "antwort": "Zentrales C-Atom mit Aminogruppe, Carboxylgruppe, H-Atom und einem variablen Rest. Es gibt 20 proteinogene Aminosäuren.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k06",
+      "frage": "Wie entsteht eine Peptidbindung?",
+      "antwort": "Durch Kondensation: Die Carboxylgruppe einer Aminosäure reagiert mit der Aminogruppe der nächsten unter Wasserabspaltung zu einer kovalenten Peptidbindung.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k07",
+      "frage": "Was ist die Primär- und die Sekundärstruktur eines Proteins?",
+      "antwort": "Primärstruktur: die Aminosäuresequenz. Sekundärstruktur: α-Helix oder β-Faltblatt durch Wasserstoffbrücken zwischen den Peptidbindungen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k08",
+      "frage": "Was ist die Tertiärstruktur, und welche Bindungen halten sie?",
+      "antwort": "Die räumliche Faltung einer Polypeptidkette. Sie entsteht durch Wechselwirkungen der Reste: Van-der-Waals-Kräfte, hydrophobe Wechselwirkungen, H-Brücken, ionische Wechselwirkungen und kovalente Disulfidbrücken.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k09",
+      "frage": "Was ist die Quartärstruktur?",
+      "antwort": "Ein Komplex aus mehreren Polypeptidketten, z. B. Hämoglobin.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 5"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k10",
+      "frage": "Was ist Denaturierung, und wodurch wird sie ausgelöst?",
+      "antwort": "Die Zerstörung der räumlichen Struktur mit Funktionsverlust; H-Brücken, Van-der-Waals-Kräfte und ionische Bindungen brechen, die Primärstruktur bleibt erhalten. Auslöser: zu hohe Temperatur, extreme pH-Werte, Schwermetalle, Lösungsmittel.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k11",
+      "frage": "Welche Funktionen haben Proteine? Nenne Beispiele.",
+      "antwort": "Enzyme, Struktur (Kollagen, Keratin), Transport (Hämoglobin, Carrier), Rezeptoren, Hormone (Insulin), Abwehr (Antikörper), Bewegung (Aktin, Myosin).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k12",
+      "frage": "Wie teilt man Kohlenhydrate ein?",
+      "antwort": "Monosaccharide (Glucose, Fructose), Disaccharide (Saccharose, Maltose, Lactose) und Polysaccharide (Stärke, Glykogen, Cellulose). Die Bausteine sind durch glykosidische Bindungen verknüpft, die durch Kondensation entstehen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k13",
+      "frage": "Wie unterscheiden sich Amylose, Amylopektin und Glykogen?",
+      "antwort": "Amylose: unverzweigt (α-1,4). Amylopektin: verzweigt (zusätzlich α-1,6); beide bilden pflanzliche Stärke. Glykogen: tierischer Speicherstoff, stark verzweigt.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k14",
+      "frage": "Was unterscheidet α- und β-Glucose?",
+      "antwort": "Die Stellung der OH-Gruppe am C1-Atom: bei α-Glucose nach unten, bei β-Glucose nach oben.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k15",
+      "frage": "Warum ist Cellulose so zugfest?",
+      "antwort": "Sie ist β-1,4-glykosidisch verknüpft; jede zweite Glucose ist um 180° gedreht. So entstehen gestreckte, unverzweigte Ketten, die parallel liegen und über H-Brücken zu Mikrofibrillen verbunden sind.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k16",
+      "frage": "Wie ist ein Fett gebaut?",
+      "antwort": "Ein Triglycerid: Ester aus Glycerin und drei Fettsäuren. Bei jeder Esterbindung wird durch Kondensation ein Wasser abgespalten.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k17",
+      "frage": "Warum sind ungesättigte Fette bei Raumtemperatur flüssig?",
+      "antwort": "C=C-Doppelbindungen erzeugen Knicke in den Ketten. Die Fettsäuren lagern sich nicht mehr parallel an, es gibt weniger Van-der-Waals-Kräfte und der Schmelzpunkt sinkt.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k18",
+      "frage": "Welche Bedeutung haben Lipide?",
+      "antwort": "Energiespeicher, Wärmeisolation, Schutz, Membranbaustein (Phospholipide) und Lösungsmittel für fettlösliche Vitamine (A, D, E, K).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 6"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k19",
+      "frage": "Wie wirken Enzyme als Biokatalysatoren?",
+      "antwort": "Sie senken die Aktivierungsenergie einer Reaktion, ohne selbst verändert zu werden. Im Enzym-Substrat-Komplex wird das Substrat optimal ausgerichtet und seine Bindungen werden gestreckt.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 7"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k20",
+      "frage": "Welche Merkmale haben Katalysatoren?",
+      "antwort": "Sie beschleunigen die Einstellung des Gleichgewichts, verändern aber weder Gleichgewichtslage noch Energiebilanz (ΔG), gehen unverändert aus der Reaktion hervor und wirken schon in geringen Mengen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 7"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k21",
+      "frage": "Wie ist ein Enzym gebaut, und wie läuft die Reaktion ab?",
+      "antwort": "Meist ein globuläres Protein mit einem aktiven Zentrum. Ablauf: E + S ⇌ ES → E + P (Enzym-Substrat-Komplex, danach Produkt und unverändertes Enzym).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 7"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k22",
+      "frage": "Was unterscheidet ein Coenzym von einer prosthetischen Gruppe?",
+      "antwort": "Ein Coenzym bindet reversibel und wird verändert (Cosubstrat, z. B. NAD⁺, ATP); es muss danach regeneriert werden. Eine prosthetische Gruppe ist fest kovalent gebunden (z. B. FAD, Häm).",
+      "quelle": "Bio-LK-Zusammenfassung, S. 7"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k23",
+      "frage": "Was ist ein Holoenzym?",
+      "antwort": "Das funktionsfähige Enzym aus Apoenzym (Proteinanteil) und prosthetischer Gruppe.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 8"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k24",
+      "frage": "Was bedeutet Substratspezifität? Erkläre das Schlüssel-Schloss-Prinzip.",
+      "antwort": "Jedes Enzym setzt nur ein bestimmtes Substrat um, weil aktives Zentrum und Substrat räumlich und chemisch zueinander passen wie Schlüssel und Schloss.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 8",
+      "tags": [
+        "Basiskonzept"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k25",
+      "frage": "Was beschreibt das Induced-fit-Modell?",
+      "antwort": "Die Bindung des Substrats verändert die Struktur des aktiven Zentrums geringfügig (induzierte Passform), nur solange das Substrat gebunden ist.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 8"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k26",
+      "frage": "Was ist Wirkungsspezifität, was Gruppenspezifität?",
+      "antwort": "Wirkungsspezifität: Das Enzym katalysiert von mehreren möglichen Reaktionen eines Substrats nur eine (immer gleiche Produkte). Gruppenspezifität: Es setzt mehrere strukturähnliche Substrate um.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 8"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k27",
+      "frage": "Was besagt die RGT-Regel?",
+      "antwort": "Eine Temperaturerhöhung um 10 °C steigert die Reaktionsgeschwindigkeit auf das 2- bis 3-Fache.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 8"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k28",
+      "frage": "Wie hängt die Enzymaktivität von der Temperatur ab?",
+      "antwort": "Optimumkurve: Anstieg nach der RGT-Regel bis zum Temperaturoptimum (beim Menschen meist um 37 °C), darüber steiler Abfall durch Denaturierung.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 8"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k29",
+      "frage": "Warum haben Enzyme ein pH-Optimum? Nenne Beispiele.",
+      "antwort": "H⁺- bzw. OH⁻-Ionen verändern die Ladungen der Aminosäurereste und damit ionische Wechselwirkungen, H-Brücken und die Raumstruktur. Pepsin (Magen) arbeitet um pH 2, Trypsin (Dünndarm) um pH 8.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 8",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k30",
+      "frage": "Wie hängt die Reaktionsgeschwindigkeit von der Substratkonzentration ab?",
+      "antwort": "Sättigungskurve: Bei wenig Substrat steigt v fast proportional. Bei viel Substrat sind alle aktiven Zentren besetzt und v nähert sich vmax.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k31",
+      "frage": "Was gibt die Michaelis-Konstante KM an?",
+      "antwort": "Die Substratkonzentration, bei der v = ½ vmax ist. Sie ist ein Maß für die Affinität: kleiner KM bedeutet hohe Affinität zum Substrat.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k32",
+      "frage": "Wie wirkt sich die Enzymkonzentration aus?",
+      "antwort": "Bei Substratüberschuss ist v proportional zur Enzymkonzentration: doppelte Enzymmenge, doppelte vmax.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k33",
+      "frage": "Wie funktioniert kompetitive Hemmung?",
+      "antwort": "Ein substratähnlicher Inhibitor konkurriert um das aktive Zentrum. Mit steigender Substratkonzentration nimmt die Hemmung ab; vmax wird fast erreicht, aber KM steigt.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k34",
+      "frage": "Wie funktioniert allosterische Hemmung?",
+      "antwort": "Ein Inhibitor bindet am allosterischen Zentrum und verändert die Raumstruktur des aktiven Zentrums, sodass das Substrat nicht oder schlechter bindet.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k35",
+      "frage": "Wie funktioniert nichtkompetitive Hemmung?",
+      "antwort": "Der Inhibitor bindet außerhalb des aktiven Zentrums, unabhängig vom Substrat. vmax sinkt, KM bleibt gleich; mehr Substrat hebt die Hemmung nicht auf.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k36",
+      "frage": "Wie wirken Schwermetallionen auf Enzyme?",
+      "antwort": "Ionen wie Pb²⁺ oder Hg²⁺ binden reversibel oder irreversibel an Enzyme (v. a. an SH-Gruppen), sodass kein Substrat mehr umgesetzt wird.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k37",
+      "frage": "Was ist allosterische Aktivierung?",
+      "antwort": "Ein Aktivator bindet am allosterischen Zentrum und stabilisiert die aktive Form des Enzyms.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k38",
+      "frage": "Was ist Endprodukthemmung?",
+      "antwort": "Negative Rückkopplung: Das Endprodukt einer Reaktionskette hemmt allosterisch das erste Enzym der Kette. So wird der Stoffwechsel auf Enzymebene reguliert.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9",
+      "tags": [
+        "LF",
+        "Basiskonzept"
+      ]
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt1-biochemie-enzyme-a01",
+      "titel": "Welche Hemmung liegt vor?",
+      "schwierigkeit": 2,
+      "aufgabe": "Ein Enzym wird durch einen Stoff X gehemmt. Erhöht man die Substratkonzentration stark, erreicht die Reaktion wieder fast die gleiche Maximalgeschwindigkeit wie ohne X. Welche Hemmung liegt vor? Begründe.",
+      "schritte": [
+        {
+          "titel": "Beobachtung deuten",
+          "inhalt": "Die Hemmung lässt sich durch Substratüberschuss aufheben."
+        },
+        {
+          "titel": "Mechanismus",
+          "inhalt": "Substrat und Hemmstoff konkurrieren also um dieselbe Bindestelle, das aktive Zentrum."
+        },
+        {
+          "titel": "Abgrenzung",
+          "inhalt": "Bei nichtkompetitiver Hemmung bliebe vmax trotz Substratüberschuss erniedrigt."
+        }
+      ],
+      "ergebnis": "Kompetitive Hemmung; X ähnelt dem Substrat.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 9"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-a02",
+      "titel": "Temperaturkurve erklären",
+      "schwierigkeit": 1,
+      "aufgabe": "Die Aktivität eines menschlichen Enzyms wird bei 10, 25, 37, 50 und 70 °C gemessen. Skizziere den erwarteten Verlauf und erkläre ihn.",
+      "schritte": [
+        {
+          "titel": "Anstieg",
+          "inhalt": "Bis etwa 37 °C steigt die Aktivität (RGT-Regel: mehr Teilchenbewegung, mehr Zusammenstöße)."
+        },
+        {
+          "titel": "Optimum",
+          "inhalt": "Um 37 °C ist die Aktivität am höchsten."
+        },
+        {
+          "titel": "Abfall",
+          "inhalt": "Darüber denaturiert das Protein; die Raumstruktur des aktiven Zentrums geht verloren, die Aktivität fällt steil ab."
+        }
+      ],
+      "ergebnis": "Optimumkurve mit Maximum um 37 °C",
+      "quelle": "Bio-LK-Zusammenfassung, S. 8"
+    },
+    {
+      "id": "lt1-biochemie-enzyme-a03",
+      "titel": "Wasser bei Kondensationen",
+      "schwierigkeit": 1,
+      "aufgabe": "Wie viele Wassermoleküle werden frei, wenn (a) ein Tripeptid aus drei Aminosäuren und (b) ein Fett aus Glycerin und drei Fettsäuren entsteht?",
+      "schritte": [
+        {
+          "titel": "Tripeptid",
+          "inhalt": "Drei Aminosäuren werden durch zwei Peptidbindungen verknüpft: 2 H₂O."
+        },
+        {
+          "titel": "Fett",
+          "inhalt": "Drei Fettsäuren werden je über eine Esterbindung an Glycerin gebunden: 3 H₂O."
+        }
+      ],
+      "ergebnis": "(a) 2 H₂O  (b) 3 H₂O",
+      "quelle": "Bio-LK-Zusammenfassung, S. 6"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lt2-gentechnik",
+  "titel": "Gentechnik und ihre Anwendung",
+  "bereich": "Leitthema 2 · Genetische Grundlagen des Lebens",
+  "baustein": "pflicht",
+  "lehrplan": {
+    "quelle": "Lehrplan Biologie Sek II, S. 35",
+    "inhalte": [
+      {
+        "text": "Bakterien- und Virengenetik",
+        "unter": [
+          "Vermehrung",
+          "Rekombination"
+        ]
+      },
+      {
+        "text": "Anwendung der Gentechnik",
+        "unter": [
+          "Veränderung und Einbau von DNA",
+          "gentechnisch veränderte Organismen",
+          "Nur LF: Genome Editing – CRISPR-Cas9, Gene Drive"
+        ]
+      },
+      {
+        "text": "Bewertung gentechnischer Anwendungen",
+        "unter": [
+          "Chancen und Risiken",
+          "ethische und rechtliche Fragen der Gentechnik"
+        ]
+      }
+    ],
+    "hinweise": [
+      "„Nur LF“ = zusätzlich im Leistungsfach, alles andere gilt für Grund- und Leistungsfach.",
+      "Basiskonzepte: Struktur und Funktion (Schlüssel-Schloss-Prinzip); individuelle und evolutive Entwicklung (Selektion)",
+      "Anregungen: gentechnisch veränderte Nutzpflanzen, deskriptive und normative Aussagen beim Bewerten"
+    ]
+  },
+  "karten": [],
+  "aufgaben": []
+}
