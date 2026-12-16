@@ -53,6 +53,8 @@ function Lernrunde({ fach }: { fach: Fach }) {
   // Richtung bei Vokabelkarten gilt für die ganze Runde.
   const [richtung] = useState(() => richtungStore.get())
   const [offen, setOffen] = useState(false)
+  // Antwort schon gesehen? Dann ist bewerten auch möglich, wenn die Karte wieder umgedreht wurde.
+  const [gesehen, setGesehen] = useState(false)
   const [ergebnis, setErgebnis] = useState({ 1: 0, 2: 0, 3: 0 })
 
   const item = stapel[pos]
@@ -65,6 +67,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
       bewerten(karte.id, s)
       setErgebnis((e) => ({ ...e, [s]: e[s] + 1 }))
       setOffen(false)
+      setGesehen(false)
       setPos((p) => p + 1)
     },
     [karte],
@@ -74,6 +77,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
     setStapel(baueStapel(fach, themaId, modus))
     setPos(0)
     setOffen(false)
+    setGesehen(false)
     setErgebnis({ 1: 0, 2: 0, 3: 0 })
   }
 
@@ -84,17 +88,18 @@ function Lernrunde({ fach }: { fach: Fach }) {
       if ((e.target as HTMLElement | null)?.closest('textarea, input')) return
       if (e.key === 'Escape') return navigate(zurueck)
       if (fertig) return
-      if ((e.key === ' ' || e.key === 'Enter') && !offen) {
+      if (e.key === ' ' || e.key === 'Enter') {
         e.preventDefault()
-        setOffen(true)
-      } else if (offen && ['1', '2', '3'].includes(e.key)) {
+        setOffen((o) => !o)
+        setGesehen(true)
+      } else if (gesehen && ['1', '2', '3'].includes(e.key)) {
         e.preventDefault()
         waehle(Number(e.key) as 1 | 2 | 3)
       }
     }
     window.addEventListener('keydown', taste)
     return () => window.removeEventListener('keydown', taste)
-  }, [offen, fertig, waehle, navigate, zurueck])
+  }, [gesehen, fertig, waehle, navigate, zurueck])
 
   // ---- Leerer Stapel / Rundenende -----------------------------------------
 
@@ -161,7 +166,12 @@ function Lernrunde({ fach }: { fach: Fach }) {
             {/* Vorderseite */}
             <div
               aria-hidden={offen}
-              onClick={() => !offen && setOffen(true)}
+              onClick={() => {
+                if (!offen) {
+                  setOffen(true)
+                  setGesehen(true)
+                }
+              }}
               className={`flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
                 offen ? 'pointer-events-none' : 'cursor-pointer'
               }`}
@@ -194,9 +204,18 @@ function Lernrunde({ fach }: { fach: Fach }) {
                 transform: 'rotateY(180deg)',
               }}
             >
-              <p className="text-xs leading-snug whitespace-pre-line text-muted">
-                <Text>{seite.frage}</Text>
-              </p>
+              <div className="flex items-start gap-3">
+                <p className="flex-1 text-xs leading-snug whitespace-pre-line text-muted">
+                  <Text>{seite.frage}</Text>
+                </p>
+                <button
+                  type="button"
+                  onClick={() => setOffen(false)}
+                  className="-mt-1 -mr-2 shrink-0 rounded-lg px-2.5 py-1.5 text-xs text-muted transition hover:bg-s0/40 hover:text-ink"
+                >
+                  ↺ Zurückdrehen
+                </button>
+              </div>
               <div className="mt-4 border-t border-line pt-5 leading-relaxed whitespace-pre-line">
                 <Text>{seite.antwort}</Text>
                 {karte.formel && <Formel tex={karte.formel} className="mt-3" />}
@@ -215,10 +234,17 @@ function Lernrunde({ fach }: { fach: Fach }) {
       </MotionConfig>
 
       <div className="sticky bottom-0 bg-bg pt-4 pb-[calc(env(safe-area-inset-bottom)+1.25rem)]">
-        {offen ? (
+        {gesehen ? (
           <StufenKnoepfe onWahl={waehle} />
         ) : (
-          <button type="button" onClick={() => setOffen(true)} className={`${knopfPrimaer} h-14 w-full`}>
+          <button
+            type="button"
+            onClick={() => {
+              setOffen(true)
+              setGesehen(true)
+            }}
+            className={`${knopfPrimaer} h-14 w-full`}
+          >
             Antwort zeigen
             <span className="ml-2 hidden font-normal opacity-60 sm:inline">Leertaste</span>
           </button>
