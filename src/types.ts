@@ -16,6 +16,8 @@ export interface Karte {
   id: string
   frage: string
   antwort: string
+  /** Für Vokabelkarten: Vorder- und Rückseite in der Gegenrichtung (Deutsch → Englisch). */
+  umgekehrt?: { frage: string; antwort: string }
   /** LaTeX ohne Dollarzeichen, z.B. "\vec{E} = \frac{\vec{F}}{q}" */
   formel?: string
   /** Pfad unter /assets/, z.B. "beispiel/skizze.svg" */

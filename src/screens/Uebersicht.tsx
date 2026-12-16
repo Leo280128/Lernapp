@@ -8,6 +8,7 @@ import { umschalten, useAuswahl } from '../lib/auswahl'
 import { alleItems, findeFach, kartenItems } from '../lib/content'
 import { useProgress, verteilung } from '../lib/progress'
 import { themenOptik } from '../lib/themenoptik'
+import { setzeRichtung, useRichtung, type Richtung } from '../lib/richtung'
 import { itemId, type Thema } from '../types'
 
 /** Gruppiert in Reihenfolge des ersten Auftretens. */
@@ -23,6 +24,7 @@ export default function Uebersicht() {
   const fach = findeFach(useParams().fach)
   const auswahl = useAuswahl(fach)
   const progress = useProgress()
+  const richtung = useRichtung()
   if (!fach) return <NichtGefunden />
 
   const gewaehlt = new Set(auswahl.map((t) => t.id))
@@ -145,6 +147,32 @@ export default function Uebersicht() {
             </p>
           )}
         </section>
+
+        {fach.themen.some((t) => t.karten.some((k) => k.umgekehrt)) && (
+          <div className="mt-4 flex flex-wrap items-center gap-3 text-sm">
+            <span className="text-muted">Vokabeln abfragen:</span>
+            <div role="radiogroup" aria-label="Richtung der Vokabelkarten" className="flex rounded-full border border-line p-0.5">
+              {(
+                [
+                  ['vor', 'Englisch → Deutsch'],
+                  ['rueck', 'Deutsch → Englisch'],
+                  ['gemischt', 'Gemischt'],
+                ] as [Richtung, string][]
+              ).map(([wert, label]) => (
+                <button
+                  key={wert}
+                  type="button"
+                  role="radio"
+                  aria-checked={richtung === wert}
+                  onClick={() => setzeRichtung(wert)}
+                  className={`rounded-full px-3.5 py-1.5 transition ${richtung === wert ? 'bg-ink text-bg' : 'text-muted hover:text-ink'}`}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
 
         {fach.themen.length === 0 && <p className="mt-8 text-muted">Noch keine Themen angelegt.</p>}
 

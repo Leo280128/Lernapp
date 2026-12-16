@@ -7,7 +7,11 @@
     {
       "id": "en1-linking-words-k001",
       "frage": "furthermore / moreover",
-      "antwort": "Adding information – Ergänzen, Argumente aneinanderreihen (STD)\n\nBeispiel: „Moreover, the policy ignores rural areas.“",
+      "antwort": "außerdem, darüber hinaus\n\nAdding information (STD)\n\nBeispiel: „Moreover, the policy ignores rural areas.“",
+      "umgekehrt": {
+        "frage": "außerdem, darüber hinaus\n\n(Adding information)",
+        "antwort": "furthermore / moreover\n\nBeispiel: „Moreover, the policy ignores rural areas.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 1",
       "tags": [
         "Adding information",
@@ -17,7 +21,11 @@
     {
       "id": "en1-linking-words-k002",
       "frage": "in addition (to + -ing)",
-      "antwort": "Adding information – Ergänzen, Argumente aneinanderreihen (STD)\n\nBeispiel: „In addition to raising taxes, the state cut benefits.“",
+      "antwort": "zusätzlich (zu)\n\nAdding information (STD)\n\nBeispiel: „In addition to raising taxes, the state cut benefits.“",
+      "umgekehrt": {
+        "frage": "zusätzlich (zu)\n\n(Adding information)",
+        "antwort": "in addition (to + -ing)\n\nBeispiel: „In addition to raising taxes, the state cut benefits.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 1",
       "tags": [
         "Adding information",
@@ -27,7 +35,11 @@
     {
       "id": "en1-linking-words-k003",
       "frage": "what is more",
-      "antwort": "Adding information – Ergänzen, Argumente aneinanderreihen (STD)\n\nBeispiel: „What is more, the costs are rising every year.“",
+      "antwort": "hinzu kommt, außerdem\n\nAdding information (STD)\n\nBeispiel: „What is more, the costs are rising every year.“",
+      "umgekehrt": {
+        "frage": "hinzu kommt, außerdem\n\n(Adding information)",
+        "antwort": "what is more\n\nBeispiel: „What is more, the costs are rising every year.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 1",
       "tags": [
         "Adding information",
@@ -37,7 +49,11 @@
     {
       "id": "en1-linking-words-k004",
       "frage": "Not only ... but also",
-      "antwort": "Adding information – Ergänzen, Argumente aneinanderreihen (ADV)\n\nBeispiel: „Not only does social media shape opinions, but it also deepens divisions.“",
+      "antwort": "nicht nur ..., sondern auch\n\nAdding information (ADV)\n\nBeispiel: „Not only does social media shape opinions, but it also deepens divisions.“",
+      "umgekehrt": {
+        "frage": "nicht nur ..., sondern auch\n\n(Adding information)",
+        "antwort": "Not only ... but also\n\nBeispiel: „Not only does social media shape opinions, but it also deepens divisions.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 1",
       "tags": [
         "Adding information",
@@ -47,7 +63,11 @@
     {
       "id": "en1-linking-words-k005",
       "frage": "Added to this, ...",
-      "antwort": "Adding information – Ergänzen, Argumente aneinanderreihen (ADV)\n\nBeispiel: „Added to this, many young people lack role models.“",
+      "antwort": "Hinzu kommt, dass ...\n\nAdding information (ADV)\n\nBeispiel: „Added to this, many young people lack role models.“",
+      "umgekehrt": {
+        "frage": "Hinzu kommt, dass ...\n\n(Adding information)",
+        "antwort": "Added to this, ...\n\nBeispiel: „Added to this, many young people lack role models.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 1",
       "tags": [
         "Adding information",
@@ -57,7 +77,11 @@
     {
       "id": "en1-linking-words-k006",
       "frage": "Coupled with ...",
-      "antwort": "Adding information – Ergänzen, Argumente aneinanderreihen (ADV)\n\nBeispiel: „Coupled with rising rents, low wages push young people out of cities.“",
+      "antwort": "zusammen mit ..., verbunden mit ...\n\nAdding information (ADV)\n\nBeispiel: „Coupled with rising rents, low wages push young people out of cities.“",
+      "umgekehrt": {
+        "frage": "zusammen mit ..., verbunden mit ...\n\n(Adding information)",
+        "antwort": "Coupled with ...\n\nBeispiel: „Coupled with rising rents, low wages push young people out of cities.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 1",
       "tags": [
         "Adding information",
@@ -67,7 +91,11 @@
     {
       "id": "en1-linking-words-k007",
       "frage": "By the same token, ...",
-      "antwort": "Adding information – Ergänzen, Argumente aneinanderreihen (ADV)\n\nBeispiel: „By the same token, schools should teach media literacy.“",
+      "antwort": "aus demselben Grund, ebenso\n\nAdding information (ADV)\n\nBeispiel: „By the same token, schools should teach media literacy.“",
+      "umgekehrt": {
+        "frage": "aus demselben Grund, ebenso\n\n(Adding information)",
+        "antwort": "By the same token, ...\n\nBeispiel: „By the same token, schools should teach media literacy.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 1",
       "tags": [
         "Adding information",
@@ -77,7 +105,11 @@
     {
       "id": "en1-linking-words-k008",
       "frage": "Equally significant is the fact that ...",
-      "antwort": "Adding information – Ergänzen, Argumente aneinanderreihen (ADV)\n\nBeispiel: „Equally significant is the fact that voter turnout keeps falling.“",
+      "antwort": "Ebenso bedeutsam ist die Tatsache, dass ...\n\nAdding information (ADV)\n\nBeispiel: „Equally significant is the fact that voter turnout keeps falling.“",
+      "umgekehrt": {
+        "frage": "Ebenso bedeutsam ist die Tatsache, dass ...\n\n(Adding information)",
+        "antwort": "Equally significant is the fact that ...\n\nBeispiel: „Equally significant is the fact that voter turnout keeps falling.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 1",
       "tags": [
         "Adding information",
@@ -87,7 +119,11 @@
     {
       "id": "en1-linking-words-k009",
       "frage": "however",
-      "antwort": "Contrast – Gegensatz (STD)\n\nBeispiel: „The plan is cheap; however, it is hardly effective.“",
+      "antwort": "jedoch, allerdings\n\nContrast (STD)\n\nBeispiel: „The plan is cheap; however, it is hardly effective.“",
+      "umgekehrt": {
+        "frage": "jedoch, allerdings\n\n(Contrast)",
+        "antwort": "however\n\nBeispiel: „The plan is cheap; however, it is hardly effective.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 2",
       "tags": [
         "Contrast",
@@ -97,7 +133,11 @@
     {
       "id": "en1-linking-words-k010",
       "frage": "whereas / while",
-      "antwort": "Contrast – Gegensatz (STD)\n\nBeispiel: „Older voters favour stability, whereas younger ones demand change.“",
+      "antwort": "während, wohingegen\n\nContrast (STD)\n\nBeispiel: „Older voters favour stability, whereas younger ones demand change.“",
+      "umgekehrt": {
+        "frage": "während, wohingegen\n\n(Contrast)",
+        "antwort": "whereas / while\n\nBeispiel: „Older voters favour stability, whereas younger ones demand change.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 2",
       "tags": [
         "Contrast",
@@ -107,7 +147,11 @@
     {
       "id": "en1-linking-words-k011",
       "frage": "in contrast (to)",
-      "antwort": "Contrast – Gegensatz (STD)\n\nBeispiel: „In contrast to Britain, Germany has a federal system.“",
+      "antwort": "im Gegensatz (zu)\n\nContrast (STD)\n\nBeispiel: „In contrast to Britain, Germany has a federal system.“",
+      "umgekehrt": {
+        "frage": "im Gegensatz (zu)\n\n(Contrast)",
+        "antwort": "in contrast (to)\n\nBeispiel: „In contrast to Britain, Germany has a federal system.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 2",
       "tags": [
         "Contrast",
@@ -117,7 +161,11 @@
     {
       "id": "en1-linking-words-k012",
       "frage": "by contrast",
-      "antwort": "Contrast – Gegensatz (ADV)\n\nBeispiel: „By contrast, the novel's second narrator remains detached.“",
+      "antwort": "im Gegensatz dazu, dagegen\n\nContrast (ADV)\n\nBeispiel: „By contrast, the novel's second narrator remains detached.“",
+      "umgekehrt": {
+        "frage": "im Gegensatz dazu, dagegen\n\n(Contrast)",
+        "antwort": "by contrast\n\nBeispiel: „By contrast, the novel's second narrator remains detached.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 2",
       "tags": [
         "Contrast",
@@ -127,7 +175,11 @@
     {
       "id": "en1-linking-words-k013",
       "frage": "conversely",
-      "antwort": "Contrast – Gegensatz (ADV)\n\nBeispiel: „Conversely, a lack of regulation may encourage abuse.“",
+      "antwort": "umgekehrt\n\nContrast (ADV)\n\nBeispiel: „Conversely, a lack of regulation may encourage abuse.“",
+      "umgekehrt": {
+        "frage": "umgekehrt\n\n(Contrast)",
+        "antwort": "conversely\n\nBeispiel: „Conversely, a lack of regulation may encourage abuse.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 2",
       "tags": [
         "Contrast",
@@ -137,7 +189,11 @@
     {
       "id": "en1-linking-words-k014",
       "frage": "as opposed to",
-      "antwort": "Contrast – Gegensatz (ADV)\n\nBeispiel: „The focus lies on prevention as opposed to punishment.“",
+      "antwort": "im Gegensatz zu, statt\n\nContrast (ADV)\n\nBeispiel: „The focus lies on prevention as opposed to punishment.“",
+      "umgekehrt": {
+        "frage": "im Gegensatz zu, statt\n\n(Contrast)",
+        "antwort": "as opposed to\n\nBeispiel: „The focus lies on prevention as opposed to punishment.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 2",
       "tags": [
         "Contrast",
@@ -147,7 +203,11 @@
     {
       "id": "en1-linking-words-k015",
       "frage": "Contrary to popular belief, ...",
-      "antwort": "Contrast – Gegensatz (ADV)\n\nBeispiel: „Contrary to popular belief, most migrants are highly qualified.“",
+      "antwort": "Entgegen der landläufigen Meinung ...\n\nContrast (ADV)\n\nBeispiel: „Contrary to popular belief, most migrants are highly qualified.“",
+      "umgekehrt": {
+        "frage": "Entgegen der landläufigen Meinung ...\n\n(Contrast)",
+        "antwort": "Contrary to popular belief, ...\n\nBeispiel: „Contrary to popular belief, most migrants are highly qualified.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 2",
       "tags": [
         "Contrast",
@@ -157,7 +217,11 @@
     {
       "id": "en1-linking-words-k016",
       "frage": "That said, ...",
-      "antwort": "Contrast – Gegensatz (ADV)\n\nBeispiel: „That said, the author's criticism is not entirely fair.“",
+      "antwort": "Dennoch, allerdings ...\n\nContrast (ADV)\n\nBeispiel: „That said, the author's criticism is not entirely fair.“",
+      "umgekehrt": {
+        "frage": "Dennoch, allerdings ...\n\n(Contrast)",
+        "antwort": "That said, ...\n\nBeispiel: „That said, the author's criticism is not entirely fair.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 2",
       "tags": [
         "Contrast",
@@ -167,7 +231,11 @@
     {
       "id": "en1-linking-words-k017",
       "frage": "yet",
-      "antwort": "Contrast – Gegensatz (ADV)\n\nBeispiel: „The speech is emotional, yet it lacks concrete proposals.“",
+      "antwort": "und doch, dennoch\n\nContrast (ADV)\n\nBeispiel: „The speech is emotional, yet it lacks concrete proposals.“",
+      "umgekehrt": {
+        "frage": "und doch, dennoch\n\n(Contrast)",
+        "antwort": "yet\n\nBeispiel: „The speech is emotional, yet it lacks concrete proposals.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 2",
       "tags": [
         "Contrast",
@@ -177,7 +245,11 @@
     {
       "id": "en1-linking-words-k018",
       "frage": "although / even though",
-      "antwort": "Concession – Einräumen, Gegenargument entkräften (STD)\n\nBeispiel: „Although the measure is popular, it is unlikely to work.“",
+      "antwort": "obwohl, obgleich\n\nConcession (STD)\n\nBeispiel: „Although the measure is popular, it is unlikely to work.“",
+      "umgekehrt": {
+        "frage": "obwohl, obgleich\n\n(Concession)",
+        "antwort": "although / even though\n\nBeispiel: „Although the measure is popular, it is unlikely to work.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 3",
       "tags": [
         "Concession",
@@ -187,7 +259,11 @@
     {
       "id": "en1-linking-words-k019",
       "frage": "despite / in spite of",
-      "antwort": "Concession – Einräumen, Gegenargument entkräften (STD)\n\nBeispiel: „Despite its flaws, the system works.“",
+      "antwort": "trotz\n\nConcession (STD)\n\nBeispiel: „Despite its flaws, the system works.“",
+      "umgekehrt": {
+        "frage": "trotz\n\n(Concession)",
+        "antwort": "despite / in spite of\n\nBeispiel: „Despite its flaws, the system works.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 3",
       "tags": [
         "Concession",
@@ -197,7 +273,11 @@
     {
       "id": "en1-linking-words-k020",
       "frage": "nevertheless / nonetheless",
-      "antwort": "Concession – Einräumen, Gegenargument entkräften (STD)\n\nBeispiel: „The risks are high. Nonetheless, the project deserves support.“",
+      "antwort": "trotzdem, nichtsdestotrotz\n\nConcession (STD)\n\nBeispiel: „The risks are high. Nonetheless, the project deserves support.“",
+      "umgekehrt": {
+        "frage": "trotzdem, nichtsdestotrotz\n\n(Concession)",
+        "antwort": "nevertheless / nonetheless\n\nBeispiel: „The risks are high. Nonetheless, the project deserves support.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 3",
       "tags": [
         "Concession",
@@ -207,7 +287,11 @@
     {
       "id": "en1-linking-words-k021",
       "frage": "Admittedly, ...",
-      "antwort": "Concession – Einräumen, Gegenargument entkräften (ADV)\n\nBeispiel: „Admittedly, tourism creates jobs. However, ...“",
+      "antwort": "Zugegeben, ...\n\nConcession (ADV)\n\nBeispiel: „Admittedly, tourism creates jobs. However, ...“",
+      "umgekehrt": {
+        "frage": "Zugegeben, ...\n\n(Concession)",
+        "antwort": "Admittedly, ...\n\nBeispiel: „Admittedly, tourism creates jobs. However, ...“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 3",
       "tags": [
         "Concession",
@@ -217,7 +301,11 @@
     {
       "id": "en1-linking-words-k022",
       "frage": "Granted, ...; however, ...",
-      "antwort": "Concession – Einräumen, Gegenargument entkräften (ADV)\n\nBeispiel: „Granted, the law is well intended; however, it is unenforceable.“",
+      "antwort": "Zugegeben, ...; jedoch ...\n\nConcession (ADV)\n\nBeispiel: „Granted, the law is well intended; however, it is unenforceable.“",
+      "umgekehrt": {
+        "frage": "Zugegeben, ...; jedoch ...\n\n(Concession)",
+        "antwort": "Granted, ...; however, ...\n\nBeispiel: „Granted, the law is well intended; however, it is unenforceable.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 3",
       "tags": [
         "Concession",
@@ -227,7 +315,11 @@
     {
       "id": "en1-linking-words-k023",
       "frage": "albeit",
-      "antwort": "Concession – Einräumen, Gegenargument entkräften (ADV)\n\nBeispiel: „The reform was a success, albeit a limited one.“",
+      "antwort": "wenn auch, obgleich\n\nConcession (ADV)\n\nBeispiel: „The reform was a success, albeit a limited one.“",
+      "umgekehrt": {
+        "frage": "wenn auch, obgleich\n\n(Concession)",
+        "antwort": "albeit\n\nBeispiel: „The reform was a success, albeit a limited one.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 3",
       "tags": [
         "Concession",
@@ -237,7 +329,11 @@
     {
       "id": "en1-linking-words-k024",
       "frage": "Adj. + as + it may seem",
-      "antwort": "Concession – Einräumen, Gegenargument entkräften (ADV)\n\nBeispiel: „Tempting as it may seem, a ban would not solve the problem.“",
+      "antwort": "so ... es auch scheinen mag\n\nConcession (ADV)\n\nBeispiel: „Tempting as it may seem, a ban would not solve the problem.“",
+      "umgekehrt": {
+        "frage": "so ... es auch scheinen mag\n\n(Concession)",
+        "antwort": "Adj. + as + it may seem\n\nBeispiel: „Tempting as it may seem, a ban would not solve the problem.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 3",
       "tags": [
         "Concession",
@@ -247,7 +343,11 @@
     {
       "id": "en1-linking-words-k025",
       "frage": "Much as I sympathise with ...",
-      "antwort": "Concession – Einräumen, Gegenargument entkräften (ADV)\n\nBeispiel: „Much as I sympathise with the protesters, violence is never justified.“",
+      "antwort": "So sehr ich auch Verständnis habe für ...\n\nConcession (ADV)\n\nBeispiel: „Much as I sympathise with the protesters, violence is never justified.“",
+      "umgekehrt": {
+        "frage": "So sehr ich auch Verständnis habe für ...\n\n(Concession)",
+        "antwort": "Much as I sympathise with ...\n\nBeispiel: „Much as I sympathise with the protesters, violence is never justified.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 3",
       "tags": [
         "Concession",
@@ -257,7 +357,11 @@
     {
       "id": "en1-linking-words-k026",
       "frage": "Be that as it may, ...",
-      "antwort": "Concession – Einräumen, Gegenargument entkräften (ADV)\n\nBeispiel: „Be that as it may, the facts speak a different language.“",
+      "antwort": "Wie dem auch sei, ...\n\nConcession (ADV)\n\nBeispiel: „Be that as it may, the facts speak a different language.“",
+      "umgekehrt": {
+        "frage": "Wie dem auch sei, ...\n\n(Concession)",
+        "antwort": "Be that as it may, ...\n\nBeispiel: „Be that as it may, the facts speak a different language.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 3",
       "tags": [
         "Concession",
@@ -267,7 +371,11 @@
     {
       "id": "en1-linking-words-k027",
       "frage": "While it is true that ..., it would be naive to assume that ...",
-      "antwort": "Concession – Einräumen, Gegenargument entkräften (ADV)\n\nBeispiel: „While it is true that technology connects us, it would be naive to assume that it makes us less lonely.“",
+      "antwort": "Zwar stimmt es, dass ..., doch wäre es naiv anzunehmen, dass ...\n\nConcession (ADV)\n\nBeispiel: „While it is true that technology connects us, it would be naive to assume that it makes us less lonely.“",
+      "umgekehrt": {
+        "frage": "Zwar stimmt es, dass ..., doch wäre es naiv anzunehmen, dass ...\n\n(Concession)",
+        "antwort": "While it is true that ..., it would be naive to assume that ...\n\nBeispiel: „While it is true that technology connects us, it would be naive to assume that it makes us less lonely.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 3",
       "tags": [
         "Concession",
@@ -277,7 +385,11 @@
     {
       "id": "en1-linking-words-k028",
       "frage": "notwithstanding",
-      "antwort": "Concession – Einräumen, Gegenargument entkräften (ADV)\n\nBeispiel: „Notwithstanding these concerns, the plan was approved.“",
+      "antwort": "ungeachtet, trotz\n\nConcession (ADV)\n\nBeispiel: „Notwithstanding these concerns, the plan was approved.“",
+      "umgekehrt": {
+        "frage": "ungeachtet, trotz\n\n(Concession)",
+        "antwort": "notwithstanding\n\nBeispiel: „Notwithstanding these concerns, the plan was approved.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 3",
       "tags": [
         "Concession",
@@ -287,7 +399,11 @@
     {
       "id": "en1-linking-words-k029",
       "frage": "because (of) / since / as",
-      "antwort": "Cause and reason – Grund, Ursache (STD)\n\nBeispiel: „Since the data is outdated, the conclusion is weak.“",
+      "antwort": "weil, da (wegen)\n\nCause and reason (STD)\n\nBeispiel: „Since the data is outdated, the conclusion is weak.“",
+      "umgekehrt": {
+        "frage": "weil, da (wegen)\n\n(Cause and reason)",
+        "antwort": "because (of) / since / as\n\nBeispiel: „Since the data is outdated, the conclusion is weak.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 4",
       "tags": [
         "Cause and reason",
@@ -297,7 +413,11 @@
     {
       "id": "en1-linking-words-k030",
       "frage": "due to / owing to",
-      "antwort": "Cause and reason – Grund, Ursache (STD)\n\nBeispiel: „Owing to its high cost, the project was dropped.“",
+      "antwort": "aufgrund, wegen\n\nCause and reason (STD)\n\nBeispiel: „Owing to its high cost, the project was dropped.“",
+      "umgekehrt": {
+        "frage": "aufgrund, wegen\n\n(Cause and reason)",
+        "antwort": "due to / owing to\n\nBeispiel: „Owing to its high cost, the project was dropped.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 4",
       "tags": [
         "Cause and reason",
@@ -307,7 +427,11 @@
     {
       "id": "en1-linking-words-k031",
       "frage": "on account of",
-      "antwort": "Cause and reason – Grund, Ursache (ADV)\n\nBeispiel: „Many left the region on account of the lack of jobs.“",
+      "antwort": "wegen, aufgrund\n\nCause and reason (ADV)\n\nBeispiel: „Many left the region on account of the lack of jobs.“",
+      "umgekehrt": {
+        "frage": "wegen, aufgrund\n\n(Cause and reason)",
+        "antwort": "on account of\n\nBeispiel: „Many left the region on account of the lack of jobs.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 4",
       "tags": [
         "Cause and reason",
@@ -317,7 +441,11 @@
     {
       "id": "en1-linking-words-k032",
       "frage": "given that / in view of",
-      "antwort": "Cause and reason – Grund, Ursache (ADV)\n\nBeispiel: „Given that resources are limited, priorities must be set.“",
+      "antwort": "angesichts, in Anbetracht dessen, dass\n\nCause and reason (ADV)\n\nBeispiel: „Given that resources are limited, priorities must be set.“",
+      "umgekehrt": {
+        "frage": "angesichts, in Anbetracht dessen, dass\n\n(Cause and reason)",
+        "antwort": "given that / in view of\n\nBeispiel: „Given that resources are limited, priorities must be set.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 4",
       "tags": [
         "Cause and reason",
@@ -327,7 +455,11 @@
     {
       "id": "en1-linking-words-k033",
       "frage": "in light of",
-      "antwort": "Cause and reason – Grund, Ursache (ADV)\n\nBeispiel: „In light of recent events, the debate has intensified.“",
+      "antwort": "angesichts, im Licht von\n\nCause and reason (ADV)\n\nBeispiel: „In light of recent events, the debate has intensified.“",
+      "umgekehrt": {
+        "frage": "angesichts, im Licht von\n\n(Cause and reason)",
+        "antwort": "in light of\n\nBeispiel: „In light of recent events, the debate has intensified.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 4",
       "tags": [
         "Cause and reason",
@@ -337,7 +469,11 @@
     {
       "id": "en1-linking-words-k034",
       "frage": "stem from",
-      "antwort": "Cause and reason – Grund, Ursache (ADV)\n\nBeispiel: „Much of the frustration stems from a feeling of powerlessness.“",
+      "antwort": "herrühren von, stammen aus\n\nCause and reason (ADV)\n\nBeispiel: „Much of the frustration stems from a feeling of powerlessness.“",
+      "umgekehrt": {
+        "frage": "herrühren von, stammen aus\n\n(Cause and reason)",
+        "antwort": "stem from\n\nBeispiel: „Much of the frustration stems from a feeling of powerlessness.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 4",
       "tags": [
         "Cause and reason",
@@ -347,7 +483,11 @@
     {
       "id": "en1-linking-words-k035",
       "frage": "can be attributed to",
-      "antwort": "Cause and reason – Grund, Ursache (ADV)\n\nBeispiel: „The decline can largely be attributed to automation.“",
+      "antwort": "lässt sich zurückführen auf\n\nCause and reason (ADV)\n\nBeispiel: „The decline can largely be attributed to automation.“",
+      "umgekehrt": {
+        "frage": "lässt sich zurückführen auf\n\n(Cause and reason)",
+        "antwort": "can be attributed to\n\nBeispiel: „The decline can largely be attributed to automation.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 4",
       "tags": [
         "Cause and reason",
@@ -357,7 +497,11 @@
     {
       "id": "en1-linking-words-k036",
       "frage": "The root cause lies in ...",
-      "antwort": "Cause and reason – Grund, Ursache (ADV)\n\nBeispiel: „The root cause lies in decades of underfunding.“",
+      "antwort": "Die eigentliche Ursache liegt in ...\n\nCause and reason (ADV)\n\nBeispiel: „The root cause lies in decades of underfunding.“",
+      "umgekehrt": {
+        "frage": "Die eigentliche Ursache liegt in ...\n\n(Cause and reason)",
+        "antwort": "The root cause lies in ...\n\nBeispiel: „The root cause lies in decades of underfunding.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 4",
       "tags": [
         "Cause and reason",
@@ -367,7 +511,11 @@
     {
       "id": "en1-linking-words-k037",
       "frage": "therefore / consequently / as a result",
-      "antwort": "Consequence and result – Folge, Ergebnis (STD)\n\nBeispiel: „Consequently, many families cannot afford housing.“",
+      "antwort": "deshalb, folglich, infolgedessen\n\nConsequence and result (STD)\n\nBeispiel: „Consequently, many families cannot afford housing.“",
+      "umgekehrt": {
+        "frage": "deshalb, folglich, infolgedessen\n\n(Consequence and result)",
+        "antwort": "therefore / consequently / as a result\n\nBeispiel: „Consequently, many families cannot afford housing.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 5",
       "tags": [
         "Consequence and result",
@@ -377,7 +525,11 @@
     {
       "id": "en1-linking-words-k038",
       "frage": "thus",
-      "antwort": "Consequence and result – Folge, Ergebnis (STD)\n\nBeispiel: „The narrator is unreliable; thus, the reader must stay critical.“",
+      "antwort": "somit, also\n\nConsequence and result (STD)\n\nBeispiel: „The narrator is unreliable; thus, the reader must stay critical.“",
+      "umgekehrt": {
+        "frage": "somit, also\n\n(Consequence and result)",
+        "antwort": "thus\n\nBeispiel: „The narrator is unreliable; thus, the reader must stay critical.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 5",
       "tags": [
         "Consequence and result",
@@ -387,7 +539,11 @@
     {
       "id": "en1-linking-words-k039",
       "frage": "hence",
-      "antwort": "Consequence and result – Folge, Ergebnis (ADV)\n\nBeispiel: „Wages have stagnated, hence the growing discontent.“",
+      "antwort": "daher, deshalb\n\nConsequence and result (ADV)\n\nBeispiel: „Wages have stagnated, hence the growing discontent.“",
+      "umgekehrt": {
+        "frage": "daher, deshalb\n\n(Consequence and result)",
+        "antwort": "hence\n\nBeispiel: „Wages have stagnated, hence the growing discontent.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 5",
       "tags": [
         "Consequence and result",
@@ -397,7 +553,11 @@
     {
       "id": "en1-linking-words-k040",
       "frage": "thereby + -ing",
-      "antwort": "Consequence and result – Folge, Ergebnis (ADV)\n\nBeispiel: „The law raises fees, thereby excluding poorer students.“",
+      "antwort": "dadurch, womit\n\nConsequence and result (ADV)\n\nBeispiel: „The law raises fees, thereby excluding poorer students.“",
+      "umgekehrt": {
+        "frage": "dadurch, womit\n\n(Consequence and result)",
+        "antwort": "thereby + -ing\n\nBeispiel: „The law raises fees, thereby excluding poorer students.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 5",
       "tags": [
         "Consequence and result",
@@ -407,7 +567,11 @@
     {
       "id": "en1-linking-words-k041",
       "frage": "which in turn",
-      "antwort": "Consequence and result – Folge, Ergebnis (ADV)\n\nBeispiel: „Isolation leads to frustration, which in turn fuels extremism.“",
+      "antwort": "was wiederum\n\nConsequence and result (ADV)\n\nBeispiel: „Isolation leads to frustration, which in turn fuels extremism.“",
+      "umgekehrt": {
+        "frage": "was wiederum\n\n(Consequence and result)",
+        "antwort": "which in turn\n\nBeispiel: „Isolation leads to frustration, which in turn fuels extremism.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 5",
       "tags": [
         "Consequence and result",
@@ -417,7 +581,11 @@
     {
       "id": "en1-linking-words-k042",
       "frage": "It follows that ...",
-      "antwort": "Consequence and result – Folge, Ergebnis (ADV)\n\nBeispiel: „It follows that the government must intervene.“",
+      "antwort": "Daraus folgt, dass ...\n\nConsequence and result (ADV)\n\nBeispiel: „It follows that the government must intervene.“",
+      "umgekehrt": {
+        "frage": "Daraus folgt, dass ...\n\n(Consequence and result)",
+        "antwort": "It follows that ...\n\nBeispiel: „It follows that the government must intervene.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 5",
       "tags": [
         "Consequence and result",
@@ -427,7 +595,11 @@
     {
       "id": "en1-linking-words-k043",
       "frage": "This gives rise to ...",
-      "antwort": "Consequence and result – Folge, Ergebnis (ADV)\n\nBeispiel: „This gives rise to a dangerous sense of entitlement.“",
+      "antwort": "Dies führt zu ..., lässt ... entstehen\n\nConsequence and result (ADV)\n\nBeispiel: „This gives rise to a dangerous sense of entitlement.“",
+      "umgekehrt": {
+        "frage": "Dies führt zu ..., lässt ... entstehen\n\n(Consequence and result)",
+        "antwort": "This gives rise to ...\n\nBeispiel: „This gives rise to a dangerous sense of entitlement.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 5",
       "tags": [
         "Consequence and result",
@@ -437,7 +609,11 @@
     {
       "id": "en1-linking-words-k044",
       "frage": "This paves the way for ...",
-      "antwort": "Consequence and result – Folge, Ergebnis (ADV)\n\nBeispiel: „This paves the way for further privatisation.“",
+      "antwort": "Dies ebnet den Weg für ...\n\nConsequence and result (ADV)\n\nBeispiel: „This paves the way for further privatisation.“",
+      "umgekehrt": {
+        "frage": "Dies ebnet den Weg für ...\n\n(Consequence and result)",
+        "antwort": "This paves the way for ...\n\nBeispiel: „This paves the way for further privatisation.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 5",
       "tags": [
         "Consequence and result",
@@ -447,7 +623,11 @@
     {
       "id": "en1-linking-words-k045",
       "frage": "accordingly",
-      "antwort": "Consequence and result – Folge, Ergebnis (ADV)\n\nBeispiel: „The rules changed and the schools adapted accordingly.“",
+      "antwort": "dementsprechend\n\nConsequence and result (ADV)\n\nBeispiel: „The rules changed and the schools adapted accordingly.“",
+      "umgekehrt": {
+        "frage": "dementsprechend\n\n(Consequence and result)",
+        "antwort": "accordingly\n\nBeispiel: „The rules changed and the schools adapted accordingly.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 5",
       "tags": [
         "Consequence and result",
@@ -457,7 +637,11 @@
     {
       "id": "en1-linking-words-k046",
       "frage": "in order to / so as (not) to",
-      "antwort": "Purpose – Zweck, Absicht (STD)\n\nBeispiel: „The author exaggerates so as to provoke the reader.“",
+      "antwort": "um zu / um nicht zu\n\nPurpose (STD)\n\nBeispiel: „The author exaggerates so as to provoke the reader.“",
+      "umgekehrt": {
+        "frage": "um zu / um nicht zu\n\n(Purpose)",
+        "antwort": "in order to / so as (not) to\n\nBeispiel: „The author exaggerates so as to provoke the reader.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 6",
       "tags": [
         "Purpose",
@@ -467,7 +651,11 @@
     {
       "id": "en1-linking-words-k047",
       "frage": "so that",
-      "antwort": "Purpose – Zweck, Absicht (STD)\n\nBeispiel: „Rules exist so that everyone is treated fairly.“",
+      "antwort": "damit, sodass\n\nPurpose (STD)\n\nBeispiel: „Rules exist so that everyone is treated fairly.“",
+      "umgekehrt": {
+        "frage": "damit, sodass\n\n(Purpose)",
+        "antwort": "so that\n\nBeispiel: „Rules exist so that everyone is treated fairly.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 6",
       "tags": [
         "Purpose",
@@ -477,7 +665,11 @@
     {
       "id": "en1-linking-words-k048",
       "frage": "with a view to + -ing",
-      "antwort": "Purpose – Zweck, Absicht (ADV)\n\nBeispiel: „The campaign was launched with a view to raising awareness.“",
+      "antwort": "mit Blick darauf, zu ...\n\nPurpose (ADV)\n\nBeispiel: „The campaign was launched with a view to raising awareness.“",
+      "umgekehrt": {
+        "frage": "mit Blick darauf, zu ...\n\n(Purpose)",
+        "antwort": "with a view to + -ing\n\nBeispiel: „The campaign was launched with a view to raising awareness.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 6",
       "tags": [
         "Purpose",
@@ -487,7 +679,11 @@
     {
       "id": "en1-linking-words-k049",
       "frage": "with the aim of + -ing",
-      "antwort": "Purpose – Zweck, Absicht (ADV)\n\nBeispiel: „The law was passed with the aim of reducing emissions.“",
+      "antwort": "mit dem Ziel, zu ...\n\nPurpose (ADV)\n\nBeispiel: „The law was passed with the aim of reducing emissions.“",
+      "umgekehrt": {
+        "frage": "mit dem Ziel, zu ...\n\n(Purpose)",
+        "antwort": "with the aim of + -ing\n\nBeispiel: „The law was passed with the aim of reducing emissions.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 6",
       "tags": [
         "Purpose",
@@ -497,7 +693,11 @@
     {
       "id": "en1-linking-words-k050",
       "frage": "in an effort to",
-      "antwort": "Purpose – Zweck, Absicht (ADV)\n\nBeispiel: „In an effort to win voters, the party softened its stance.“",
+      "antwort": "in dem Bemühen, zu ...\n\nPurpose (ADV)\n\nBeispiel: „In an effort to win voters, the party softened its stance.“",
+      "umgekehrt": {
+        "frage": "in dem Bemühen, zu ...\n\n(Purpose)",
+        "antwort": "in an effort to\n\nBeispiel: „In an effort to win voters, the party softened its stance.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 6",
       "tags": [
         "Purpose",
@@ -507,7 +707,11 @@
     {
       "id": "en1-linking-words-k051",
       "frage": "for fear that / lest",
-      "antwort": "Purpose – Zweck, Absicht (ADV)\n\nBeispiel: „Many stay silent lest they (should) be excluded.“",
+      "antwort": "aus Furcht, dass / damit nicht\n\nPurpose (ADV)\n\nBeispiel: „Many stay silent lest they (should) be excluded.“",
+      "umgekehrt": {
+        "frage": "aus Furcht, dass / damit nicht\n\n(Purpose)",
+        "antwort": "for fear that / lest\n\nBeispiel: „Many stay silent lest they (should) be excluded.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 6",
       "tags": [
         "Purpose",
@@ -517,7 +721,11 @@
     {
       "id": "en1-linking-words-k052",
       "frage": "if / unless / provided (that)",
-      "antwort": "Condition – Bedingung (STD)\n\nBeispiel: „Unless action is taken, the crisis will worsen.“",
+      "antwort": "wenn / es sei denn / vorausgesetzt, dass\n\nCondition (STD)\n\nBeispiel: „Unless action is taken, the crisis will worsen.“",
+      "umgekehrt": {
+        "frage": "wenn / es sei denn / vorausgesetzt, dass\n\n(Condition)",
+        "antwort": "if / unless / provided (that)\n\nBeispiel: „Unless action is taken, the crisis will worsen.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 7",
       "tags": [
         "Condition",
@@ -527,7 +735,11 @@
     {
       "id": "en1-linking-words-k053",
       "frage": "as long as",
-      "antwort": "Condition – Bedingung (STD)\n\nBeispiel: „As long as profits rise, nothing will change.“",
+      "antwort": "solange\n\nCondition (STD)\n\nBeispiel: „As long as profits rise, nothing will change.“",
+      "umgekehrt": {
+        "frage": "solange\n\n(Condition)",
+        "antwort": "as long as\n\nBeispiel: „As long as profits rise, nothing will change.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 7",
       "tags": [
         "Condition",
@@ -537,7 +749,11 @@
     {
       "id": "en1-linking-words-k054",
       "frage": "Should + Subjekt + Verb",
-      "antwort": "Condition – Bedingung (ADV)\n\nBeispiel: „Should the government fail to act, protests will grow.“",
+      "antwort": "Sollte ... (statt „If ...“)\n\nCondition (ADV)\n\nBeispiel: „Should the government fail to act, protests will grow.“",
+      "umgekehrt": {
+        "frage": "Sollte ... (statt „If ...“)\n\n(Condition)",
+        "antwort": "Should + Subjekt + Verb\n\nBeispiel: „Should the government fail to act, protests will grow.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 7",
       "tags": [
         "Condition",
@@ -547,7 +763,11 @@
     {
       "id": "en1-linking-words-k055",
       "frage": "Were + Subjekt + to",
-      "antwort": "Condition – Bedingung (ADV)\n\nBeispiel: „Were this policy to be implemented, prices would soar.“",
+      "antwort": "Würde ... / Wäre ... (statt „If ...“)\n\nCondition (ADV)\n\nBeispiel: „Were this policy to be implemented, prices would soar.“",
+      "umgekehrt": {
+        "frage": "Würde ... / Wäre ... (statt „If ...“)\n\n(Condition)",
+        "antwort": "Were + Subjekt + to\n\nBeispiel: „Were this policy to be implemented, prices would soar.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 7",
       "tags": [
         "Condition",
@@ -557,7 +777,11 @@
     {
       "id": "en1-linking-words-k056",
       "frage": "Had + Subjekt + Partizip",
-      "antwort": "Condition – Bedingung (ADV)\n\nBeispiel: „Had politicians acted earlier, the damage could have been limited.“",
+      "antwort": "Hätte ... (statt „If ... had ...“)\n\nCondition (ADV)\n\nBeispiel: „Had politicians acted earlier, the damage could have been limited.“",
+      "umgekehrt": {
+        "frage": "Hätte ... (statt „If ... had ...“)\n\n(Condition)",
+        "antwort": "Had + Subjekt + Partizip\n\nBeispiel: „Had politicians acted earlier, the damage could have been limited.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 7",
       "tags": [
         "Condition",
@@ -567,7 +791,11 @@
     {
       "id": "en1-linking-words-k057",
       "frage": "on condition that / in the event of",
-      "antwort": "Condition – Bedingung (ADV)\n\nBeispiel: „In the event of a recession, the poorest suffer most.“",
+      "antwort": "unter der Bedingung, dass / im Falle von\n\nCondition (ADV)\n\nBeispiel: „In the event of a recession, the poorest suffer most.“",
+      "umgekehrt": {
+        "frage": "unter der Bedingung, dass / im Falle von\n\n(Condition)",
+        "antwort": "on condition that / in the event of\n\nBeispiel: „In the event of a recession, the poorest suffer most.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 7",
       "tags": [
         "Condition",
@@ -577,7 +805,11 @@
     {
       "id": "en1-linking-words-k058",
       "frage": "otherwise",
-      "antwort": "Condition – Bedingung (ADV)\n\nBeispiel: „Reforms are needed; otherwise, trust will erode.“",
+      "antwort": "andernfalls, sonst\n\nCondition (ADV)\n\nBeispiel: „Reforms are needed; otherwise, trust will erode.“",
+      "umgekehrt": {
+        "frage": "andernfalls, sonst\n\n(Condition)",
+        "antwort": "otherwise\n\nBeispiel: „Reforms are needed; otherwise, trust will erode.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 7",
       "tags": [
         "Condition",
@@ -587,7 +819,11 @@
     {
       "id": "en1-linking-words-k059",
       "frage": "for example / for instance / such as",
-      "antwort": "Examples and evidence – Beispiele, Belege (STD)\n\nBeispiel: „Many cities, such as Leeds, struggle with this issue.“",
+      "antwort": "zum Beispiel, wie etwa\n\nExamples and evidence (STD)\n\nBeispiel: „Many cities, such as Leeds, struggle with this issue.“",
+      "umgekehrt": {
+        "frage": "zum Beispiel, wie etwa\n\n(Examples and evidence)",
+        "antwort": "for example / for instance / such as\n\nBeispiel: „Many cities, such as Leeds, struggle with this issue.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 8",
       "tags": [
         "Examples and evidence",
@@ -597,7 +833,11 @@
     {
       "id": "en1-linking-words-k060",
       "frage": "A case in point is ...",
-      "antwort": "Examples and evidence – Beispiele, Belege (ADV)\n\nBeispiel: „A case in point is the Brexit referendum.“",
+      "antwort": "Ein typisches Beispiel ist ...\n\nExamples and evidence (ADV)\n\nBeispiel: „A case in point is the Brexit referendum.“",
+      "umgekehrt": {
+        "frage": "Ein typisches Beispiel ist ...\n\n(Examples and evidence)",
+        "antwort": "A case in point is ...\n\nBeispiel: „A case in point is the Brexit referendum.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 8",
       "tags": [
         "Examples and evidence",
@@ -607,7 +847,11 @@
     {
       "id": "en1-linking-words-k061",
       "frage": "This is exemplified by ...",
-      "antwort": "Examples and evidence – Beispiele, Belege (ADV)\n\nBeispiel: „This is exemplified by the protagonist's silence in line 12.“",
+      "antwort": "Dies zeigt sich beispielhaft an ...\n\nExamples and evidence (ADV)\n\nBeispiel: „This is exemplified by the protagonist's silence in line 12.“",
+      "umgekehrt": {
+        "frage": "Dies zeigt sich beispielhaft an ...\n\n(Examples and evidence)",
+        "antwort": "This is exemplified by ...\n\nBeispiel: „This is exemplified by the protagonist's silence in line 12.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 8",
       "tags": [
         "Examples and evidence",
@@ -617,7 +861,11 @@
     {
       "id": "en1-linking-words-k062",
       "frage": "A prime example of this is ...",
-      "antwort": "Examples and evidence – Beispiele, Belege (ADV)\n\nBeispiel: „A prime example of this is Norway's oil fund.“",
+      "antwort": "Ein Paradebeispiel dafür ist ...\n\nExamples and evidence (ADV)\n\nBeispiel: „A prime example of this is Norway's oil fund.“",
+      "umgekehrt": {
+        "frage": "Ein Paradebeispiel dafür ist ...\n\n(Examples and evidence)",
+        "antwort": "A prime example of this is ...\n\nBeispiel: „A prime example of this is Norway's oil fund.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 8",
       "tags": [
         "Examples and evidence",
@@ -627,7 +875,11 @@
     {
       "id": "en1-linking-words-k063",
       "frage": "This is borne out by ...",
-      "antwort": "Examples and evidence – Beispiele, Belege (ADV)\n\nBeispiel: „This is borne out by recent statistics.“",
+      "antwort": "Dies wird bestätigt durch ...\n\nExamples and evidence (ADV)\n\nBeispiel: „This is borne out by recent statistics.“",
+      "umgekehrt": {
+        "frage": "Dies wird bestätigt durch ...\n\n(Examples and evidence)",
+        "antwort": "This is borne out by ...\n\nBeispiel: „This is borne out by recent statistics.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 8",
       "tags": [
         "Examples and evidence",
@@ -637,7 +889,11 @@
     {
       "id": "en1-linking-words-k064",
       "frage": "notably / namely",
-      "antwort": "Examples and evidence – Beispiele, Belege (ADV)\n\nBeispiel: „Several groups, notably young men, are affected.“",
+      "antwort": "insbesondere / nämlich\n\nExamples and evidence (ADV)\n\nBeispiel: „Several groups, notably young men, are affected.“",
+      "umgekehrt": {
+        "frage": "insbesondere / nämlich\n\n(Examples and evidence)",
+        "antwort": "notably / namely\n\nBeispiel: „Several groups, notably young men, are affected.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 8",
       "tags": [
         "Examples and evidence",
@@ -647,7 +903,11 @@
     {
       "id": "en1-linking-words-k065",
       "frage": "as illustrated by",
-      "antwort": "Examples and evidence – Beispiele, Belege (ADV)\n\nBeispiel: „The speaker's anger, as illustrated by the rhetorical questions, ...“",
+      "antwort": "wie ... verdeutlicht\n\nExamples and evidence (ADV)\n\nBeispiel: „The speaker's anger, as illustrated by the rhetorical questions, ...“",
+      "umgekehrt": {
+        "frage": "wie ... verdeutlicht\n\n(Examples and evidence)",
+        "antwort": "as illustrated by\n\nBeispiel: „The speaker's anger, as illustrated by the rhetorical questions, ...“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 8",
       "tags": [
         "Examples and evidence",
@@ -657,7 +917,11 @@
     {
       "id": "en1-linking-words-k066",
       "frage": "in particular / especially / above all",
-      "antwort": "Emphasis – Hervorheben (STD)\n\nBeispiel: „Above all, the text criticises hypocrisy.“",
+      "antwort": "besonders, vor allem\n\nEmphasis (STD)\n\nBeispiel: „Above all, the text criticises hypocrisy.“",
+      "umgekehrt": {
+        "frage": "besonders, vor allem\n\n(Emphasis)",
+        "antwort": "in particular / especially / above all\n\nBeispiel: „Above all, the text criticises hypocrisy.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 9",
       "tags": [
         "Emphasis",
@@ -667,7 +931,11 @@
     {
       "id": "en1-linking-words-k067",
       "frage": "indeed",
-      "antwort": "Emphasis – Hervorheben (STD)\n\nBeispiel: „The results were poor. Indeed, they were the worst on record.“",
+      "antwort": "tatsächlich, in der Tat\n\nEmphasis (STD)\n\nBeispiel: „The results were poor. Indeed, they were the worst on record.“",
+      "umgekehrt": {
+        "frage": "tatsächlich, in der Tat\n\n(Emphasis)",
+        "antwort": "indeed\n\nBeispiel: „The results were poor. Indeed, they were the worst on record.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 9",
       "tags": [
         "Emphasis",
@@ -677,7 +945,11 @@
     {
       "id": "en1-linking-words-k068",
       "frage": "It is precisely ... that ...",
-      "antwort": "Emphasis – Hervorheben (ADV)\n\nBeispiel: „It is precisely this ambiguity that makes the poem fascinating.“",
+      "antwort": "Genau ..., ist es, was ...\n\nEmphasis (ADV)\n\nBeispiel: „It is precisely this ambiguity that makes the poem fascinating.“",
+      "umgekehrt": {
+        "frage": "Genau ..., ist es, was ...\n\n(Emphasis)",
+        "antwort": "It is precisely ... that ...\n\nBeispiel: „It is precisely this ambiguity that makes the poem fascinating.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 9",
       "tags": [
         "Emphasis",
@@ -687,7 +959,11 @@
     {
       "id": "en1-linking-words-k069",
       "frage": "What is particularly striking is ...",
-      "antwort": "Emphasis – Hervorheben (ADV)\n\nBeispiel: „What is particularly striking is the absence of any dialogue.“",
+      "antwort": "Besonders auffällig ist ...\n\nEmphasis (ADV)\n\nBeispiel: „What is particularly striking is the absence of any dialogue.“",
+      "umgekehrt": {
+        "frage": "Besonders auffällig ist ...\n\n(Emphasis)",
+        "antwort": "What is particularly striking is ...\n\nBeispiel: „What is particularly striking is the absence of any dialogue.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 9",
       "tags": [
         "Emphasis",
@@ -697,7 +973,11 @@
     {
       "id": "en1-linking-words-k070",
       "frage": "Only by ... can ...",
-      "antwort": "Emphasis – Hervorheben (ADV)\n\nBeispiel: „Only by investing in education can inequality be reduced.“",
+      "antwort": "Nur durch ... kann ...\n\nEmphasis (ADV)\n\nBeispiel: „Only by investing in education can inequality be reduced.“",
+      "umgekehrt": {
+        "frage": "Nur durch ... kann ...\n\n(Emphasis)",
+        "antwort": "Only by ... can ...\n\nBeispiel: „Only by investing in education can inequality be reduced.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 9",
       "tags": [
         "Emphasis",
@@ -707,7 +987,11 @@
     {
       "id": "en1-linking-words-k071",
       "frage": "Under no circumstances should ...",
-      "antwort": "Emphasis – Hervorheben (ADV)\n\nBeispiel: „Under no circumstances should freedom of speech be restricted.“",
+      "antwort": "Unter keinen Umständen sollte ...\n\nEmphasis (ADV)\n\nBeispiel: „Under no circumstances should freedom of speech be restricted.“",
+      "umgekehrt": {
+        "frage": "Unter keinen Umständen sollte ...\n\n(Emphasis)",
+        "antwort": "Under no circumstances should ...\n\nBeispiel: „Under no circumstances should freedom of speech be restricted.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 9",
       "tags": [
         "Emphasis",
@@ -717,7 +1001,11 @@
     {
       "id": "en1-linking-words-k072",
       "frage": "not least because",
-      "antwort": "Emphasis – Hervorheben (ADV)\n\nBeispiel: „The reform failed, not least because it lacked funding.“",
+      "antwort": "nicht zuletzt, weil\n\nEmphasis (ADV)\n\nBeispiel: „The reform failed, not least because it lacked funding.“",
+      "umgekehrt": {
+        "frage": "nicht zuletzt, weil\n\n(Emphasis)",
+        "antwort": "not least because\n\nBeispiel: „The reform failed, not least because it lacked funding.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 9",
       "tags": [
         "Emphasis",
@@ -727,7 +1015,11 @@
     {
       "id": "en1-linking-words-k073",
       "frage": "Crucially, ... / first and foremost",
-      "antwort": "Emphasis – Hervorheben (ADV)\n\nBeispiel: „Crucially, the narrator never questions his own motives.“",
+      "antwort": "Entscheidend ist, ... / in erster Linie\n\nEmphasis (ADV)\n\nBeispiel: „Crucially, the narrator never questions his own motives.“",
+      "umgekehrt": {
+        "frage": "Entscheidend ist, ... / in erster Linie\n\n(Emphasis)",
+        "antwort": "Crucially, ... / first and foremost\n\nBeispiel: „Crucially, the narrator never questions his own motives.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 9",
       "tags": [
         "Emphasis",
@@ -737,7 +1029,11 @@
     {
       "id": "en1-linking-words-k074",
       "frage": "similarly / likewise / in the same way",
-      "antwort": "Similarity – Vergleich, Gemeinsamkeit (STD)\n\nBeispiel: „Similarly, the second text appeals to emotions.“",
+      "antwort": "ähnlich, ebenso, auf dieselbe Weise\n\nSimilarity (STD)\n\nBeispiel: „Similarly, the second text appeals to emotions.“",
+      "umgekehrt": {
+        "frage": "ähnlich, ebenso, auf dieselbe Weise\n\n(Similarity)",
+        "antwort": "similarly / likewise / in the same way\n\nBeispiel: „Similarly, the second text appeals to emotions.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 10",
       "tags": [
         "Similarity",
@@ -747,7 +1043,11 @@
     {
       "id": "en1-linking-words-k075",
       "frage": "just as ..., so ...",
-      "antwort": "Similarity – Vergleich, Gemeinsamkeit (ADV)\n\nBeispiel: „Just as the Industrial Revolution changed work, so will AI.“",
+      "antwort": "so wie ..., so ...\n\nSimilarity (ADV)\n\nBeispiel: „Just as the Industrial Revolution changed work, so will AI.“",
+      "umgekehrt": {
+        "frage": "so wie ..., so ...\n\n(Similarity)",
+        "antwort": "just as ..., so ...\n\nBeispiel: „Just as the Industrial Revolution changed work, so will AI.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 10",
       "tags": [
         "Similarity",
@@ -757,7 +1057,11 @@
     {
       "id": "en1-linking-words-k076",
       "frage": "In much the same vein, ...",
-      "antwort": "Similarity – Vergleich, Gemeinsamkeit (ADV)\n\nBeispiel: „In much the same vein, the author mocks the elite.“",
+      "antwort": "In ähnlichem Sinne ...\n\nSimilarity (ADV)\n\nBeispiel: „In much the same vein, the author mocks the elite.“",
+      "umgekehrt": {
+        "frage": "In ähnlichem Sinne ...\n\n(Similarity)",
+        "antwort": "In much the same vein, ...\n\nBeispiel: „In much the same vein, the author mocks the elite.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 10",
       "tags": [
         "Similarity",
@@ -767,7 +1071,11 @@
     {
       "id": "en1-linking-words-k077",
       "frage": "akin to / analogous to",
-      "antwort": "Similarity – Vergleich, Gemeinsamkeit (ADV)\n\nBeispiel: „The situation is akin to a slow-motion collapse.“",
+      "antwort": "verwandt mit / vergleichbar mit\n\nSimilarity (ADV)\n\nBeispiel: „The situation is akin to a slow-motion collapse.“",
+      "umgekehrt": {
+        "frage": "verwandt mit / vergleichbar mit\n\n(Similarity)",
+        "antwort": "akin to / analogous to\n\nBeispiel: „The situation is akin to a slow-motion collapse.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 10",
       "tags": [
         "Similarity",
@@ -777,7 +1085,11 @@
     {
       "id": "en1-linking-words-k078",
       "frage": "This mirrors ...",
-      "antwort": "Similarity – Vergleich, Gemeinsamkeit (ADV)\n\nBeispiel: „This mirrors the protagonist's inner conflict.“",
+      "antwort": "Dies spiegelt ...\n\nSimilarity (ADV)\n\nBeispiel: „This mirrors the protagonist's inner conflict.“",
+      "umgekehrt": {
+        "frage": "Dies spiegelt ...\n\n(Similarity)",
+        "antwort": "This mirrors ...\n\nBeispiel: „This mirrors the protagonist's inner conflict.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 10",
       "tags": [
         "Similarity",
@@ -787,7 +1099,11 @@
     {
       "id": "en1-linking-words-k079",
       "frage": "in other words / that is to say",
-      "antwort": "Clarifying – Erläutern, umformulieren (STD)\n\nBeispiel: „In other words, the state has failed.“",
+      "antwort": "mit anderen Worten, das heißt\n\nClarifying (STD)\n\nBeispiel: „In other words, the state has failed.“",
+      "umgekehrt": {
+        "frage": "mit anderen Worten, das heißt\n\n(Clarifying)",
+        "antwort": "in other words / that is to say\n\nBeispiel: „In other words, the state has failed.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 11",
       "tags": [
         "Clarifying",
@@ -797,7 +1113,11 @@
     {
       "id": "en1-linking-words-k080",
       "frage": "Put simply, / To put it differently,",
-      "antwort": "Clarifying – Erläutern, umformulieren (ADV)\n\nBeispiel: „Put simply, the poor pay the price.“",
+      "antwort": "Einfach gesagt, / Anders ausgedrückt,\n\nClarifying (ADV)\n\nBeispiel: „Put simply, the poor pay the price.“",
+      "umgekehrt": {
+        "frage": "Einfach gesagt, / Anders ausgedrückt,\n\n(Clarifying)",
+        "antwort": "Put simply, / To put it differently,\n\nBeispiel: „Put simply, the poor pay the price.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 11",
       "tags": [
         "Clarifying",
@@ -807,7 +1127,11 @@
     {
       "id": "en1-linking-words-k081",
       "frage": "More precisely, ...",
-      "antwort": "Clarifying – Erläutern, umformulieren (ADV)\n\nBeispiel: „More precisely, it is the middle class that loses out.“",
+      "antwort": "Genauer gesagt, ...\n\nClarifying (ADV)\n\nBeispiel: „More precisely, it is the middle class that loses out.“",
+      "umgekehrt": {
+        "frage": "Genauer gesagt, ...\n\n(Clarifying)",
+        "antwort": "More precisely, ...\n\nBeispiel: „More precisely, it is the middle class that loses out.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 11",
       "tags": [
         "Clarifying",
@@ -817,7 +1141,11 @@
     {
       "id": "en1-linking-words-k082",
       "frage": "..., or rather ...",
-      "antwort": "Clarifying – Erläutern, umformulieren (ADV)\n\nBeispiel: „The plan is ambitious, or rather unrealistic.“",
+      "antwort": "..., oder vielmehr ...\n\nClarifying (ADV)\n\nBeispiel: „The plan is ambitious, or rather unrealistic.“",
+      "umgekehrt": {
+        "frage": "..., oder vielmehr ...\n\n(Clarifying)",
+        "antwort": "..., or rather ...\n\nBeispiel: „The plan is ambitious, or rather unrealistic.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 11",
       "tags": [
         "Clarifying",
@@ -827,7 +1155,11 @@
     {
       "id": "en1-linking-words-k083",
       "frage": "generally / on the whole / to some extent",
-      "antwort": "Hedging and generalising – Abschwächen, differenzieren (STD)\n\nBeispiel: „On the whole, the arguments are convincing.“",
+      "antwort": "im Allgemeinen, insgesamt, in gewissem Maße\n\nHedging and generalising (STD)\n\nBeispiel: „On the whole, the arguments are convincing.“",
+      "umgekehrt": {
+        "frage": "im Allgemeinen, insgesamt, in gewissem Maße\n\n(Hedging and generalising)",
+        "antwort": "generally / on the whole / to some extent\n\nBeispiel: „On the whole, the arguments are convincing.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 12",
       "tags": [
         "Hedging and generalising",
@@ -837,7 +1169,11 @@
     {
       "id": "en1-linking-words-k084",
       "frage": "By and large, ...",
-      "antwort": "Hedging and generalising – Abschwächen, differenzieren (ADV)\n\nBeispiel: „By and large, the reform has been a success.“",
+      "antwort": "Im Großen und Ganzen ...\n\nHedging and generalising (ADV)\n\nBeispiel: „By and large, the reform has been a success.“",
+      "umgekehrt": {
+        "frage": "Im Großen und Ganzen ...\n\n(Hedging and generalising)",
+        "antwort": "By and large, ...\n\nBeispiel: „By and large, the reform has been a success.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 12",
       "tags": [
         "Hedging and generalising",
@@ -847,7 +1183,11 @@
     {
       "id": "en1-linking-words-k085",
       "frage": "Arguably, ...",
-      "antwort": "Hedging and generalising – Abschwächen, differenzieren (ADV)\n\nBeispiel: „Arguably, this is the most important point.“",
+      "antwort": "Man kann behaupten, dass ...\n\nHedging and generalising (ADV)\n\nBeispiel: „Arguably, this is the most important point.“",
+      "umgekehrt": {
+        "frage": "Man kann behaupten, dass ...\n\n(Hedging and generalising)",
+        "antwort": "Arguably, ...\n\nBeispiel: „Arguably, this is the most important point.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 12",
       "tags": [
         "Hedging and generalising",
@@ -857,7 +1197,11 @@
     {
       "id": "en1-linking-words-k086",
       "frage": "It could be argued that ...",
-      "antwort": "Hedging and generalising – Abschwächen, differenzieren (ADV)\n\nBeispiel: „It could be argued that the media share the blame.“",
+      "antwort": "Man könnte argumentieren, dass ...\n\nHedging and generalising (ADV)\n\nBeispiel: „It could be argued that the media share the blame.“",
+      "umgekehrt": {
+        "frage": "Man könnte argumentieren, dass ...\n\n(Hedging and generalising)",
+        "antwort": "It could be argued that ...\n\nBeispiel: „It could be argued that the media share the blame.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 12",
       "tags": [
         "Hedging and generalising",
@@ -867,7 +1211,11 @@
     {
       "id": "en1-linking-words-k087",
       "frage": "in many respects / for the most part",
-      "antwort": "Hedging and generalising – Abschwächen, differenzieren (ADV)\n\nBeispiel: „In many respects, the novel is still relevant today.“",
+      "antwort": "in vieler Hinsicht / größtenteils\n\nHedging and generalising (ADV)\n\nBeispiel: „In many respects, the novel is still relevant today.“",
+      "umgekehrt": {
+        "frage": "in vieler Hinsicht / größtenteils\n\n(Hedging and generalising)",
+        "antwort": "in many respects / for the most part\n\nBeispiel: „In many respects, the novel is still relevant today.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 12",
       "tags": [
         "Hedging and generalising",
@@ -877,7 +1225,11 @@
     {
       "id": "en1-linking-words-k088",
       "frage": "It would be an oversimplification to ...",
-      "antwort": "Hedging and generalising – Abschwächen, differenzieren (ADV)\n\nBeispiel: „It would be an oversimplification to blame social media alone.“",
+      "antwort": "Es wäre zu stark vereinfacht, zu ...\n\nHedging and generalising (ADV)\n\nBeispiel: „It would be an oversimplification to blame social media alone.“",
+      "umgekehrt": {
+        "frage": "Es wäre zu stark vereinfacht, zu ...\n\n(Hedging and generalising)",
+        "antwort": "It would be an oversimplification to ...\n\nBeispiel: „It would be an oversimplification to blame social media alone.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 12",
       "tags": [
         "Hedging and generalising",
@@ -887,7 +1239,11 @@
     {
       "id": "en1-linking-words-k089",
       "frage": "In my opinion / I believe",
-      "antwort": "Giving your opinion – Eigene Meinung (STD)\n\nBeispiel: „In my opinion, the ban goes too far.“",
+      "antwort": "Meiner Meinung nach / ich glaube\n\nGiving your opinion (STD)\n\nBeispiel: „In my opinion, the ban goes too far.“",
+      "umgekehrt": {
+        "frage": "Meiner Meinung nach / ich glaube\n\n(Giving your opinion)",
+        "antwort": "In my opinion / I believe\n\nBeispiel: „In my opinion, the ban goes too far.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 13",
       "tags": [
         "Giving your opinion",
@@ -897,7 +1253,11 @@
     {
       "id": "en1-linking-words-k090",
       "frage": "I would argue that ...",
-      "antwort": "Giving your opinion – Eigene Meinung (ADV)\n\nBeispiel: „I would argue that the benefits outweigh the risks.“",
+      "antwort": "Ich würde argumentieren, dass ...\n\nGiving your opinion (ADV)\n\nBeispiel: „I would argue that the benefits outweigh the risks.“",
+      "umgekehrt": {
+        "frage": "Ich würde argumentieren, dass ...\n\n(Giving your opinion)",
+        "antwort": "I would argue that ...\n\nBeispiel: „I would argue that the benefits outweigh the risks.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 13",
       "tags": [
         "Giving your opinion",
@@ -907,7 +1267,11 @@
     {
       "id": "en1-linking-words-k091",
       "frage": "I am inclined to believe that ...",
-      "antwort": "Giving your opinion – Eigene Meinung (ADV)\n\nBeispiel: „I am inclined to believe that the author is right.“",
+      "antwort": "Ich neige zu der Annahme, dass ...\n\nGiving your opinion (ADV)\n\nBeispiel: „I am inclined to believe that the author is right.“",
+      "umgekehrt": {
+        "frage": "Ich neige zu der Annahme, dass ...\n\n(Giving your opinion)",
+        "antwort": "I am inclined to believe that ...\n\nBeispiel: „I am inclined to believe that the author is right.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 13",
       "tags": [
         "Giving your opinion",
@@ -917,7 +1281,11 @@
     {
       "id": "en1-linking-words-k092",
       "frage": "It is my firm conviction that ...",
-      "antwort": "Giving your opinion – Eigene Meinung (ADV)\n\nBeispiel: „It is my firm conviction that voting should be compulsory.“",
+      "antwort": "Ich bin fest davon überzeugt, dass ...\n\nGiving your opinion (ADV)\n\nBeispiel: „It is my firm conviction that voting should be compulsory.“",
+      "umgekehrt": {
+        "frage": "Ich bin fest davon überzeugt, dass ...\n\n(Giving your opinion)",
+        "antwort": "It is my firm conviction that ...\n\nBeispiel: „It is my firm conviction that voting should be compulsory.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 13",
       "tags": [
         "Giving your opinion",
@@ -927,7 +1295,11 @@
     {
       "id": "en1-linking-words-k093",
       "frage": "I take the view that / To my mind,",
-      "antwort": "Giving your opinion – Eigene Meinung (ADV)\n\nBeispiel: „To my mind, the debate misses the point.“",
+      "antwort": "Ich vertrete die Ansicht, dass / Meines Erachtens ...\n\nGiving your opinion (ADV)\n\nBeispiel: „To my mind, the debate misses the point.“",
+      "umgekehrt": {
+        "frage": "Ich vertrete die Ansicht, dass / Meines Erachtens ...\n\n(Giving your opinion)",
+        "antwort": "I take the view that / To my mind,\n\nBeispiel: „To my mind, the debate misses the point.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 13",
       "tags": [
         "Giving your opinion",
@@ -937,7 +1309,11 @@
     {
       "id": "en1-linking-words-k094",
       "frage": "There is a compelling case for ...",
-      "antwort": "Giving your opinion – Eigene Meinung (ADV)\n\nBeispiel: „There is a compelling case for lowering the voting age.“",
+      "antwort": "Es gibt gute Gründe für ...\n\nGiving your opinion (ADV)\n\nBeispiel: „There is a compelling case for lowering the voting age.“",
+      "umgekehrt": {
+        "frage": "Es gibt gute Gründe für ...\n\n(Giving your opinion)",
+        "antwort": "There is a compelling case for ...\n\nBeispiel: „There is a compelling case for lowering the voting age.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 13",
       "tags": [
         "Giving your opinion",
@@ -947,7 +1323,11 @@
     {
       "id": "en1-linking-words-k095",
       "frage": "I tend to side with those who ...",
-      "antwort": "Giving your opinion – Eigene Meinung (ADV)\n\nBeispiel: „I tend to side with those who demand stricter rules.“",
+      "antwort": "Ich neige dazu, denen zuzustimmen, die ...\n\nGiving your opinion (ADV)\n\nBeispiel: „I tend to side with those who demand stricter rules.“",
+      "umgekehrt": {
+        "frage": "Ich neige dazu, denen zuzustimmen, die ...\n\n(Giving your opinion)",
+        "antwort": "I tend to side with those who ...\n\nBeispiel: „I tend to side with those who demand stricter rules.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 13",
       "tags": [
         "Giving your opinion",
@@ -957,7 +1337,11 @@
     {
       "id": "en1-linking-words-k096",
       "frage": "first(ly) / second(ly) / finally",
-      "antwort": "Structuring the text – Gliedern, überleiten (STD)\n\nBeispiel: „Firstly, ... Secondly, ... Finally, ...“",
+      "antwort": "erstens / zweitens / schließlich\n\nStructuring the text (STD)\n\nBeispiel: „Firstly, ... Secondly, ... Finally, ...“",
+      "umgekehrt": {
+        "frage": "erstens / zweitens / schließlich\n\n(Structuring the text)",
+        "antwort": "first(ly) / second(ly) / finally\n\nBeispiel: „Firstly, ... Secondly, ... Finally, ...“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 14",
       "tags": [
         "Structuring the text",
@@ -967,7 +1351,11 @@
     {
       "id": "en1-linking-words-k097",
       "frage": "To begin with, ...",
-      "antwort": "Structuring the text – Gliedern, überleiten (STD)\n\nBeispiel: „To begin with, the title is ambiguous.“",
+      "antwort": "Zunächst ...\n\nStructuring the text (STD)\n\nBeispiel: „To begin with, the title is ambiguous.“",
+      "umgekehrt": {
+        "frage": "Zunächst ...\n\n(Structuring the text)",
+        "antwort": "To begin with, ...\n\nBeispiel: „To begin with, the title is ambiguous.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 14",
       "tags": [
         "Structuring the text",
@@ -977,7 +1365,11 @@
     {
       "id": "en1-linking-words-k098",
       "frage": "Turning to ..., / As regards ...",
-      "antwort": "Structuring the text – Gliedern, überleiten (ADV)\n\nBeispiel: „Turning to the stylistic devices, the author relies on irony.“",
+      "antwort": "Was ... betrifft, ...\n\nStructuring the text (ADV)\n\nBeispiel: „Turning to the stylistic devices, the author relies on irony.“",
+      "umgekehrt": {
+        "frage": "Was ... betrifft, ...\n\n(Structuring the text)",
+        "antwort": "Turning to ..., / As regards ...\n\nBeispiel: „Turning to the stylistic devices, the author relies on irony.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 14",
       "tags": [
         "Structuring the text",
@@ -987,7 +1379,11 @@
     {
       "id": "en1-linking-words-k099",
       "frage": "This leads (me) on to ...",
-      "antwort": "Structuring the text – Gliedern, überleiten (ADV)\n\nBeispiel: „This leads on to the question of responsibility.“",
+      "antwort": "Das führt (mich) zu ...\n\nStructuring the text (ADV)\n\nBeispiel: „This leads on to the question of responsibility.“",
+      "umgekehrt": {
+        "frage": "Das führt (mich) zu ...\n\n(Structuring the text)",
+        "antwort": "This leads (me) on to ...\n\nBeispiel: „This leads on to the question of responsibility.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 14",
       "tags": [
         "Structuring the text",
@@ -997,7 +1393,11 @@
     {
       "id": "en1-linking-words-k100",
       "frage": "Another aspect worth considering is ...",
-      "antwort": "Structuring the text – Gliedern, überleiten (ADV)\n\nBeispiel: „Another aspect worth considering is the economic impact.“",
+      "antwort": "Ein weiterer bedenkenswerter Aspekt ist ...\n\nStructuring the text (ADV)\n\nBeispiel: „Another aspect worth considering is the economic impact.“",
+      "umgekehrt": {
+        "frage": "Ein weiterer bedenkenswerter Aspekt ist ...\n\n(Structuring the text)",
+        "antwort": "Another aspect worth considering is ...\n\nBeispiel: „Another aspect worth considering is the economic impact.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 14",
       "tags": [
         "Structuring the text",
@@ -1007,7 +1407,11 @@
     {
       "id": "en1-linking-words-k101",
       "frage": "Having examined ..., ...",
-      "antwort": "Structuring the text – Gliedern, überleiten (ADV)\n\nBeispiel: „Having examined the causes, I will now turn to possible solutions.“",
+      "antwort": "Nachdem ich ... untersucht habe, ...\n\nStructuring the text (ADV)\n\nBeispiel: „Having examined the causes, I will now turn to possible solutions.“",
+      "umgekehrt": {
+        "frage": "Nachdem ich ... untersucht habe, ...\n\n(Structuring the text)",
+        "antwort": "Having examined ..., ...\n\nBeispiel: „Having examined the causes, I will now turn to possible solutions.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 14",
       "tags": [
         "Structuring the text",
@@ -1017,7 +1421,11 @@
     {
       "id": "en1-linking-words-k102",
       "frage": "In this respect, ...",
-      "antwort": "Structuring the text – Gliedern, überleiten (ADV)\n\nBeispiel: „In this respect, the two texts differ fundamentally.“",
+      "antwort": "In dieser Hinsicht ...\n\nStructuring the text (ADV)\n\nBeispiel: „In this respect, the two texts differ fundamentally.“",
+      "umgekehrt": {
+        "frage": "In dieser Hinsicht ...\n\n(Structuring the text)",
+        "antwort": "In this respect, ...\n\nBeispiel: „In this respect, the two texts differ fundamentally.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 14",
       "tags": [
         "Structuring the text",
@@ -1027,7 +1435,11 @@
     {
       "id": "en1-linking-words-k103",
       "frage": "meanwhile / afterwards / at the same time",
-      "antwort": "Time – Zeit, Abfolge (STD)\n\nBeispiel: „Meanwhile, his wife leaves the house.“",
+      "antwort": "inzwischen / danach / gleichzeitig\n\nTime (STD)\n\nBeispiel: „Meanwhile, his wife leaves the house.“",
+      "umgekehrt": {
+        "frage": "inzwischen / danach / gleichzeitig\n\n(Time)",
+        "antwort": "meanwhile / afterwards / at the same time\n\nBeispiel: „Meanwhile, his wife leaves the house.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 15",
       "tags": [
         "Time",
@@ -1037,7 +1449,11 @@
     {
       "id": "en1-linking-words-k104",
       "frage": "subsequently / prior to",
-      "antwort": "Time – Zeit, Abfolge (ADV)\n\nBeispiel: „Prior to the election, the party lost support.“",
+      "antwort": "anschließend / vor\n\nTime (ADV)\n\nBeispiel: „Prior to the election, the party lost support.“",
+      "umgekehrt": {
+        "frage": "anschließend / vor\n\n(Time)",
+        "antwort": "subsequently / prior to\n\nBeispiel: „Prior to the election, the party lost support.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 15",
       "tags": [
         "Time",
@@ -1047,7 +1463,11 @@
     {
       "id": "en1-linking-words-k105",
       "frage": "in the wake of",
-      "antwort": "Time – Zeit, Abfolge (ADV)\n\nBeispiel: „In the wake of the scandal, the minister resigned.“",
+      "antwort": "infolge von, im Gefolge von\n\nTime (ADV)\n\nBeispiel: „In the wake of the scandal, the minister resigned.“",
+      "umgekehrt": {
+        "frage": "infolge von, im Gefolge von\n\n(Time)",
+        "antwort": "in the wake of\n\nBeispiel: „In the wake of the scandal, the minister resigned.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 15",
       "tags": [
         "Time",
@@ -1057,7 +1477,11 @@
     {
       "id": "en1-linking-words-k106",
       "frage": "upon + -ing",
-      "antwort": "Time – Zeit, Abfolge (ADV)\n\nBeispiel: „Upon realising the truth, the protagonist breaks down.“",
+      "antwort": "bei, sobald ...\n\nTime (ADV)\n\nBeispiel: „Upon realising the truth, the protagonist breaks down.“",
+      "umgekehrt": {
+        "frage": "bei, sobald ...\n\n(Time)",
+        "antwort": "upon + -ing\n\nBeispiel: „Upon realising the truth, the protagonist breaks down.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 15",
       "tags": [
         "Time",
@@ -1067,7 +1491,11 @@
     {
       "id": "en1-linking-words-k107",
       "frage": "No sooner had ... than ...",
-      "antwort": "Time – Zeit, Abfolge (ADV)\n\nBeispiel: „No sooner had she arrived than the argument began.“",
+      "antwort": "Kaum hatte ..., da ...\n\nTime (ADV)\n\nBeispiel: „No sooner had she arrived than the argument began.“",
+      "umgekehrt": {
+        "frage": "Kaum hatte ..., da ...\n\n(Time)",
+        "antwort": "No sooner had ... than ...\n\nBeispiel: „No sooner had she arrived than the argument began.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 15",
       "tags": [
         "Time",
@@ -1077,7 +1505,11 @@
     {
       "id": "en1-linking-words-k108",
       "frage": "Hardly had ... when ...",
-      "antwort": "Time – Zeit, Abfolge (ADV)\n\nBeispiel: „Hardly had the law been passed when protests erupted.“",
+      "antwort": "Kaum hatte ..., als ...\n\nTime (ADV)\n\nBeispiel: „Hardly had the law been passed when protests erupted.“",
+      "umgekehrt": {
+        "frage": "Kaum hatte ..., als ...\n\n(Time)",
+        "antwort": "Hardly had ... when ...\n\nBeispiel: „Hardly had the law been passed when protests erupted.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 15",
       "tags": [
         "Time",
@@ -1087,7 +1519,11 @@
     {
       "id": "en1-linking-words-k109",
       "frage": "in conclusion / to sum up / all in all",
-      "antwort": "Concluding – Schluss, Fazit (STD)\n\nBeispiel: „To sum up, the text offers a one-sided view.“",
+      "antwort": "abschließend / zusammenfassend / alles in allem\n\nConcluding (STD)\n\nBeispiel: „To sum up, the text offers a one-sided view.“",
+      "umgekehrt": {
+        "frage": "abschließend / zusammenfassend / alles in allem\n\n(Concluding)",
+        "antwort": "in conclusion / to sum up / all in all\n\nBeispiel: „To sum up, the text offers a one-sided view.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
       "tags": [
         "Concluding",
@@ -1097,7 +1533,11 @@
     {
       "id": "en1-linking-words-k110",
       "frage": "On balance, ...",
-      "antwort": "Concluding – Schluss, Fazit (ADV)\n\nBeispiel: „On balance, the advantages clearly prevail.“",
+      "antwort": "Alles in allem, unter Abwägung ...\n\nConcluding (ADV)\n\nBeispiel: „On balance, the advantages clearly prevail.“",
+      "umgekehrt": {
+        "frage": "Alles in allem, unter Abwägung ...\n\n(Concluding)",
+        "antwort": "On balance, ...\n\nBeispiel: „On balance, the advantages clearly prevail.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
       "tags": [
         "Concluding",
@@ -1107,7 +1547,11 @@
     {
       "id": "en1-linking-words-k111",
       "frage": "All things considered, ...",
-      "antwort": "Concluding – Schluss, Fazit (ADV)\n\nBeispiel: „All things considered, the reform is overdue.“",
+      "antwort": "Alles in allem betrachtet, ...\n\nConcluding (ADV)\n\nBeispiel: „All things considered, the reform is overdue.“",
+      "umgekehrt": {
+        "frage": "Alles in allem betrachtet, ...\n\n(Concluding)",
+        "antwort": "All things considered, ...\n\nBeispiel: „All things considered, the reform is overdue.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
       "tags": [
         "Concluding",
@@ -1117,7 +1561,11 @@
     {
       "id": "en1-linking-words-k112",
       "frage": "Taking everything into account, ...",
-      "antwort": "Concluding – Schluss, Fazit (ADV)\n\nBeispiel: „Taking everything into account, I reject the proposal.“",
+      "antwort": "Wenn man alles berücksichtigt, ...\n\nConcluding (ADV)\n\nBeispiel: „Taking everything into account, I reject the proposal.“",
+      "umgekehrt": {
+        "frage": "Wenn man alles berücksichtigt, ...\n\n(Concluding)",
+        "antwort": "Taking everything into account, ...\n\nBeispiel: „Taking everything into account, I reject the proposal.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
       "tags": [
         "Concluding",
@@ -1127,7 +1575,11 @@
     {
       "id": "en1-linking-words-k113",
       "frage": "Weighing up the arguments, ...",
-      "antwort": "Concluding – Schluss, Fazit (ADV)\n\nBeispiel: „Weighing up the arguments, I come to the conclusion that ...“",
+      "antwort": "Wägt man die Argumente ab, ...\n\nConcluding (ADV)\n\nBeispiel: „Weighing up the arguments, I come to the conclusion that ...“",
+      "umgekehrt": {
+        "frage": "Wägt man die Argumente ab, ...\n\n(Concluding)",
+        "antwort": "Weighing up the arguments, ...\n\nBeispiel: „Weighing up the arguments, I come to the conclusion that ...“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
       "tags": [
         "Concluding",
@@ -1137,7 +1589,11 @@
     {
       "id": "en1-linking-words-k114",
       "frage": "Ultimately, / In the final analysis, ...",
-      "antwort": "Concluding – Schluss, Fazit (ADV)\n\nBeispiel: „Ultimately, it is up to each individual to decide.“",
+      "antwort": "Letztlich, / Bei genauer Betrachtung ...\n\nConcluding (ADV)\n\nBeispiel: „Ultimately, it is up to each individual to decide.“",
+      "umgekehrt": {
+        "frage": "Letztlich, / Bei genauer Betrachtung ...\n\n(Concluding)",
+        "antwort": "Ultimately, / In the final analysis, ...\n\nBeispiel: „Ultimately, it is up to each individual to decide.“"
+      },
       "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
       "tags": [
         "Concluding",

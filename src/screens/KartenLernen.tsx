@@ -9,6 +9,7 @@ import { findeFach, kartenItems } from '../lib/content'
 import { datumVon, proTag, logStore } from '../lib/log'
 import { zieleStore } from '../lib/einstellungen'
 import { hatMarke, notizenStore } from '../lib/notizen'
+import { istRueckwaerts, richtungStore } from '../lib/richtung'
 import { istFaellig, jetzt } from '../lib/wiederholung'
 import { aktuellerStand, bewerten, stufeVon } from '../lib/progress'
 import { lernReihenfolge } from '../lib/queue'
@@ -48,6 +49,8 @@ function Lernrunde({ fach }: { fach: Fach }) {
   // Reihenfolge wird nur zu Beginn einer Runde festgelegt, nicht nach jeder Bewertung.
   const [stapel, setStapel] = useState(() => baueStapel(fach, themaId, modus))
   const [pos, setPos] = useState(0)
+  // Richtung bei Vokabelkarten gilt für die ganze Runde.
+  const [richtung] = useState(() => richtungStore.get())
   const [offen, setOffen] = useState(false)
   const [ergebnis, setErgebnis] = useState({ 1: 0, 2: 0, 3: 0 })
 
@@ -139,6 +142,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   // ---- Karte ----------------------------------------------------------------
 
   const stufe = stufeVon(aktuellerStand(), karte.id)
+  const seite = karte.umgekehrt && istRueckwaerts(richtung, karte.id, pos) ? karte.umgekehrt : karte
 
   return (
     <Rahmen zurueck={zurueck} fortschritt={{ pos, gesamt: stapel.length }}>
@@ -155,13 +159,13 @@ function Lernrunde({ fach }: { fach: Fach }) {
           )}
         </div>
 
-        <h1 className="mt-6 text-xl leading-snug font-medium text-balance sm:text-2xl">
-          <Text>{karte.frage}</Text>
+        <h1 className="mt-6 whitespace-pre-line text-xl leading-snug font-medium text-balance sm:text-2xl">
+          <Text>{seite.frage}</Text>
         </h1>
 
         {offen ? (
-          <div className="mt-6 border-t border-line pt-6 leading-relaxed">
-            <Text>{karte.antwort}</Text>
+          <div className="mt-6 border-t border-line pt-6 leading-relaxed whitespace-pre-line">
+            <Text>{seite.antwort}</Text>
             {karte.formel && <Formel tex={karte.formel} className="mt-3" />}
             <Bild pfad={karte.bild} />
             <WebLinks links={karte.links} />

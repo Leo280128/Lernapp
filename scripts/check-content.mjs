@@ -103,6 +103,13 @@ function pruefeKarte(ort, k, themaId) {
   if (!istText(k.quelle)) err(ort, 'fehlende "quelle"')
   pruefeText(`${ort} frage`, k.frage)
   pruefeText(`${ort} antwort`, k.antwort)
+  if (k.umgekehrt !== undefined) {
+    if (!istText(k.umgekehrt?.frage) || !istText(k.umgekehrt?.antwort)) err(ort, '"umgekehrt" braucht "frage" und "antwort"')
+    else {
+      pruefeText(`${ort} umgekehrt frage`, k.umgekehrt.frage)
+      pruefeText(`${ort} umgekehrt antwort`, k.umgekehrt.antwort)
+    }
+  }
   if (k.formel !== undefined) pruefeFormel(`${ort} formel`, k.formel)
   pruefeBild(ort, k.bild)
   pruefeLinks(ort, k.links)
