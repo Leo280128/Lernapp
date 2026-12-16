@@ -170,7 +170,7 @@ if (!fs.existsSync(SUBJECTS)) {
       const erwartet = datei.replace(/\.json$/, '')
       if (t.id !== erwartet) err(ort, `"id" ist "${t.id}", Datei heißt "${erwartet}"`)
       gefunden.add(t.id)
-      if (['lernen', 'schwachstellen', 'einstellungen', 'versuche'].includes(t.id))
+      if (['lernen', 'schwachstellen', 'einstellungen', 'versuche', 'statistik', 'suche'].includes(t.id))
         err(ort, `"${t.id}" ist als Themen-ID reserviert (App-Pfad)`)
       if (typeof t.id === 'string' && !/^[a-z0-9-]+$/.test(t.id))
         err(ort, `Themen-ID "${t.id}" darf nur a-z, 0-9 und - enthalten (wird Teil der URL)`)

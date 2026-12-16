@@ -103,8 +103,10 @@ export default function Einstellungen() {
       <section className="mt-12">
         <h2 className="font-medium">Zurücksetzen</h2>
         <p className="mt-1 text-sm text-muted">Setzt alle Bewertungen eines Themas wieder auf „neu“.</p>
-        {faecher.map((fach) => (
-          <ul key={fach.id} className="mt-3">
+        {faecher.filter((f) => f.themen.length > 0).map((fach) => (
+          <div key={fach.id}>
+            {faecher.length > 1 && <h3 className="mt-6 text-xs font-medium tracking-wider text-muted uppercase">{fach.titel}</h3>}
+          <ul className="mt-3">
             {fach.themen.map((t) => {
               const ids = alleItems([t]).map(itemId)
               const bewertet = ids.filter((id) => stufeVon(progress, id) > 0).length
@@ -128,6 +130,7 @@ export default function Einstellungen() {
               )
             })}
           </ul>
+          </div>
         ))}
       </section>
     </Seite>

@@ -23,7 +23,10 @@ function ladeFaecher(): Fach[] {
     themenProFach.set(id, [...(themenProFach.get(id) ?? []), thema])
   }
 
-  return Object.entries(metaDateien).map(([pfad, meta]) => {
+  const sortiert = Object.entries(metaDateien).sort(
+    ([, a], [, b]) => (a.reihenfolge ?? 99) - (b.reihenfolge ?? 99) || a.titel.localeCompare(b.titel),
+  )
+  return sortiert.map(([pfad, meta]) => {
     const vorhanden = themenProFach.get(fachIdAusPfad(pfad)) ?? []
     const nachId = new Map(vorhanden.map((t) => [t.id, t]))
     // Reihenfolge aus meta.json; Themen ohne Eintrag dort hängen hinten an.

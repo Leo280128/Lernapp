@@ -20,11 +20,19 @@ const ERSTE_KARTE = 45_000
 
 export interface TrackerConfig {
   an: boolean
-  /** Tracker-Fach, in das eingetragen wird. Leer = automatisch „Biologie“ suchen. */
-  fachId: string
+  /** Pro Lernapp-Fach das Tracker-Fach. Fehlt ein Eintrag, wird es am Namen erkannt. */
+  faecher: Record<string, string>
+}
+
+/** Namensanfänge, an denen ein Tracker-Fach erkannt wird. */
+const NAMEN: Record<string, string[]> = {
+  biologie: ['bio'],
+  erdkunde: ['erd', 'geo'],
+  englisch: ['engl'],
 }
 
 interface Block {
+  fach: string
   start: number
   last: number
   ms: number
@@ -32,6 +40,7 @@ interface Block {
 }
 export interface Eintrag {
   id: string
+  fach: string
   datum: string
   start: number
   ende: number
@@ -56,7 +65,7 @@ function schreib(key: string, v: unknown) {
   }
 }
 
-export const holeConfig = (): TrackerConfig => ({ an: true, fachId: '', ...lies<Partial<TrackerConfig>>(KEY_CFG, {}) })
+export const holeConfig = (): TrackerConfig => ({ an: true, faecher: {}, ...lies<Partial<TrackerConfig>>(KEY_CFG, {}) })
 export function setzeConfig(c: Partial<TrackerConfig>) {
   schreib(KEY_CFG, { ...holeConfig(), ...c })
   setzeStatus({})
@@ -65,15 +74,23 @@ export function setzeConfig(c: Partial<TrackerConfig>) {
 
 // ---- Messen --------------------------------------------------------------
 
+/** Das Fach der gerade offenen Seite (erstes Pfadstück hinter dem Basispfad). */
+function aktuellesFach(): string | null {
+  const rest = location.pathname.slice(import.meta.env.BASE_URL.length - 1).split('/')[1]
+  return rest && rest !== 'einstellungen' ? rest : null
+}
+
 /** Bei jeder Bewertung aufrufen: verbucht die Zeit seit der letzten Aktion. */
 export function aktivitaet(jetzt = Date.now()) {
   if (!holeConfig().an) return
+  const fach = aktuellesFach()
+  if (!fach) return
   let b = lies<Block | null>(KEY_BLOCK, null)
-  if (b && jetzt - b.last > PAUSE) {
+  if (b && (jetzt - b.last > PAUSE || b.fach !== fach)) {
     abschliessen(b)
     b = null
   }
-  if (!b) b = { start: jetzt, last: jetzt, ms: ERSTE_KARTE, n: 1 }
+  if (!b) b = { fach, start: jetzt, last: jetzt, ms: ERSTE_KARTE, n: 1 }
   else b = { ...b, ms: b.ms + Math.min(jetzt - b.last, MAX_LUECKE), last: jetzt, n: b.n + 1 }
   schreib(KEY_BLOCK, b)
 }
@@ -82,7 +99,7 @@ function abschliessen(b: Block) {
   const minuten = Math.round(b.ms / 60_000)
   if (b.ms < 30_000 || minuten < 1) return
   const q = lies<Eintrag[]>(KEY_QUEUE, [])
-  q.push({ id: crypto.randomUUID(), datum: datumVon(b.start), start: b.start, ende: b.last, minuten, n: b.n })
+  q.push({ id: crypto.randomUUID(), fach: b.fach, datum: datumVon(b.start), start: b.start, ende: b.last, minuten, n: b.n })
   schreib(KEY_QUEUE, q.slice(-300))
 }
 
@@ -131,14 +148,14 @@ export async function ladeFaecher(): Promise<TrackerFach[]> {
   return (data ?? []) as TrackerFach[]
 }
 
-async function findeFach(): Promise<TrackerFach | null> {
-  const faecher = await ladeFaecher()
-  const cfg = holeConfig()
-  if (cfg.fachId) {
-    const f = faecher.find((x) => x.id === cfg.fachId)
+function findeFach(faecher: TrackerFach[], appFach: string): TrackerFach | null {
+  const gewaehlt = holeConfig().faecher[appFach]
+  if (gewaehlt) {
+    const f = faecher.find((x) => x.id === gewaehlt)
     if (f) return f
   }
-  return faecher.find((f) => /^bio/i.test(f.name.trim())) ?? null
+  const anfaenge = NAMEN[appFach] ?? [appFach.slice(0, 4)]
+  return faecher.find((f) => anfaenge.some((a) => f.name.trim().toLowerCase().startsWith(a))) ?? null
 }
 
 let laeuft = false
@@ -153,34 +170,50 @@ export async function sendeAlles(): Promise<void> {
     const { data: auth } = await c.auth.getSession()
     const user = auth.session?.user
     if (!user) return
-    const fach = await findeFach()
-    if (!fach) {
-      setzeStatus({ fach: null, meldung: 'Im Tracker gibt es kein Fach „Biologie“. Wähle eines in den Einstellungen.' })
+    const trackerFaecher = await ladeFaecher()
+    const jetzt = new Date().toISOString()
+    const fehlend = new Set<string>()
+    const bereit: Eintrag[] = []
+    const zeilen = []
+    let letztes: string | null = null
+    for (const e of q) {
+      const fach = findeFach(trackerFaecher, e.fach ?? 'biologie')
+      if (!fach) {
+        fehlend.add(e.fach ?? 'biologie')
+        continue
+      }
+      letztes = fach.name
+      bereit.push(e)
+      zeilen.push({
+        id: e.id,
+        user_id: user.id,
+        subject_id: fach.id,
+        date: e.datum,
+        minutes: e.minuten,
+        topic: `Karteikarten · ${e.n} ${e.n === 1 ? 'Bewertung' : 'Bewertungen'}`,
+        note: 'Automatisch aus der Lernapp',
+        focus: null,
+        source: 'manual',
+        started_at: new Date(e.start).toISOString(),
+        ended_at: new Date(e.ende).toISOString(),
+        created_at: jetzt,
+        updated_at: jetzt,
+        deleted_at: null,
+      })
+    }
+    const hinweis = fehlend.size
+      ? `Kein passendes Tracker-Fach für ${[...fehlend].join(', ')}. Wähle es in den Einstellungen aus.`
+      : null
+    if (zeilen.length === 0) {
+      setzeStatus({ meldung: hinweis })
       return
     }
-    const jetzt = new Date().toISOString()
-    const zeilen = q.map((e) => ({
-      id: e.id,
-      user_id: user.id,
-      subject_id: fach.id,
-      date: e.datum,
-      minutes: e.minuten,
-      topic: `Karteikarten · ${e.n} ${e.n === 1 ? 'Bewertung' : 'Bewertungen'}`,
-      note: 'Automatisch aus der Lernapp',
-      focus: null,
-      source: 'manual',
-      started_at: new Date(e.start).toISOString(),
-      ended_at: new Date(e.ende).toISOString(),
-      created_at: jetzt,
-      updated_at: jetzt,
-      deleted_at: null,
-    }))
     // Gleiche id ergibt keinen zweiten Eintrag, falls ein Versuch halb durchging.
     const { error } = await c.from('sessions').upsert(zeilen, { onConflict: 'id' })
     if (error) throw error
-    const ids = new Set(q.map((e) => e.id))
+    const ids = new Set(bereit.map((e) => e.id))
     schreib(KEY_QUEUE, lies<Eintrag[]>(KEY_QUEUE, []).filter((e) => !ids.has(e.id)))
-    setzeStatus({ fach: fach.name, meldung: null })
+    setzeStatus({ fach: letztes, meldung: hinweis })
   } catch (e) {
     setzeStatus({ meldung: e instanceof Error ? e.message : ((e as { message?: string })?.message ?? 'Senden fehlgeschlagen') })
   } finally {

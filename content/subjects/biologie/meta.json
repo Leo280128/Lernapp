@@ -1,6 +1,7 @@
 {
   "id": "biologie",
   "titel": "Biologie",
+  "reihenfolge": 2,
   "themen": [
     "lt1-biosysteme",
     "lt1-biomembranen",

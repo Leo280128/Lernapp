@@ -94,6 +94,8 @@ export interface Thema {
 export interface FachMeta {
   id: string
   titel: string
+  /** Platz in der Fächerleiste, kleiner steht weiter links. */
+  reihenfolge?: number
   /** Themen-IDs in Lernreihenfolge. */
   themen: string[]
 }

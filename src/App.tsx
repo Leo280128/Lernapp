@@ -1,7 +1,9 @@
 import { useEffect } from 'react'
-import { BrowserRouter, Link, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom'
-import { NichtGefunden, Seite } from './components/ui'
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom'
+import FachLeiste from './components/FachLeiste'
+import { NichtGefunden } from './components/ui'
 import { faecher } from './lib/content'
+import { letztesFach } from './lib/fachwahl'
 import AufgabeDetail from './screens/AufgabeDetail'
 import Einstellungen from './screens/Einstellungen'
 import KartenLernen from './screens/KartenLernen'
@@ -12,23 +14,10 @@ import ThemaSeite from './screens/ThemaSeite'
 import Uebersicht from './screens/Uebersicht'
 import Versuche from './screens/Versuche'
 
-/** Mit nur einem Fach direkt dorthin, sonst Fachauswahl. */
+/** Startet im zuletzt geöffneten Fach. */
 function Start() {
-  if (faecher.length === 1) return <Navigate to={`/${faecher[0].id}`} replace />
-  return (
-    <Seite>
-      <h1 className="pt-10 pb-8 text-3xl font-semibold tracking-tight">Abi</h1>
-      <ul>
-        {faecher.map((f) => (
-          <li key={f.id} className="border-b border-line last:border-0">
-            <Link to={`/${f.id}`} className="block py-4 font-medium hover:text-accent">
-              {f.titel}
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </Seite>
-  )
+  const ziel = faecher.find((f) => f.id === letztesFach()) ?? faecher[0]
+  return ziel ? <Navigate to={`/${ziel.id}`} replace /> : <NichtGefunden />
 }
 
 // Komponenten bei neuer URL frisch aufbauen, damit kein Zustand der
@@ -52,6 +41,7 @@ export default function App() {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <NachObenBeiSeitenwechsel />
+      <FachLeiste />
       <Routes>
         <Route path="/" element={<Start />} />
         <Route path="/einstellungen" element={<Einstellungen />} />
