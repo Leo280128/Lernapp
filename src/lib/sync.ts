@@ -2,6 +2,7 @@ import { useSyncExternalStore } from 'react'
 import type { Session, SupabaseClient } from '@supabase/supabase-js'
 import { zieleStore, type Lernziele } from './einstellungen'
 import { logStore, type Log } from './log'
+import { eigeneStore, type EigeneStand } from './eigene'
 import { notizenStore, type NotizenStand } from './notizen'
 import { progressStore, type Progress } from './progress'
 import { beiAenderung } from './store'
@@ -53,6 +54,7 @@ export interface Stand {
   progress: Progress
   log: Log
   notizen: NotizenStand
+  eigene?: EigeneStand
   ziele: Lernziele
 }
 
@@ -62,6 +64,7 @@ export function aktuellerStand(): Stand {
     progress: progressStore.get(),
     log: logStore.get(),
     notizen: notizenStore.get(),
+    eigene: eigeneStore.get(),
     ziele: zieleStore.get(),
   }
 }
@@ -82,6 +85,11 @@ export function fuehreZusammen(a: Stand, b: Partial<Stand>): Stand {
       notizen: neuere(a.notizen.notizen, b.notizen?.notizen ?? {}, (x) => x.t),
       marken: neuere(a.notizen.marken, b.notizen?.marken ?? {}, (x) => x.t),
     },
+    eigene: {
+      karten: neuere(a.eigene?.karten ?? {}, b.eigene?.karten ?? {}, (x) => x.t),
+      themen: neuere(a.eigene?.themen ?? {}, b.eigene?.themen ?? {}, (x) => x.t),
+      weg: neuere(a.eigene?.weg ?? {}, b.eigene?.weg ?? {}, (x) => x.t),
+    },
     ziele: (b.ziele?.t ?? 0) > a.ziele.t ? { ...a.ziele, ...b.ziele } : a.ziele,
   }
 }
@@ -101,6 +109,7 @@ function uebernehmen(s: Stand) {
   progressStore.ersetze(s.progress)
   logStore.ersetze(s.log)
   notizenStore.ersetze(s.notizen)
+  if (s.eigene) eigeneStore.ersetze(s.eigene)
   zieleStore.ersetze(s.ziele)
 }
 

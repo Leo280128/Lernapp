@@ -1,11 +1,13 @@
-import { Link, useParams } from 'react-router-dom'
+import { useState } from 'react'
+import { Link, useNavigate, useParams } from 'react-router-dom'
 import { MotionConfig } from 'framer-motion'
 import { Check } from 'lucide-react'
 import HeuteKarte from '../components/HeuteKarte'
 import { Karte3D, Karte3DEintrag, Karte3DRaster } from '../components/Karte3D'
-import { Balken, knopfPrimaer, Legende, NichtGefunden, Seite } from '../components/ui'
+import { Balken, knopfPrimaer, knopfSekundaer, Legende, NichtGefunden, Seite } from '../components/ui'
 import { umschalten, useAuswahl } from '../lib/auswahl'
 import { alleItems, findeFach, kartenItems } from '../lib/content'
+import { legeThemaAn } from '../lib/eigene'
 import { useProgress, verteilung } from '../lib/progress'
 import { themenOptik } from '../lib/themenoptik'
 import { setzeRichtung, useRichtung, type Richtung } from '../lib/richtung'
@@ -19,6 +21,42 @@ function gruppiere<T>(liste: T[], schluessel: (x: T) => string): [string, T[]][]
 }
 
 const sachgebiet = (t: Thema) => themenOptik(t.id, t.bereich).sachgebiet.titel
+
+function ThemaNeu({ fach }: { fach: string }) {
+  const [offen, setOffen] = useState(false)
+  const [titel, setTitel] = useState('')
+  const navigate = useNavigate()
+  if (!offen)
+    return (
+      <button type="button" onClick={() => setOffen(true)} className={`${knopfSekundaer} mt-6`}>
+        + Eigenes Thema
+      </button>
+    )
+  return (
+    <form
+      className="mt-6 flex flex-wrap gap-2"
+      onSubmit={(e) => {
+        e.preventDefault()
+        if (!titel.trim()) return
+        navigate(`/${fach}/${legeThemaAn(fach, titel)}`)
+      }}
+    >
+      <input
+        value={titel}
+        onChange={(e) => setTitel(e.target.value)}
+        placeholder="Name des Themas"
+        autoFocus
+        className="min-w-60 rounded-lg border border-line bg-transparent px-3 py-2 text-sm outline-none focus:border-ink"
+      />
+      <button type="submit" disabled={!titel.trim()} className={`${knopfPrimaer} disabled:opacity-40`}>
+        Anlegen
+      </button>
+      <button type="button" onClick={() => setOffen(false)} className={knopfSekundaer}>
+        Abbrechen
+      </button>
+    </form>
+  )
+}
 
 export default function Uebersicht() {
   const fach = findeFach(useParams().fach)
@@ -175,6 +213,7 @@ export default function Uebersicht() {
         )}
 
         {fach.themen.length === 0 && <p className="mt-8 text-muted">Noch keine Themen angelegt.</p>}
+        <ThemaNeu fach={fach.id} />
 
         {phasen.map(([bereich, themen]) => {
           const gebiete = gruppiere(themen, sachgebiet)

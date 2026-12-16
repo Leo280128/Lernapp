@@ -80,9 +80,42 @@ function aktuellesFach(): string | null {
   return rest && rest !== 'einstellungen' ? rest : null
 }
 
+// ---- Läuft der Tracker-Timer? -------------------------------------------
+
+/** Zuletzt bekannter Zustand des Timers im Tracker (liegt in dessen `settings`). */
+let timerLaeuft = false
+let timerGeprueft = 0
+
+async function pruefeTimer(): Promise<void> {
+  try {
+    const c = await holeClient()
+    if (!c || !navigator.onLine) return
+    const { data: auth } = await c.auth.getSession()
+    const user = auth.session?.user
+    if (!user) return
+    const { data, error } = await c.from('settings').select('timer').eq('user_id', user.id).maybeSingle()
+    if (error) return
+    const t = (data as { timer?: { running?: boolean } | null } | null)?.timer
+    timerLaeuft = !!t && t.running === true
+    timerGeprueft = Date.now()
+    if (timerLaeuft) {
+      // Läuft der Timer, zählt die Lernapp nichts: offenen Block wegwerfen.
+      schreib(KEY_BLOCK, null)
+    }
+  } catch {
+    // ohne Verbindung gilt der letzte bekannte Stand
+  }
+}
+
 /** Bei jeder Bewertung aufrufen: verbucht die Zeit seit der letzten Aktion. */
 export function aktivitaet(jetzt = Date.now()) {
   if (!holeConfig().an) return
+  // Stand ggf. neu holen; gilt für die nächste Bewertung.
+  if (jetzt - timerGeprueft > 20_000) void pruefeTimer()
+  if (timerLaeuft) {
+    schreib(KEY_BLOCK, null)
+    return
+  }
   const fach = aktuellesFach()
   if (!fach) return
   let b = lies<Block | null>(KEY_BLOCK, null)
@@ -160,6 +193,7 @@ function findeFach(faecher: TrackerFach[], appFach: string): TrackerFach | null 
 
 let laeuft = false
 export async function sendeAlles(): Promise<void> {
+  void pruefeTimer()
   const q = lies<Eintrag[]>(KEY_QUEUE, [])
   setzeStatus({})
   if (laeuft || q.length === 0 || !holeConfig().an || !navigator.onLine) return
@@ -229,5 +263,7 @@ export function starteLernzeit() {
   window.addEventListener('pagehide', beendeBlock)
   window.addEventListener('online', () => void sendeAlles())
   setInterval(() => void sendeAlles(), 120_000)
+  setInterval(() => void pruefeTimer(), 30_000)
+  void pruefeTimer()
   void sendeAlles()
 }

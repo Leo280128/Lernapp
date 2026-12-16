@@ -1,4 +1,5 @@
-import { Link, useParams, useSearchParams } from 'react-router-dom'
+import { useState } from 'react'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
 import { MarkeKnopf, NotizFeld, NotizHinweis } from '../components/Notiz'
 import { VersuchListe, WebLinks } from '../components/Versuch'
@@ -17,9 +18,55 @@ import {
   Seite,
 } from '../components/ui'
 import { findeFach, findeThema } from '../lib/content'
+import { legeKarteAn, loescheKarte, loescheThema } from '../lib/eigene'
 import { stufeVon, useProgress, verteilung } from '../lib/progress'
 import { istFaellig } from '../lib/wiederholung'
 import type { Lehrplan } from '../types'
+
+const feld = 'w-full rounded-lg border border-line bg-transparent px-3 py-2 text-sm outline-none focus:border-ink'
+
+/** Formular für eine eigene Karte; bleibt nach dem Speichern offen für die nächste. */
+function KarteNeu({ fach, thema }: { fach: string; thema: string }) {
+  const [offen, setOffen] = useState(false)
+  const [frage, setFrage] = useState('')
+  const [antwort, setAntwort] = useState('')
+  if (!offen)
+    return (
+      <button type="button" onClick={() => setOffen(true)} className={knopfSekundaer}>
+        + Eigene Karte
+      </button>
+    )
+  const ok = frage.trim() !== '' && antwort.trim() !== ''
+  return (
+    <form
+      className="mt-1 w-full rounded-xl border border-line p-4"
+      onSubmit={(e) => {
+        e.preventDefault()
+        if (!ok) return
+        legeKarteAn(fach, thema, frage, antwort)
+        setFrage('')
+        setAntwort('')
+      }}
+    >
+      <label className="block text-xs text-muted">
+        Vorderseite (Frage)
+        <textarea value={frage} onChange={(e) => setFrage(e.target.value)} rows={2} className={`${feld} mt-1`} autoFocus />
+      </label>
+      <label className="mt-3 block text-xs text-muted">
+        Rückseite (Antwort)
+        <textarea value={antwort} onChange={(e) => setAntwort(e.target.value)} rows={3} className={`${feld} mt-1`} />
+      </label>
+      <div className="mt-3 flex gap-2">
+        <button type="submit" disabled={!ok} className={`${knopfPrimaer} disabled:opacity-40`}>
+          Karte speichern
+        </button>
+        <button type="button" onClick={() => setOffen(false)} className={knopfSekundaer}>
+          Fertig
+        </button>
+      </div>
+    </form>
+  )
+}
 
 type Tab = 'karten' | 'aufgaben' | 'versuche' | 'lehrplan'
 
@@ -29,10 +76,12 @@ export default function ThemaSeite() {
   const thema = findeThema(fach, params.thema)
   const [sp, setSp] = useSearchParams()
   const progress = useProgress()
+  const navigate = useNavigate()
   if (!fach || !thema) return <NichtGefunden />
+  const eigenesThema = thema.id.startsWith('eigenes-thema-')
 
   // Ohne Inhalte ist der Lehrplan das Einzige, was es zu sehen gibt.
-  const standard: Tab = thema.karten.length === 0 && thema.aufgaben.length === 0 ? 'lehrplan' : 'karten'
+  const standard: Tab = !eigenesThema && thema.karten.length === 0 && thema.aufgaben.length === 0 ? 'lehrplan' : 'karten'
   const gewuenscht = sp.get('tab')
   const versuche = thema.versuche ?? []
   const tabs: [Tab, string, number | null][] = [
@@ -103,10 +152,28 @@ export default function ThemaSeite() {
                     Nur Schwache ({schwacheKarten})
                   </Link>
                 )}
+                <KarteNeu fach={fach.id} thema={thema.id} />
               </div>
             </>
           ) : (
-            <p className="text-muted">Zu diesem Thema gibt es noch keine Karten.</p>
+            <>
+              <p className="mb-4 text-muted">Zu diesem Thema gibt es noch keine Karten.</p>
+              <KarteNeu fach={fach.id} thema={thema.id} />
+            </>
+          )}
+          {eigenesThema && (
+            <button
+              type="button"
+              className="mt-4 block cursor-pointer text-xs text-muted underline hover:text-ink"
+              onClick={() => {
+                if (confirm(`Das Thema „${thema.titel}“ mit allen Karten löschen?`)) {
+                  loescheThema(thema.id)
+                  navigate(`/${fach.id}`)
+                }
+              }}
+            >
+              Dieses Thema löschen
+            </button>
           )}
 
           <ul className="mt-8">
@@ -132,6 +199,16 @@ export default function ThemaSeite() {
                       <span className="text-xs">Merken</span>
                     </div>
                     <NotizFeld id={k.id} />
+                    <button
+                      type="button"
+                      className="mt-3 cursor-pointer text-xs underline hover:text-ink"
+                      onClick={() => {
+                        if (confirm(k.id.startsWith('eigen-') ? 'Diese Karte löschen?' : 'Diese mitgelieferte Karte ausblenden? Sie wird auch aus allen Lernrunden entfernt.'))
+                          loescheKarte(k.id)
+                      }}
+                    >
+                      Karte löschen
+                    </button>
                   </div>
                 </details>
               </li>

@@ -1,3 +1,4 @@
+import { eigeneStore, istWeg, type EigeneStand } from './eigene'
 import type { Fach, FachMeta, LernItem, Thema } from '../types'
 
 // Alle Inhalte werden beim Build eingebunden, damit die App offline vollständig ist.
@@ -16,7 +17,7 @@ function fachIdAusPfad(pfad: string): string {
   return m[1]
 }
 
-function ladeFaecher(): Fach[] {
+function ladeBasis(): Fach[] {
   const themenProFach = new Map<string, Thema[]>()
   for (const [pfad, thema] of Object.entries(themaDateien)) {
     const id = fachIdAusPfad(pfad)
@@ -36,7 +37,48 @@ function ladeFaecher(): Fach[] {
   })
 }
 
-export const faecher: Fach[] = ladeFaecher()
+const basis: Fach[] = ladeBasis()
+
+/** Mitgelieferte Inhalte plus eigene Karten/Themen, abzüglich gelöschter Karten.
+ *  Das Array bleibt dasselbe Objekt und wird bei Änderungen neu gefüllt. */
+export const faecher: Fach[] = []
+let gebautFuer: EigeneStand | null = null
+
+export function aktualisiereInhalt(e: EigeneStand = eigeneStore.get()) {
+  if (gebautFuer === e) return
+  gebautFuer = e
+  faecher.length = 0
+  for (const f of basis) {
+    const themen: Thema[] = f.themen
+      .filter((t) => !istWeg(e, t.id))
+      .map((t) => ({
+        ...t,
+        karten: [
+          ...t.karten.filter((k) => !istWeg(e, k.id)),
+          ...Object.entries(e.karten)
+            .filter(([id, k]) => k.fach === f.id && k.thema === t.id && !istWeg(e, id))
+            .sort(([, a], [, b]) => a.t - b.t)
+            .map(([id, k]) => ({ id, frage: k.frage, antwort: k.antwort, quelle: 'Eigene Karte', tags: ['eigen'] })),
+        ],
+      }))
+    for (const [id, th] of Object.entries(e.themen).sort(([, a], [, b]) => a.t - b.t)) {
+      if (th.fach !== f.id || istWeg(e, id)) continue
+      themen.push({
+        id,
+        titel: th.titel,
+        bereich: 'Eigene Themen',
+        baustein: 'pflicht',
+        karten: Object.entries(e.karten)
+          .filter(([kid, k]) => k.thema === id && !istWeg(e, kid))
+          .sort(([, a], [, b]) => a.t - b.t)
+          .map(([kid, k]) => ({ id: kid, frage: k.frage, antwort: k.antwort, quelle: 'Eigene Karte', tags: ['eigen'] })),
+        aufgaben: [],
+      })
+    }
+    faecher.push({ ...f, themen })
+  }
+}
+aktualisiereInhalt()
 
 export function findeFach(id: string | undefined): Fach | undefined {
   return faecher.find((f) => f.id === id)

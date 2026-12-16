@@ -2,7 +2,8 @@ import { useEffect } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom'
 import FachLeiste from './components/FachLeiste'
 import { NichtGefunden } from './components/ui'
-import { faecher } from './lib/content'
+import { aktualisiereInhalt, faecher } from './lib/content'
+import { useEigene } from './lib/eigene'
 import { letztesFach } from './lib/fachwahl'
 import AufgabeDetail from './screens/AufgabeDetail'
 import Einstellungen from './screens/Einstellungen'
@@ -38,6 +39,8 @@ function NachObenBeiSeitenwechsel() {
 }
 
 export default function App() {
+  // Eigene Karten/Themen: Inhalt neu aufbauen und alles darunter neu zeichnen.
+  aktualisiereInhalt(useEigene())
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <NachObenBeiSeitenwechsel />
