@@ -2,5 +2,8 @@
   "id": "englisch",
   "titel": "Englisch",
   "reihenfolge": 3,
-  "themen": []
+  "themen": [
+    "en1-linking-words",
+    "en1-fehler-koh"
+  ]
 }

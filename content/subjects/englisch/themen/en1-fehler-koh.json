@@ -1,0 +1,239 @@
+{
+  "id": "en1-fehler-koh",
+  "titel": "Typische Fehler und Kohäsion",
+  "bereich": "Writing · Linking Words",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en1-fehler-koh-k01",
+      "frage": "Korrigiere den Fehler: „despite of the rain“",
+      "antwort": "despite the rain / in spite of the rain",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k02",
+      "frage": "Korrigiere den Fehler: „Although the high costs, ...“",
+      "antwort": "Despite the high costs, ... (Nomen) oder Although costs are high, ... (Satz)",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k03",
+      "frage": "Korrigiere den Fehler: „It is cheap, however it is bad.“",
+      "antwort": "It is cheap; however, it is bad. („however“ ist keine Konjunktion.)",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k04",
+      "frage": "Korrigiere den Fehler: „Due to it is expensive, ...“",
+      "antwort": "Due to its high cost, ... („due to“ + Nomen)",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k05",
+      "frage": "Korrigiere den Fehler: „Not only it is unfair, but ...“",
+      "antwort": "Not only is it unfair, but it is also ... (Inversion)",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k06",
+      "frage": "Korrigiere den Fehler: „In addition to raise taxes ...“",
+      "antwort": "In addition to raising taxes ... (to + -ing)",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k07",
+      "frage": "Korrigiere den Fehler: „..., thereby it excludes the poor.“",
+      "antwort": "..., thereby excluding the poor. (thereby + -ing)",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k08",
+      "frage": "Korrigiere den Fehler: „..., albeit it was expensive.“",
+      "antwort": "..., albeit expensive. (albeit + Adjektiv, kein Satz)",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k09",
+      "frage": "Korrigiere den Fehler: „On the contrary, Germany ... (gemeint: im Gegensatz dazu)“",
+      "antwort": "By contrast / In contrast, Germany ... („on the contrary“ widerspricht einer Aussage.)",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k10",
+      "frage": "Korrigiere den Fehler: „At last, I want to say ...“",
+      "antwort": "Finally / Lastly, ... („at last“ = endlich)",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k11",
+      "frage": "Korrigiere den Fehler: „At first, ... Secondly, ...“",
+      "antwort": "Firstly / First of all, ... Secondly, ...",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k12",
+      "frage": "Korrigiere den Fehler: „Eventually it will rain. (gemeint: eventuell)“",
+      "antwort": "Possibly / perhaps. („eventually“ = schließlich, letztendlich)",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k13",
+      "frage": "Korrigiere den Fehler: „the actual situation (gemeint: aktuell)“",
+      "antwort": "the current situation („actual“ = tatsächlich)",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k14",
+      "frage": "Korrigiere den Fehler: „Moreover, ... Furthermore, ... Moreover, ...“",
+      "antwort": "Ein Connector pro Gedanke, dann wechseln oder ganz weglassen.",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Typischer Fehler"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k15",
+      "frage": "Wie verbindest du Gedanken ohne Linking Words (Kohäsion)? Nenne die Mittel.",
+      "antwort": "Rückverweis mit Nomen (This development / Such an attitude / This line of argument ...); the former / the latter; Relativsatz mit which (ganzer Satz); Partizip statt Connector; Nominalisierung; Fragen und Gegenpositionen aufgreifen.\n\nMerke: Das wirkt natürlicher als ein Connector vor jedem Satz.",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Kohäsion"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k16",
+      "frage": "Was bewirkt ein Rückverweis mit Nomen? Beispiele?",
+      "antwort": "Er greift den vorigen Gedanken auf, ohne ihn zu wiederholen: „This development ...“, „Such an attitude ...“, „This line of argument ...“.",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Kohäsion"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k17",
+      "frage": "Wie benutzt du „the former / the latter“?",
+      "antwort": "Beispiel: „Both cities grew, but the latter suffered more.“ (the latter = die zuletzt genannte, the former = die zuerst genannte).",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Kohäsion"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k18",
+      "frage": "Wie bezieht sich ein Relativsatz mit „which“ auf einen ganzen Satz?",
+      "antwort": "Beispiel: „Rents doubled, which forced many to move.“",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Kohäsion"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k19",
+      "frage": "Wie ersetzt ein Partizip einen Connector?",
+      "antwort": "Beispiel: „Faced with rising costs, many firms closed.“ statt „Because they were faced with ...“.",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Kohäsion"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k20",
+      "frage": "Wie ersetzt eine Nominalisierung einen Connector?",
+      "antwort": "Beispiel: „The rejection of the proposal led to ...“ statt „They rejected it, so ...“.",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Kohäsion"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k21",
+      "frage": "Wie greifst du Fragen und Gegenpositionen auf?",
+      "antwort": "Beispiele: „But is this really the case?“ / „Critics may object that ...“.",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Kohäsion"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k22",
+      "frage": "Welche Strategie gilt für Linking Words in der Klausur?",
+      "antwort": "Pro Kategorie 1 bis 2 ADV-Ausdrücke wählen, die du sicher beherrschst, und in eigenen Sätzen üben. Jeden auffälligen Ausdruck pro Klausur höchstens einmal verwenden. Mindestens 2 bis 3 Inversionen oder Cleft Sentences einbauen, aber nur, wenn sie grammatisch sitzen.",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Strategie"
+      ]
+    },
+    {
+      "id": "en1-fehler-koh-k23",
+      "frage": "Welche drei Punkte prüfst du beim Korrekturlesen gezielt?",
+      "antwort": "1) Präposition + Nomen (oder -ing), nie vor einem Satz? 2) „however“ mit Semikolon bzw. Komma statt als Konjunktion? 3) Inversion korrekt gebildet (Hilfsverb vor dem Subjekt)?",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7",
+      "tags": [
+        "Strategie"
+      ]
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "en1-fehler-koh-a01",
+      "titel": "Fehler in Sätzen finden",
+      "schwierigkeit": 2,
+      "aufgabe": "Finde und korrigiere die Fehler: (1) Despite of the high costs, the project continued. (2) It is a good idea, however it is too expensive. (3) Not only it harms nature, but it also costs jobs.",
+      "schritte": [
+        {
+          "titel": "Satz 1",
+          "inhalt": "Es heißt „despite“ ohne „of“: Despite the high costs, ... Alternativ: In spite of the high costs, ..."
+        },
+        {
+          "titel": "Satz 2",
+          "inhalt": "„however“ ist keine Konjunktion: It is a good idea; however, it is too expensive."
+        },
+        {
+          "titel": "Satz 3",
+          "inhalt": "Nach „Not only“ folgt die Inversion: Not only does it harm nature, but it also costs jobs."
+        }
+      ],
+      "ergebnis": "(1) Despite the high costs, ... (2) ... idea; however, it is ... (3) Not only does it harm nature, but it also costs jobs.",
+      "quelle": "Linking Words für das Englisch-Abitur, S. 7"
+    }
+  ]
+}
