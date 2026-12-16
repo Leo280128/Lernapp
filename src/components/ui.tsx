@@ -150,7 +150,7 @@ export function BausteinMarke({ className = '' }: { className?: string }) {
 export function Bild({ pfad }: { pfad?: string }) {
   if (!pfad) return null
   // Heller Hintergrund, damit Diagramme mit weißem Grund auch im Dark Mode lesbar sind.
-  return <img src={`/assets/${pfad}`} alt="" className="my-4 max-h-72 w-full rounded-xl bg-white object-contain p-2" />
+  return <img src={`${import.meta.env.BASE_URL}assets/${pfad}`} alt="" className="my-4 max-h-72 w-full rounded-xl bg-white object-contain p-2" />
 }
 
 export function Quelle({ children }: { children: string }) {

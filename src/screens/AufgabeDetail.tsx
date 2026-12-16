@@ -14,6 +14,7 @@ import {
   StufenKnoepfe,
 } from '../components/ui'
 import { findeFach, findeThema } from '../lib/content'
+import { MarkeKnopf, NotizFeld } from '../components/Notiz'
 import { bewerten, stufeVon, useProgress } from '../lib/progress'
 
 export default function AufgabeDetail() {
@@ -146,6 +147,11 @@ export default function AufgabeDetail() {
       </section>
 
       <WebLinks links={aufgabe.links} />
+      <div className="mt-8 flex items-center gap-2">
+        <MarkeKnopf id={aufgabe.id} className="-ml-2" />
+        <span className="text-xs text-muted">Merken</span>
+      </div>
+      <NotizFeld id={aufgabe.id} />
       <Quelle>{aufgabe.quelle}</Quelle>
     </Seite>
   )

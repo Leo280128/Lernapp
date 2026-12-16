@@ -1,5 +1,6 @@
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
+import { MarkeKnopf, NotizFeld, NotizHinweis } from '../components/Notiz'
 import { VersuchListe, WebLinks } from '../components/Versuch'
 import {
   Balken,
@@ -17,6 +18,7 @@ import {
 } from '../components/ui'
 import { findeFach, findeThema } from '../lib/content'
 import { stufeVon, useProgress, verteilung } from '../lib/progress'
+import { istFaellig } from '../lib/wiederholung'
 import type { Lehrplan } from '../types'
 
 type Tab = 'karten' | 'aufgaben' | 'versuche' | 'lehrplan'
@@ -43,6 +45,7 @@ export default function ThemaSeite() {
   const vKarten = verteilung(progress, thema.karten.map((k) => k.id))
   const vAufgaben = verteilung(progress, thema.aufgaben.map((a) => a.id))
   const schwacheKarten = vKarten[1] + vKarten[2]
+  const faelligeKarten = thema.karten.filter((k) => istFaellig(progress[k.id])).length
   const basis = `/${fach.id}/lernen?thema=${thema.id}`
 
   return (
@@ -90,6 +93,11 @@ export default function ThemaSeite() {
                 <Link to={basis} className={knopfPrimaer}>
                   Karten lernen
                 </Link>
+                {faelligeKarten > 0 && (
+                  <Link to={`${basis}&nur=faellig`} className={knopfSekundaer}>
+                    Fällig ({faelligeKarten})
+                  </Link>
+                )}
                 {schwacheKarten > 0 && (
                   <Link to={`${basis}&nur=schwach`} className={knopfSekundaer}>
                     Nur Schwache ({schwacheKarten})
@@ -108,6 +116,7 @@ export default function ThemaSeite() {
                   <summary className="flex cursor-pointer list-none items-start gap-3 [&::-webkit-details-marker]:hidden">
                     <Punkt stufe={stufeVon(progress, k.id)} className="mt-[0.45rem]" />
                     <Text className="flex-1">{k.frage}</Text>
+                    <NotizHinweis id={k.id} />
                     <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" className="mt-1 shrink-0 text-muted transition group-open:rotate-180">
                       <path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
@@ -118,6 +127,11 @@ export default function ThemaSeite() {
                     <Bild pfad={k.bild} />
                     <WebLinks links={k.links} />
                     <Quelle>{k.quelle}</Quelle>
+                    <div className="mt-3 flex items-center gap-2">
+                      <MarkeKnopf id={k.id} className="-ml-2" />
+                      <span className="text-xs">Merken</span>
+                    </div>
+                    <NotizFeld id={k.id} />
                   </div>
                 </details>
               </li>
@@ -144,6 +158,7 @@ export default function ThemaSeite() {
                   <Punkt stufe={stufeVon(progress, a.id)} />
                   <span className="w-5 shrink-0 text-sm text-muted tabular-nums">{i + 1}</span>
                   <span className="flex-1 group-hover:text-accent">{a.titel}</span>
+                  <NotizHinweis id={a.id} />
                   <SchwierigkeitsPunkte wert={a.schwierigkeit} />
                 </Link>
               </li>

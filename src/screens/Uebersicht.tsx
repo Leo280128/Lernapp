@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom'
 import { MotionConfig } from 'framer-motion'
 import { Check } from 'lucide-react'
+import HeuteKarte from '../components/HeuteKarte'
 import { Karte3D, Karte3DEintrag, Karte3DRaster } from '../components/Karte3D'
 import { Balken, knopfPrimaer, Legende, NichtGefunden, Seite } from '../components/ui'
 import { umschalten, useAuswahl } from '../lib/auswahl'
@@ -90,7 +91,13 @@ export default function Uebersicht() {
       <Seite breit>
         <header className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 pt-10 pb-8">
           <h1 className="text-3xl font-semibold tracking-tight">{fach.titel}</h1>
-          <nav className="flex gap-5 text-sm text-muted">
+          <nav className="flex flex-wrap gap-x-5 gap-y-1 text-sm text-muted">
+            <Link to={`/${fach.id}/statistik`} className="hover:text-ink">
+              Statistik
+            </Link>
+            <Link to={`/${fach.id}/suche`} className="hover:text-ink">
+              Suche
+            </Link>
             <Link to={`/${fach.id}/versuche`} className="hover:text-ink">
               Versuche
             </Link>
@@ -102,6 +109,8 @@ export default function Uebersicht() {
             </Link>
           </nav>
         </header>
+
+        <HeuteKarte fachId={fach.id} themen={auswahl} />
 
         <section className="rounded-2xl border border-line bg-surface p-5">
           <div className="flex items-center justify-between gap-4">

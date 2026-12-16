@@ -1,14 +1,17 @@
 import { useRef, useState } from 'react'
+import SyncPanel from '../components/SyncPanel'
 import { Kopf, knopfPrimaer, knopfSekundaer, Seite } from '../components/ui'
 import { alleItems, faecher } from '../lib/content'
-import { exportieren, importieren, useProgress, zuruecksetzen } from '../lib/progress'
+import { setzeZiele, useZiele } from '../lib/einstellungen'
+import { exportieren, importieren, stufeVon, useProgress, zuruecksetzen } from '../lib/progress'
 import { itemId } from '../types'
 
 export default function Einstellungen() {
   const progress = useProgress()
   const datei = useRef<HTMLInputElement>(null)
   const [meldung, setMeldung] = useState<{ ok: boolean; text: string } | null>(null)
-  const anzahl = Object.keys(progress).length
+  const ziele = useZiele()
+  const anzahl = Object.keys(progress).filter((id) => progress[id].stufe > 0).length
 
   function exportStarten() {
     const url = URL.createObjectURL(exportieren())
@@ -38,11 +41,39 @@ export default function Einstellungen() {
       <Kopf zurueck="/" zurueckText="Übersicht" titel="Einstellungen" />
 
       <section>
-        <h2 className="font-medium">Lernstand übertragen</h2>
+        <h2 className="font-medium">Lernziele</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          <label className="block text-sm">
+            Tagesziel (Karten und Aufgaben)
+            <input
+              type="number"
+              min={1}
+              max={500}
+              value={ziele.tagesziel}
+              onChange={(e) => setzeZiele({ tagesziel: Math.min(500, Math.max(1, Number(e.target.value) || 1)) })}
+              className="mt-1.5 h-11 w-full rounded-xl border border-line bg-surface px-3 outline-none focus:border-muted"
+            />
+          </label>
+          <label className="block text-sm">
+            Prüfungsdatum
+            <input
+              type="date"
+              value={ziele.pruefung}
+              onChange={(e) => setzeZiele({ pruefung: e.target.value })}
+              className="mt-1.5 h-11 w-full rounded-xl border border-line bg-surface px-3 outline-none focus:border-muted"
+            />
+          </label>
+        </div>
+        <p className="mt-2 text-xs text-muted">Das Datum steuert den Countdown und den Tagesplan in der Statistik.</p>
+      </section>
+
+      <SyncPanel />
+
+      <section className="mt-12">
+        <h2 className="font-medium">Lernstand als Datei sichern</h2>
         <p className="mt-1 text-sm leading-relaxed text-muted">
-          Dein Lernstand liegt nur in diesem Browser ({anzahl} Bewertungen). Exportiere ihn als Datei und importiere
-          sie auf dem anderen Gerät. Beim Import gewinnt pro Karte die jüngere Bewertung, es geht also nichts
-          verloren.
+          Als Sicherung oder ohne Konto: {anzahl} Bewertungen liegen in diesem Browser. Exportiere sie als Datei und
+          importiere sie auf einem anderen Gerät. Beim Import gewinnt pro Karte die jüngere Bewertung.
         </p>
         <div className="mt-4 flex flex-wrap gap-2">
           <button type="button" onClick={exportStarten} className={knopfPrimaer}>
@@ -73,7 +104,7 @@ export default function Einstellungen() {
           <ul key={fach.id} className="mt-3">
             {fach.themen.map((t) => {
               const ids = alleItems([t]).map(itemId)
-              const bewertet = ids.filter((id) => progress[id]).length
+              const bewertet = ids.filter((id) => stufeVon(progress, id) > 0).length
               return (
                 <li key={t.id} className="flex items-center justify-between gap-4 border-b border-line py-3 last:border-0">
                   <span>

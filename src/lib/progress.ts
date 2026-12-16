@@ -1,5 +1,7 @@
-import { useSyncExternalStore } from 'react'
 import type { Stufe } from '../types'
+import { zaehleBewertung } from './log'
+import { erstelleStore } from './store'
+import { intervallNach, tagStart, TAG } from './wiederholung'
 
 export interface Eintrag {
   stufe: Stufe
@@ -7,46 +9,18 @@ export interface Eintrag {
   zuletzt: number
   /** Wie oft bewertet. */
   anzahl: number
+  /** Tag (0 Uhr), ab dem die Karte wieder fällig ist. */
+  faellig?: number
+  /** Aktueller Wiederholungsabstand in Tagen. */
+  intervall?: number
 }
 
 export type Progress = Record<string, Eintrag>
 
-const KEY = 'abi-lernapp:progress:v1'
-
-function lesen(): Progress {
-  try {
-    const roh = localStorage.getItem(KEY)
-    return roh ? (JSON.parse(roh) as Progress) : {}
-  } catch {
-    return {}
-  }
-}
-
-let stand: Progress = lesen()
-const zuhoerer = new Set<() => void>()
-
-function speichern(neu: Progress) {
-  stand = neu
-  localStorage.setItem(KEY, JSON.stringify(neu))
-  zuhoerer.forEach((f) => f())
-}
-
-// Änderungen aus einem anderen Tab übernehmen.
-window.addEventListener('storage', (e) => {
-  if (e.key === KEY) {
-    stand = lesen()
-    zuhoerer.forEach((f) => f())
-  }
-})
+export const progressStore = erstelleStore<Progress>('abi-lernapp:progress:v1', {})
 
 export function useProgress(): Progress {
-  return useSyncExternalStore(
-    (f) => {
-      zuhoerer.add(f)
-      return () => zuhoerer.delete(f)
-    },
-    () => stand,
-  )
+  return progressStore.use()
 }
 
 export function stufeVon(progress: Progress, id: string): Stufe {
@@ -54,14 +28,24 @@ export function stufeVon(progress: Progress, id: string): Stufe {
 }
 
 export function bewerten(id: string, stufe: Exclude<Stufe, 0>) {
+  const stand = progressStore.get()
   const alt = stand[id]
-  speichern({ ...stand, [id]: { stufe, zuletzt: Date.now(), anzahl: (alt?.anzahl ?? 0) + 1 } })
+  const jetzt = Date.now()
+  const intervall = intervallNach(stufe, alt?.intervall ?? 0)
+  progressStore.setze({
+    ...stand,
+    [id]: { stufe, zuletzt: jetzt, anzahl: (alt?.anzahl ?? 0) + 1, intervall, faellig: tagStart(jetzt + intervall * TAG) },
+  })
+  zaehleBewertung(stufe, jetzt)
 }
 
+/** Setzt Bewertungen auf „neu“. Der Eintrag bleibt mit Zeitstempel erhalten,
+ *  damit das Zurücksetzen auch auf die anderen Geräte durchkommt. */
 export function zuruecksetzen(ids: string[]) {
-  const neu = { ...stand }
-  for (const id of ids) delete neu[id]
-  speichern(neu)
+  const neu = { ...progressStore.get() }
+  const jetzt = Date.now()
+  for (const id of ids) if (neu[id]) neu[id] = { stufe: 0, zuletzt: jetzt, anzahl: 0 }
+  progressStore.setze(neu)
 }
 
 // ---- Export / Import -----------------------------------------------------
@@ -78,7 +62,7 @@ export function exportieren(): Blob {
     app: 'abi-lernapp',
     version: 1,
     exportiert: new Date().toISOString(),
-    progress: stand,
+    progress: progressStore.get(),
   }
   return new Blob([JSON.stringify(datei, null, 2)], { type: 'application/json' })
 }
@@ -91,16 +75,16 @@ export function importieren(text: string): number {
   if (datei.app !== 'abi-lernapp' || typeof datei.progress !== 'object' || !datei.progress) {
     throw new Error('Das ist keine Exportdatei der Abi Lernapp.')
   }
-  const neu = { ...stand }
+  const neu = { ...progressStore.get() }
   let uebernommen = 0
   for (const [id, eintrag] of Object.entries(datei.progress)) {
-    if (!eintrag || ![1, 2, 3].includes(eintrag.stufe)) continue
+    if (!eintrag || ![0, 1, 2, 3].includes(eintrag.stufe)) continue
     if (!neu[id] || eintrag.zuletzt > neu[id].zuletzt) {
       neu[id] = eintrag
       uebernommen++
     }
   }
-  speichern(neu)
+  progressStore.setze(neu)
   return uebernommen
 }
 
@@ -117,5 +101,5 @@ export function verteilung(progress: Progress, ids: string[]): Verteilung {
 /** Aktueller Stand ohne Abo, z.B. um beim Start einer Lernrunde die
  *  Reihenfolge einmalig festzulegen. */
 export function aktuellerStand(): Progress {
-  return stand
+  return progressStore.get()
 }

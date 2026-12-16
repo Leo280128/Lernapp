@@ -2,9 +2,14 @@ import { useCallback, useEffect, useState, type ReactNode } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
 import { WebLinks } from '../components/Versuch'
+import { MarkeKnopf, NotizFeld } from '../components/Notiz'
 import { Bild, knopfPrimaer, knopfSekundaer, NichtGefunden, Punkt, Quelle, StufenKnoepfe } from '../components/ui'
 import { aktuelleAuswahl } from '../lib/auswahl'
 import { findeFach, kartenItems } from '../lib/content'
+import { datumVon, proTag, logStore } from '../lib/log'
+import { zieleStore } from '../lib/einstellungen'
+import { hatMarke, notizenStore } from '../lib/notizen'
+import { istFaellig, jetzt } from '../lib/wiederholung'
 import { aktuellerStand, bewerten, stufeVon } from '../lib/progress'
 import { lernReihenfolge } from '../lib/queue'
 import { STUFEN } from '../lib/stufen'
@@ -13,12 +18,16 @@ import { itemId, type Fach, type LernItem } from '../types'
 /** Karten pro Runde. Kurze Runden halten die Konzentration hoch. */
 const RUNDE = 20
 
-function baueStapel(fach: Fach, themaId: string | null, nurSchwach: boolean): LernItem[] {
+type Modus = 'alle' | 'schwach' | 'faellig' | 'marken'
+
+function baueStapel(fach: Fach, themaId: string | null, modus: Modus): LernItem[] {
   const stand = aktuellerStand()
   // Ohne bestimmtes Thema: die auf der Übersicht ausgewählten Themen.
   const themen = themaId ? fach.themen.filter((t) => t.id === themaId) : aktuelleAuswahl(fach)
   let items = kartenItems(themen)
-  if (nurSchwach) items = items.filter((i) => [1, 2].includes(stufeVon(stand, itemId(i))))
+  if (modus === 'schwach') items = items.filter((i) => [1, 2].includes(stufeVon(stand, itemId(i))))
+  if (modus === 'faellig') items = items.filter((i) => istFaellig(stand[itemId(i)]))
+  if (modus === 'marken') items = kartenItems(fach.themen).filter((i) => hatMarke(notizenStore.get(), itemId(i)))
   return lernReihenfolge(items, stand).slice(0, RUNDE)
 }
 
@@ -32,11 +41,12 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const [sp] = useSearchParams()
   const navigate = useNavigate()
   const themaId = sp.get('thema')
-  const nurSchwach = sp.get('nur') === 'schwach'
+  const nur = sp.get('nur')
+  const modus: Modus = nur === 'schwach' || nur === 'faellig' || nur === 'marken' ? nur : 'alle'
   const zurueck = themaId ? `/${fach.id}/${themaId}` : `/${fach.id}`
 
   // Reihenfolge wird nur zu Beginn einer Runde festgelegt, nicht nach jeder Bewertung.
-  const [stapel, setStapel] = useState(() => baueStapel(fach, themaId, nurSchwach))
+  const [stapel, setStapel] = useState(() => baueStapel(fach, themaId, modus))
   const [pos, setPos] = useState(0)
   const [offen, setOffen] = useState(false)
   const [ergebnis, setErgebnis] = useState({ 1: 0, 2: 0, 3: 0 })
@@ -57,7 +67,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   )
 
   const neueRunde = () => {
-    setStapel(baueStapel(fach, themaId, nurSchwach))
+    setStapel(baueStapel(fach, themaId, modus))
     setPos(0)
     setOffen(false)
     setErgebnis({ 1: 0, 2: 0, 3: 0 })
@@ -66,6 +76,8 @@ function Lernrunde({ fach }: { fach: Fach }) {
   useEffect(() => {
     function taste(e: KeyboardEvent) {
       if (e.metaKey || e.ctrlKey || e.altKey) return
+      // Beim Tippen einer Notiz sollen Ziffern und Leertaste nichts bewerten.
+      if ((e.target as HTMLElement | null)?.closest('textarea, input')) return
       if (e.key === 'Escape') return navigate(zurueck)
       if (fertig) return
       if ((e.key === ' ' || e.key === 'Enter') && !offen) {
@@ -86,10 +98,8 @@ function Lernrunde({ fach }: { fach: Fach }) {
     return (
       <Rahmen zurueck={zurueck}>
         <div className="flex flex-1 flex-col items-center justify-center text-center">
-          <p className="text-lg font-medium">
-            {nurSchwach ? 'Keine schwachen Karten mehr.' : 'Hier gibt es noch keine Karten.'}
-          </p>
-          <p className="mt-1 text-muted">{nurSchwach ? 'Alles auf „sicher“ oder noch neu.' : ''}</p>
+          <p className="text-lg font-medium">{LEER[modus][0]}</p>
+          <p className="mt-1 text-muted">{LEER[modus][1]}</p>
           <Link to={zurueck} className={`${knopfSekundaer} mt-8`}>
             Zurück
           </Link>
@@ -104,6 +114,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
         <div className="flex flex-1 flex-col items-center justify-center text-center">
           <p className="text-2xl font-semibold tracking-tight">Runde geschafft</p>
           <p className="mt-1 text-muted">{stapel.length} Karten bewertet</p>
+          <TagesStand />
           <div className="mt-8 flex gap-6">
             {([1, 2, 3] as const).map((s) => (
               <div key={s} className="flex flex-col items-center gap-1">
@@ -155,6 +166,11 @@ function Lernrunde({ fach }: { fach: Fach }) {
             <Bild pfad={karte.bild} />
             <WebLinks links={karte.links} />
             <Quelle>{karte.quelle}</Quelle>
+            <div className="mt-4 flex items-center gap-2">
+              <MarkeKnopf id={karte.id} className="-ml-2" />
+              <span className="text-xs text-muted">Merken</span>
+            </div>
+            <NotizFeld id={karte.id} />
           </div>
         ) : (
           <p className="mt-auto pb-4 text-center text-sm text-muted">Erst selbst überlegen, dann umdrehen.</p>
@@ -172,6 +188,25 @@ function Lernrunde({ fach }: { fach: Fach }) {
         )}
       </div>
     </Rahmen>
+  )
+}
+
+const LEER: Record<Modus, [string, string]> = {
+  alle: ['Hier gibt es noch keine Karten.', ''],
+  schwach: ['Keine schwachen Karten mehr.', 'Alles auf „sicher“ oder noch neu.'],
+  faellig: ['Nichts fällig.', 'Alle Wiederholungen für heute sind erledigt.'],
+  marken: ['Noch nichts gemerkt.', 'Setze bei einer Karte das Lesezeichen, dann taucht sie hier auf.'],
+}
+
+/** Auf dem Rundenende: wie weit das Tagesziel ist. */
+function TagesStand() {
+  const heute = proTag(logStore.get())[datumVon(jetzt())]?.n ?? 0
+  const ziel = zieleStore.get().tagesziel
+  return (
+    <p className="mt-1 text-sm text-muted">
+      Heute insgesamt {heute} von {ziel}
+      {heute >= ziel ? ' – Tagesziel geschafft!' : ''}
+    </p>
   )
 }
 
