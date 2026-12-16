@@ -1,4 +1,5 @@
 import type { Stufe } from '../types'
+import { aktivitaet } from './lernzeit'
 import { zaehleBewertung } from './log'
 import { erstelleStore } from './store'
 import { intervallNach, tagStart, TAG } from './wiederholung'
@@ -37,6 +38,7 @@ export function bewerten(id: string, stufe: Exclude<Stufe, 0>) {
     [id]: { stufe, zuletzt: jetzt, anzahl: (alt?.anzahl ?? 0) + 1, intervall, faellig: tagStart(jetzt + intervall * TAG) },
   })
   zaehleBewertung(stufe, jetzt)
+  aktivitaet(jetzt)
 }
 
 /** Setzt Bewertungen auf „neu“. Der Eintrag bleibt mit Zeitstempel erhalten,

@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import SyncPanel from '../components/SyncPanel'
+import TrackerPanel from '../components/TrackerPanel'
 import { Kopf, knopfPrimaer, knopfSekundaer, Seite } from '../components/ui'
 import { alleItems, faecher } from '../lib/content'
 import { setzeZiele, useZiele } from '../lib/einstellungen'
@@ -68,6 +69,8 @@ export default function Einstellungen() {
       </section>
 
       <SyncPanel />
+
+      <TrackerPanel />
 
       <section className="mt-12">
         <h2 className="font-medium">Lernstand als Datei sichern</h2>

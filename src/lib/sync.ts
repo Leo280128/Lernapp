@@ -135,7 +135,7 @@ export function useSyncStatus(): SyncStatus {
 let client: SupabaseClient | null = null
 let clientZugang: Zugang | null = null
 
-async function holeClient(): Promise<SupabaseClient | null> {
+export async function holeClient(): Promise<SupabaseClient | null> {
   const z = holeZugang()
   if (!z) return null
   if (!client || clientZugang?.url !== z.url || clientZugang?.anonKey !== z.anonKey) {
