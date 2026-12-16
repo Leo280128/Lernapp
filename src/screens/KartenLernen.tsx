@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState, type ReactNode } from 'react'
+import { motion, MotionConfig } from 'framer-motion'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
 import { WebLinks } from '../components/Versuch'
@@ -146,40 +147,72 @@ function Lernrunde({ fach }: { fach: Fach }) {
 
   return (
     <Rahmen zurueck={zurueck} fortschritt={{ pos, gesamt: stapel.length }}>
-      <div
-        className={`flex flex-1 flex-col ${offen ? '' : 'cursor-pointer'}`}
-        onClick={() => !offen && setOffen(true)}
-      >
-        <div className="flex items-center gap-2 text-xs text-muted">
-          {!themaId && <span>{item.thema.titel}</span>}
-          {stufe !== 0 && (
-            <span className="ml-auto inline-flex items-center gap-1.5">
-              <Punkt stufe={stufe} /> zuletzt: {STUFEN[stufe].kurz}
-            </span>
-          )}
-        </div>
-
-        <h1 className="mt-6 whitespace-pre-line text-xl leading-snug font-medium text-balance sm:text-2xl">
-          <Text>{seite.frage}</Text>
-        </h1>
-
-        {offen ? (
-          <div className="mt-6 border-t border-line pt-6 leading-relaxed whitespace-pre-line">
-            <Text>{seite.antwort}</Text>
-            {karte.formel && <Formel tex={karte.formel} className="mt-3" />}
-            <Bild pfad={karte.bild} />
-            <WebLinks links={karte.links} />
-            <Quelle>{karte.quelle}</Quelle>
-            <div className="mt-4 flex items-center gap-2">
-              <MarkeKnopf id={karte.id} className="-ml-2" />
-              <span className="text-xs text-muted">Merken</span>
+      <MotionConfig reducedMotion="user">
+        <div className="flex flex-1 flex-col pb-2" style={{ perspective: '1600px' }}>
+          {/* key: neue Karte = neues Element, damit sie nie sichtbar zurückdreht und die nächste Antwort verrät */}
+          <motion.div
+            key={pos}
+            initial={false}
+            animate={{ rotateY: offen ? 180 : 0 }}
+            transition={{ duration: 0.55, ease: [0.4, 0, 0.2, 1] }}
+            className="grid"
+            style={{ transformStyle: 'preserve-3d' }}
+          >
+            {/* Vorderseite */}
+            <div
+              aria-hidden={offen}
+              onClick={() => !offen && setOffen(true)}
+              className={`flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
+                offen ? 'pointer-events-none' : 'cursor-pointer'
+              }`}
+              style={{ gridArea: '1 / 1', backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' }}
+            >
+              <div className="flex items-center gap-2 text-xs text-muted">
+                {!themaId && <span>{item.thema.titel}</span>}
+                {stufe !== 0 && (
+                  <span className="ml-auto inline-flex items-center gap-1.5">
+                    <Punkt stufe={stufe} /> zuletzt: {STUFEN[stufe].kurz}
+                  </span>
+                )}
+              </div>
+              <h1 className="mt-6 text-xl leading-snug font-medium whitespace-pre-line text-balance sm:text-2xl">
+                <Text>{seite.frage}</Text>
+              </h1>
+              <p className="mt-auto pt-8 text-center text-sm text-muted">Erst selbst überlegen, dann umdrehen.</p>
             </div>
-            <NotizFeld id={karte.id} />
-          </div>
-        ) : (
-          <p className="mt-auto pb-4 text-center text-sm text-muted">Erst selbst überlegen, dann umdrehen.</p>
-        )}
-      </div>
+
+            {/* Rückseite */}
+            <div
+              aria-hidden={!offen}
+              className={`flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
+                offen ? '' : 'pointer-events-none'
+              }`}
+              style={{
+                gridArea: '1 / 1',
+                backfaceVisibility: 'hidden',
+                WebkitBackfaceVisibility: 'hidden',
+                transform: 'rotateY(180deg)',
+              }}
+            >
+              <p className="text-xs leading-snug whitespace-pre-line text-muted">
+                <Text>{seite.frage}</Text>
+              </p>
+              <div className="mt-4 border-t border-line pt-5 leading-relaxed whitespace-pre-line">
+                <Text>{seite.antwort}</Text>
+                {karte.formel && <Formel tex={karte.formel} className="mt-3" />}
+                <Bild pfad={karte.bild} />
+                <WebLinks links={karte.links} />
+                <Quelle>{karte.quelle}</Quelle>
+              </div>
+              <div className="mt-4 flex items-center gap-2">
+                <MarkeKnopf id={karte.id} className="-ml-2" />
+                <span className="text-xs text-muted">Merken</span>
+              </div>
+              <NotizFeld id={karte.id} />
+            </div>
+          </motion.div>
+        </div>
+      </MotionConfig>
 
       <div className="sticky bottom-0 bg-bg pt-4 pb-[calc(env(safe-area-inset-bottom)+1.25rem)]">
         {offen ? (
