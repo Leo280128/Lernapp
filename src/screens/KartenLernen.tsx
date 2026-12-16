@@ -194,8 +194,12 @@ function Lernrunde({ fach }: { fach: Fach }) {
             {/* Rückseite */}
             <div
               aria-hidden={!offen}
+              onClick={(e) => {
+                // Knöpfe, Notizfeld und Links behalten ihre eigene Funktion.
+                if (!(e.target as HTMLElement).closest('button, a, textarea, label, input')) setOffen(false)
+              }}
               className={`flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
-                offen ? '' : 'pointer-events-none'
+                offen ? 'cursor-pointer' : 'pointer-events-none'
               }`}
               style={{
                 gridArea: '1 / 1',
@@ -204,18 +208,9 @@ function Lernrunde({ fach }: { fach: Fach }) {
                 transform: 'rotateY(180deg)',
               }}
             >
-              <div className="flex items-start gap-3">
-                <p className="flex-1 text-xs leading-snug whitespace-pre-line text-muted">
-                  <Text>{seite.frage}</Text>
-                </p>
-                <button
-                  type="button"
-                  onClick={() => setOffen(false)}
-                  className="-mt-1 -mr-2 shrink-0 rounded-lg px-2.5 py-1.5 text-xs text-muted transition hover:bg-s0/40 hover:text-ink"
-                >
-                  ↺ Zurückdrehen
-                </button>
-              </div>
+              <p className="text-xs leading-snug whitespace-pre-line text-muted">
+                <Text>{seite.frage}</Text>
+              </p>
               <div className="mt-4 border-t border-line pt-5 leading-relaxed whitespace-pre-line">
                 <Text>{seite.antwort}</Text>
                 {karte.formel && <Formel tex={karte.formel} className="mt-3" />}
