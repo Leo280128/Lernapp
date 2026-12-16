@@ -23,3 +23,6 @@ create policy eigene_zeile on public.lernapp_zustand
   for all
   using (auth.uid() = user_id)
   with check (auth.uid() = user_id);
+
+-- Zugriff nur für angemeldete Konten (nicht für anon)
+grant select, insert, update, delete on public.lernapp_zustand to authenticated;
