@@ -3,6 +3,8 @@
   "titel": "Englisch",
   "reihenfolge": 3,
   "themen": [
-    "en1-linking-words"
+    "en1-einleitung",
+    "en1-linking-words",
+    "en1-schluss"
   ]
 }

@@ -1,0 +1,149 @@
+{
+  "id": "en1-schluss",
+  "titel": "Schluss",
+  "bereich": "Writing · Linking Words",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en1-schluss-p01",
+      "frage": "All in all, I therefore reject the view that …",
+      "antwort": "Alles in allem lehne ich daher die Ansicht ab, dass …\n\nConclusion",
+      "umgekehrt": {
+        "frage": "Alles in allem lehne ich daher die Ansicht ab, dass …\n\n(Conclusion)",
+        "antwort": "All in all, I therefore reject the view that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Conclusion",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-schluss-p02",
+      "frage": "Weighing the pros and cons, I come to the conclusion …",
+      "antwort": "Wenn man das Für und Wider abwägt, komme ich zu dem Schluss …\n\nConclusion",
+      "umgekehrt": {
+        "frage": "Wenn man das Für und Wider abwägt, komme ich zu dem Schluss …\n\n(Conclusion)",
+        "antwort": "Weighing the pros and cons, I come to the conclusion …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Conclusion",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-schluss-p03",
+      "frage": "In summary / To sum up, I am seriously opposed to the writer’s position that …",
+      "antwort": "Zusammenfassend lehne ich die Position des Autors entschieden ab, dass …\n\nConclusion",
+      "umgekehrt": {
+        "frage": "Zusammenfassend lehne ich die Position des Autors entschieden ab, dass …\n\n(Conclusion)",
+        "antwort": "In summary / To sum up, I am seriously opposed to the writer’s position that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Conclusion",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-schluss-p04",
+      "frage": "In conclusion / To conclude, you can safely say that …",
+      "antwort": "Abschließend kann man mit Sicherheit sagen, dass …\n\nConclusion",
+      "umgekehrt": {
+        "frage": "Abschließend kann man mit Sicherheit sagen, dass …\n\n(Conclusion)",
+        "antwort": "In conclusion / To conclude, you can safely say that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Conclusion",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-k109",
+      "frage": "in conclusion / to sum up / all in all",
+      "antwort": "abschließend / zusammenfassend / alles in allem\n\nConcluding (STD)\n\nBeispiel: „To sum up, the text offers a one-sided view.“",
+      "umgekehrt": {
+        "frage": "abschließend / zusammenfassend / alles in allem\n\n(Concluding)",
+        "antwort": "in conclusion / to sum up / all in all\n\nBeispiel: „To sum up, the text offers a one-sided view.“"
+      },
+      "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
+      "tags": [
+        "Concluding",
+        "STD"
+      ]
+    },
+    {
+      "id": "en1-linking-words-k110",
+      "frage": "On balance, ...",
+      "antwort": "Alles in allem, unter Abwägung ...\n\nConcluding (ADV)\n\nBeispiel: „On balance, the advantages clearly prevail.“",
+      "umgekehrt": {
+        "frage": "Alles in allem, unter Abwägung ...\n\n(Concluding)",
+        "antwort": "On balance, ...\n\nBeispiel: „On balance, the advantages clearly prevail.“"
+      },
+      "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
+      "tags": [
+        "Concluding",
+        "ADV"
+      ]
+    },
+    {
+      "id": "en1-linking-words-k111",
+      "frage": "All things considered, ...",
+      "antwort": "Alles in allem betrachtet, ...\n\nConcluding (ADV)\n\nBeispiel: „All things considered, the reform is overdue.“",
+      "umgekehrt": {
+        "frage": "Alles in allem betrachtet, ...\n\n(Concluding)",
+        "antwort": "All things considered, ...\n\nBeispiel: „All things considered, the reform is overdue.“"
+      },
+      "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
+      "tags": [
+        "Concluding",
+        "ADV"
+      ]
+    },
+    {
+      "id": "en1-linking-words-k112",
+      "frage": "Taking everything into account, ...",
+      "antwort": "Wenn man alles berücksichtigt, ...\n\nConcluding (ADV)\n\nBeispiel: „Taking everything into account, I reject the proposal.“",
+      "umgekehrt": {
+        "frage": "Wenn man alles berücksichtigt, ...\n\n(Concluding)",
+        "antwort": "Taking everything into account, ...\n\nBeispiel: „Taking everything into account, I reject the proposal.“"
+      },
+      "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
+      "tags": [
+        "Concluding",
+        "ADV"
+      ]
+    },
+    {
+      "id": "en1-linking-words-k113",
+      "frage": "Weighing up the arguments, ...",
+      "antwort": "Wägt man die Argumente ab, ...\n\nConcluding (ADV)\n\nBeispiel: „Weighing up the arguments, I come to the conclusion that ...“",
+      "umgekehrt": {
+        "frage": "Wägt man die Argumente ab, ...\n\n(Concluding)",
+        "antwort": "Weighing up the arguments, ...\n\nBeispiel: „Weighing up the arguments, I come to the conclusion that ...“"
+      },
+      "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
+      "tags": [
+        "Concluding",
+        "ADV"
+      ]
+    },
+    {
+      "id": "en1-linking-words-k114",
+      "frage": "Ultimately, / In the final analysis, ...",
+      "antwort": "Letztlich, / Bei genauer Betrachtung ...\n\nConcluding (ADV)\n\nBeispiel: „Ultimately, it is up to each individual to decide.“",
+      "umgekehrt": {
+        "frage": "Letztlich, / Bei genauer Betrachtung ...\n\n(Concluding)",
+        "antwort": "Ultimately, / In the final analysis, ...\n\nBeispiel: „Ultimately, it is up to each individual to decide.“"
+      },
+      "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
+      "tags": [
+        "Concluding",
+        "ADV"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

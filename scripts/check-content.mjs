@@ -66,7 +66,9 @@ function pruefeId(ort, id, themaId) {
   if (!istText(id)) return err(ort, 'fehlende "id"')
   if (alleIds.has(id)) err(ort, `ID "${id}" doppelt (schon in ${alleIds.get(id)})`)
   else alleIds.set(id, ort)
-  if (!id.startsWith(`${themaId}-`)) warn(ort, `ID "${id}" beginnt nicht mit "${themaId}-"`)
+  // Aus den Linking Words nach „Schluss“ verschobene Karten behalten ihre ID (Lernstand).
+  const verschoben = themaId === 'en1-schluss' && id.startsWith('en1-linking-words-')
+  if (!id.startsWith(`${themaId}-`) && !verschoben) warn(ort, `ID "${id}" beginnt nicht mit "${themaId}-"`)
 }
 
 function pruefeLinks(ort, links) {

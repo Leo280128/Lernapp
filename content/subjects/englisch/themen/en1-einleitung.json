@@ -1,0 +1,65 @@
+{
+  "id": "en1-einleitung",
+  "titel": "Einleitung",
+  "bereich": "Writing · Linking Words",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "en1-einleitung-p01",
+      "frage": "It is often claimed that …",
+      "antwort": "Es wird oft behauptet, dass …\n\nIntroduction",
+      "umgekehrt": {
+        "frage": "Es wird oft behauptet, dass …\n\n(Introduction)",
+        "antwort": "It is often claimed that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Introduction",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-einleitung-p02",
+      "frage": "So the question arises whether …",
+      "antwort": "Deshalb stellt sich die Frage, ob …\n\nIntroduction",
+      "umgekehrt": {
+        "frage": "Deshalb stellt sich die Frage, ob …\n\n(Introduction)",
+        "antwort": "So the question arises whether …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Introduction",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-einleitung-p03",
+      "frage": "It is a well-known fact that …",
+      "antwort": "Es ist allgemein bekannt, dass …\n\nIntroduction",
+      "umgekehrt": {
+        "frage": "Es ist allgemein bekannt, dass …\n\n(Introduction)",
+        "antwort": "It is a well-known fact that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Introduction",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-einleitung-p04",
+      "frage": "According to …",
+      "antwort": "Laut …\n\nIntroduction",
+      "umgekehrt": {
+        "frage": "Laut …\n\n(Introduction)",
+        "antwort": "According to …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Introduction",
+        "Essay"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

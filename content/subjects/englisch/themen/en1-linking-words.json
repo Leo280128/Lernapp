@@ -1,6 +1,6 @@
 {
   "id": "en1-linking-words",
-  "titel": "Linking Words",
+  "titel": "Hauptteil",
   "bereich": "Writing · Linking Words",
   "baustein": "pflicht",
   "karten": [
@@ -1517,87 +1517,563 @@
       ]
     },
     {
-      "id": "en1-linking-words-k109",
-      "frage": "in conclusion / to sum up / all in all",
-      "antwort": "abschließend / zusammenfassend / alles in allem\n\nConcluding (STD)\n\nBeispiel: „To sum up, the text offers a one-sided view.“",
+      "id": "en1-linking-words-p01",
+      "frage": "First of all, I would like to …",
+      "antwort": "Zunächst einmal möchte ich …\n\nStructuring",
       "umgekehrt": {
-        "frage": "abschließend / zusammenfassend / alles in allem\n\n(Concluding)",
-        "antwort": "in conclusion / to sum up / all in all\n\nBeispiel: „To sum up, the text offers a one-sided view.“"
+        "frage": "Zunächst einmal möchte ich …\n\n(Structuring)",
+        "antwort": "First of all, I would like to …"
       },
-      "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
+      "quelle": "Phrases for argumentative essays",
       "tags": [
-        "Concluding",
-        "STD"
+        "Structuring",
+        "Essay"
       ]
     },
     {
-      "id": "en1-linking-words-k110",
-      "frage": "On balance, ...",
-      "antwort": "Alles in allem, unter Abwägung ...\n\nConcluding (ADV)\n\nBeispiel: „On balance, the advantages clearly prevail.“",
+      "id": "en1-linking-words-p02",
+      "frage": "Next it is important to remember …",
+      "antwort": "Als Nächstes ist es wichtig, sich zu erinnern …\n\nStructuring",
       "umgekehrt": {
-        "frage": "Alles in allem, unter Abwägung ...\n\n(Concluding)",
-        "antwort": "On balance, ...\n\nBeispiel: „On balance, the advantages clearly prevail.“"
+        "frage": "Als Nächstes ist es wichtig, sich zu erinnern …\n\n(Structuring)",
+        "antwort": "Next it is important to remember …"
       },
-      "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
+      "quelle": "Phrases for argumentative essays",
       "tags": [
-        "Concluding",
-        "ADV"
+        "Structuring",
+        "Essay"
       ]
     },
     {
-      "id": "en1-linking-words-k111",
-      "frage": "All things considered, ...",
-      "antwort": "Alles in allem betrachtet, ...\n\nConcluding (ADV)\n\nBeispiel: „All things considered, the reform is overdue.“",
+      "id": "en1-linking-words-p03",
+      "frage": "Another significant advantage is …",
+      "antwort": "Ein weiterer bedeutender Vorteil ist …\n\nStructuring",
       "umgekehrt": {
-        "frage": "Alles in allem betrachtet, ...\n\n(Concluding)",
-        "antwort": "All things considered, ...\n\nBeispiel: „All things considered, the reform is overdue.“"
+        "frage": "Ein weiterer bedeutender Vorteil ist …\n\n(Structuring)",
+        "antwort": "Another significant advantage is …"
       },
-      "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
+      "quelle": "Phrases for argumentative essays",
       "tags": [
-        "Concluding",
-        "ADV"
+        "Structuring",
+        "Essay"
       ]
     },
     {
-      "id": "en1-linking-words-k112",
-      "frage": "Taking everything into account, ...",
-      "antwort": "Wenn man alles berücksichtigt, ...\n\nConcluding (ADV)\n\nBeispiel: „Taking everything into account, I reject the proposal.“",
+      "id": "en1-linking-words-p04",
+      "frage": "This brings us to the question whether …",
+      "antwort": "Daraus ergibt sich die Frage, ob …\n\nStructuring",
       "umgekehrt": {
-        "frage": "Wenn man alles berücksichtigt, ...\n\n(Concluding)",
-        "antwort": "Taking everything into account, ...\n\nBeispiel: „Taking everything into account, I reject the proposal.“"
+        "frage": "Daraus ergibt sich die Frage, ob …\n\n(Structuring)",
+        "antwort": "This brings us to the question whether …"
       },
-      "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
+      "quelle": "Phrases for argumentative essays",
       "tags": [
-        "Concluding",
-        "ADV"
+        "Structuring",
+        "Essay"
       ]
     },
     {
-      "id": "en1-linking-words-k113",
-      "frage": "Weighing up the arguments, ...",
-      "antwort": "Wägt man die Argumente ab, ...\n\nConcluding (ADV)\n\nBeispiel: „Weighing up the arguments, I come to the conclusion that ...“",
+      "id": "en1-linking-words-p05",
+      "frage": "But above all one must not forget that …",
+      "antwort": "Aber vor allem darf man nicht vergessen, dass …\n\nStructuring",
       "umgekehrt": {
-        "frage": "Wägt man die Argumente ab, ...\n\n(Concluding)",
-        "antwort": "Weighing up the arguments, ...\n\nBeispiel: „Weighing up the arguments, I come to the conclusion that ...“"
+        "frage": "Aber vor allem darf man nicht vergessen, dass …\n\n(Structuring)",
+        "antwort": "But above all one must not forget that …"
       },
-      "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
+      "quelle": "Phrases for argumentative essays",
       "tags": [
-        "Concluding",
-        "ADV"
+        "Structuring",
+        "Essay"
       ]
     },
     {
-      "id": "en1-linking-words-k114",
-      "frage": "Ultimately, / In the final analysis, ...",
-      "antwort": "Letztlich, / Bei genauer Betrachtung ...\n\nConcluding (ADV)\n\nBeispiel: „Ultimately, it is up to each individual to decide.“",
+      "id": "en1-linking-words-p06",
+      "frage": "eventually",
+      "antwort": "schlussendlich\n\nStructuring",
       "umgekehrt": {
-        "frage": "Letztlich, / Bei genauer Betrachtung ...\n\n(Concluding)",
-        "antwort": "Ultimately, / In the final analysis, ...\n\nBeispiel: „Ultimately, it is up to each individual to decide.“"
+        "frage": "schlussendlich\n\n(Structuring)",
+        "antwort": "eventually"
       },
-      "quelle": "Linking Words für das Englisch-Abitur, Kategorie 16",
+      "quelle": "Phrases for argumentative essays",
       "tags": [
-        "Concluding",
-        "ADV"
+        "Structuring",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p07",
+      "frage": "Compared with/to the situation ten years ago …",
+      "antwort": "Verglichen mit der Situation vor zehn Jahren …\n\nComparisons",
+      "umgekehrt": {
+        "frage": "Verglichen mit der Situation vor zehn Jahren …\n\n(Comparisons)",
+        "antwort": "Compared with/to the situation ten years ago …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Comparisons",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p08",
+      "frage": "In comparison with …",
+      "antwort": "Im Vergleich mit …\n\nComparisons",
+      "umgekehrt": {
+        "frage": "Im Vergleich mit …\n\n(Comparisons)",
+        "antwort": "In comparison with …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Comparisons",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p09",
+      "frage": "There is a fundamental difference between … and …",
+      "antwort": "Es gibt einen wesentlichen Unterschied zwischen … und …\n\nComparisons",
+      "umgekehrt": {
+        "frage": "Es gibt einen wesentlichen Unterschied zwischen … und …\n\n(Comparisons)",
+        "antwort": "There is a fundamental difference between … and …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Comparisons",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p10",
+      "frage": "On the one hand … on the other hand …",
+      "antwort": "Auf der einen Seite … auf der anderen Seite …\n\nComparisons",
+      "umgekehrt": {
+        "frage": "Auf der einen Seite … auf der anderen Seite …\n\n(Comparisons)",
+        "antwort": "On the one hand … on the other hand …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Comparisons",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p11",
+      "frage": "Let us consider, for instance, …",
+      "antwort": "Betrachten wir zum Beispiel …\n\nGiving an example",
+      "umgekehrt": {
+        "frage": "Betrachten wir zum Beispiel …\n\n(Giving an example)",
+        "antwort": "Let us consider, for instance, …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Giving an example",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p12",
+      "frage": "… is a striking example of …",
+      "antwort": "… ist ein ausgezeichnetes Beispiel für …\n\nGiving an example",
+      "umgekehrt": {
+        "frage": "… ist ein ausgezeichnetes Beispiel für …\n\n(Giving an example)",
+        "antwort": "… is a striking example of …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Giving an example",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p13",
+      "frage": "This incident illustrates …",
+      "antwort": "Dieser Vorfall veranschaulicht …\n\nGiving an example",
+      "umgekehrt": {
+        "frage": "Dieser Vorfall veranschaulicht …\n\n(Giving an example)",
+        "antwort": "This incident illustrates …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Giving an example",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p14",
+      "frage": "It is doubtful / questionable whether …",
+      "antwort": "Es ist zweifelhaft / fraglich, ob …\n\nAssessing",
+      "umgekehrt": {
+        "frage": "Es ist zweifelhaft / fraglich, ob …\n\n(Assessing)",
+        "antwort": "It is doubtful / questionable whether …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Assessing",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p15",
+      "frage": "It remains to be seen whether …",
+      "antwort": "Es bleibt abzuwarten, ob …\n\nAssessing",
+      "umgekehrt": {
+        "frage": "Es bleibt abzuwarten, ob …\n\n(Assessing)",
+        "antwort": "It remains to be seen whether …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Assessing",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p16",
+      "frage": "It is by no means certain that …",
+      "antwort": "Es ist keinesfalls sicher, dass …\n\nAssessing",
+      "umgekehrt": {
+        "frage": "Es ist keinesfalls sicher, dass …\n\n(Assessing)",
+        "antwort": "It is by no means certain that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Assessing",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p17",
+      "frage": "Some people may think that …",
+      "antwort": "Manche Leute meinen vielleicht, dass …\n\nAssessing",
+      "umgekehrt": {
+        "frage": "Manche Leute meinen vielleicht, dass …\n\n(Assessing)",
+        "antwort": "Some people may think that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Assessing",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p18",
+      "frage": "It is hard to ignore …",
+      "antwort": "Man kann nicht außer Acht lassen …\n\nAssessing",
+      "umgekehrt": {
+        "frage": "Man kann nicht außer Acht lassen …\n\n(Assessing)",
+        "antwort": "It is hard to ignore …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Assessing",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p19",
+      "frage": "at first sight",
+      "antwort": "auf den ersten Blick\n\nAssessing",
+      "umgekehrt": {
+        "frage": "auf den ersten Blick\n\n(Assessing)",
+        "antwort": "at first sight"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Assessing",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p20",
+      "frage": "Assuming that …",
+      "antwort": "Angenommen, dass …\n\nAssessing",
+      "umgekehrt": {
+        "frage": "Angenommen, dass …\n\n(Assessing)",
+        "antwort": "Assuming that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Assessing",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p21",
+      "frage": "We must not forget, however, that …",
+      "antwort": "Wir dürfen jedoch nicht vergessen, dass …\n\nExpressing contrast",
+      "umgekehrt": {
+        "frage": "Wir dürfen jedoch nicht vergessen, dass …\n\n(Expressing contrast)",
+        "antwort": "We must not forget, however, that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Expressing contrast",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p22",
+      "frage": "All the same / Nevertheless, it is wrong to say that …",
+      "antwort": "Trotzdem ist es falsch zu sagen, dass …\n\nExpressing contrast",
+      "umgekehrt": {
+        "frage": "Trotzdem ist es falsch zu sagen, dass …\n\n(Expressing contrast)",
+        "antwort": "All the same / Nevertheless, it is wrong to say that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Expressing contrast",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p23",
+      "frage": "In spite of / Despite all those arguments …",
+      "antwort": "Trotz all dieser Argumente …\n\nExpressing contrast",
+      "umgekehrt": {
+        "frage": "Trotz all dieser Argumente …\n\n(Expressing contrast)",
+        "antwort": "In spite of / Despite all those arguments …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Expressing contrast",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p24",
+      "frage": "Contrary to / Unlike the writer, I think …",
+      "antwort": "Im Gegensatz zum Autor denke ich …\n\nExpressing contrast",
+      "umgekehrt": {
+        "frage": "Im Gegensatz zum Autor denke ich …\n\n(Expressing contrast)",
+        "antwort": "Contrary to / Unlike the writer, I think …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Expressing contrast",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p25",
+      "frage": "It is true that …, but it is definitely wrong to say that …",
+      "antwort": "Zwar …, aber es ist eindeutig falsch zu sagen, dass …\n\nExpressing contrast",
+      "umgekehrt": {
+        "frage": "Zwar …, aber es ist eindeutig falsch zu sagen, dass …\n\n(Expressing contrast)",
+        "antwort": "It is true that …, but it is definitely wrong to say that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Expressing contrast",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p26",
+      "frage": "… should also be considered.",
+      "antwort": "… sollte auch in Betracht gezogen werden.\n\nExpressing contrast",
+      "umgekehrt": {
+        "frage": "… sollte auch in Betracht gezogen werden.\n\n(Expressing contrast)",
+        "antwort": "… should also be considered."
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Expressing contrast",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p27",
+      "frage": "Her claim lacks credibility.",
+      "antwort": "Ihre Behauptung ist unglaubwürdig.\n\nDisagreeing",
+      "umgekehrt": {
+        "frage": "Ihre Behauptung ist unglaubwürdig.\n\n(Disagreeing)",
+        "antwort": "Her claim lacks credibility."
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Disagreeing",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p28",
+      "frage": "It is completely / totally / absolutely wrong to believe that …",
+      "antwort": "Es ist völlig / ganz und gar falsch zu glauben, dass …\n\nDisagreeing",
+      "umgekehrt": {
+        "frage": "Es ist völlig / ganz und gar falsch zu glauben, dass …\n\n(Disagreeing)",
+        "antwort": "It is completely / totally / absolutely wrong to believe that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Disagreeing",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p29",
+      "frage": "… is terribly / greatly mistaken when he says that …",
+      "antwort": "… irrt sich gewaltig, wenn er sagt, dass …\n\nDisagreeing",
+      "umgekehrt": {
+        "frage": "… irrt sich gewaltig, wenn er sagt, dass …\n\n(Disagreeing)",
+        "antwort": "… is terribly / greatly mistaken when he says that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Disagreeing",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p30",
+      "frage": "clearly",
+      "antwort": "eindeutig, ganz klar\n\nStress",
+      "umgekehrt": {
+        "frage": "eindeutig, ganz klar\n\n(Stress)",
+        "antwort": "clearly"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Stress",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p31",
+      "frage": "So / That is why …",
+      "antwort": "Deshalb …\n\nLogical consequence",
+      "umgekehrt": {
+        "frage": "Deshalb …\n\n(Logical consequence)",
+        "antwort": "So / That is why …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Logical consequence",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p32",
+      "frage": "From all this it follows that …",
+      "antwort": "Aus all dem folgt, dass …\n\nLogical consequence",
+      "umgekehrt": {
+        "frage": "Aus all dem folgt, dass …\n\n(Logical consequence)",
+        "antwort": "From all this it follows that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Logical consequence",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p33",
+      "frage": "The logical conclusion from all this is that …",
+      "antwort": "Die logische Schlussfolgerung aus all dem ist, dass …\n\nLogical consequence",
+      "umgekehrt": {
+        "frage": "Die logische Schlussfolgerung aus all dem ist, dass …\n\n(Logical consequence)",
+        "antwort": "The logical conclusion from all this is that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Logical consequence",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p34",
+      "frage": "It seems to me that this is not the solution to …",
+      "antwort": "Es scheint mir, dass dies nicht die Lösung für … ist\n\nPersonal attitude",
+      "umgekehrt": {
+        "frage": "Es scheint mir, dass dies nicht die Lösung für … ist\n\n(Personal attitude)",
+        "antwort": "It seems to me that this is not the solution to …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Personal attitude",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p35",
+      "frage": "In my view we should keep in mind that …",
+      "antwort": "Meiner Ansicht nach sollten wir im Kopf behalten, dass …\n\nPersonal attitude",
+      "umgekehrt": {
+        "frage": "Meiner Ansicht nach sollten wir im Kopf behalten, dass …\n\n(Personal attitude)",
+        "antwort": "In my view we should keep in mind that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Personal attitude",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p36",
+      "frage": "I am (absolutely) convinced that …",
+      "antwort": "Ich bin (völlig) davon überzeugt, dass …\n\nPersonal attitude",
+      "umgekehrt": {
+        "frage": "Ich bin (völlig) davon überzeugt, dass …\n\n(Personal attitude)",
+        "antwort": "I am (absolutely) convinced that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Personal attitude",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p37",
+      "frage": "Obviously / Doubtlessly it is wrong to say that …",
+      "antwort": "Offensichtlich / Zweifellos ist es falsch zu sagen, dass …\n\nPersonal attitude",
+      "umgekehrt": {
+        "frage": "Offensichtlich / Zweifellos ist es falsch zu sagen, dass …\n\n(Personal attitude)",
+        "antwort": "Obviously / Doubtlessly it is wrong to say that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Personal attitude",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p38",
+      "frage": "Strangely, a lot of people think that …",
+      "antwort": "Seltsamerweise denken viele Leute, dass …\n\nPersonal attitude",
+      "umgekehrt": {
+        "frage": "Seltsamerweise denken viele Leute, dass …\n\n(Personal attitude)",
+        "antwort": "Strangely, a lot of people think that …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Personal attitude",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p39",
+      "frage": "Fortunately / Luckily this is not the only argument against …",
+      "antwort": "Glücklicherweise ist dies nicht das einzige Argument gegen …\n\nPersonal attitude",
+      "umgekehrt": {
+        "frage": "Glücklicherweise ist dies nicht das einzige Argument gegen …\n\n(Personal attitude)",
+        "antwort": "Fortunately / Luckily this is not the only argument against …"
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Personal attitude",
+        "Essay"
+      ]
+    },
+    {
+      "id": "en1-linking-words-p40",
+      "frage": "Generally speaking, his proposals are unconvincing.",
+      "antwort": "Allgemein gesagt sind seine Vorschläge nicht überzeugend.\n\nPersonal attitude",
+      "umgekehrt": {
+        "frage": "Allgemein gesagt sind seine Vorschläge nicht überzeugend.\n\n(Personal attitude)",
+        "antwort": "Generally speaking, his proposals are unconvincing."
+      },
+      "quelle": "Phrases for argumentative essays",
+      "tags": [
+        "Personal attitude",
+        "Essay"
       ]
     }
   ],
