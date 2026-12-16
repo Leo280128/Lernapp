@@ -73,6 +73,13 @@ function Lernrunde({ fach }: { fach: Fach }) {
     [karte],
   )
 
+  /** Zur vorherigen oder nächsten Karte, ohne zu bewerten. */
+  const gehe = useCallback((schritt: -1 | 1) => {
+    setPos((p) => Math.max(0, p + schritt))
+    setOffen(false)
+    setGesehen(false)
+  }, [])
+
   const neueRunde = () => {
     setStapel(baueStapel(fach, themaId, modus))
     setPos(0)
@@ -88,7 +95,10 @@ function Lernrunde({ fach }: { fach: Fach }) {
       if ((e.target as HTMLElement | null)?.closest('textarea, input')) return
       if (e.key === 'Escape') return navigate(zurueck)
       if (fertig) return
-      if (e.key === ' ' || e.key === 'Enter') {
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        e.preventDefault()
+        gehe(e.key === 'ArrowLeft' ? -1 : 1)
+      } else if (e.key === ' ' || e.key === 'Enter') {
         e.preventDefault()
         setOffen((o) => !o)
         setGesehen(true)
@@ -99,7 +109,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
     }
     window.addEventListener('keydown', taste)
     return () => window.removeEventListener('keydown', taste)
-  }, [gesehen, fertig, waehle, navigate, zurueck])
+  }, [gesehen, fertig, waehle, gehe, navigate, zurueck])
 
   // ---- Leerer Stapel / Rundenende -----------------------------------------
 
@@ -229,6 +239,25 @@ function Lernrunde({ fach }: { fach: Fach }) {
       </MotionConfig>
 
       <div className="sticky bottom-0 bg-bg pt-4 pb-[calc(env(safe-area-inset-bottom)+1.25rem)]">
+        <div className="mb-3 flex items-center justify-between text-sm">
+          <button
+            type="button"
+            onClick={() => gehe(-1)}
+            disabled={pos === 0}
+            aria-label="Vorherige Karte"
+            className="rounded-lg px-3 py-2 text-muted transition hover:text-ink disabled:pointer-events-none disabled:opacity-30"
+          >
+            ← Zurück
+          </button>
+          <button
+            type="button"
+            onClick={() => gehe(1)}
+            aria-label="Nächste Karte"
+            className="rounded-lg px-3 py-2 text-muted transition hover:text-ink"
+          >
+            {pos + 1 >= stapel.length ? 'Runde beenden →' : 'Weiter →'}
+          </button>
+        </div>
         {gesehen ? (
           <StufenKnoepfe onWahl={waehle} />
         ) : (
