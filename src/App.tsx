@@ -1,6 +1,7 @@
-import { useEffect } from 'react'
+import { useEffect, type ReactNode } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom'
-import FachLeiste from './components/FachLeiste'
+import { MotionConfig } from 'framer-motion'
+import { FachLeiste, Seitenleiste, Tabbar } from './components/Navigation'
 import { NichtGefunden } from './components/ui'
 import { aktualisiereInhalt, faecher } from './lib/content'
 import { useEigene } from './lib/eigene'
@@ -30,6 +31,11 @@ function AufgabeNeu() {
   return <AufgabeDetail key={useParams().aufgabe} />
 }
 
+function Inhalt({ children }: { children: ReactNode }) {
+  const inLernrunde = useLocation().pathname.endsWith('/lernen')
+  return <main className={`min-w-0 flex-1 min-[1100px]:pb-0 ${inLernrunde ? '' : 'pb-20'}`}>{children}</main>
+}
+
 function NachObenBeiSeitenwechsel() {
   const { pathname } = useLocation()
   useEffect(() => {
@@ -44,20 +50,28 @@ export default function App() {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <NachObenBeiSeitenwechsel />
-      <FachLeiste />
-      <Routes>
-        <Route path="/" element={<Start />} />
-        <Route path="/einstellungen" element={<Einstellungen />} />
-        <Route path="/:fach" element={<Uebersicht />} />
-        <Route path="/:fach/lernen" element={<LernenNeu />} />
-        <Route path="/:fach/schwachstellen" element={<Schwachstellen />} />
-        <Route path="/:fach/versuche" element={<Versuche />} />
-        <Route path="/:fach/statistik" element={<Statistik />} />
-        <Route path="/:fach/suche" element={<Suche />} />
-        <Route path="/:fach/:thema" element={<ThemaSeite />} />
-        <Route path="/:fach/:thema/aufgabe/:aufgabe" element={<AufgabeNeu />} />
-        <Route path="*" element={<NichtGefunden />} />
-      </Routes>
+      <MotionConfig reducedMotion="user">
+        <div className="min-[1100px]:flex">
+          <Seitenleiste />
+          <Inhalt>
+            <FachLeiste />
+            <Routes>
+              <Route path="/" element={<Start />} />
+              <Route path="/einstellungen" element={<Einstellungen />} />
+              <Route path="/:fach" element={<Uebersicht />} />
+              <Route path="/:fach/lernen" element={<LernenNeu />} />
+              <Route path="/:fach/schwachstellen" element={<Schwachstellen />} />
+              <Route path="/:fach/versuche" element={<Versuche />} />
+              <Route path="/:fach/statistik" element={<Statistik />} />
+              <Route path="/:fach/suche" element={<Suche />} />
+              <Route path="/:fach/:thema" element={<ThemaSeite />} />
+              <Route path="/:fach/:thema/aufgabe/:aufgabe" element={<AufgabeNeu />} />
+              <Route path="*" element={<NichtGefunden />} />
+            </Routes>
+          </Inhalt>
+          <Tabbar />
+        </div>
+      </MotionConfig>
     </BrowserRouter>
   )
 }

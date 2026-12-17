@@ -131,23 +131,6 @@ export default function Uebersicht() {
       <Seite breit>
         <header className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 pt-10 pb-8">
           <h1 className="text-3xl font-semibold tracking-tight">{fach.titel}</h1>
-          <nav className="flex flex-wrap gap-x-5 gap-y-1 text-sm text-muted">
-            <Link to={`/${fach.id}/statistik`} className="hover:text-ink">
-              Statistik
-            </Link>
-            <Link to={`/${fach.id}/suche`} className="hover:text-ink">
-              Suche
-            </Link>
-            <Link to={`/${fach.id}/versuche`} className="hover:text-ink">
-              Versuche
-            </Link>
-            <Link to={`/${fach.id}/schwachstellen`} className="hover:text-ink">
-              Schwachstellen
-            </Link>
-            <Link to="/einstellungen" className="hover:text-ink">
-              Einstellungen
-            </Link>
-          </nav>
         </header>
 
         <HeuteKarte fachId={fach.id} themen={auswahl} />
