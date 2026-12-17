@@ -182,7 +182,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
                   setGesehen(true)
                 }
               }}
-              className={`flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
+              className={`flip-face flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
                 offen ? 'pointer-events-none' : 'cursor-pointer'
               }`}
               style={{ gridArea: '1 / 1', backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' }}
@@ -208,7 +208,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
                 // Knöpfe, Notizfeld und Links behalten ihre eigene Funktion.
                 if (!(e.target as HTMLElement).closest('button, a, textarea, label, input')) setOffen(false)
               }}
-              className={`flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
+              className={`flip-face flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
                 offen ? 'cursor-pointer' : 'pointer-events-none'
               }`}
               style={{
@@ -238,7 +238,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
         </div>
       </MotionConfig>
 
-      <div className="sticky bottom-0 bg-bg pt-4 pb-[calc(env(safe-area-inset-bottom)+1.25rem)]">
+      <div className="sticky bottom-0 bg-linear-to-t from-bg/90 to-transparent pt-4 pb-[calc(env(safe-area-inset-bottom)+1.25rem)]">
         <div className="mb-3 flex items-center justify-between text-sm">
           <button
             type="button"

@@ -5,11 +5,15 @@ import { BALKEN_REIHENFOLGE, STUFEN } from '../lib/stufen'
 import type { Schwierigkeit, Stufe } from '../types'
 
 // ---- Knöpfe --------------------------------------------------------------
+//
+// Pill-Form (rounded-full) und Akzent-Tönung wie `.btn--primary` aus
+// index.css: getöntes Glas, kein Farbklotz. Sekundärknopf bleibt Glas
+// mit heller Kante; beim Überfahren wird die Kante sichtbar (CSS).
 
 const knopf =
-  'inline-flex h-11 select-none items-center justify-center rounded-xl px-5 text-sm font-medium transition active:scale-[0.98] disabled:opacity-40'
-export const knopfPrimaer = `${knopf} bg-ink text-bg hover:opacity-90`
-export const knopfSekundaer = `${knopf} border border-line bg-surface hover:border-muted`
+  'inline-flex h-11 select-none items-center justify-center rounded-full px-5 text-sm font-medium transition active:scale-[0.98] disabled:opacity-40'
+export const knopfPrimaer = `${knopf} border border-accent/30 bg-accent-soft text-accent-ink hover:bg-accent/20`
+export const knopfSekundaer = `${knopf} border border-line bg-surface`
 
 // ---- Seitenrahmen --------------------------------------------------------
 

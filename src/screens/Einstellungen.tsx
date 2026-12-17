@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import SyncPanel from '../components/SyncPanel'
+import ThemeSchalter from '../components/ThemeSchalter'
 import TrackerPanel from '../components/TrackerPanel'
 import { Kopf, knopfPrimaer, knopfSekundaer, Seite } from '../components/ui'
 import { alleItems, faecher } from '../lib/content'
@@ -52,7 +53,7 @@ export default function Einstellungen() {
               max={500}
               value={ziele.tagesziel}
               onChange={(e) => setzeZiele({ tagesziel: Math.min(500, Math.max(1, Number(e.target.value) || 1)) })}
-              className="mt-1.5 h-11 w-full rounded-xl border border-line bg-surface px-3 outline-none focus:border-muted"
+              className="mt-1.5 h-11 w-full rounded-xl border border-line bg-surface px-3 outline-none"
             />
           </label>
           <label className="block text-sm">
@@ -61,7 +62,7 @@ export default function Einstellungen() {
               type="date"
               value={ziele.pruefung}
               onChange={(e) => setzeZiele({ pruefung: e.target.value })}
-              className="mt-1.5 h-11 w-full rounded-xl border border-line bg-surface px-3 outline-none focus:border-muted"
+              className="mt-1.5 h-11 w-full rounded-xl border border-line bg-surface px-3 outline-none"
             />
           </label>
         </div>
@@ -133,6 +134,8 @@ export default function Einstellungen() {
           </div>
         ))}
       </section>
+
+      <ThemeSchalter />
     </Seite>
   )
 }

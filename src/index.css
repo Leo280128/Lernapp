@@ -1,80 +1,334 @@
 @import "tailwindcss";
 
-/* Farben liegen als CSS-Variablen vor und werden hier für Tailwind nutzbar
-   gemacht ("bg-bg", "text-muted", "border-line", ...). Dark Mode schaltet
-   nur die Variablen um, nicht die Klassen. */
+/* =====================================================================
+   Abi Lernapp — Design-Tokens nach index.css
+   "Material statt Farbe": Glasflächen mit Lichtkante und Reflex.
+   Die alten --c-* Variablen bleiben als Aliase erhalten, damit bestehende
+   Klassen (bg-surface, bg-bg, text-ink, border-line, bg-s0…s3 …)
+   unverändert weiterfunktionieren.
+   ===================================================================== */
+
 @theme inline {
   --color-bg: var(--c-bg);
   --color-surface: var(--c-surface);
   --color-ink: var(--c-ink);
   --color-muted: var(--c-muted);
   --color-line: var(--c-line);
+  --color-line-strong: var(--c-line-strong);
   --color-accent: var(--c-accent);
   --color-accent-soft: var(--c-accent-soft);
+  --color-accent-ink: var(--accent-ink);
   --color-s1: var(--c-s1);
   --color-s2: var(--c-s2);
   --color-s3: var(--c-s3);
   --color-s0: var(--c-s0);
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-sans: var(--font);
 }
 
 :root {
-  --c-bg: #fbfbfc;
-  --c-surface: #ffffff;
-  --c-ink: #18181b;
-  --c-muted: #71717a;
-  --c-line: #e5e5e8;
-  --c-accent: #2563eb;
-  --c-accent-soft: #eff4ff;
-  --c-s1: #e11d48; /* kann ich nicht */
-  --c-s2: #d97706; /* mittelmäßig */
-  --c-s3: #059669; /* sicher */
-  --c-s0: #d4d4d8; /* noch nicht bewertet */
   color-scheme: light;
+
+  --plane: #dee0e5;
+  --plane-2: #f2f3f6;
+  --glow-a: rgba(118, 128, 148, 0.22);
+  --glow-b: rgba(138, 132, 148, 0.18);
+
+  --surface: rgba(196, 199, 208, 0.5);
+  --surface-solid: #ffffff;
+  --surface-2: rgba(252, 252, 253, 0.74);
+  --surface-3: rgba(255, 255, 255, 0.92);
+
+  --ink: #16181d;
+  --ink-2: #4c505a;
+  --ink-muted: #53575f;
+
+  --grid: rgba(18, 19, 24, 0.07);
+  --axis: rgba(18, 19, 24, 0.16);
+  --track: rgba(18, 19, 24, 0.09);
+  --border: rgba(18, 19, 24, 0.07);
+  --border-strong: rgba(18, 19, 24, 0.14);
+
+  --rim: rgba(255, 255, 255, 0.78);
+  --edge: rgba(255, 255, 255, 0.92);
+  --edge-shade: rgba(18, 19, 24, 0.07);
+  --gloss: rgba(255, 255, 255, 0.5);
+  --specular: rgba(255, 255, 255, 0.5);
+  --blur: blur(22px) saturate(1.04);
+
+  --good: #2e7a4a;
+  --warning: #fbb315;
+  --serious: #f18a59;
+  --critical: #dc3c3d;
+
+  --accent: #2b7fff;
+  --accent-2: #5b9dff;
+  --accent-ink: #11427f;
+  --accent-wash: rgba(43, 127, 255, 0.12);
+  --pill: #1a66e0;
+  --pill-ink: #ffffff;
+  --accent-ring: rgba(43, 127, 255, 0.34);
+
+  --radius-xl: 26px;
+  --radius-lg: 20px;
+  --radius: 15px;
+  --radius-sm: 11px;
+  --shadow: 0 1px 3px rgba(13, 20, 36, 0.06), 0 24px 60px -28px rgba(13, 20, 36, 0.36);
+  --shadow-lift: 0 2px 6px rgba(13, 20, 36, 0.08), 0 36px 76px -24px rgba(13, 20, 36, 0.44);
+
+  --font: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --tap: 44px;
+
+  /* --- Aliase für den bestehenden Code ----------------------------- */
+  --c-bg: var(--plane);
+  --c-surface: var(--surface);
+  --c-ink: var(--ink);
+  --c-muted: var(--ink-muted);
+  --c-line: var(--border);
+  --c-line-strong: var(--border-strong);
+  --c-accent: var(--accent);
+  --c-accent-soft: var(--accent-wash);
+  --c-s1: var(--critical);
+  /* dunkler als --warning, sonst im hellen Modus kaum lesbar */
+  --c-s2: #9a6200;
+  --c-s3: var(--good);
+  --c-s0: rgba(18, 19, 24, 0.15);
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --c-bg: #0f1012;
-    --c-surface: #17181b;
-    --c-ink: #ededf0;
-    --c-muted: #8b8b94;
-    --c-line: #27272b;
-    --c-accent: #60a5fa;
-    --c-accent-soft: #16203a;
-    --c-s1: #fb7185;
-    --c-s2: #fbbf24;
-    --c-s3: #34d399;
-    --c-s0: #3f3f46;
+  :root:where(:not([data-theme='light'])) {
     color-scheme: dark;
+
+    --plane: #08090b;
+    --plane-2: #1d1e23;
+    --glow-a: rgba(132, 140, 158, 0.26);
+    --glow-b: rgba(124, 120, 134, 0.22);
+
+    --surface: rgba(46, 47, 53, 0.52);
+    --surface-solid: #17181c;
+    --surface-2: rgba(142, 145, 153, 0.14);
+    --surface-3: rgba(150, 153, 161, 0.2);
+
+    --ink: #f3f4f6;
+    --ink-2: #b0b4bd;
+    --ink-muted: #8d919c;
+
+    --grid: rgba(255, 255, 255, 0.06);
+    --axis: rgba(255, 255, 255, 0.14);
+    --track: rgba(255, 255, 255, 0.09);
+    --border: rgba(255, 255, 255, 0.08);
+    --border-strong: rgba(255, 255, 255, 0.16);
+
+    --rim: rgba(255, 255, 255, 0.13);
+    --edge: rgba(255, 255, 255, 0.16);
+    --edge-shade: rgba(0, 0, 0, 0.32);
+    --gloss: rgba(222, 226, 234, 0.1);
+    --specular: rgba(224, 228, 236, 0.09);
+
+    --good: #5aa87c;
+
+    --accent: #4a9bff;
+    --accent-2: #7fbcff;
+    --accent-ink: #dbe9ff;
+    --accent-wash: rgba(74, 155, 255, 0.14);
+    --pill: #8fc3ff;
+    --pill-ink: #0b1a33;
+    --accent-ring: rgba(74, 155, 255, 0.38);
+
+    --shadow: 0 1px 1px rgba(0, 0, 0, 0.3), 0 20px 44px -28px rgba(0, 0, 0, 0.85);
+    --shadow-lift: 0 2px 6px rgba(0, 0, 0, 0.36), 0 30px 58px -24px rgba(0, 0, 0, 0.95);
+
+    --c-s0: rgba(255, 255, 255, 0.15);
+    --c-s2: var(--warning);
   }
 }
 
-/* Grundregeln im base-Layer, damit Tailwind-Klassen sie überschreiben können.
-   (Schriftart/Farbe für Buttons setzt Tailwinds Preflight schon selbst.) */
-@layer base {
-  html {
-    background: var(--c-bg);
-  }
+:root[data-theme='dark'] {
+  color-scheme: dark;
 
+  --plane: #08090b;
+  --plane-2: #1d1e23;
+  --glow-a: rgba(132, 140, 158, 0.26);
+  --glow-b: rgba(124, 120, 134, 0.22);
+
+  --surface: rgba(46, 47, 53, 0.52);
+  --surface-solid: #17181c;
+  --surface-2: rgba(142, 145, 153, 0.14);
+  --surface-3: rgba(150, 153, 161, 0.2);
+
+  --ink: #f3f4f6;
+  --ink-2: #b0b4bd;
+  --ink-muted: #8d919c;
+
+  --grid: rgba(255, 255, 255, 0.06);
+  --axis: rgba(255, 255, 255, 0.14);
+  --track: rgba(255, 255, 255, 0.09);
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --rim: rgba(255, 255, 255, 0.13);
+  --edge: rgba(255, 255, 255, 0.16);
+  --edge-shade: rgba(0, 0, 0, 0.32);
+  --gloss: rgba(222, 226, 234, 0.1);
+  --specular: rgba(224, 228, 236, 0.09);
+
+  --good: #5aa87c;
+
+  --accent: #4a9bff;
+  --accent-2: #7fbcff;
+  --accent-ink: #dbe9ff;
+  --accent-wash: rgba(74, 155, 255, 0.14);
+  --pill: #8fc3ff;
+  --pill-ink: #0b1a33;
+  --accent-ring: rgba(74, 155, 255, 0.38);
+
+  --shadow: 0 1px 1px rgba(0, 0, 0, 0.3), 0 20px 44px -28px rgba(0, 0, 0, 0.85);
+  --shadow-lift: 0 2px 6px rgba(0, 0, 0, 0.36), 0 30px 58px -24px rgba(0, 0, 0, 0.95);
+
+  --c-s0: rgba(255, 255, 255, 0.15);
+  --c-s2: var(--warning);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+/* =====================================================================
+   Grundlagen
+   WICHTIG: html hat KEINEN Hintergrund. So schlägt der body-Hintergrund
+   auf die Zeichenfläche durch und body::before (z-index: -1) bleibt
+   sichtbar — wie im Original-Design.
+   ===================================================================== */
+@layer base {
   body {
     margin: 0;
-    background: var(--c-bg);
-    color: var(--c-ink);
-    font-family: var(--font-sans);
+    background: var(--plane);
+    color: var(--ink);
+    font-family: var(--font);
     -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
     -webkit-tap-highlight-color: transparent;
     overscroll-behavior-y: none;
   }
 
-  /* Sichtbarer Fokus nur bei Tastaturbedienung. */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(60rem 40rem at 10% -10%, var(--glow-a), transparent 60%),
+      radial-gradient(46rem 36rem at 106% 88%, var(--glow-b), transparent 58%),
+      linear-gradient(170deg, var(--plane-2), var(--plane) 48%);
+  }
+
   :focus-visible {
-    outline: 2px solid var(--c-accent);
+    outline: 2px solid var(--accent);
     outline-offset: 2px;
+    border-radius: 8px;
   }
 }
 
-/* KaTeX soll sich in die Textgröße einfügen, nicht herausragen. */
+/* =====================================================================
+   Glas — ein Rezept, das alle Bausteine teilen.
+   ===================================================================== */
+.bg-surface {
+  background-color: var(--surface);
+  background-image: linear-gradient(
+    150deg,
+    var(--gloss),
+    transparent 26% 70%,
+    var(--gloss)
+  );
+  border-color: var(--rim);
+  box-shadow:
+    inset 1px 1px 0 var(--edge),
+    inset -1px -1px 0 var(--edge-shade),
+    inset 0 0 10px var(--gloss),
+    var(--shadow);
+}
+
+.bg-surface.rounded-2xl,
+.bg-surface.rounded-3xl {
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: var(--blur);
+  -webkit-backdrop-filter: var(--blur);
+}
+
+.bg-surface.rounded-2xl::after,
+.bg-surface.rounded-3xl::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: radial-gradient(130% 90% at 0% 0%, var(--specular), transparent 58%);
+}
+
+.bg-surface.rounded-2xl > *,
+.bg-surface.rounded-3xl > * {
+  position: relative;
+  z-index: 1;
+}
+
+@media (any-hover: hover) and (any-pointer: fine) {
+  .bg-surface.rounded-2xl:hover,
+  .bg-surface.rounded-3xl:hover {
+    border-color: var(--border-strong);
+    box-shadow:
+      inset 1px 1px 0 var(--edge),
+      inset -1px -1px 0 var(--edge-shade),
+      inset 0 0 10px var(--gloss),
+      var(--shadow-lift);
+  }
+
+  /* Sekundärknöpfe und Links mit Glasfläche: Kante wird beim Überfahren
+     einen Hauch dunkler, wie bei den Karten. */
+  :is(button, a).bg-surface:hover {
+    border-color: var(--border-strong);
+  }
+}
+
+/* Umdreh-Karten ohne Weichzeichner: WebKit zeigt sonst beim 3D-Flip die
+   Rückseite spiegelverkehrt durch. Deckender Grund statt Milchglas. */
+.bg-surface.flip-face {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  background-color: var(--surface-solid);
+}
+
+/* =====================================================================
+   Reduzierte Durchsichtigkeit / erhöhter Kontrast
+   ===================================================================== */
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  :root,
+  :root[data-theme='dark'],
+  :root[data-theme='light'] {
+    --surface: var(--surface-solid);
+    --blur: none;
+  }
+
+  .bg-surface {
+    background-image: none;
+  }
+
+  .bg-surface.rounded-2xl,
+  .bg-surface.rounded-3xl {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .bg-surface.rounded-2xl::after,
+  .bg-surface.rounded-3xl::after {
+    display: none;
+  }
+}
+
+/* =====================================================================
+   KaTeX
+   ===================================================================== */
 .katex {
   font-size: 1.05em;
 }
@@ -82,4 +336,18 @@
   margin: 0.5rem 0;
   overflow-x: auto;
   overflow-y: hidden;
+}
+
+/* =====================================================================
+   Reduzierte Bewegung
+   ===================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

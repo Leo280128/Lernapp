@@ -26,7 +26,9 @@ export default function FachLeiste() {
             to={`/${f.id}`}
             aria-current={f.id === aktuell ? 'page' : undefined}
             className={`shrink-0 rounded-full px-4 py-1.5 text-sm font-medium transition ${
-              f.id === aktuell ? 'bg-ink text-bg' : 'text-muted hover:text-ink'
+              f.id === aktuell
+                ? 'border border-accent/30 bg-accent-soft text-accent-ink'
+                : 'text-muted hover:text-ink'
             }`}
           >
             {f.titel}
@@ -35,7 +37,9 @@ export default function FachLeiste() {
         <NavLink
           to="/einstellungen"
           className={`ml-auto shrink-0 rounded-full px-3 py-1.5 text-sm transition ${
-            pathname.startsWith('/einstellungen') ? 'bg-ink text-bg' : 'text-muted hover:text-ink'
+            pathname.startsWith('/einstellungen')
+              ? 'border border-accent/30 bg-accent-soft text-accent-ink'
+              : 'text-muted hover:text-ink'
           }`}
         >
           Einstellungen

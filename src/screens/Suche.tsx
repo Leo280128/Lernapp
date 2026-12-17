@@ -68,7 +68,7 @@ export default function Suche() {
           value={frage}
           onChange={(e) => setFrage(e.target.value)}
           placeholder="z. B. Helicase, Okazaki, Gendrift …"
-          className="h-12 w-full rounded-xl border border-line bg-surface pr-4 pl-10 outline-none focus:border-muted"
+          className="h-12 w-full rounded-xl border border-line bg-surface pr-4 pl-10 outline-none"
         />
       </label>
 
@@ -80,7 +80,9 @@ export default function Suche() {
             aria-pressed={filter === id}
             onClick={() => setFilter(id)}
             className={`h-8 rounded-full border px-3.5 text-sm transition ${
-              filter === id ? 'border-ink bg-ink text-bg' : 'border-line text-muted hover:text-ink'
+              filter === id
+                ? 'border-accent/30 bg-accent-soft text-accent-ink'
+                : 'border-line text-muted hover:text-ink'
             }`}
           >
             {label}
