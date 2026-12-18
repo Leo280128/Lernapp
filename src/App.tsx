@@ -1,6 +1,8 @@
-import { useEffect, type ReactNode } from 'react'
+import { useEffect, type CSSProperties, type ReactNode } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom'
 import { MotionConfig } from 'framer-motion'
+import { GlassFold } from './components/GlassFold'
+import { FARBEN, KORN, SCHLEIER, TEMPO, useDunkel, useHintergrund } from './lib/hintergrund'
 import { FachLeiste, Seitenleiste, Tabbar } from './components/Navigation'
 import { NichtGefunden } from './components/ui'
 import { aktualisiereInhalt, faecher } from './lib/content'
@@ -47,11 +49,18 @@ function NachObenBeiSeitenwechsel() {
 export default function App() {
   // Eigene Karten/Themen: Inhalt neu aufbauen und alles darunter neu zeichnen.
   aktualisiereInhalt(useEigene())
+  const hintergrund = useHintergrund()
+  const farben = useDunkel() ? FARBEN.dunkel : FARBEN.hell
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <NachObenBeiSeitenwechsel />
       <MotionConfig reducedMotion="user">
         <div className="app-shell min-h-dvh min-[1100px]:flex">
+          {hintergrund.an && (
+            <div className="backdrop" aria-hidden="true" style={{ '--veil': SCHLEIER } as CSSProperties}>
+              <GlassFold {...farben} speed={TEMPO} scale={1} noise={KORN} />
+            </div>
+          )}
           <Seitenleiste />
           <Inhalt>
             <FachLeiste />

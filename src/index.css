@@ -354,6 +354,23 @@
   --t-enter: 0.58s;
 }
 
+/* Der bewegte Grund steht fest im Fenster, hinter allem. Darüber liegt ein
+   Schleier in der Farbe des ruhenden Untergrunds, damit Schrift neben den
+   Karten nicht auf einem wandernden Lichtband steht. */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+}
+.backdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--plane);
+  opacity: var(--veil, 0.55);
+}
+
 /* Ein Hauch Akzent im Rücken des Seitentitels. */
 .app-shell {
   position: relative;
