@@ -37,7 +37,6 @@ export function NotizFeld({ id }: { id: string }) {
       <textarea
         value={text}
         rows={text.includes('\n') || text.length > 60 ? 4 : 2}
-        placeholder="Eselsbrücke, Beispiel, was du dir merken willst …"
         onChange={(e) => {
           setTippt(e.target.value)
           setzeNotiz(id, e.target.value)

@@ -206,7 +206,6 @@ function Lernrunde({ fach }: { fach: Fach }) {
               <h1 className="mt-6 text-xl leading-snug font-medium whitespace-pre-line text-balance sm:text-2xl">
                 <Text>{seite.frage}</Text>
               </h1>
-              <p className="mt-auto pt-8 text-center text-sm text-muted">Erst selbst überlegen, dann umdrehen.</p>
             </div>
 
             {/* Rückseite */}

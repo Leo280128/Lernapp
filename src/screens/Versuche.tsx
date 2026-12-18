@@ -9,7 +9,6 @@ export default function Versuche() {
   if (!fach) return <NichtGefunden />
 
   const mitVersuchen = fach.themen.filter((t) => (t.versuche?.length ?? 0) > 0)
-  const anzahl = mitVersuchen.reduce((n, t) => n + (t.versuche?.length ?? 0), 0)
 
   return (
     <Seite>
@@ -17,7 +16,6 @@ export default function Versuche() {
         zurueck={`/${fach.id}`}
         zurueckText={fach.titel}
         titel="Versuche"
-        unter={`${anzahl} ${anzahl === 1 ? 'Versuch' : 'Versuche'}: Aufbau, Ablauf und Ergebnis, dazu Animationen.`}
       />
 
       {mitVersuchen.length === 0 && <p className="text-muted">Noch keine Versuche angelegt.</p>}

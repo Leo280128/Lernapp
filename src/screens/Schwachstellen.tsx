@@ -14,7 +14,6 @@ export default function Schwachstellen() {
   if (!fach) return <NichtGefunden />
 
   const items = alleItems(auswahl)
-  const alle = auswahl.length === fach.themen.length
   const gruppen = ([1, 2] as const).map((s) => ({
     stufe: s,
     items: items.filter((i) => stufeVon(progress, itemId(i)) === s),
@@ -28,9 +27,6 @@ export default function Schwachstellen() {
         zurueck={`/${fach.id}`}
         zurueckText={fach.titel}
         titel="Schwachstellen"
-        unter={`Alles, was du als „kann ich nicht“ oder „mittelmäßig“ bewertet hast${
-          alle ? '' : ` – nur in deinen ${auswahl.length} ausgewählten Themen`
-        }.`}
       />
 
       {leer ? (

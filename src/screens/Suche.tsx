@@ -57,7 +57,7 @@ export default function Suche() {
 
   return (
     <Seite>
-      <Kopf zurueck={`/${fach.id}`} zurueckText={fach.titel} titel="Suche" unter="Durch alle Karten und Aufgaben, auch deine Notizen." />
+      <Kopf zurueck={`/${fach.id}`} zurueckText={fach.titel} titel="Suche" />
 
       <label className="relative block">
         <span className="sr-only">Suchbegriff</span>
@@ -67,7 +67,6 @@ export default function Suche() {
           type="search"
           value={frage}
           onChange={(e) => setFrage(e.target.value)}
-          placeholder="z. B. Helicase, Okazaki, Gendrift …"
           className="h-12 w-full rounded-xl border border-line bg-surface pr-4 pl-10 outline-none"
         />
       </label>
@@ -90,9 +89,7 @@ export default function Suche() {
         ))}
       </div>
 
-      {!zeigen ? (
-        <p className="mt-8 text-muted">Tippe einen Begriff ein oder wähle „Gemerkt“, um deine Lesezeichen zu sehen.</p>
-      ) : treffer.length === 0 ? (
+      {!zeigen ? null : treffer.length === 0 ? (
         <p className="mt-8 text-muted">Nichts gefunden.</p>
       ) : (
         <>
