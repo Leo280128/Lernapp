@@ -340,6 +340,63 @@
   }
 }
 
+/* Karten: größerer Radius wie im Tracker. */
+.bg-surface.rounded-2xl,
+.bg-surface.rounded-3xl {
+  border-radius: var(--radius-xl);
+}
+
+/* =====================================================================
+   Bewegung und Lichtschein, wie im Lern-Tracker
+   ===================================================================== */
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-enter: 0.58s;
+}
+
+/* Ein Hauch Akzent im Rücken des Seitentitels. */
+.app-shell {
+  position: relative;
+  isolation: isolate;
+}
+.app-shell::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 360px;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(42% 100% at 22% 0%, rgba(43, 127, 255, 0.1), transparent 72%),
+    radial-gradient(40% 96% at 90% 0%, rgba(43, 127, 255, 0.07), transparent 74%);
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(44px) scale(0.965);
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Die Blöcke einer Seite kommen nacheinander von unten herein.
+   `backwards` statt `both`, damit am Ende kein Transform hängen bleibt. */
+.view > * {
+  animation: rise-in var(--t-enter) var(--ease-out) backwards;
+  animation-delay: var(--enter, 0ms);
+}
+.view > :nth-child(2) { --enter: 70ms; }
+.view > :nth-child(3) { --enter: 140ms; }
+.view > :nth-child(4) { --enter: 210ms; }
+.view > :nth-child(5) { --enter: 280ms; }
+.view > :nth-child(n + 6) { --enter: 340ms; }
+
 /* =====================================================================
    KaTeX
    ===================================================================== */

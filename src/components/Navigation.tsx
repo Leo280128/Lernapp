@@ -46,9 +46,12 @@ export function Seitenleiste() {
 
   return (
     <aside className="sticky top-0 hidden h-dvh w-[246px] shrink-0 flex-col gap-4 overflow-y-auto py-6 pr-3.5 pl-5 min-[1100px]:flex">
-      <div className="px-2">
-        <p className="font-semibold">Abi Lernapp</p>
-        <p className="text-xs text-muted">{tage > 0 ? `${tage} ${tage === 1 ? 'Tag' : 'Tage'} in Folge` : 'Noch keine Serie'}</p>
+      <div className="flex items-center gap-2.5 p-2">
+        <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="size-[38px] shrink-0 rounded-[11px]" />
+        <div className="min-w-0">
+          <p className="truncate text-[0.9rem] font-semibold tracking-[-0.012em]">Abi Lernapp</p>
+          <p className="text-[0.74rem] text-muted">{tage > 0 ? `${tage} ${tage === 1 ? 'Tag' : 'Tage'} in Folge` : 'Noch keine Serie'}</p>
+        </div>
       </div>
 
       <nav aria-label="Fach wählen" className="rounded-[20px] border border-line bg-surface p-1.5">
@@ -70,9 +73,15 @@ export function Seitenleiste() {
             key={z.label}
             to={z.to}
             aria-current={z.aktiv ? 'page' : undefined}
-            className={`relative flex min-h-11 items-center gap-3 px-3 text-sm font-medium transition ${z.aktiv ? 'text-accent-ink' : 'text-muted hover:text-ink'}`}
+            className={`relative flex min-h-[42px] items-center gap-[11px] rounded-[13px] px-3 text-[0.89rem] font-[550] transition-colors ${z.aktiv ? 'font-semibold text-[var(--pill-ink)]' : 'text-[var(--ink-2)] hover:bg-[var(--surface-2)] hover:text-ink'}`}
           >
-            {z.aktiv && <motion.span layoutId="seiten-pille" className={pille} transition={gleiten} />}
+            {z.aktiv && (
+              <motion.span
+                layoutId="seiten-pille"
+                className="absolute inset-0 rounded-[13px] bg-[var(--pill)] shadow-[var(--shadow)]"
+                transition={gleiten}
+              />
+            )}
             <z.Icon className="relative size-[18px]" />
             <span className="relative">{z.label}</span>
           </Link>

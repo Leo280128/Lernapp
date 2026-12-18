@@ -51,7 +51,7 @@ export default function App() {
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <NachObenBeiSeitenwechsel />
       <MotionConfig reducedMotion="user">
-        <div className="min-[1100px]:flex">
+        <div className="app-shell min-h-dvh min-[1100px]:flex">
           <Seitenleiste />
           <Inhalt>
             <FachLeiste />

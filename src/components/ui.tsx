@@ -19,11 +19,14 @@ export const knopfSekundaer = `${knopf} border border-line bg-surface`
 
 export function Seite({ children, breit = false }: { children: ReactNode; breit?: boolean }) {
   return (
-    <div className={`mx-auto w-full ${breit ? 'max-w-5xl' : 'max-w-2xl'} px-5 pt-[env(safe-area-inset-top)] pb-[calc(env(safe-area-inset-bottom)+3rem)]`}>
+    <div className={`view mx-auto w-full ${breit ? 'max-w-5xl' : 'max-w-2xl'} px-5 pt-[env(safe-area-inset-top)] pb-[calc(env(safe-area-inset-bottom)+3rem)]`}>
       {children}
     </div>
   )
 }
+
+/** Seitentitel wie `.page-head h1` im Lern-Tracker. */
+export const titelKlasse = 'text-[clamp(2.1rem,4.8vw,3rem)] leading-[1.04] font-medium tracking-[-0.042em] text-balance'
 
 export function Kopf({
   zurueck,
@@ -37,18 +40,18 @@ export function Kopf({
   unter?: ReactNode
 }) {
   return (
-    <header className="pt-6 pb-6">
+    <header className="pt-6 pb-7">
       <Link
         to={zurueck}
-        className="-ml-1 inline-flex items-center gap-1 py-2 pr-3 text-sm text-muted hover:text-ink"
+        className="-ml-1 inline-flex items-center gap-1 py-2 pr-3 text-[0.8rem] text-muted hover:text-ink"
       >
         <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
           <path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
         {zurueckText}
       </Link>
-      <h1 className="mt-3 text-2xl font-semibold tracking-tight text-balance">{titel}</h1>
-      {unter && <div className="mt-1 text-sm text-muted">{unter}</div>}
+      <h1 className={`mt-2 ${titelKlasse}`}>{titel}</h1>
+      {unter && <div className="mt-2 text-[0.9rem] text-muted">{unter}</div>}
     </header>
   )
 }
