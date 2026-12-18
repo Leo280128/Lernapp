@@ -1,0 +1,90 @@
+{
+  "id": "ek-sektoren",
+  "titel": "Wirtschaftssektoren und Strukturwandel",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-sektoren-01",
+      "frage": "Was ist der primäre Sektor?",
+      "antwort": "Urproduktion ohne Aufbereitung (Land- und Forstwirtschaft, Bergbau, Fischerei).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Wirtschaftssektoren und Strukturwandel"
+      ]
+    },
+    {
+      "id": "ek-sektoren-02",
+      "frage": "Was ist der sekundäre Sektor?",
+      "antwort": "Verarbeitet die Produkte des primären Sektors zum End- oder Halbfertigprodukt (verarbeitendes Gewerbe).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Wirtschaftssektoren und Strukturwandel"
+      ]
+    },
+    {
+      "id": "ek-sektoren-03",
+      "frage": "Was ist der tertiäre Sektor?",
+      "antwort": "Keine Produktion von Gütern, sondern Dienstleistungen wie Handel, Beratung, Verwaltung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Wirtschaftssektoren und Strukturwandel"
+      ]
+    },
+    {
+      "id": "ek-sektoren-04",
+      "frage": "Was ist der quartäre Sektor?",
+      "antwort": "Forschung und Entwicklung in der Dienstleistungsbranche.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Wirtschaftssektoren und Strukturwandel"
+      ]
+    },
+    {
+      "id": "ek-sektoren-05",
+      "frage": "Was ist Strukturwandel?",
+      "antwort": "Die Bedeutung und der Anteil der Sektoren an der Gesamtwirtschaft verschieben sich, etwa durch veränderte Nachfrage, Innovationen, Preise oder internationale Arbeitsteilung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Wirtschaftssektoren und Strukturwandel"
+      ]
+    },
+    {
+      "id": "ek-sektoren-06",
+      "frage": "Was ist sektoraler Strukturwandel?",
+      "antwort": "Veränderung der Sektorenanteile durch ökonomische Umbrüche: vom Agrar- über den Industrie- zum Dienstleistungssektor.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Wirtschaftssektoren und Strukturwandel"
+      ]
+    },
+    {
+      "id": "ek-sektoren-07",
+      "frage": "Was ist intrasektoraler Strukturwandel?",
+      "antwort": "Strukturwandel innerhalb der einzelnen Sektoren.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Wirtschaftssektoren und Strukturwandel"
+      ]
+    },
+    {
+      "id": "ek-sektoren-08",
+      "frage": "Was zieht sektoraler Strukturwandel häufig nach sich?",
+      "antwort": "Einen regionalen Strukturwandel, vor allem wenn in der Region stagnierende oder schrumpfende Branchen vorherrschen oder der tertiäre Sektor stark ist.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Wirtschaftssektoren und Strukturwandel"
+      ]
+    },
+    {
+      "id": "ek-sektoren-09",
+      "frage": "Was ist informelle Wirtschaft?",
+      "antwort": "Nicht statistisch erfasste Tätigkeiten (Gartenarbeit, Schmuggel, Schwarzarbeit): kein Arbeitsverhältnis, keine arbeitsrechtliche Sicherung, nicht steuerlich erfasst, auch Subsistenzwirtschaft.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Wirtschaftssektoren und Strukturwandel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

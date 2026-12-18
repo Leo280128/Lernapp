@@ -1,0 +1,99 @@
+{
+  "id": "ek-strategien",
+  "titel": "Entwicklungsstrategien",
+  "bereich": "Raum und Gesellschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-strategien-01",
+      "frage": "Was ist die Grundbedürfnisstrategie?",
+      "antwort": "Verbesserung der Grundbedürfnisse (Trinkwasser, Ernährung, Wohnung) kurbelt Arbeitskraft, Bildung und Gesundheitsvorsorge an, die Kindersterblichkeit sinkt. „Hilfe zur Selbsthilfe“; nur ein Teil von Finanzierung und Know-how kommt aus dem Ausland.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklungsstrategien"
+      ]
+    },
+    {
+      "id": "ek-strategien-02",
+      "frage": "Was ist die Polarisationsstrategie?",
+      "antwort": "An einzelnen Orten (Entwicklungspolen) werden Impulse mit großer Rückkopplung gesetzt, so entsteht ein sich selbst verstärkender Aufwärtseffekt, der sich auf Regionen ausbreiten soll.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklungsstrategien"
+      ]
+    },
+    {
+      "id": "ek-strategien-03",
+      "frage": "Was ist die Abkopplungsstrategie?",
+      "antwort": "Bestimmte Wirtschaftszweige werden durch Handelshemmnisse vom Weltmarkt abgeschirmt, damit junge Zweige aufgebaut und konkurrenzfähig werden. Importsubstitution: Importprodukte werden durch heimische ersetzt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklungsstrategien"
+      ]
+    },
+    {
+      "id": "ek-strategien-04",
+      "frage": "Was ist angepasste Entwicklung?",
+      "antwort": "Eine auf Bedürfnisse und Schwierigkeiten eines Landes zugeschnittene Strategie: Massenarbeitslosigkeit bremsen, lokale Ressourcen produktiv nutzen, ohne starke Förderung von außen; nachhaltig auch nach Abreise der Hilfe.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklungsstrategien"
+      ]
+    },
+    {
+      "id": "ek-strategien-05",
+      "frage": "Beispiele für Förderung einzelner Wirtschaftsbereiche?",
+      "antwort": "Polarisationsumkehr, Tourismus, ländliche Entwicklung, Landwirtschaft, Infrastruktur, Industrie.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklungsstrategien"
+      ]
+    },
+    {
+      "id": "ek-strategien-06",
+      "frage": "Abkopplungsstrategie → Importsubstitution?",
+      "antwort": "Die Regierung fördert gefragte Branchen im Inland, sodass auf Importe verzichtet wird.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklungsstrategien"
+      ]
+    },
+    {
+      "id": "ek-strategien-07",
+      "frage": "Angepasste Entwicklung → Exportsubstitution?",
+      "antwort": "Diversifizierte Exportstruktur und Konkurrenzfähigkeit durch Zusammenarbeit mit Industrieländern: Joint Ventures, ADIs über Sonderwirtschaftszonen → Arbeitsplätze, Steuereinnahmen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklungsstrategien"
+      ]
+    },
+    {
+      "id": "ek-strategien-08",
+      "frage": "Global Governance vs. Good Governance?",
+      "antwort": "Global Governance: System des globalen Regierens. Good Governance: konstruktive Politik der Regierung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklungsstrategien"
+      ]
+    },
+    {
+      "id": "ek-strategien-09",
+      "frage": "Was ist nachhaltige Entwicklung?",
+      "antwort": "Entwicklung nach den Bedürfnissen der heutigen Bevölkerung unter Berücksichtigung kommender Generationen → Agenda 2030 (17 Entwicklungsziele).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklungsstrategien"
+      ]
+    },
+    {
+      "id": "ek-strategien-10",
+      "frage": "Wie hilft fairer Handel?",
+      "antwort": "Preise werden nicht an den Weltmarktpreis gekoppelt; dazu Handelsabkommen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklungsstrategien"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,180 @@
+{
+  "id": "ek-tourismus",
+  "titel": "Tourismus",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-tourismus-01",
+      "frage": "Positive Folgen des Tourismus?",
+      "antwort": "Wirtschaftliche Stabilität, Arbeitsplätze, Deviseneinnahmen, kultureller Austausch.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-02",
+      "frage": "Negative Folgen des Tourismus?",
+      "antwort": "Verschmutzung, Lärm, Emissionen, Gentrifizierung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-03",
+      "frage": "Was fragt die Tourismusform?",
+      "antwort": "„Wie?“: Reisedauer, Reisezeitpunkt, Reiseorganisation (Pauschal-/Individualreise), Reiseteilnehmer (Jugend, Senioren, Familie).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-04",
+      "frage": "Was fragt die Tourismusart?",
+      "antwort": "„Warum?“: Reiseinhalt (Geschäfts-/Besuchs-/Urlaubsreise), Reisemotiv (Erholung, Erlebnis, Arbeit), Reiseziel.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-05",
+      "frage": "Outgoing-, Inbound- und Binnentourismus?",
+      "antwort": "Outgoing: Auslandstourismus. Inbound: Ausländer reisen ins Inland ein. Binnentourismus: Reisen im eigenen Land.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-06",
+      "frage": "Welchen Anteil am globalen BIP hat der Tourismus?",
+      "antwort": "Nach der UNWTO ca. 10 %.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-07",
+      "frage": "Was bedeutet „Tourismus als Multiprodukt“?",
+      "antwort": "Er hat hohe Ausstrahlungskraft in andere Branchen (katalytische Effekte: indirekt, direkt, induziert) und wirkt auf Ökonomie, Soziales und Ökologie des Gebiets.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-08",
+      "frage": "Wovon hängt die Attraktivität eines Zielorts ab?",
+      "antwort": "Von touristischen Attraktionen und Risikofaktoren (Terror, Geiselnahmen, Katastrophen, Epidemien). Sinkt der Tourismus dadurch, werden Ströme meist nur umgeleitet.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-09",
+      "frage": "Ökonomische Auswirkungen des Tourismus?",
+      "antwort": "+ Deviseneinnahmen helfen beim Aufbau von Infrastruktur. − Ressourcen werden beansprucht, Investitionen nützen Einheimischen oft nicht, Landflucht in Touristenzentren.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-10",
+      "frage": "Was ist die Sickerrate?",
+      "antwort": "Der Anteil der Einnahmen, der ins Ausland zurückfließt (importierte Güter, Bauaufträge). Wenig entwickelte Regionen 40–80 %, höher entwickelte 10–20 %.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-11",
+      "frage": "Was ist Akkulturation?",
+      "antwort": "Schnelle Modernisierung der Gesellschaft: Verlust von Traditionen und kultureller Identität, Anpassung an den Touristen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-12",
+      "frage": "Welche Standortfaktoren hat Tourismus?",
+      "antwort": "Infrastruktur, Transport, Lohnkosten, geographische Lage (Klima), Attraktionen (Strände, Natur, Kultur), politische Verhältnisse.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-13",
+      "frage": "Butler: Erkundungsphase?",
+      "antwort": "Pioniertouristen erkunden die Region, die Infrastruktur ist unzureichend.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-14",
+      "frage": "Butler: Erschließungsphase?",
+      "antwort": "Mund-zu-Mund-Propaganda fördert die Nachfrage, lokale Akteure verbessern die Rahmenbedingungen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-15",
+      "frage": "Butler: Entwicklungsphase?",
+      "antwort": "Externe Akteure übernehmen den Ausbau, lokale Akteure verlieren an Bedeutung, Angebot und Zahlen steigen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-16",
+      "frage": "Butler: Konsolidierungsphase?",
+      "antwort": "Zahlen pendeln sich auf hohem Niveau ein, das Ziel ist voll etabliert, wenig neue Impulse.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-17",
+      "frage": "Butler: Stagnationsphase?",
+      "antwort": "Kaum Zuwachs, ökonomische, ökologische und soziokulturelle Probleme: Tragfähigkeit überschritten.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-18",
+      "frage": "Butler: Neuorientierungsphase?",
+      "antwort": "Besucherzahlen sinken, aktives Gegensteuern beginnt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    },
+    {
+      "id": "ek-tourismus-19",
+      "frage": "Butler: Erneuerungs- oder Verfallsphase?",
+      "antwort": "Erneuerung mit wettbewerbsfähigem Angebot (Erneuerung / gebremstes Wachstum / Stabilisierung) oder Verfall durch sinkende Attraktivität (weniger Besucher, kürzere Aufenthaltsdauer).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Tourismus"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

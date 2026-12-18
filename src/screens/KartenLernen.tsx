@@ -124,7 +124,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   if (stapel.length === 0) {
     return (
       <Rahmen zurueck={zurueck}>
-        <div className="flex flex-1 flex-col items-center justify-center text-center">
+        <div className="lese my-auto flex flex-col items-center py-10 text-center">
           <p className="text-lg font-medium">{LEER[modus][0]}</p>
           <p className="mt-1 text-muted">{LEER[modus][1]}</p>
           <Link to={zurueck} className={`${knopfSekundaer} mt-8`}>
@@ -138,7 +138,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   if (fertig || !item || !karte) {
     return (
       <Rahmen zurueck={zurueck}>
-        <div className="flex flex-1 flex-col items-center justify-center text-center">
+        <div className="lese my-auto flex flex-col items-center py-10 text-center">
           <p className="text-2xl font-semibold tracking-tight">Runde geschafft</p>
           <p className="mt-1 text-muted">{stapel.length} Karten bewertet</p>
           <TagesStand />

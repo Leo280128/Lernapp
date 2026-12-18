@@ -1,0 +1,108 @@
+{
+  "id": "ek-passat",
+  "titel": "Passatzirkulation",
+  "bereich": "Geofaktoren · Klima",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-passat-01",
+      "frage": "Was ist der Passat?",
+      "antwort": "Die Ausgleichsströmung zwischen der äquatorialen Tiefdruckrinne und dem Subtropenhoch.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Passatzirkulation"
+      ]
+    },
+    {
+      "id": "ek-passat-02",
+      "frage": "Wie entsteht das Subtropenhoch?",
+      "antwort": "Durch die absteigenden Luftmassen des Antipassats.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Passatzirkulation"
+      ]
+    },
+    {
+      "id": "ek-passat-03",
+      "frage": "Was geschieht an der ITC durch die hohe Solarkonstante?",
+      "antwort": "Der Boden erwärmt sich, die Luft steigt auf und die Feuchtigkeit regnet wegen der feuchtadiabatischen Abkühlung (0,6 °/100 m) ab: Steigungsregen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Passatzirkulation"
+      ]
+    },
+    {
+      "id": "ek-passat-04",
+      "frage": "Wie ist die Druckverteilung bei der ITC?",
+      "antwort": "Unten entsteht ein Tief, oben ein Hoch.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Passatzirkulation"
+      ]
+    },
+    {
+      "id": "ek-passat-05",
+      "frage": "Was geschieht an der Tropopause?",
+      "antwort": "Die warme, feuchte Luft kann nicht weiter aufsteigen und wird nach Norden/Süden abgelenkt. So entsteht der Antipassat.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Passatzirkulation"
+      ]
+    },
+    {
+      "id": "ek-passat-06",
+      "frage": "Was passiert mit dem Antipassat bei ca. 30° N/S?",
+      "antwort": "Er sinkt ab und erwärmt sich dabei trockenadiabatisch (1 °/100 m).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Passatzirkulation"
+      ]
+    },
+    {
+      "id": "ek-passat-07",
+      "frage": "Warum wehen die Passatwinde zur ITC?",
+      "antwort": "Durch den Druckunterschied zwischen äquatorialer Tiefdruckrinne und subtropischem Hochdruckgürtel entsteht ein Sog zur ITC hin.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Passatzirkulation"
+      ]
+    },
+    {
+      "id": "ek-passat-08",
+      "frage": "Was bewirken die Passatwinde auf ihrem Weg zur ITC?",
+      "antwort": "Sie entziehen dem Boden der Wendekreise Wasser.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Passatzirkulation"
+      ]
+    },
+    {
+      "id": "ek-passat-09",
+      "frage": "Wie werden die Passatwinde durch die Corioliskraft abgelenkt?",
+      "antwort": "Zu Nordost- (Nordhalbkugel) und Südostpassat (Südhalbkugel).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Passatzirkulation"
+      ]
+    },
+    {
+      "id": "ek-passat-10",
+      "frage": "Was ist die Passatinversion?",
+      "antwort": "Teile des Antipassats sinken schon vor den Wendekreisen ab und erwärmen sich trockenadiabatisch stärker, als sie sich beim Aufsteigen abgekühlt haben. Die obere Luftschicht ist wärmer als die untere, beide durchmischen sich nicht.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Passatzirkulation"
+      ]
+    },
+    {
+      "id": "ek-passat-11",
+      "frage": "Welche Folge hat die Passatinversion?",
+      "antwort": "Luft kann an den Wendekreisen nicht aufsteigen, es gibt keinen Niederschlag.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Passatzirkulation"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

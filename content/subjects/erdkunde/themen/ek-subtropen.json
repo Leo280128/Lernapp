@@ -1,0 +1,72 @@
+{
+  "id": "ek-subtropen",
+  "titel": "Subtropen",
+  "bereich": "Ökozonen und ihre Nutzung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-subtropen-01",
+      "frage": "Welches Klima haben die Subtropen und wo liegen sie?",
+      "antwort": "Warmgemäßigtes Jahreszeitenklima, nördlich bzw. südlich der Wendekreise.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Subtropen"
+      ]
+    },
+    {
+      "id": "ek-subtropen-02",
+      "frage": "In welche zwei Gruppen werden die Subtropen unterteilt?",
+      "antwort": "Nach der Niederschlagsverteilung: winterfeuchte und immerfeuchte Subtropen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Subtropen"
+      ]
+    },
+    {
+      "id": "ek-subtropen-03",
+      "frage": "Was kennzeichnet die winterfeuchten Subtropen?",
+      "antwort": "Mediterranes Klima an den Westküsten. Im Sommer Einfluss des subtropischen Hochdruckgürtels (max. 40 mm, arid, heiß), im Winter Westwindgürtel (400–1000 mm, humid). Jahresmitteltemperatur ≥ 14 °C.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Subtropen"
+      ]
+    },
+    {
+      "id": "ek-subtropen-04",
+      "frage": "Wie ist die Landwirtschaft in den winterfeuchten Subtropen?",
+      "antwort": "Temperaturen fallen selten unter +5 °C, daher ganzjähriges Pflanzenwachstum. Die heißen, trockenen Sommer sind für Ackerbau und Viehzucht aber ungünstig: Regenfeldbau ist nicht möglich, nur Bewässerung (oft schwierig).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Subtropen"
+      ]
+    },
+    {
+      "id": "ek-subtropen-05",
+      "frage": "Was kennzeichnet die immerfeuchten Subtropen?",
+      "antwort": "Sie liegen immer an der Ostküste (Ostseitenklima). Der Passat sammelt über dem Meer Feuchtigkeit und regnet an den Ostküsten ab.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Subtropen"
+      ]
+    },
+    {
+      "id": "ek-subtropen-06",
+      "frage": "Wie sind Sommer und Winter in den immerfeuchten Subtropen?",
+      "antwort": "Sommer: warme, feuchte maritime Winde (Passat). Winter: kühle, trockene kontinentale Winde (Jetstream).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Subtropen"
+      ]
+    },
+    {
+      "id": "ek-subtropen-07",
+      "frage": "Wie ist die Vegetationszeit in den immerfeuchten Subtropen?",
+      "antwort": "Das Frühjahr ist die Hauptvegetationszeit, der Sommer die einzige Stresszeit.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Subtropen"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

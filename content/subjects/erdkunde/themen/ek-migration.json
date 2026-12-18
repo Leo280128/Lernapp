@@ -1,0 +1,27 @@
+{
+  "id": "ek-migration",
+  "titel": "Migration",
+  "bereich": "Raum und Gesellschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-migration-01",
+      "frage": "Auswirkungen von Migration auf Herkunftsländer?",
+      "antwort": "Brain Drain (Abwanderung Qualifizierter), Rücküberweisungen (können große Teile des BIP ausmachen), Remigranten bringen Innovationen mit → Entwicklung eigener Industrien.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Migration"
+      ]
+    },
+    {
+      "id": "ek-migration-02",
+      "frage": "Auswirkungen auf Einwanderungsländer?",
+      "antwort": "Stützen die Konjunktur, übernehmen ungewollte Arbeiten, verjüngen die Bevölkerung, stabilisieren soziale Systeme. Aber: Integration ist problematisch, Konflikte zwischen Einheimischen und Zuwanderern.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Migration"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

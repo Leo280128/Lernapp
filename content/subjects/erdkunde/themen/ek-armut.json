@@ -1,0 +1,63 @@
+{
+  "id": "ek-armut",
+  "titel": "Armut und Unterentwicklung",
+  "bereich": "Raum und Gesellschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-armut-01",
+      "frage": "Wie viele Menschen leben in absoluter Armut?",
+      "antwort": "10 % der Weltbevölkerung (weniger als 3,00 US-Dollar pro Tag, PPP).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Armut und Unterentwicklung"
+      ]
+    },
+    {
+      "id": "ek-armut-02",
+      "frage": "Was bedeutet hohe Vulnerabilität?",
+      "antwort": "Verletzbarkeit durch Standortfaktoren wie Naturkatastrophen, Bevölkerungsdichte oder politische Krisen: Unsicherheit, Willkür, Perspektivlosigkeit.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Armut und Unterentwicklung"
+      ]
+    },
+    {
+      "id": "ek-armut-03",
+      "frage": "Was ist der Teufelskreis der Armut?",
+      "antwort": "Ein sich selbst verstärkender Kreislauf, der oft nur von außen aufgebrochen werden kann.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Armut und Unterentwicklung"
+      ]
+    },
+    {
+      "id": "ek-armut-04",
+      "frage": "Was zeigt die Lorenzkurve?",
+      "antwort": "Konzentrationsunterschiede: wie viel Prozent der Bevölkerung wie viel des Gesamteinkommens haben.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Armut und Unterentwicklung"
+      ]
+    },
+    {
+      "id": "ek-armut-05",
+      "frage": "Gini-Koeffizient?",
+      "antwort": "Fläche zwischen Gleichverteilung und Lorenzkurve (0–1): 0 = Gleichverteilung, 1 = komplett ungleich. Je höher, desto ungleicher.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Armut und Unterentwicklung"
+      ]
+    },
+    {
+      "id": "ek-armut-06",
+      "frage": "Ursachen der Unterentwicklung?",
+      "antwort": "Kolonialzeit, Bürgerkrieg, Naturkatastrophen, Korruption, Weltmarktpreise, Klima, medizinische Versorgung, Religion, unvorteilhafter Naturraum.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Armut und Unterentwicklung"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

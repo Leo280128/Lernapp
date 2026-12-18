@@ -24,6 +24,7 @@ function useNavigationsziele() {
   const imFach = faecher.find((f) => f.id === erster)?.id
   const fach = imFach ?? faecher.find((f) => f.id === letztesFach())?.id ?? faecher[0]?.id
   const seite = imFach ? zweiter : erster
+  const mitVersuchen = faecher.find((f) => f.id === (imFach ?? fach))?.themen.some((t) => (t.versuche?.length ?? 0) > 0) ?? false
   const unterseiten = ['statistik', 'suche', 'versuche', 'schwachstellen', 'einstellungen']
 
   const ziele: Ziel[] = [
@@ -34,7 +35,7 @@ function useNavigationsziele() {
     { to: `/${fach}/schwachstellen`, label: 'Schwachstellen', kurz: 'Schwächen', Icon: Target, aktiv: seite === 'schwachstellen' },
     { to: '/einstellungen', label: 'Einstellungen', kurz: 'Optionen', Icon: Settings, aktiv: seite === 'einstellungen' },
   ]
-  return { ziele, imFach, inLernrunde: seite === 'lernen' }
+  return { ziele: ziele.filter((z) => mitVersuchen || z.label !== 'Versuche'), imFach, inLernrunde: seite === 'lernen' }
 }
 
 const pille = 'absolute inset-0 rounded-[15px] border border-accent/35 bg-accent-soft'

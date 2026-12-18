@@ -1,0 +1,54 @@
+{
+  "id": "ek-raumplanung",
+  "titel": "Raumplanung",
+  "bereich": "Raum und Gesellschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-raumplanung-01",
+      "frage": "Was erstellen Raumplaner?",
+      "antwort": "Den Flächennutzungsplan für Stadt oder Gemeinde.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Raumplanung"
+      ]
+    },
+    {
+      "id": "ek-raumplanung-02",
+      "frage": "Handlungsfelder der Raumplanung?",
+      "antwort": "Folgen des demographischen Wandels, Klimawandel und Energiewende, Schutz natürlicher Lebensgrundlagen, leistungsfähige Verkehrsinfrastruktur, Einbindung Deutschlands ins Europa der Regionen, effektive Bürgerbeteiligung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Raumplanung"
+      ]
+    },
+    {
+      "id": "ek-raumplanung-03",
+      "frage": "Ziel der Regional- und Strukturpolitik in Europa?",
+      "antwort": "Ärmere und vom Strukturwandel betroffene Regionen sollen unterstützt werden, Rückstand aufzuholen, da Ressourcen, Infrastruktur, Arbeitsplätze und Wirtschaft ungleich verteilt sind.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Raumplanung"
+      ]
+    },
+    {
+      "id": "ek-raumplanung-04",
+      "frage": "Was besagt die Theorie der zentralen Orte (Christaller)?",
+      "antwort": "Ein Zentrum versorgt das Umland in einem hexagonalen Muster (keine Überschneidungen, keine Lücken), hierarchisches Versorgungssystem.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Raumplanung"
+      ]
+    },
+    {
+      "id": "ek-raumplanung-05",
+      "frage": "Annahmen des idealen Raums bei Christaller?",
+      "antwort": "Produktion, Nachfrage, Produktionsfaktoren und Bevölkerung sind gleichmäßig verteilt; Einkommen, Kaufkraft und Bedürfnisse gleich; Transportkosten proportional zur Entfernung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Raumplanung"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

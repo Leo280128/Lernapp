@@ -1,0 +1,135 @@
+{
+  "id": "ek-entwicklung",
+  "titel": "Entwicklung eines Landes",
+  "bereich": "Raum und Gesellschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-entwicklung-01",
+      "frage": "Wie ordnet man ein Land als Entwicklungs-, Schwellen- oder Industrieland ein?",
+      "antwort": "Mit verschiedenen Entwicklungsindikatoren.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-02",
+      "frage": "Ökonomische Merkmale eines Entwicklungslandes?",
+      "antwort": "Geringe Produktivität, schwaches BNE/BIP, geringes Pro-Kopf-Einkommen und Ungleichverteilung (hoher Gini-Koeffizient), primärer Sektor und informelle Wirtschaft dominieren, einseitige Rohstoffexporte, starke regionale Disparitäten, schwache Infrastruktur.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-03",
+      "frage": "Soziale Merkmale eines Entwicklungslandes?",
+      "antwort": "Hohes Bevölkerungswachstum, geringe Lebenserwartung, geringer Bildungsgrad, schlechte medizinische Versorgung, Benachteiligung von Frauen, viel Subsistenzwirtschaft.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-04",
+      "frage": "Politische und ökologische Merkmale eines Entwicklungslandes?",
+      "antwort": "Politisch: undemokratische Strukturen, Korruption. Ökologisch: Umweltzerstörung (Rodung, Verstädterung), Desertifikation, hohe Belastung in Ballungsräumen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-05",
+      "frage": "BNE vs. BIP?",
+      "antwort": "BNE: Wert aller Güter und Dienstleistungen eines Landes im In- und Ausland. BIP: nur die innerhalb des Landes erzeugten.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-06",
+      "frage": "Was ist PPP (Kaufkraftparität)?",
+      "antwort": "Wie viel man im Land für sein Einkommen kaufen kann.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-07",
+      "frage": "Woraus bestehen Grundbedürfnisse?",
+      "antwort": "Basic needs: Nahrung, Kleidung, Trinkwasser, Wohnraum, medizinische Versorgung. Basic human needs: Bildung, Arbeit, Selbstbestimmung, Partizipation.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-08",
+      "frage": "Woraus setzt sich der HDI zusammen?",
+      "antwort": "Bildung, Gesundheit (Lebenserwartung), Lebensstandard (Pro-Kopf-Einkommen).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-09",
+      "frage": "Was ist der MPI?",
+      "antwort": "Der Index für mehrdimensionale Armut mit 13 Indikatoren.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-10",
+      "frage": "Was sind LDC?",
+      "antwort": "Least Developed Countries: niedriges Pro-Kopf-Einkommen, schlechte Bildung, Gesundheit, Ernährung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-11",
+      "frage": "Was sind LLDC?",
+      "antwort": "Landlocked Developing Countries: ohne Meereszugang, erschwerter Außenhandel.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-12",
+      "frage": "Was sind Schwellenländer?",
+      "antwort": "Länder an der Schwelle zum Industrieland mit steigendem Pro-Kopf-Einkommen, Exporten von Fertigprodukten und Industrieproduktion.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-13",
+      "frage": "Was sind NIC, Kleine Tiger und BRICS?",
+      "antwort": "NIC: Newly Industrializing Countries, hohes BNE, Industrialisierung, gehören zu den Schwellenländern. Kleine Tiger: NIC in Asien. BRICS: aufstrebende Schwellenländer.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    },
+    {
+      "id": "ek-entwicklung-14",
+      "frage": "Was sind Industrieländer?",
+      "antwort": "Länder mit hohem Entwicklungsstand in fast allen Bereichen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Entwicklung eines Landes"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

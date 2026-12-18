@@ -1,0 +1,162 @@
+{
+  "id": "ek-industrie",
+  "titel": "Industrialisierung und Montanindustrie",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-industrie-01",
+      "frage": "Was ist arbeitsintensive Produktion?",
+      "antwort": "Die Arbeit spielt wertmäßig die Hauptrolle und überwiegt das Kapital.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-02",
+      "frage": "Was ist kapitalintensive Produktion?",
+      "antwort": "Der Kostenfaktor Kapital überwiegt den Faktor Arbeit.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-03",
+      "frage": "Was ist Industrialisierung?",
+      "antwort": "Ausbreitung der Industrie und rationellen, arbeitsteiligen Wirtschaftens, von England ausgehend: Mechanisierung der Textilindustrie, neue Transportmittel, steigende Nachfrage nach Stahl und Kohle.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-04",
+      "frage": "Was umfasst die Montanindustrie?",
+      "antwort": "Den Bergbau sowie die Eisen- und Stahlindustrie.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-05",
+      "frage": "Was ist Verbundwirtschaft?",
+      "antwort": "Zur Kosteneinsparung werden Produktionsverbunde gebildet, z. B. Eisenhütten und Stahlwerke nah beieinander.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-06",
+      "frage": "Was ist eine Monostruktur und warum ist sie problematisch?",
+      "antwort": "Ein Gebiet wird von einem Industriezweig beherrscht. Es ist schwer anpassungsfähig und besonders anfällig für strukturelle Krisen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-07",
+      "frage": "Warum geriet die Montanindustrie in die Krise?",
+      "antwort": "Steinkohle wurde durch Erdgas/Erdöl ersetzt, Importkohle und -stahl waren oft billiger (Kohlekrise: Rationalisierung, Zechenschließungen), Stahl wurde durch Kunststoffe ersetzt, Stahl aus Schwellenländern war günstiger (Stahlkrise).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-08",
+      "frage": "Wann begannen Kohle- und Stahlkrise?",
+      "antwort": "Kohlekrise ab 1957, globale Stahlkrise ab 1974.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-09",
+      "frage": "Was ist Diversifizierung bei der Neustrukturierung einer Monostruktur?",
+      "antwort": "Neue Industriezweige werden angesiedelt, neue Erwerbsmöglichkeiten außerhalb der Monostruktur geschaffen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-10",
+      "frage": "Was sind Subventionen in diesem Zusammenhang?",
+      "antwort": "Zur Sicherung von Arbeitsplätzen werden alte Strukturen am Leben erhalten und erst langsam durch Deindustrialisierung abgebaut.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-11",
+      "frage": "Was ist Reindustrialisierung?",
+      "antwort": "Zur Verringerung des Arbeitsplatzverlusts wird in anderen Branchen (Computer-, Medizintechnik, Dienstleistungen) neu industrialisiert.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-12",
+      "frage": "Ruhrgebiet: Probleme beim Strukturwandel?",
+      "antwort": "Großunternehmen mit geringer Risikobereitschaft, negative weiche Standortfaktoren (Image).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-13",
+      "frage": "Ruhrgebiet: Lösungen?",
+      "antwort": "Spezialisierung, Zukunftsbranchen, Tertiärisierung und Quartärisierung (Museen, Bildung, Forschung) → weniger CO₂, bessere lokale Umwelt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-14",
+      "frage": "Wie läuft die Verlagerung in der Textilindustrie ab?",
+      "antwort": "Durch Internationalisierung wandert arbeitsintensive Produktion in Länder mit geringeren Lohnkosten. Durch Rationalisierung, Spezialisierung, Automatisierung und Innovation kann sie in ein Industrieland zurückgeholt werden.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-15",
+      "frage": "Warum ist die Textilindustrie eine Einstiegsindustrie für Entwicklungsländer?",
+      "antwort": "Arbeitsintensiv, geringer Investitionsbedarf, ständige Nachfrage.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-16",
+      "frage": "Textilindustrie in Deutschland: früher und heute?",
+      "antwort": "Früher Wirtschaftsträger im Münsterland und in Mittelgebirgen, heute Wachstum durch technische Textilien.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    },
+    {
+      "id": "ek-industrie-17",
+      "frage": "Nachteile der Auslagerung der Produktion?",
+      "antwort": "Abhängigkeit von Lieferketten, Lieferkosten, CO₂-Preise.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Industrialisierung und Montanindustrie"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

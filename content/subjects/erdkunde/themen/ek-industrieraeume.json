@@ -1,0 +1,135 @@
+{
+  "id": "ek-industrieraeume",
+  "titel": "Innovation und Produktionskonzepte",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-industrieraeume-01",
+      "frage": "Warum ist Innovation wichtig?",
+      "antwort": "Sie ist ein Schlüsselfaktor für Wachstum und Weiterentwicklung und hält Unternehmen im globalen Wettbewerb konkurrenzfähig.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-02",
+      "frage": "Was ist Produktinnovation?",
+      "antwort": "Herstellung neuer Produkte oder Verbesserung vorhandener.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-03",
+      "frage": "Was ist Prozessinnovation?",
+      "antwort": "Neue Produktionsverfahren oder neue Organisation.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-04",
+      "frage": "Was beschreibt die Theorie der langen Wellen?",
+      "antwort": "Die Auswirkung von Innovationen auf wirtschaftlichen Aufschwung und Abschwung. Basisinnovationen wirken global; die Dauer zwischen den Phasen verkürzt sich.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-05",
+      "frage": "Was ist Fordismus?",
+      "antwort": "Senkung der Produktionskosten durch Massenproduktion standardisierter Güter in vielen Arbeitsschritten. Er kann nicht flexibel auf dynamische Nachfrage reagieren.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-06",
+      "frage": "Was ist Postfordismus?",
+      "antwort": "Computergesteuerte Produktionstechnologien reagieren flexibel auf den Markt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-07",
+      "frage": "Was ist die Plattformstrategie?",
+      "antwort": "Für verschiedene Modelle eines Produkts wird dieselbe Plattform verwendet (Kostenersparnis).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-08",
+      "frage": "Was bedeutet Verringerung der Fertigungstiefe?",
+      "antwort": "Der Wertschöpfungsanteil bei der Endmontage sinkt, Einzelteile kommen von Zulieferern. Kosten für Forschung und Entwicklung werden an Zulieferer abgetreten.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-09",
+      "frage": "Was ist Outsourcing?",
+      "antwort": "Produktionsschritte werden ausgelagert und an Drittanbieter vergeben: Kostenersparnis, Konzentration auf Kernaufgaben, aber Verlust von Know-how und Abhängigkeit.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-10",
+      "frage": "Was bedeutet Just in Time?",
+      "antwort": "Teile werden zum Verwendungszeitpunkt angeliefert, auf Lagerhaltung wird verzichtet (rollende Lager).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-11",
+      "frage": "Was ist Industrie 4.0?",
+      "antwort": "Produktionsprozesse werden mit IT und Kommunikationstechnik verbunden, alle Unternehmensbereiche vernetzt: höhere Wirtschaftlichkeit und Flexibilität.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-12",
+      "frage": "Was ist Lean Production?",
+      "antwort": "Entbehrliche Arbeitsschritte werden vermieden, Kosten gespart: günstige Produktion bei hoher Variantenvielfalt, Flexibilität und Qualität. Auch als Lean Administration und Lean Management.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-13",
+      "frage": "Was ist ein Cluster?",
+      "antwort": "Eine räumlich konzentrierte Agglomeration miteinander konkurrierender oder kooperierender Unternehmen und Institutionen benachbarter Wirtschaftszweige, dazu Zulieferer, Forschung, Dienstleister und staatliche Institutionen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    },
+    {
+      "id": "ek-industrieraeume-14",
+      "frage": "Vor- und Nachteil von Clustern?",
+      "antwort": "Cluster-Initiativen fördern Regionen umfassend, intensive Kooperation in der Wertschöpfungskette. Gefahr: Monostruktur.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Innovation und Produktionskonzepte"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

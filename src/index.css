@@ -371,6 +371,24 @@
   opacity: var(--veil, 0.55);
 }
 
+/* Lesefläche: Text liegt nie nackt auf dem bewegten Grund, sondern auf einer
+   ruhigen, matten Glasfläche in der Farbe des Untergrunds. */
+.lese {
+  padding: 1.25rem 1.1rem 1.5rem;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--rim);
+  background: color-mix(in srgb, var(--plane) 78%, transparent);
+  -webkit-backdrop-filter: blur(26px) saturate(1.15);
+  backdrop-filter: blur(26px) saturate(1.15);
+  box-shadow: 0 1px 0 var(--specular) inset, 0 18px 50px -24px rgb(0 0 0 / 0.45);
+}
+@media (min-width: 640px) {
+  .lese { padding: 2rem 2rem 2.25rem; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .lese { background: var(--plane); backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+
 /* Ein Hauch Akzent im Rücken des Seitentitels. */
 .app-shell {
   position: relative;

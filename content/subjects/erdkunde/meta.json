@@ -2,5 +2,30 @@
   "id": "erdkunde",
   "titel": "Erdkunde",
   "reihenfolge": 1,
-  "themen": []
+  "themen": [
+    "ek-druckunterschiede",
+    "ek-passat",
+    "ek-tropen",
+    "ek-savanne",
+    "ek-subtropen",
+    "ek-steppe",
+    "ek-polar-boreal",
+    "ek-landwirtschaft",
+    "ek-sektoren",
+    "ek-industrie",
+    "ek-rohstoffe",
+    "ek-standortfaktoren",
+    "ek-industrieraeume",
+    "ek-globalplayer",
+    "ek-tourismus",
+    "ek-globalisierung",
+    "ek-stadt",
+    "ek-raumplanung",
+    "ek-entwicklung",
+    "ek-armut",
+    "ek-strategien",
+    "ek-naturraum",
+    "ek-migration",
+    "ek-bevoelkerung"
+  ]
 }

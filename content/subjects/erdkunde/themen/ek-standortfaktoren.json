@@ -1,0 +1,90 @@
+{
+  "id": "ek-standortfaktoren",
+  "titel": "Standortfaktoren und Weber",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-standortfaktoren-01",
+      "frage": "Was sind Agglomerationsvorteile?",
+      "antwort": "Kostenvorteile wegen der Nähe zu anderen Betrieben.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Standortfaktoren und Weber"
+      ]
+    },
+    {
+      "id": "ek-standortfaktoren-02",
+      "frage": "Wie hat sich die Bedeutung von Standortfaktoren gewandelt?",
+      "antwort": "Transport und Kommunikation sind viel billiger geworden, Webers Modell ist heute nur noch eingeschränkt anwendbar.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Standortfaktoren und Weber"
+      ]
+    },
+    {
+      "id": "ek-standortfaktoren-03",
+      "frage": "Wo wählt ein Unternehmen nach Weber seinen Standort?",
+      "antwort": "Am Transportkostenminimalpunkt, an dem die Transportkosten aller angelieferten Materialien und die Nähe zum Absatzmarkt minimal sind.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Standortfaktoren und Weber"
+      ]
+    },
+    {
+      "id": "ek-standortfaktoren-04",
+      "frage": "Was ist ein Reingewichtsmaterial?",
+      "antwort": "Das gesamte Materialgewicht geht in das Endprodukt ein.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Standortfaktoren und Weber"
+      ]
+    },
+    {
+      "id": "ek-standortfaktoren-05",
+      "frage": "Was ist ein Totalgewichtsverlustmaterial?",
+      "antwort": "Das gesamte Material wird bei der Produktion aufgebraucht und geht nicht ins Endprodukt ein (z. B. Energieträger).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Standortfaktoren und Weber"
+      ]
+    },
+    {
+      "id": "ek-standortfaktoren-06",
+      "frage": "Was ist ein Teilgewichtsverlustmaterial?",
+      "antwort": "Nur ein Teil des Materials geht ins Endprodukt ein.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Standortfaktoren und Weber"
+      ]
+    },
+    {
+      "id": "ek-standortfaktoren-07",
+      "frage": "Was sind Ubiquitäten?",
+      "antwort": "Überall verfügbare Güter wie Wasser und Luft. Sie beeinflussen die Transportkosten nicht.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Standortfaktoren und Weber"
+      ]
+    },
+    {
+      "id": "ek-standortfaktoren-08",
+      "frage": "Wann nähert sich der Standort dem Abbauort?",
+      "antwort": "Je höher der Anteil der Gewichtsverlustmaterialien, desto näher am Abbauort, da so Transportkosten gespart werden.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Standortfaktoren und Weber"
+      ]
+    },
+    {
+      "id": "ek-standortfaktoren-09",
+      "frage": "Wann kann der Transportkostenminimalpunkt abweichen?",
+      "antwort": "Wenn Lohnkostenersparnisse oder Agglomerationsvorteile überwiegen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Standortfaktoren und Weber"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

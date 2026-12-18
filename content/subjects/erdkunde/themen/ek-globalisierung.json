@@ -1,0 +1,108 @@
+{
+  "id": "ek-globalisierung",
+  "titel": "Globalisierung",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-globalisierung-01",
+      "frage": "Was ist eine ausländische Direktinvestition (ADI)?",
+      "antwort": "Geld, das ausländische Unternehmen im Ausland investieren (Tochterfirmen, Betriebsstätten). Die Region profitiert.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Globalisierung"
+      ]
+    },
+    {
+      "id": "ek-globalisierung-02",
+      "frage": "Was sind Portfolio-Investitionen?",
+      "antwort": "Geldanlage im Ausland mit möglichst gutem Kapitalzins und Risikostreuung. Die Region zieht keinen Profit.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Globalisierung"
+      ]
+    },
+    {
+      "id": "ek-globalisierung-03",
+      "frage": "Was ist Finanzialisierung?",
+      "antwort": "Die weltweite Anhäufung von Portfolio-Investitionen im Vergleich zu ADIs (Realwirtschaft).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Globalisierung"
+      ]
+    },
+    {
+      "id": "ek-globalisierung-04",
+      "frage": "Definition Globalisierung?",
+      "antwort": "Dynamische räumliche und zeitliche Ausdehnung ökonomischer, sozialer und kultureller Praktiken über Staatsgrenzen hinaus.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Globalisierung"
+      ]
+    },
+    {
+      "id": "ek-globalisierung-05",
+      "frage": "Technische Voraussetzungen der Globalisierung?",
+      "antwort": "Bessere Transportmöglichkeiten, schnelle Datenübertragung (weltweiter Devisenhandel), Container (90 % der Tonnage über See, stapelbar, genormt).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Globalisierung"
+      ]
+    },
+    {
+      "id": "ek-globalisierung-06",
+      "frage": "Was ist das Hub-and-Spoke-System?",
+      "antwort": "Effizienzsteigerung durch zentrale Knoten (Hubs) und Endstellen (Spokes). Leerfahrten werden vermieden (günstiger), aber nicht immer direkt (zeitintensiver). Oft Kombination mit Point to Point.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Globalisierung"
+      ]
+    },
+    {
+      "id": "ek-globalisierung-07",
+      "frage": "Politische Voraussetzungen der Globalisierung?",
+      "antwort": "Abbau politischer Handelshindernisse, erleichterter Kapitalverkehr, Freihandelszonen/-abkommen. Folge: niedrige Preise, aber Sorge um Umwelt- und Sozialstandards.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Globalisierung"
+      ]
+    },
+    {
+      "id": "ek-globalisierung-08",
+      "frage": "Was ist Freihandel?",
+      "antwort": "Austausch von Gütern und Dienstleistungen zwischen Ländern ohne Zölle oder Handelsbeschränkungen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Globalisierung"
+      ]
+    },
+    {
+      "id": "ek-globalisierung-09",
+      "frage": "Freihandelszone vs. Freihandelsabkommen?",
+      "antwort": "Zone (ASEAN, NAFTA): Zölle und Steuern innerhalb eines geographischen Bereichs entfallen. Abkommen (CETA, TTIP): Vertrag zwischen Ländern zur beidseitigen Abschaffung von Handelshindernissen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Globalisierung"
+      ]
+    },
+    {
+      "id": "ek-globalisierung-10",
+      "frage": "Wer profitiert von der weltweiten Vernetzung?",
+      "antwort": "Nicht alle gleichermaßen: 4/5 des Welthandels konzentrieren sich auf die Triade (EU, Nordamerika, China, Japan …).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Globalisierung"
+      ]
+    },
+    {
+      "id": "ek-globalisierung-11",
+      "frage": "Idee der Modelle des internationalen Handels?",
+      "antwort": "Jedes Land spezialisiert sich auf das Produkt, das es am besten und günstigsten herstellen kann (Know-how, Arbeitsintensität, Faktorausstattung). Auch bei schlechterer Faktorausstattung lohnt Handel durch höhere Produktvielfalt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Globalisierung"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

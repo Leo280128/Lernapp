@@ -19,8 +19,8 @@ export const knopfSekundaer = `${knopf} border border-line bg-surface`
 
 export function Seite({ children, breit = false }: { children: ReactNode; breit?: boolean }) {
   return (
-    <div className={`view mx-auto w-full ${breit ? 'max-w-5xl' : 'max-w-2xl'} px-5 pt-[env(safe-area-inset-top)] pb-[calc(env(safe-area-inset-bottom)+3rem)]`}>
-      {children}
+    <div className={`mx-auto w-full ${breit ? 'max-w-5xl' : 'max-w-2xl'} px-3 pt-[calc(env(safe-area-inset-top)+0.75rem)] pb-[calc(env(safe-area-inset-bottom)+3rem)] sm:px-5`}>
+      <div className="view lese">{children}</div>
     </div>
   )
 }

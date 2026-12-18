@@ -1,0 +1,108 @@
+{
+  "id": "ek-bevoelkerung",
+  "titel": "Bevölkerungsentwicklung",
+  "bereich": "Raum und Gesellschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-bevoelkerung-01",
+      "frage": "Woraus ergibt sich die Wachstumsrate der Bevölkerung?",
+      "antwort": "Aus Geburtenrate und Sterberate.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Bevölkerungsentwicklung"
+      ]
+    },
+    {
+      "id": "ek-bevoelkerung-02",
+      "frage": "Einflussfaktoren auf Geburten- und Sterberate?",
+      "antwort": "Medizinische Versorgung, Nahrungs-/Trinkwasserversorgung, Sozial- und Rentensysteme (Kinder als Arbeitskraft/Vorsorge), Traditionen/Religion (Ansehen durch Kinderzahl), Bildung und wirtschaftlicher Aufschwung (bessere Aufklärung/Verhütung).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Bevölkerungsentwicklung"
+      ]
+    },
+    {
+      "id": "ek-bevoelkerung-03",
+      "frage": "Welche Rolle spielt die Frau für die Geburtenrate?",
+      "antwort": "Bildungsmöglichkeiten erhöhen das Heiratsalter und verkürzen die Fruchtbarkeitsphase. Zusammen mit Grundbedürfnissen, Verhütung und Aufklärung ergibt sich die Fruchtbarkeitsrate (TFR, Total Fertility Rate).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Bevölkerungsentwicklung"
+      ]
+    },
+    {
+      "id": "ek-bevoelkerung-04",
+      "frage": "Was ist eine demographische Dividende?",
+      "antwort": "Nach schnellem Wachstum wird das Wachstum gebremst, sodass zeitweise weniger zu versorgende Alte und Junge da sind: Viele können arbeiten, die Wirtschaft wird angekurbelt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Bevölkerungsentwicklung"
+      ]
+    },
+    {
+      "id": "ek-bevoelkerung-05",
+      "frage": "Pyramidenform eines Altersstrukturdiagramms?",
+      "antwort": "Starkes Bevölkerungswachstum.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Bevölkerungsentwicklung"
+      ]
+    },
+    {
+      "id": "ek-bevoelkerung-06",
+      "frage": "Glockenform eines Altersstrukturdiagramms?",
+      "antwort": "Ausgleichendes Verhältnis zwischen Geburten- und Sterberate.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Bevölkerungsentwicklung"
+      ]
+    },
+    {
+      "id": "ek-bevoelkerung-07",
+      "frage": "Urnenform eines Altersstrukturdiagramms?",
+      "antwort": "Überalterung und Bevölkerungsrückgang.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Bevölkerungsentwicklung"
+      ]
+    },
+    {
+      "id": "ek-bevoelkerung-08",
+      "frage": "Modell des demographischen Übergangs: Phase I?",
+      "antwort": "Unzureichende Bildung und medizinische Versorgung: hohe Sterberate, Kinder als Lebens- und Altersversicherung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Bevölkerungsentwicklung"
+      ]
+    },
+    {
+      "id": "ek-bevoelkerung-09",
+      "frage": "Modell des demographischen Übergangs: Phase II?",
+      "antwort": "Bessere Entwicklung senkt die Sterberate: Wachstum.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Bevölkerungsentwicklung"
+      ]
+    },
+    {
+      "id": "ek-bevoelkerung-10",
+      "frage": "Modell des demographischen Übergangs: Phase III?",
+      "antwort": "Wirtschaftliche Besserung: bessere Versorgung, Sozial- und Rentensysteme, Aufklärung und Bildung senken die Geburtenrate.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Bevölkerungsentwicklung"
+      ]
+    },
+    {
+      "id": "ek-bevoelkerung-11",
+      "frage": "Modell des demographischen Übergangs: Phase IV?",
+      "antwort": "Geburten- und Sterberate pendeln sich ein, die Gesamtbevölkerung stagniert.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Bevölkerungsentwicklung"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

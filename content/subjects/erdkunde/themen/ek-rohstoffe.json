@@ -1,0 +1,144 @@
+{
+  "id": "ek-rohstoffe",
+  "titel": "Rohstoffe und Energie",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-rohstoffe-01",
+      "frage": "Was sind Ressourcen?",
+      "antwort": "Die gesamte bekannte oder vermutete Menge, die aktuell nicht rentabel abbaubar ist.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-02",
+      "frage": "Was sind Reserven?",
+      "antwort": "Der bekannte Teil, der heute technisch und rentabel abbaubar ist.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-03",
+      "frage": "Wie werden Ressourcen zu Reserven?",
+      "antwort": "Durch steigende Preise und bessere Technik, z. B. bei Ölsanden.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-04",
+      "frage": "Was sagt die Hubbert-Kurve?",
+      "antwort": "Sie schätzt die Verfügbarkeit eines Rohstoffs: Ab dem Fördermaximum (depletion mid-point / Peak Oil) sinkt die Produktion.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-05",
+      "frage": "Was bedeutet Cradle to Cradle?",
+      "antwort": "Rohstoffe fließen nach dem Lebenszyklus eines Produkts vollständig zurück in die Produktion.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-06",
+      "frage": "Was ist das Problem beim Rohstoff Sand?",
+      "antwort": "Er ist nicht regenerierbar. Wüstensand ist zu rund für Beton, daher Import selbst nach Dubai, illegaler Handel.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-07",
+      "frage": "Warum bergen Rohstoffe Konfliktpotenzial?",
+      "antwort": "Globaler Handel ist durch geringe Transportkosten möglich, die Verteilung aber ungleich (Konfliktrohstoffe, z. B. DR Kongo).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-08",
+      "frage": "Was sind primäre Lagerstätten?",
+      "antwort": "Magmatisch: Erzgänge im Gestein.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-09",
+      "frage": "Was sind sekundäre Lagerstätten?",
+      "antwort": "Sedimentär: durch Verwitterung und Erosion umgelagert.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-10",
+      "frage": "Warum steigt der Bedarf an Seltenen Erden und Lithium?",
+      "antwort": "Wegen steigendem Bedarf durch Technik und E-Autos. Gegenmaßnahmen: Ersatzstoffe, Recycling.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-11",
+      "frage": "Was ist Primärenergie?",
+      "antwort": "In der Natur vorliegende Energie (Erdöl, Wasser, Wind, Sonne).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-12",
+      "frage": "Was ist Sekundärenergie?",
+      "antwort": "Durch Umwandlung nutzbar gemachte Energie, z. B. Strom aus Wasserkraft.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-13",
+      "frage": "Wie entwickelte sich die Energienutzung?",
+      "antwort": "Holz und Torf → Kohle → Mineralöl. Die Nachfrage wächst mit Wirtschaft und Lebensstandard.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-14",
+      "frage": "Wie stark wächst der Energiebedarf?",
+      "antwort": "Um ca. 2,5 % pro Jahr.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    },
+    {
+      "id": "ek-rohstoffe-15",
+      "frage": "Wie wirkt die Industrialisierung der Entwicklungs- und Schwellenländer auf den Rohstoffverbrauch?",
+      "antwort": "Sie erhöht ihn, daher ist nachhaltige Nutzung nötig.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Rohstoffe und Energie"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,99 @@
+{
+  "id": "ek-tropen",
+  "titel": "Immerfeuchte Tropen",
+  "bereich": "Ökozonen und ihre Nutzung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-tropen-01",
+      "frage": "Wo liegen die immerfeuchten Tropen?",
+      "antwort": "Zwischen den Wendekreisen, also 23,5° S – 23,5° N.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Immerfeuchte Tropen"
+      ]
+    },
+    {
+      "id": "ek-tropen-02",
+      "frage": "Wie ist das Klima der immerfeuchten Tropen?",
+      "antwort": "Tageszeitenklima (25–30 °C), also Isothermie. Gleich lange, sonnenreiche Tage, täglicher Zenitalregen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Immerfeuchte Tropen"
+      ]
+    },
+    {
+      "id": "ek-tropen-03",
+      "frage": "Was passiert mit der Temperaturamplitude zu den Wendekreisen hin?",
+      "antwort": "Sie nimmt zu.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Immerfeuchte Tropen"
+      ]
+    },
+    {
+      "id": "ek-tropen-04",
+      "frage": "Warum sind die Böden in den Tropen schlecht, obwohl Niederschlag und Wärme günstig sind?",
+      "antwort": "Wegen starker chemischer Verwitterung ist das Ausgangsgestein schon sehr zersetzt. Durch Kaolinit kann der Boden keine Nährstoffe speichern, die Humusschicht ist gering, die Nährstoffkreisläufe sind instabil.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Immerfeuchte Tropen"
+      ]
+    },
+    {
+      "id": "ek-tropen-05",
+      "frage": "Wie erhalten Pflanzen in den Tropen ihre Nährstoffe?",
+      "antwort": "Nur über die Symbiose mit Mykorrhiza.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Immerfeuchte Tropen"
+      ]
+    },
+    {
+      "id": "ek-tropen-06",
+      "frage": "Was ist Wanderfeldbau (Shifting Cultivation)?",
+      "antwort": "Das Anbaugebiet wird im jährlichen Wechsel gewechselt, der Boden laugt nach der Brandrodung aus (2–5 Jahre).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Immerfeuchte Tropen"
+      ]
+    },
+    {
+      "id": "ek-tropen-07",
+      "frage": "Nachteile des Wanderfeldbaus?",
+      "antwort": "Nicht nachhaltig, nicht produktiv, Brandrodung, viel Flächennutzung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Immerfeuchte Tropen"
+      ]
+    },
+    {
+      "id": "ek-tropen-08",
+      "frage": "Was ist Monokultur / Plantagenwirtschaft?",
+      "antwort": "Auf großen Gebieten wird nur eine Pflanzenart angebaut.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Immerfeuchte Tropen"
+      ]
+    },
+    {
+      "id": "ek-tropen-09",
+      "frage": "Vor- und Nachteile der Plantagenwirtschaft?",
+      "antwort": "Hohe Produktivität. Aber: Ausbeutung von Arbeitskräften, Wertschöpfung und Gewinne gehen oft ins Ausland, Anfälligkeit für Schädlinge, Ökosysteme werden gestört (kein CO₂-Sink, sondern Source).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Immerfeuchte Tropen"
+      ]
+    },
+    {
+      "id": "ek-tropen-10",
+      "frage": "Was ist Ecofarming?",
+      "antwort": "Der Wald wird standortgerecht nachhaltig genutzt, mehrere Pflanzen leben in Symbiose. Nährstoffkreisläufe bleiben erhalten, die Bodenfruchtbarkeit steigt, gute sozioökonomische Verhältnisse.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Immerfeuchte Tropen"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ek-savanne",
+  "titel": "Sommerfeuchte Tropen / Savanne",
+  "bereich": "Ökozonen und ihre Nutzung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-savanne-01",
+      "frage": "Wo liegen die sommerfeuchten Tropen / Savannen?",
+      "antwort": "Zwischen den Tropen und den Wendekreisen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Sommerfeuchte Tropen / Savanne"
+      ]
+    },
+    {
+      "id": "ek-savanne-02",
+      "frage": "Was kennzeichnet das Klima der Savanne?",
+      "antwort": "Ausgeprägte Saisonalität: Regenzeit im Sommer, Trockenzeit im Winter. Die Temperaturamplitude ist höher als in den Tropen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Sommerfeuchte Tropen / Savanne"
+      ]
+    },
+    {
+      "id": "ek-savanne-03",
+      "frage": "Wie verändern sich Böden und Niederschlag mit der Entfernung zu den Tropen?",
+      "antwort": "Die Böden werden besser, die Niederschläge nehmen ab.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Sommerfeuchte Tropen / Savanne"
+      ]
+    },
+    {
+      "id": "ek-savanne-04",
+      "frage": "Wie wird die Savanne landwirtschaftlich genutzt?",
+      "antwort": "Nutzpflanzen und Cash Crops im Regen-/Trockenfeldbau, teils Bewässerungsfeldbau. Intensive Nutzung der feuchten Gebiete, extensive Viehwirtschaft in den trockeneren.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Sommerfeuchte Tropen / Savanne"
+      ]
+    },
+    {
+      "id": "ek-savanne-05",
+      "frage": "Was ist Landwechselwirtschaft?",
+      "antwort": "Eine Art des stationären Wanderfeldbaus mit Nutzung von Brachezeiten, die durch Düngung und Bewässerung verkürzt werden können.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Sommerfeuchte Tropen / Savanne"
+      ]
+    },
+    {
+      "id": "ek-savanne-06",
+      "frage": "Was ist die Grüne Revolution?",
+      "antwort": "Steigerung der landwirtschaftlichen Produktivität in Schwellen- und Entwicklungsländern bei wachsender Weltbevölkerung: Hybridsaatgut (polyploid), Dünge- und Pflanzenschutzmittel, Bewässerungswirtschaft.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Sommerfeuchte Tropen / Savanne"
+      ]
+    },
+    {
+      "id": "ek-savanne-07",
+      "frage": "Was ist Desertifikation?",
+      "antwort": "Durch Überweidung oder intensive Landwirtschaft ohne Erosionsschutz und passende Bewässerung wird der Boden übernutzt und degradiert. Boden, Vegetation und Wasser werden zerstört.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Sommerfeuchte Tropen / Savanne"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

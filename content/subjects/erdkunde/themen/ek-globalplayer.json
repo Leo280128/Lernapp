@@ -1,0 +1,99 @@
+{
+  "id": "ek-globalplayer",
+  "titel": "Global Player und Sonderwirtschaftszonen",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-globalplayer-01",
+      "frage": "Was ist ein Global Player?",
+      "antwort": "Ein multinationales Unternehmen mit großem ökonomischem und politischem Einfluss.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Global Player und Sonderwirtschaftszonen"
+      ]
+    },
+    {
+      "id": "ek-globalplayer-02",
+      "frage": "Was ist Global Sourcing?",
+      "antwort": "Weltweite Nutzung von Produktionsstätten, Arbeitskräften, Rohstoffen und Dienstleistungen, um langfristig Wettbewerbsvorteile zu schaffen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Global Player und Sonderwirtschaftszonen"
+      ]
+    },
+    {
+      "id": "ek-globalplayer-03",
+      "frage": "Was ist ein Joint Venture?",
+      "antwort": "Zusammenlegung zweier Unternehmen in ein Gemeinschaftsunternehmen: Teilen von Know-how.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Global Player und Sonderwirtschaftszonen"
+      ]
+    },
+    {
+      "id": "ek-globalplayer-04",
+      "frage": "Was ist eine Sonderwirtschaftszone (SWZ) / Exportproduktionszone?",
+      "antwort": "Ein abgegrenztes, meist gesichertes Gebiet mit zoll-, steuer- und rechtlichen Sonderbestimmungen für Güter, die nicht in den inländischen Warenverkehr gelangen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Global Player und Sonderwirtschaftszonen"
+      ]
+    },
+    {
+      "id": "ek-globalplayer-05",
+      "frage": "Wie locken SWZs ADIs an?",
+      "antwort": "Infrastruktur (Warenverkehr, Forschung), Steuerbefreiungen auf Im- und Exporte, eingeschränktes Arbeitsrecht.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Global Player und Sonderwirtschaftszonen"
+      ]
+    },
+    {
+      "id": "ek-globalplayer-06",
+      "frage": "Was verlagern Global Player in SWZs?",
+      "antwort": "Arbeitsintensive Prozesse.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Global Player und Sonderwirtschaftszonen"
+      ]
+    },
+    {
+      "id": "ek-globalplayer-07",
+      "frage": "Welchen Nutzen haben SWZs für ein Land?",
+      "antwort": "Wachstumsimpulse, neue Arbeitsplätze, Zugang zu Know-how.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Global Player und Sonderwirtschaftszonen"
+      ]
+    },
+    {
+      "id": "ek-globalplayer-08",
+      "frage": "Welche branchenspezifischen SWZs gibt es?",
+      "antwort": "IT-Zone, Industriezone, Finanzdienstleistungszone.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Global Player und Sonderwirtschaftszonen"
+      ]
+    },
+    {
+      "id": "ek-globalplayer-09",
+      "frage": "Was ist eine Freihandelszone (FTZ)?",
+      "antwort": "Anderes Wort für Sonderwirtschaftszone; bezeichnet auch Abkommen zwischen Ländern, die Handelshemmnisse senken.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Global Player und Sonderwirtschaftszonen"
+      ]
+    },
+    {
+      "id": "ek-globalplayer-10",
+      "frage": "Was ist ein virtuelles Unternehmen?",
+      "antwort": "Ein zeitlich begrenztes, über das Internet verbundenes Netzwerk aus Unternehmen, Zulieferern und Kunden. Jeder Partner bringt für einen Auftrag seine Spezialleistung ein, danach löst es sich auf.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Global Player und Sonderwirtschaftszonen"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

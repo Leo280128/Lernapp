@@ -1,0 +1,90 @@
+{
+  "id": "ek-druckunterschiede",
+  "titel": "Druckunterschiede und Jetstream",
+  "bereich": "Geofaktoren · Klima",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-druckunterschiede-01",
+      "frage": "Wie entstehen Luftdruckunterschiede?",
+      "antwort": "Temperaturunterschiede führen zu Luftdruckunterschieden: Die Luft ist in gleicher Höhe leichter oder schwerer.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Druckunterschiede und Jetstream"
+      ]
+    },
+    {
+      "id": "ek-druckunterschiede-02",
+      "frage": "Was passiert, wenn sich der Boden erwärmt?",
+      "antwort": "Die Luft erwärmt sich und steigt auf. Unten entsteht ein Tief, in der Höhe ein Hoch.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Druckunterschiede und Jetstream"
+      ]
+    },
+    {
+      "id": "ek-druckunterschiede-03",
+      "frage": "Was passiert, wenn Luft absinkt?",
+      "antwort": "Unten entsteht ein Hoch, oben ein Tief.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Druckunterschiede und Jetstream"
+      ]
+    },
+    {
+      "id": "ek-druckunterschiede-04",
+      "frage": "Was bildet sich in den warmen Tropen durch den erwärmten Boden?",
+      "antwort": "Die äquatoriale Tiefdruckrinne am Boden und ein Hochdruck in der Höhe.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Druckunterschiede und Jetstream"
+      ]
+    },
+    {
+      "id": "ek-druckunterschiede-05",
+      "frage": "Was steht der Tiefdruckrinne gegenüber?",
+      "antwort": "Das polare Kältehoch am Boden und die hohen Tiefdruckgebiete in der Höhe.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Druckunterschiede und Jetstream"
+      ]
+    },
+    {
+      "id": "ek-druckunterschiede-06",
+      "frage": "Wo findet der Ausgleich zwischen polarer Kaltluft und tropischer Warmluft statt?",
+      "antwort": "In der planetarischen Frontalzone (35–60° N/S).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Druckunterschiede und Jetstream"
+      ]
+    },
+    {
+      "id": "ek-druckunterschiede-07",
+      "frage": "Wie strömt die Luft in der Höhe und am Boden in der Frontalzone?",
+      "antwort": "In der Höhe polwärts, unten äquatorwärts (Ausgleichsströmungen).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Druckunterschiede und Jetstream"
+      ]
+    },
+    {
+      "id": "ek-druckunterschiede-08",
+      "frage": "Wie lenkt die Corioliskraft die Höhenwinde ab?",
+      "antwort": "Auf der Nordhalbkugel nach rechts, auf der Südhalbkugel nach links. So entsteht ein beständiger Westwindgürtel: der Jetstream.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Druckunterschiede und Jetstream"
+      ]
+    },
+    {
+      "id": "ek-druckunterschiede-09",
+      "frage": "Was sind Zyklonen im Zusammenhang mit dem Jetstream?",
+      "antwort": "Mäander sind Abschnürungen des Jetstream. Es entstehen Tiefdruckgebiete (Luft steigt auf) und Hochdruckgebiete (Luft staut sich unten).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Druckunterschiede und Jetstream"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

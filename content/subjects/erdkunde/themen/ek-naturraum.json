@@ -1,0 +1,117 @@
+{
+  "id": "ek-naturraum",
+  "titel": "Naturraum- und Länderanalyse",
+  "bereich": "Raum und Gesellschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-naturraum-01",
+      "frage": "Ziel der Naturraumanalyse?",
+      "antwort": "Welche Voraussetzungen der Naturraum für eine mögliche Entwicklung des Landes bietet.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Naturraum- und Länderanalyse"
+      ]
+    },
+    {
+      "id": "ek-naturraum-02",
+      "frage": "Was prüft man bei der Lage?",
+      "antwort": "Kontinent, Gradnetz und Halbkugel; Land, Lage im Land, Nachbarstädte; Landlocked? Küstenlage (Fischfang, Handelsinfrastruktur)? Relief, Höhenlage, Nord-Süd-/West-Ost-Erstreckung, Klimazone, Hydrologie.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Naturraum- und Länderanalyse"
+      ]
+    },
+    {
+      "id": "ek-naturraum-03",
+      "frage": "Welche Fragen stellt man zu Klima, Relief und Hydrologie?",
+      "antwort": "Klima: Wo herrscht welche Klimazone, welche Winde (Passat)? Relief: Erlaubt es Erschließung? Hydrologie: Was erlauben die Niederschläge, woher kommen sie?",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Naturraum- und Länderanalyse"
+      ]
+    },
+    {
+      "id": "ek-naturraum-04",
+      "frage": "Welche Fragen stellt man zu Vegetation, Bodenschätzen und Böden?",
+      "antwort": "Vegetation: Zone, Rohstoffe, Anbau? Bodenschätze: Ist das Land reich daran? Böden: Eignung für die Landwirtschaft, was kann angebaut werden?",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Naturraum- und Länderanalyse"
+      ]
+    },
+    {
+      "id": "ek-naturraum-05",
+      "frage": "Was gehört zur wirtschaftlichen Analyse?",
+      "antwort": "Naturraum im Blick auf wirtschaftliche Entwicklung, politische Lage, SWZs, angrenzende Länder.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Naturraum- und Länderanalyse"
+      ]
+    },
+    {
+      "id": "ek-naturraum-06",
+      "frage": "Aufbau einer Länderanalyse?",
+      "antwort": "1. Einordnung und Lage, 2. Physische Geografie, 3. Klima, 4. Bevölkerung und Infrastruktur, 5. Landwirtschaft und Böden, 6. Wirtschaft und Industrie, 7. Einordnung in EL, SL oder IL. Bei jedem Punkt Folgen ableiten: Lage → Klima → Vegetation und Landwirtschaft → Wirtschaft.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Naturraum- und Länderanalyse"
+      ]
+    },
+    {
+      "id": "ek-naturraum-07",
+      "frage": "Beispiel Südafrika: Lage und Klima?",
+      "antwort": "ca. 22–35° S und 16–33° O, Atlantik im Westen, Indischer Ozean im Osten, Drakensberge im Osten. Westen arid (Wüste, Halbwüste, Steppe), Osten feuchter durch Passat vom Indischen Ozean und Steigungsregen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Naturraum- und Länderanalyse"
+      ]
+    },
+    {
+      "id": "ek-naturraum-08",
+      "frage": "Beispiel Südafrika: Wirtschaft?",
+      "antwort": "Bevölkerung, Industrie und Verkehrsnetz stark um Johannesburg, Obst und Zitrusfrüchte im Südwesten.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Naturraum- und Länderanalyse"
+      ]
+    },
+    {
+      "id": "ek-naturraum-09",
+      "frage": "Beispiel Südsudan: Gunstfaktoren?",
+      "antwort": "Flüsse zur Bewässerung, Feuchtsavanne im Süden.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Naturraum- und Länderanalyse"
+      ]
+    },
+    {
+      "id": "ek-naturraum-10",
+      "frage": "Beispiel Südsudan: Ungunstfaktoren?",
+      "antwort": "Landlocked, Trockenheit, kaum Schienen und Industrie, regionale Disparität, über 33 % Unterernährung, bad governance.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Naturraum- und Länderanalyse"
+      ]
+    },
+    {
+      "id": "ek-naturraum-11",
+      "frage": "Beispiel Honduras: Gunstfaktor?",
+      "antwort": "Lange Nordküste: Anschluss an den Weltmarkt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Naturraum- und Länderanalyse"
+      ]
+    },
+    {
+      "id": "ek-naturraum-12",
+      "frage": "Was zeigt ein Thermoisoplethendiagramm?",
+      "antwort": "Die x-Achse zeigt die Monate, die y-Achse die Uhrzeit eines Tages.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Naturraum- und Länderanalyse"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

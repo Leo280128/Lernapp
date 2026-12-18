@@ -1,0 +1,297 @@
+{
+  "id": "ek-stadt",
+  "titel": "Stadt und Land",
+  "bereich": "Raum und Gesellschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-stadt-01",
+      "frage": "Statistischer Stadtbegriff?",
+      "antwort": "Einwohnerzahl.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-02",
+      "frage": "Funktionsräumlicher Stadtbegriff?",
+      "antwort": "Daseinsgrundfunktion des Gebietes.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-03",
+      "frage": "Historisch-juristischer Stadtbegriff?",
+      "antwort": "Bauliche Kriterien, Bebauungsdichte, Beschäftigungsanteil.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-04",
+      "frage": "Soziologischer Stadtbegriff?",
+      "antwort": "Ethnische/soziokulturelle Diversität, Haushaltsformen (Single/Familie).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-05",
+      "frage": "Geographischer Stadtbegriff?",
+      "antwort": "Einwohnerzahl, Geschlossenheit der Siedlung, Bebauungsdichte, funktionale und sozialräumliche Gliederung, Bevölkerungsentwicklung, Arbeitsplatzdichte, Einpendlerüberschuss, Bevölkerungsverteilung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-06",
+      "frage": "Gunst-/Ungunstfaktoren für Siedlungen?",
+      "antwort": "Wirtschaftlich (Ressourcen), klimatisch (Extremtemperaturen, Niederschlag, Vegetationsperiode), geomorphologisch-pedologisch (Relief, Bewaldung, Bodenfruchtbarkeit, Höhenlage), logistisch (Zugänglichkeit, Transport).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-07",
+      "frage": "Urbanisierung vs. Verstädterung?",
+      "antwort": "Urbanisierung: Ausbreitung städtischer Lebensweise (qualitativ). Verstädterung: Zunahme der Stadtbevölkerung (quantitativ).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-08",
+      "frage": "Was ist Suburbanisierung?",
+      "antwort": "Das Umland wächst auf Kosten der Kernstadt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-09",
+      "frage": "Was ist Segregation?",
+      "antwort": "Soziale Umstrukturierung der Bevölkerung in soziokulturell/ethnisch homogene Stadtteile.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-10",
+      "frage": "Arten der Segregation?",
+      "antwort": "Sozial/Armut (nach Einkommen), demographisch (nach Alter), ethnisch (nach Ethnie).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-11",
+      "frage": "Vor- und Nachteile ethnischer Segregation?",
+      "antwort": "− Gefahr von Parallelgesellschaft und erschwertem Austausch. + Infrastruktur aus gleichen Interessen, Bindeglied zwischen alter und neuer Heimat, Integrationshilfe.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-12",
+      "frage": "Was ist Gentrifizierung?",
+      "antwort": "Sozioökonomischer Wandel eines unattraktiven Wohnviertels: Aufwertung, Mieten steigen, die ursprünglichen Bewohner werden verdrängt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-13",
+      "frage": "Wer sind Gentrifier und Pioniere?",
+      "antwort": "Gentrifier: Haushalte mit überdurchschnittlichem Einkommen ohne Kinder (DINKS). Pioniere: junge, hoch gebildete Personen mit wenig Geld, die Wohnraum aufwerten.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-14",
+      "frage": "Ablauf der Gentrifizierung?",
+      "antwort": "Experimentierphase (Pioniere) → Expansionsphase (mehr Pioniere, Umfeld ändert sich) → Expansionsphase II (Gentrifier kaufen Eigentumswohnungen, verdrängen Bewohner und Pioniere) → Stagnationsphase (saniert, Urbewohner fast alle verdrängt).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-15",
+      "frage": "Was ist ein Agglomerationsraum?",
+      "antwort": "Ballungsraum aus mehreren zusammengewachsenen Siedlungen mit hoher Siedlungsdichte.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-16",
+      "frage": "Was ist Metropolisierung?",
+      "antwort": "Vergroßstädterung führt zu räumlicher Disparität (Gefälle Großstadt–Umland), Polarisierung und Marginalisierung von Teilen der Bevölkerung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-17",
+      "frage": "Was ist eine Metropole?",
+      "antwort": "Eine Stadt, die in einer Region andere Städte wirtschaftlich, demographisch und soziokulturell überragt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-18",
+      "frage": "Was ist eine Primate City?",
+      "antwort": "Eine Stadt mit überproportionalem Einwohnerzuwachs gegenüber anderen (Primacy Index > 2, Verhältnis 1. zu 2. größter Stadt). Funktionale Primacy: Politik, Verwaltung, Wirtschaft konzentrieren sich.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-19",
+      "frage": "Megastadt und Metastadt?",
+      "antwort": "Megastadt: über 10 Mio. Einwohner. Metastadt: über 20 Mio.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-20",
+      "frage": "Was ist die Kernstadt?",
+      "antwort": "Die Stadt nach ihrer Verwaltungsgrenze bemessen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-21",
+      "frage": "Was ist Amerikanisierung im Stadtbild?",
+      "antwort": "Entstehen von Skylines nach amerikanischem Vorbild in Metropolen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-22",
+      "frage": "Verstädterungsgrad vs. Verstädterungsrate?",
+      "antwort": "Grad: Anteil der Stadtbevölkerung. Rate: Tempo der Zunahme.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-23",
+      "frage": "Wo wachsen Städte am schnellsten?",
+      "antwort": "Es gibt 33 Megastädte, vor allem im globalen Süden; das schnellste Wachstum haben Städte mit 500 000 bis 1 Mio. Einwohnern.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-24",
+      "frage": "Chancen von Millionenstädten?",
+      "antwort": "Bildung, Innovation, Agglomerationsvorteile, geringer Flächenverbrauch pro Kopf.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-25",
+      "frage": "Risiken von Millionenstädten?",
+      "antwort": "Slums, Fragmentierung, knappes Wasser und Energie, hohe Vulnerabilität, überforderte Regierungen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-26",
+      "frage": "Was bedeutet „Primacy verstärkt sich selbst“?",
+      "antwort": "Zuzug von Menschen und Unternehmen führt zur Marginalisierung anderer Städte.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-27",
+      "frage": "Was ist das Stadt-Land-Kontinuum?",
+      "antwort": "Der fließende Übergang zwischen Stadt und Land.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-28",
+      "frage": "Teufelskreis ländlicher Räume in Deutschland?",
+      "antwort": "Abwanderung und Alterung → weniger Kaufkraft → Dienstleister gehen → Infrastruktur pro Kopf teurer.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-29",
+      "frage": "Was ist die City?",
+      "antwort": "Das Hauptgeschäftszentrum: langfristiger Bedarf, Banken, Hotels, hohe Pendlerströme; Passantenfrequenz als Indikator.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-30",
+      "frage": "Was ist Filialisierung?",
+      "antwort": "Individuelle Geschäfte werden durch Ketten ersetzt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-31",
+      "frage": "Was sind Gated Communities?",
+      "antwort": "Bewachte Viertel der Reichen, extreme Form der Fragmentierung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    },
+    {
+      "id": "ek-stadt-32",
+      "frage": "Was kennzeichnet den Stadtrand?",
+      "antwort": "Großwohnsiedlungen der 60er/70er, Quantität vor Qualität: Schlafstädte, Segregation, heute teils Leerstand und Rückbau.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Stadt und Land"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,135 @@
+{
+  "id": "ek-polar-boreal",
+  "titel": "Polare und Boreale Zone",
+  "bereich": "Ökozonen und ihre Nutzung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-polar-boreal-01",
+      "frage": "Was umfasst die Polare Zone?",
+      "antwort": "Die Polarkreise vom Pol bis 66,5° S bzw. N. Genau eingrenzen lässt sie sich nicht.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-02",
+      "frage": "Was bedeuten Polartag und Polarnacht?",
+      "antwort": "24 h Helligkeit am 21.06. und 24 h Dunkelheit am 21.12., extrem gegensätzliche Umweltbedingungen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-03",
+      "frage": "Wie entstehen das Polarhoch und das Höhentief?",
+      "antwort": "Auskühlende Eismassen lassen Luftmassen absinken: Es entsteht ein dünnes, stabiles Polarhoch. Darüber bildet sich ein Höhentief als Endglied der planetarischen Druckverhältnisse.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-04",
+      "frage": "Wie hoch ist der Niederschlag in der Polaren Zone?",
+      "antwort": "Unter 100 mm durch absinkende Luftmassen und Ostwinde.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-05",
+      "frage": "Was ist thermisches/solares Klima?",
+      "antwort": "Im Gegensatz zum Jahreszeitenklima prägen starke tageszeitliche Klimaelemente (Sonne) das Klima, vor allem die Temperatur.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-06",
+      "frage": "Was ist die Polare Eiswüste?",
+      "antwort": "Der polwärtige Teil, die Polare Kältewüste: keine hohe Vegetation, keine Bodenbildung.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-07",
+      "frage": "Was ist die Polare Frostschutzzone?",
+      "antwort": "Gebiet mit Gesteinsschutt und nur spärlicher Vegetation in geschützten Lagen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-08",
+      "frage": "Was bedeutet Anökumene?",
+      "antwort": "Für Menschen nicht bewohn- und nutzbarer Bereich: Eiswüste und Frostschutzzone. Die Tundra gehört dagegen zur Ökumene.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-09",
+      "frage": "Was kennzeichnet die Subpolare Tundrenzone?",
+      "antwort": "Baumlose Hügellandschaft (polare Kältesteppe), an der Grenze zur Frostschutzzone inselhafte Vegetation, äquatorwärts Übergang in den Borealen Nadelwald. Permafrost, nach Süden abnehmend.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-10",
+      "frage": "Was ist die Boreale Zone?",
+      "antwort": "Ein 700–2000 km breiter Waldgürtel an der Tundra, nur auf der Nordhalbkugel (im Süden fehlen Landmassen in entsprechender Breite).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-11",
+      "frage": "Welche Ressourcen werden in der Borealen Zone genutzt?",
+      "antwort": "Holz, Torf, Wasser, Erdöl, Erdgas, Erze: ein wertvoller Ergänzungsraum für die Mittelbreiten.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-12",
+      "frage": "Was begrenzt die Industrie in der Borealen Zone?",
+      "antwort": "Entfernung, schwierige Erschließung und langsamer Transport.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-13",
+      "frage": "Warum ist die Ressourcennutzung der Borealen Zone nicht nachhaltig?",
+      "antwort": "Riesige Bodenbewegungen, Erdgasexplosionen, Bodenvergiftung, Erdölförderung; heimischen Völkern wird die Lebensgrundlage entzogen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    },
+    {
+      "id": "ek-polar-boreal-14",
+      "frage": "Warum sind die Ressourcen der Antarktis bisher ungenutzt?",
+      "antwort": "Der unbefristete Antarktisvertrag mit Umweltschutzprotokoll verbietet den Rohstoffabbau (ab 2048 kann das Protokoll leichter überprüft werden).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Polare und Boreale Zone"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

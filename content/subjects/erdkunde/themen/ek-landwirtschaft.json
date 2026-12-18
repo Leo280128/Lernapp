@@ -1,0 +1,45 @@
+{
+  "id": "ek-landwirtschaft",
+  "titel": "Landwirtschaft",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-landwirtschaft-01",
+      "frage": "Was ist Agrobusiness?",
+      "antwort": "Ein Produktionssystem, das alle drei Wirtschaftssektoren umfasst.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Landwirtschaft"
+      ]
+    },
+    {
+      "id": "ek-landwirtschaft-02",
+      "frage": "Was ist Subsistenzwirtschaft?",
+      "antwort": "Anbau ausschließlich für den Eigenbedarf.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Landwirtschaft"
+      ]
+    },
+    {
+      "id": "ek-landwirtschaft-03",
+      "frage": "Was ist intensive Landwirtschaft?",
+      "antwort": "Mit dem höchstmöglichen Einsatz von Produktionsmitteln wird maximaler Gewinn erstrebt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Landwirtschaft"
+      ]
+    },
+    {
+      "id": "ek-landwirtschaft-04",
+      "frage": "Was ist extensive Landwirtschaft?",
+      "antwort": "Mit geringem Einsatz von Produktionsmitteln wird möglichst gewinnbringend produziert.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Landwirtschaft"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

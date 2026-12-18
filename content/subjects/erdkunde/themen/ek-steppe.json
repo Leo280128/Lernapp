@@ -1,0 +1,126 @@
+{
+  "id": "ek-steppe",
+  "titel": "Steppe",
+  "bereich": "Ökozonen und ihre Nutzung",
+  "baustein": "pflicht",
+  "karten": [
+    {
+      "id": "ek-steppe-01",
+      "frage": "Wo befindet sich die Steppe?",
+      "antwort": "In den trockenen kontinentalen oder niederschlagsarmen Regionen der gemäßigten Breiten.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    },
+    {
+      "id": "ek-steppe-02",
+      "frage": "Was ist eine Primärsteppe?",
+      "antwort": "Wassermangel durch Leelage zum Gebirge oder durch Temperaturen unter 0 °C (Permafrost) mit kontinentalem Klima.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    },
+    {
+      "id": "ek-steppe-03",
+      "frage": "Was ist eine Sekundärsteppe?",
+      "antwort": "An waldfähigen Orten wird Baumwuchs durch anthropogene Einflüsse (starke Viehwirtschaft, Rodung) verhindert.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    },
+    {
+      "id": "ek-steppe-04",
+      "frage": "Was ist eine Substratsteppe?",
+      "antwort": "Die spärliche Vegetation ist nicht klimatisch, sondern durch mangelhafte Bodenbedingungen bedingt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    },
+    {
+      "id": "ek-steppe-05",
+      "frage": "Welche Formen der Steppe gibt es?",
+      "antwort": "Langgrassteppe/Feuchtsteppe (bis 2 m), Mischgrassteppe (Übergang), Kurzgrassteppe/Trockensteppe (bis 40 cm, geschützt in Büschen, Sukkulenten).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    },
+    {
+      "id": "ek-steppe-06",
+      "frage": "Welche Übergangsbereiche hat die Steppe?",
+      "antwort": "Nach der Feuchtsteppe folgt die Waldsteppe, äquatorwärts jenseits der Trockensteppe die Wüstensteppe.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    },
+    {
+      "id": "ek-steppe-07",
+      "frage": "Welche Klimafolgen haben Leelage und Kontinentalität?",
+      "antwort": "Extremer Temperaturgang, Wassermangel und Niederschlagsdefizit, hohe Jahrestemperaturamplitude.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    },
+    {
+      "id": "ek-steppe-08",
+      "frage": "Folgen des Steppenklimas?",
+      "antwort": "Vegetationsperiode höchstens 5 Monate, episodische Wasserflüsse, Dürrestress durch Niederschlagsvariabilität, seltener Starkregen im Sommer (Erosion).",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    },
+    {
+      "id": "ek-steppe-09",
+      "frage": "Welches Bodenproblem tritt in der Steppe auf?",
+      "antwort": "In der trockenen, heißen Zeit kann es wie in der Wüste zu Salzkrustenbildung kommen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    },
+    {
+      "id": "ek-steppe-10",
+      "frage": "Was ist Ranching?",
+      "antwort": "Gewinnorientierter, großbetrieblicher, extensiver Weidebetrieb in den Steppen.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    },
+    {
+      "id": "ek-steppe-11",
+      "frage": "Was ist Dry Farming?",
+      "antwort": "Extensiver Getreideanbau ab einer Niederschlagsgrenze von 500 mm. Durch Brachezeiten kann der Boden Feuchtigkeit anreichern, weil die Transpiration der Pflanzen wegfällt.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    },
+    {
+      "id": "ek-steppe-12",
+      "frage": "Was ist das Dust-Bowl-Syndrom?",
+      "antwort": "Wegen der Brachezeiten ist der trockene Boden im Sommer dem Starkregen ausgeliefert, große Brachflächen erodieren.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    },
+    {
+      "id": "ek-steppe-13",
+      "frage": "Gegenmaßnahmen gegen das Dust-Bowl-Syndrom?",
+      "antwort": "Knappe Wassermengen intensiver nutzen, erosionshemmende Bodenbearbeitung anwenden.",
+      "quelle": "EK Abi Zusammenfassung",
+      "tags": [
+        "Steppe"
+      ]
+    }
+  ],
+  "aufgaben": []
+}
