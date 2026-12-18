@@ -294,9 +294,23 @@
 /* Umdreh-Karten ohne Weichzeichner: WebKit zeigt sonst beim 3D-Flip die
    Rückseite spiegelverkehrt durch. Deckender Grund statt Milchglas. */
 .bg-surface.flip-face {
+  overflow: visible;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
   background-color: var(--surface-solid);
+}
+
+.bg-surface.flip-face::after {
+  display: none;
+}
+.bg-surface.flip-face > * {
+  position: static;
+  z-index: auto;
+}
+.flip-face,
+.flip-face * {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
 }
 
 /* =====================================================================

@@ -33,6 +33,14 @@ function baueStapel(fach: Fach, themaId: string | null, modus: Modus): LernItem[
   return lernReihenfolge(items, stand).slice(0, RUNDE)
 }
 
+/** Safari blendet die Rückseite einer gedrehten Karte nicht zuverlässig aus, wenn
+ *  Kindelemente eine eigene Ebene haben. Darum wird die verdeckte Seite zur
+ *  Halbzeit der Drehung zusätzlich unsichtbar geschaltet. */
+const halbzeit = (sichtbar: boolean) => ({
+  visibility: sichtbar ? ('visible' as const) : ('hidden' as const),
+  transition: 'visibility 0s linear 0.275s',
+})
+
 export default function KartenLernen() {
   const fach = findeFach(useParams().fach)
   if (!fach) return <NichtGefunden />
@@ -185,7 +193,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
               className={`flip-face flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
                 offen ? 'pointer-events-none' : 'cursor-pointer'
               }`}
-              style={{ gridArea: '1 / 1', backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' }}
+              style={{ gridArea: '1 / 1', backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden', ...halbzeit(!offen) }}
             >
               <div className="flex items-center gap-2 text-xs text-muted">
                 {!themaId && <span>{item.thema.titel}</span>}
@@ -216,6 +224,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
                 backfaceVisibility: 'hidden',
                 WebkitBackfaceVisibility: 'hidden',
                 transform: 'rotateY(180deg)',
+                ...halbzeit(offen),
               }}
             >
               <p className="text-xs leading-snug whitespace-pre-line text-muted">
