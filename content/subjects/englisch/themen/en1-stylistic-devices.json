@@ -1,0 +1,309 @@
+{
+  "id": "en1-stylistic-devices",
+  "titel": "Stylistic Devices",
+  "bereich": "Analysis · Stylistic Devices",
+  "baustein": "pflicht",
+  "aufgaben": [],
+  "karten": [
+    {
+      "id": "en1-stylistic-devices-simile",
+      "frage": "Simile",
+      "antwort": "Vergleich (mit like / as)\n\nCompares two things using the words like or as.\n\nEffect: Creates a vivid image and makes something abstract or unfamiliar easier to imagine.\n\nExamples:\n„She walks like an angel.“\n„I wandered lonely as a cloud. (Wordsworth)“\n\nNicht verwechseln mit: Metaphor – sagt, etwas IST etwas anderes, ohne like / as.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Imagery",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-metaphor",
+      "frage": "Metaphor",
+      "antwort": "Metapher\n\nCompares two things that share one attribute by saying that one thing IS another – without like or as.\n\nEffect: Creates a strong, condensed image; the reader transfers the qualities of one thing to the other.\n\nExamples:\n„All the world’s a stage, / And all the men and women merely players. (Shakespeare)“\n„Her words were knives.“\n\nNicht verwechseln mit: Simile – der Vergleich steht dort ausdrücklich mit like / as.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Imagery",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-personification",
+      "frage": "Personification",
+      "antwort": "Personifikation / Vermenschlichung\n\nGives human attributes to something non-human (animals, plants, objects or abstract ideas).\n\nEffect: Makes things seem alive and closer to the reader; creates atmosphere or emotional involvement.\n\nExamples:\n„Justice is blind.“\n„Necessity is the mother of invention. (Not macht erfinderisch.)“\n\nNicht verwechseln mit: Metaphor – Personifikation ist eine besondere Metapher: das Nicht-Menschliche bekommt menschliche Eigenschaften.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Imagery",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-synecdoche",
+      "frage": "Synecdoche",
+      "antwort": "Synekdoche (pars pro toto / totum pro parte)\n\nA part of something stands for the whole (pars pro toto), or the whole stands for a part (totum pro parte).\n\nEffect: Focuses attention on one important aspect; can make a statement shorter and more striking.\n\nExamples:\n„All hands on deck. (hands = sailors)“\n„Germany lost 1:2. (Germany = the national team)“\n\nNicht verwechseln mit: Symbol – dort steht ein konkretes Ding für eine abstrakte Idee, nicht ein Teil für ein Ganzes.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Imagery",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-symbol",
+      "frage": "Symbol",
+      "antwort": "Symbol\n\nSomething concrete (an object, image or event) with its own meaning stands for something abstract, an idea.\n\nEffect: Gives a text a deeper level of meaning; the reader has to interpret the hidden idea.\n\nExamples:\n„The Cross is the symbol of Christianity.“\n„The dove symbolizes peace.“\n\nNicht verwechseln mit: Metaphor – eine Metapher setzt zwei Dinge gleich; ein Symbol ist ein echter Gegenstand im Text, der zusätzlich für eine Idee steht.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Imagery",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-alliteration",
+      "frage": "Alliteration",
+      "antwort": "Alliteration\n\nRepetition of the same consonant sound at the beginning of neighbouring words.\n\nEffect: Makes a phrase catchy and easy to remember; draws attention to the words; often used in slogans and headlines.\n\nExamples:\n„Peter Piper picked a peck of pickled peppers.“\n\nNicht verwechseln mit: Assonance – dort wiederholt sich ein Vokal, nicht der Anfangskonsonant.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Sound",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-assonance",
+      "frage": "Assonance",
+      "antwort": "Assonanz (Vokal-Wiederholung)\n\nRepetition of the same vowel sound in neighbouring words (not only at the beginning).\n\nEffect: Creates a sound pattern and a certain mood, e.g. long vowels slow the text down.\n\nExamples:\n„The light of the fire is a sight.“\n\nNicht verwechseln mit: Alliteration (gleicher Konsonant am Wortanfang) und Rhyme (gleicher Klang am Wortende).",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Sound",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-onomatopoeia",
+      "frage": "Onomatopoeia",
+      "antwort": "Lautmalerei\n\nThe word sounds like the thing it refers to.\n\nEffect: Makes a scene more realistic and vivid; the reader can almost hear it.\n\nExamples:\n„The cuckoo whizzed past the buzzing bees.“\n„crackle, bang, pop“\n\nNicht verwechseln mit: Alliteration – dort geht es um gleiche Anfangslaute, nicht um nachgeahmte Geräusche.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Sound",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-rhyme",
+      "frage": "Rhyme",
+      "antwort": "Reim\n\nUse of words which end with the same sounds, usually at the end of lines.\n\nEffect: Creates rhythm and unity; makes a text easy to remember (poems, songs, slogans).\n\nExamples:\n„Tiger! Tiger! burning bright / In the forests of the night. (Blake)“\n\nNicht verwechseln mit: Assonance – dort stimmt nur der Vokal überein, nicht das ganze Wortende.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Sound",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-anaphora",
+      "frage": "Anaphora",
+      "antwort": "Anapher\n\nRepetition of a word or several words at the BEGINNING of successive lines, clauses or sentences.\n\nEffect: Emphasizes the repeated idea, creates rhythm and an urgent, emotional tone; typical of speeches.\n\nExamples:\n„Let freedom ring from … Let freedom ring from … (Martin Luther King)“\n„We shall fight on the beaches, we shall fight on the landing grounds … (Churchill)“\n\nNicht verwechseln mit: Parallelism – dort ist der Satzbau gleich, aber es muss nicht dasselbe Wort am Anfang stehen.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Structure",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-parallelism",
+      "frage": "Parallelism",
+      "antwort": "Parallelismus\n\nSimilar syntactical structure in neighbouring phrases, clauses, sentences or paragraphs.\n\nEffect: Creates balance and rhythm; makes ideas easy to compare and to remember.\n\nExamples:\n„… that we shall pay any price, bear any burden, meet any hardship, support any friend, oppose any foe … (Kennedy)“\n\nNicht verwechseln mit: Anaphora (gleiches Wort am Anfang) und Antithesis (paralleler Bau MIT Gegensatz).",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Structure",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-antithesis",
+      "frage": "Antithesis",
+      "antwort": "Antithese (Gegensatz)\n\nContrasting ideas or words placed in a parallel construction.\n\nEffect: Sharpens a contrast and makes the speaker’s point clear and memorable.\n\nExamples:\n„Not that I loved Caesar less, but that I loved Rome more. (Shakespeare)“\n„It was the best of times, it was the worst of times … (Dickens)“\n\nNicht verwechseln mit: Chiasm (gekreuzte Stellung a-b-b-a) und Paradox (scheinbarer Widerspruch in EINER Aussage).",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Structure",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-chiasm",
+      "frage": "Chiasm",
+      "antwort": "Chiasmus\n\nTwo corresponding pairs are arranged in inverted, mirror-like order (a-b, b-a), like the Greek letter chi (X).\n\nEffect: Creates a memorable, witty contrast and makes the reader think about the relation between the two ideas.\n\nExamples:\n„Fair is foul and foul is fair. (Shakespeare)“\n„Ask not what your country can do for you; ask what you can do for your country. (Kennedy)“\n\nNicht verwechseln mit: Antithesis – dort stehen die Gegensätze parallel (a-b, a-b), nicht gekreuzt.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Structure",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-tricolon",
+      "frage": "Triple / Tricolon",
+      "antwort": "Dreierfigur / Trikolon\n\nA kind of parallelism where words, phrases or sentences are arranged in groups of three.\n\nEffect: Sounds complete, rhythmic and convincing; very common in speeches and advertising.\n\nExamples:\n„government of the people, by the people and for the people (Lincoln)“\n\nNicht verwechseln mit: Enumeration (beliebig lange Aufzählung) und Climax (Steigerung, oft auch dreiteilig).",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Structure",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-climax",
+      "frage": "Climax",
+      "antwort": "Klimax (Steigerung)\n\nA series of words or expressions rises step by step, from the least important to the most important.\n\nEffect: Builds up tension and emphasis; the last and strongest element stays in the reader’s mind.\n\nExamples:\n„Some men are born great, some achieve greatness, and some have greatness thrust upon them. (Shakespeare)“\n\nNicht verwechseln mit: Anticlimax (am Ende fällt es ins Unwichtige ab) und Enumeration (Aufzählung ohne Steigerung).",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Structure",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-anticlimax",
+      "frage": "Anticlimax",
+      "antwort": "Antiklimax\n\nA sudden fall from something important or dignified to something unimportant or ridiculous, especially at the end of a series.\n\nEffect: Creates a humorous or ironic effect; can make fun of something or someone.\n\nExamples:\n„The bomb completely destroyed the cathedral, several dozen houses and my dustbin.“\n\nNicht verwechseln mit: Climax – dort wird das letzte Glied am wichtigsten, hier am unwichtigsten.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Structure",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-enumeration",
+      "frage": "Enumeration",
+      "antwort": "Aufzählung\n\nListing words or phrases.\n\nEffect: Shows the amount or variety of something; can create the impression of abundance or overload.\n\nExamples:\n„Many workers find their labour mechanical, boring, imprisoning, stultifying and repetitive.“\n\nNicht verwechseln mit: Tricolon (genau drei Glieder) und Climax (Aufzählung, die sich steigert).",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Structure",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-ellipsis",
+      "frage": "Ellipsis",
+      "antwort": "Ellipse (Auslassung)\n\nA word or phrase is left out of a sentence, but it is implied by the context.\n\nEffect: Makes language short, fast and natural; typical of spoken language and of tense moments.\n\nExamples:\n„John can play the guitar, and Mary [can play] the violin.“\n\nNicht verwechseln mit: Parataxis – kurze, aber vollständige Hauptsätze; bei der Ellipse fehlt wirklich etwas.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Structure",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-inversion",
+      "frage": "Inversion",
+      "antwort": "Inversion (Umstellung)\n\nThe usual word order is rearranged, often for emphasis or to keep the metre.\n\nEffect: Puts emphasis on the word that is moved to the front; sounds formal or poetic.\n\nExamples:\n„Sometime too hot the eye of heaven shines. (Shakespeare, Sonnet 18) – instead of: Sometime the eye of heaven shines too hot.“\n\nNicht verwechseln mit: Chiasm – dort werden zwei Wortpaare gespiegelt; bei der Inversion ist nur die normale Wortstellung verändert.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Structure",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-parataxis",
+      "frage": "Parataxis",
+      "antwort": "Parataxe (Reihung von Hauptsätzen)\n\nShort main clauses, no subclauses.\n\nEffect: Creates a fast, tense or dramatic rhythm; can also sound simple or childlike.\n\nExamples:\n„He came home. He opened the door. The flat was empty.“\n\nNicht verwechseln mit: Hypotaxis (lange Sätze mit vielen Nebensätzen) und Ellipsis (es fehlt ein Satzteil).",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Structure",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-hypotaxis",
+      "frage": "Hypotaxis",
+      "antwort": "Hypotaxe (Satzgefüge)\n\nLong sentences with many subclauses.\n\nEffect: Shows complex thoughts and relations (reasons, conditions, time); can sound formal or slow the text down.\n\nExamples:\n„Although she was tired because she had worked all night, she went to the meeting, which began at eight.“\n\nNicht verwechseln mit: Parataxis – dort nur kurze Hauptsätze ohne Nebensätze.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Structure",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-allusion",
+      "frage": "Allusion",
+      "antwort": "Anspielung\n\nReference to a person, work of art, event etc. that is commonly understood.\n\nEffect: Brings in a whole story or meaning in very few words; connects the text to shared knowledge.\n\nExamples:\n„The software included a Trojan Horse.“\n\nNicht verwechseln mit: Metaphor – eine Anspielung verweist auf etwas Bekanntes (Geschichte, Bibel, Literatur, Mythos).",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Others",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-euphemism",
+      "frage": "Euphemism",
+      "antwort": "Euphemismus (Beschönigung)\n\nHides something unpleasant by using a mild or indirect term for it.\n\nEffect: Softens a harsh truth – out of politeness, or to manipulate the reader (e.g. in politics and business).\n\nExamples:\n„He passed away. (instead of: He died.)“\n„the underprivileged (instead of: the poor)“\n\nNicht verwechseln mit: Understatement – dort wird etwas kleingeredet; beim Euphemismus wird ein harmloseres Wort gewählt.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Others",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-hyperbole",
+      "frage": "Hyperbole",
+      "antwort": "Hyperbel (Übertreibung)\n\nExaggerates something to make a point.\n\nEffect: Emphasizes feelings or a point; often humorous or very emotional.\n\nExamples:\n„I’m so hungry I could eat a horse.“\n„He snores like a freight train.“\n\nNicht verwechseln mit: Understatement – das Gegenteil: es wird untertrieben.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Others",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-understatement",
+      "frage": "Understatement",
+      "antwort": "Untertreibung\n\nDeliberately presents something as much less important, serious or valuable than it really is.\n\nEffect: Often humorous or ironic; can also sound calm, modest or very British.\n\nExamples:\n„These figures are a bit disappointing. (instead of: … are disastrous)“\n\nNicht verwechseln mit: Euphemism (harmloseres Wort für etwas Unangenehmes) und Irony (das Gegenteil wird gesagt).",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Others",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-irony",
+      "frage": "Irony",
+      "antwort": "Ironie\n\nSaying the opposite of what you actually mean. (Do not use “ironic” in the vague sense of “funny”!)\n\nEffect: Criticizes or mocks indirectly; the reader has to see through the words.\n\nExamples:\n„Teacher to a quiet class: “Don’t everyone speak at once!”“\n\nNicht verwechseln mit: Understatement – dort wird nur untertrieben, nicht das Gegenteil gesagt.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Others",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-paradox",
+      "frage": "Paradox",
+      "antwort": "Paradoxon\n\nA statement that seems to contradict itself, but often contains a deeper truth.\n\nEffect: Surprises the reader and makes them think about the hidden meaning.\n\nExamples:\n„It is awfully hard work doing nothing. (Oscar Wilde)“\n\nNicht verwechseln mit: Oxymoron – nur zwei widersprüchliche Wörter direkt nebeneinander; das Paradox ist eine ganze Aussage.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Others",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-oxymoron",
+      "frage": "Oxymoron",
+      "antwort": "Oxymoron\n\nA condensed form of paradox: two contradictory words are used together.\n\nEffect: Creates a surprising, memorable expression and shows complex or mixed feelings.\n\nExamples:\n„sweet sorrow / wise fool / bittersweet“\n„O hateful love! O loving hate! (Romeo and Juliet)“\n\nNicht verwechseln mit: Paradox – eine ganze widersprüchliche Aussage, nicht nur zwei Wörter.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Others",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-pun",
+      "frage": "Pun",
+      "antwort": "Wortspiel\n\nA play on words that have the same (or a similar) sound but different meanings.\n\nEffect: Creates humour and surprise; makes a statement memorable (headlines, adverts).\n\nExamples:\n„“Is life worth living?” – “It depends on the liver.” (liver = someone who lives / die Leber)“\n\nNicht verwechseln mit: Irony – beim Wortspiel geht es um die doppelte Bedeutung eines Wortes, nicht um das Gegenteil.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Others",
+        "Stylistic Devices"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-rhetorical-question",
+      "frage": "Rhetorical question",
+      "antwort": "Rhetorische Frage\n\nA question to which the answer is obvious or no answer is expected.\n\nEffect: Involves the reader and steers them to the speaker’s opinion; sounds persuasive.\n\nExamples:\n„Don’t we all love peace and hate war?“\n„Shouldn’t we try to be friendlier towards each other?“\n\nNicht verwechseln mit: Eine echte Frage – die erwartet eine Antwort.",
+      "quelle": "How to: Stylistic devices (Unterrichtsblatt), ergänzt um Wirkung und weitere Beispiele",
+      "tags": [
+        "Others",
+        "Stylistic Devices"
+      ]
+    }
+  ]
+}

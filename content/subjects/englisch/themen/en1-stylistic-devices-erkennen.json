@@ -1,0 +1,1209 @@
+{
+  "id": "en1-stylistic-devices-erkennen",
+  "titel": "Stylistic Devices erkennen",
+  "bereich": "Analysis · Stylistic Devices",
+  "baustein": "pflicht",
+  "aufgaben": [],
+  "karten": [
+    {
+      "id": "en1-stylistic-devices-erkennen-simile-1",
+      "frage": "After the exam, my head felt as empty as a deserted beach.\n\nWhich stylistic device?",
+      "antwort": "Simile – Vergleich (mit like / as)\n\nZwei Dinge werden mit „as … as“ verglichen: der Kopf und ein leerer Strand.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-metaphor-1",
+      "frage": "The internet is an ocean of information.\n\nWhich stylistic device?",
+      "antwort": "Metaphor – Metapher\n\nDas Internet wird ohne „like“ oder „as“ einfach mit einem Ozean gleichgesetzt.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-personification-1",
+      "frage": "The wind whispered through the empty streets.\n\nWhich stylistic device?",
+      "antwort": "Personification – Personifikation / Vermenschlichung\n\nDer Wind kann nicht flüstern – er bekommt eine menschliche Handlung.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-synecdoche-1",
+      "frage": "He finally bought himself a new set of wheels.\n\nWhich stylistic device?",
+      "antwort": "Synecdoche – Synekdoche (pars pro toto / totum pro parte)\n\nPars pro toto: die Räder stehen für das ganze Auto.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-symbol-1",
+      "frage": "In the story, the caged bird on the windowsill mirrors the girl’s life: she, too, is never allowed to leave the house.\n\nWhich stylistic device?",
+      "antwort": "Symbol – Symbol\n\nDer Vogel im Käfig ist ein konkreter Gegenstand und steht für die fehlende Freiheit des Mädchens.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-alliteration-1",
+      "frage": "Big business buys political power.\n\nWhich stylistic device?",
+      "antwort": "Alliteration – Alliteration\n\nGleicher Anfangskonsonant: b – b – b und p – p.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-assonance-1",
+      "frage": "It was a dark, sharp, hard March afternoon.\n\nWhich stylistic device?",
+      "antwort": "Assonance – Assonanz (Vokal-Wiederholung)\n\nDer gleiche Vokal (langes a wie in „car“) kehrt immer wieder: dark, sharp, hard, March, after.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-onomatopoeia-1",
+      "frage": "The bacon sizzled in the pan while the kettle hissed.\n\nWhich stylistic device?",
+      "antwort": "Onomatopoeia – Lautmalerei\n\n„sizzled“ und „hissed“ ahmen das Geräusch nach.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-rhyme-1",
+      "frage": "The sun went down behind the hill, / and everything was calm and still.\n\nWhich stylistic device?",
+      "antwort": "Rhyme – Reim\n\nDie Zeilen enden mit gleichem Klang: hill – still.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-anaphora-1",
+      "frage": "Every child deserves a home. Every child deserves to learn.\n\nWhich stylistic device?",
+      "antwort": "Anaphora – Anapher\n\n„Every child deserves“ steht am Anfang beider Sätze. Der Satzbau ist auch parallel, das Auffällige ist aber die Wiederholung am Anfang.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-parallelism-1",
+      "frage": "What we eat shapes our bodies; what we read shapes our minds.\n\nWhich stylistic device?",
+      "antwort": "Parallelism – Parallelismus\n\nBeide Satzhälften sind gleich gebaut: what we + Verb + shapes our + Nomen.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-antithesis-1",
+      "frage": "Speech is silver, silence is golden.\n\nWhich stylistic device?",
+      "antwort": "Antithesis – Antithese (Gegensatz)\n\nGegensätze (speech – silence, silver – golden) in parallelem Bau.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-chiasm-1",
+      "frage": "Eat to live, don’t live to eat.\n\nWhich stylistic device?",
+      "antwort": "Chiasm – Chiasmus\n\nGekreuzte Stellung: eat – live / live – eat (a-b, b-a).",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-tricolon-1",
+      "frage": "Veni, vidi, vici – I came, I saw, I conquered. (Caesar)\n\nWhich stylistic device?",
+      "antwort": "Triple / Tricolon – Dreierfigur / Trikolon\n\nDrei gleich gebaute Teile hintereinander.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-climax-1",
+      "frage": "First they ignore you, then they laugh at you, then they fight you, then you win.\n\nWhich stylistic device?",
+      "antwort": "Climax – Klimax (Steigerung)\n\nDie Schritte steigern sich bis zum wichtigsten am Ende: you win.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-anticlimax-1",
+      "frage": "He lost his job, his wife, his home – and his favourite pen.\n\nWhich stylistic device?",
+      "antwort": "Anticlimax – Antiklimax\n\nNach drei schweren Verlusten folgt etwas Lächerliches: der Kugelschreiber.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-enumeration-1",
+      "frage": "The fridge was full of cheese, eggs, milk, butter, yoghurt, sausages and leftover pizza.\n\nWhich stylistic device?",
+      "antwort": "Enumeration – Aufzählung\n\nLange Aufzählung von Dingen, ohne Steigerung.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-ellipsis-1",
+      "frage": "Some people prefer tea, others coffee.\n\nWhich stylistic device?",
+      "antwort": "Ellipsis – Ellipse (Auslassung)\n\nIm zweiten Teil fehlt „prefer“; man ergänzt es aus dem Zusammenhang.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-inversion-1",
+      "frage": "Never have I seen such a mess.\n\nWhich stylistic device?",
+      "antwort": "Inversion – Inversion (Umstellung)\n\nNormal wäre „I have never seen …“; „Never“ steht zur Betonung vorne.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-parataxis-1",
+      "frage": "He came home. He opened the door. The flat was empty. She was gone.\n\nWhich stylistic device?",
+      "antwort": "Parataxis – Parataxe (Reihung von Hauptsätzen)\n\nNur kurze Hauptsätze, keine Nebensätze.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-hypotaxis-1",
+      "frage": "Although she had studied all night because she knew that the exam, which counted for half of her grade, would be difficult, she still felt unprepared.\n\nWhich stylistic device?",
+      "antwort": "Hypotaxis – Hypotaxe (Satzgefüge)\n\nEin langer Satz mit vielen Nebensätzen (although, because, that, which).",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-allusion-1",
+      "frage": "This new tax is the Achilles’ heel of the government’s plan.\n\nWhich stylistic device?",
+      "antwort": "Allusion – Anspielung\n\nAnspielung auf die griechische Sage: Achilles war nur an der Ferse verwundbar.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-euphemism-1",
+      "frage": "To save money, the company is downsizing.\n\nWhich stylistic device?",
+      "antwort": "Euphemism – Euphemismus (Beschönigung)\n\n„downsizing“ klingt harmlos, gemeint ist: Leute werden entlassen.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-hyperbole-1",
+      "frage": "I’ve told you a million times to tidy your room.\n\nWhich stylistic device?",
+      "antwort": "Hyperbole – Hyperbel (Übertreibung)\n\nStarke Übertreibung: niemand sagt etwas eine Million Mal.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-understatement-1",
+      "frage": "The Sahara can get a little warm in summer.\n\nWhich stylistic device?",
+      "antwort": "Understatement – Untertreibung\n\nDie extreme Hitze wird stark verharmlost.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-irony-1",
+      "frage": "Looking at the pouring rain: “What lovely weather for a picnic!”\n\nWhich stylistic device?",
+      "antwort": "Irony – Ironie\n\nGesagt wird das Gegenteil von dem, was gemeint ist: das Wetter ist schrecklich.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-paradox-1",
+      "frage": "Less is more.\n\nWhich stylistic device?",
+      "antwort": "Paradox – Paradoxon\n\nEine Aussage, die sich scheinbar widerspricht, aber Sinn ergibt (Weniger wirkt oft besser).",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-oxymoron-1",
+      "frage": "There was a deafening silence after the announcement.\n\nWhich stylistic device?",
+      "antwort": "Oxymoron – Oxymoron\n\n„deafening“ (ohrenbetäubend) und „silence“ (Stille) widersprechen sich.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-pun-1",
+      "frage": "I used to be a banker, but I lost interest.\n\nWhich stylistic device?",
+      "antwort": "Pun – Wortspiel\n\n„interest“ heißt Interesse und Zinsen.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-rhetorical-question-1",
+      "frage": "Who doesn’t want to live in a safe and clean city?\n\nWhich stylistic device?",
+      "antwort": "Rhetorical question – Rhetorische Frage\n\nDie Antwort ist klar (jeder will das) – keine Antwort wird erwartet.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-simile-2",
+      "frage": "The rumour spread through the school like wildfire.\n\nWhich stylistic device?",
+      "antwort": "Simile – Vergleich (mit like / as)\n\nVergleich mit „like“: das Gerücht breitet sich so schnell aus wie ein Lauffeuer.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-metaphor-2",
+      "frage": "Her words were knives that cut deep.\n\nWhich stylistic device?",
+      "antwort": "Metaphor – Metapher\n\nDie Worte SIND Messer – direkte Gleichsetzung ohne Vergleichswort.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-personification-2",
+      "frage": "Opportunity knocked on his door.\n\nWhich stylistic device?",
+      "antwort": "Personification – Personifikation / Vermenschlichung\n\nEine abstrakte Idee (Gelegenheit) klopft wie ein Mensch an die Tür.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-synecdoche-2",
+      "frage": "With five children, they had a lot of mouths to feed.\n\nWhich stylistic device?",
+      "antwort": "Synecdoche – Synekdoche (pars pro toto / totum pro parte)\n\nPars pro toto: die Münder stehen für die ganzen Menschen.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-symbol-2",
+      "frage": "The broken clock in the hallway had stopped at the exact minute she left.\n\nWhich stylistic device?",
+      "antwort": "Symbol – Symbol\n\nDie stehengebliebene Uhr steht für die Zeit, die für ihn seit ihrem Weggang stillsteht.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-alliteration-2",
+      "frage": "The wild and windy winter weather kept us inside.\n\nWhich stylistic device?",
+      "antwort": "Alliteration – Alliteration\n\nViermal der w-Laut am Wortanfang.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-assonance-2",
+      "frage": "The old man rode slowly home.\n\nWhich stylistic device?",
+      "antwort": "Assonance – Assonanz (Vokal-Wiederholung)\n\nDer gleiche Vokal (o wie in „go“): old, rode, slowly, home.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-onomatopoeia-2",
+      "frage": "With a loud bang the door slammed shut.\n\nWhich stylistic device?",
+      "antwort": "Onomatopoeia – Lautmalerei\n\n„bang“ und „slammed“ klingen wie das Geräusch selbst.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-rhyme-2",
+      "frage": "We fight for what is fair and right, / we will not give up without a fight.\n\nWhich stylistic device?",
+      "antwort": "Rhyme – Reim\n\nGleiches Wortende am Zeilenende: right – fight.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-anaphora-2",
+      "frage": "We want clean air, we want clean water, we want safe streets, we want a future.\n\nWhich stylistic device?",
+      "antwort": "Anaphora – Anapher\n\n„We want“ wird am Anfang jedes Satzteils wiederholt.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-parallelism-2",
+      "frage": "Politicians make promises; voters make judgements.\n\nWhich stylistic device?",
+      "antwort": "Parallelism – Parallelismus\n\nGleicher Satzbau: Subjekt + make + Objekt.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-antithesis-2",
+      "frage": "That’s one small step for a man, one giant leap for mankind. (Armstrong)\n\nWhich stylistic device?",
+      "antwort": "Antithesis – Antithese (Gegensatz)\n\nGegensätze small step – giant leap und a man – mankind, parallel gebaut.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-chiasm-2",
+      "frage": "We don’t stop playing because we grow old; we grow old because we stop playing.\n\nWhich stylistic device?",
+      "antwort": "Chiasm – Chiasmus\n\nSpiegelung: stop playing – grow old / grow old – stop playing.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-tricolon-2",
+      "frage": "Reduce, reuse, recycle.\n\nWhich stylistic device?",
+      "antwort": "Triple / Tricolon – Dreierfigur / Trikolon\n\nGruppe aus genau drei Wörtern – einprägsam wie ein Slogan.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-climax-2",
+      "frage": "Losing his job cost him his car, his house and finally his family.\n\nWhich stylistic device?",
+      "antwort": "Climax – Klimax (Steigerung)\n\nSteigerung vom weniger Wichtigen (Auto) zum Wichtigsten (Familie).",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-anticlimax-2",
+      "frage": "The war cost millions of lives, destroyed entire cities and ruined my holiday plans.\n\nWhich stylistic device?",
+      "antwort": "Anticlimax – Antiklimax\n\nPlötzlicher Abfall zu etwas Unwichtigem am Ende.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-enumeration-2",
+      "frage": "Plastic bags, bottles, cans, cigarette ends and old shoes covered the beach.\n\nWhich stylistic device?",
+      "antwort": "Enumeration – Aufzählung\n\nViele Dinge werden aufgezählt und zeigen, wie verschmutzt der Strand ist.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-ellipsis-2",
+      "frage": "She ordered the fish, and he the steak.\n\nWhich stylistic device?",
+      "antwort": "Ellipsis – Ellipse (Auslassung)\n\nIm zweiten Teil fehlt das Verb „ordered“.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-inversion-2",
+      "frage": "Rarely does a politician admit a mistake.\n\nWhich stylistic device?",
+      "antwort": "Inversion – Inversion (Umstellung)\n\nUngewöhnliche Wortstellung: „Rarely does …“ statt „A politician rarely admits …“.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-parataxis-2",
+      "frage": "The alarm rang. Nobody moved. Then the smoke came.\n\nWhich stylistic device?",
+      "antwort": "Parataxis – Parataxe (Reihung von Hauptsätzen)\n\nKurze Hauptsätze hintereinander – das wirkt angespannt.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-hypotaxis-2",
+      "frage": "When he finally arrived at the station, where his friends had been waiting for an hour, he realised that he had left his ticket at home.\n\nWhich stylistic device?",
+      "antwort": "Hypotaxis – Hypotaxe (Satzgefüge)\n\nHauptsatz mit mehreren Nebensätzen (when, where, that).",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-allusion-2",
+      "frage": "The debate about artificial intelligence has opened Pandora’s box.\n\nWhich stylistic device?",
+      "antwort": "Allusion – Anspielung\n\nAnspielung auf die Büchse der Pandora: einmal geöffnet, kommen alle Übel heraus.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-euphemism-2",
+      "frage": "The army described the civilian deaths as collateral damage.\n\nWhich stylistic device?",
+      "antwort": "Euphemism – Euphemismus (Beschönigung)\n\nEin beschönigender Begriff für getötete Zivilisten.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-hyperbole-2",
+      "frage": "This bag weighs a ton.\n\nWhich stylistic device?",
+      "antwort": "Hyperbole – Hyperbel (Übertreibung)\n\nÜbertreibung, um zu zeigen, wie schwer die Tasche ist.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-understatement-2",
+      "frage": "Losing the final 0:7 was not exactly our best performance.\n\nWhich stylistic device?",
+      "antwort": "Understatement – Untertreibung\n\nEine schwere Niederlage wird kleingeredet.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-irony-2",
+      "frage": "To a student who arrives 40 minutes late: “How nice of you to join us so early!”\n\nWhich stylistic device?",
+      "antwort": "Irony – Ironie\n\nDer Schüler ist zu spät; „so early“ meint das Gegenteil.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-paradox-2",
+      "frage": "The more you learn, the more you realise how little you know.\n\nWhich stylistic device?",
+      "antwort": "Paradox – Paradoxon\n\nScheinbar widersprüchlich: mehr Wissen führt zum Gefühl, weniger zu wissen.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-oxymoron-2",
+      "frage": "It’s an open secret that the minister wants to resign.\n\nWhich stylistic device?",
+      "antwort": "Oxymoron – Oxymoron\n\n„open“ und „secret“ schließen sich eigentlich aus.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-pun-2",
+      "frage": "A bicycle can’t stand on its own because it’s two-tired.\n\nWhich stylistic device?",
+      "antwort": "Pun – Wortspiel\n\n„two-tired“ (zwei Reifen) klingt wie „too tired“ (zu müde).",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-rhetorical-question-2",
+      "frage": "How many more people have to die before we finally act?\n\nWhich stylistic device?",
+      "antwort": "Rhetorical question – Rhetorische Frage\n\nDie Frage soll aufrütteln, nicht beantwortet werden.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-simile-3",
+      "frage": "The politician slid around the question like an eel.\n\nWhich stylistic device?",
+      "antwort": "Simile – Vergleich (mit like / as)\n\nVergleich mit „like“: der Politiker windet sich wie ein Aal um die Frage herum.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-metaphor-3",
+      "frage": "After the teacher left, the classroom was a zoo.\n\nWhich stylistic device?",
+      "antwort": "Metaphor – Metapher\n\nDas Klassenzimmer wird direkt als Zoo bezeichnet: laut und chaotisch.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-personification-3",
+      "frage": "The old house groaned under the weight of the snow.\n\nWhich stylistic device?",
+      "antwort": "Personification – Personifikation / Vermenschlichung\n\nDas Haus stöhnt wie ein Mensch.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-synecdoche-3",
+      "frage": "England beat Germany in the final.\n\nWhich stylistic device?",
+      "antwort": "Synecdoche – Synekdoche (pars pro toto / totum pro parte)\n\nTotum pro parte: das ganze Land steht für die Fußballmannschaft.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-symbol-3",
+      "frage": "The protesters painted white doves and olive branches on their banners.\n\nWhich stylistic device?",
+      "antwort": "Symbol – Symbol\n\nTaube und Olivenzweig stehen für die abstrakte Idee Frieden.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-alliteration-3",
+      "frage": "Dirty diesel cars are destroying our cities.\n\nWhich stylistic device?",
+      "antwort": "Alliteration – Alliteration\n\nDer d-Laut steht dreimal am Wortanfang.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-assonance-3",
+      "frage": "Hear the mellow wedding bells. (Poe)\n\nWhich stylistic device?",
+      "antwort": "Assonance – Assonanz (Vokal-Wiederholung)\n\nDer kurze e-Laut wiederholt sich: mellow, wedding, bells.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-onomatopoeia-3",
+      "frage": "Crash! The vase hit the floor.\n\nWhich stylistic device?",
+      "antwort": "Onomatopoeia – Lautmalerei\n\n„Crash“ ahmt das Geräusch des Zerbrechens nach.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-rhyme-3",
+      "frage": "No more lies and no more fears, / we’ve been waiting far too many years.\n\nWhich stylistic device?",
+      "antwort": "Rhyme – Reim\n\nEndreim: fears – years.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-anaphora-3",
+      "frage": "It is time to listen. It is time to act.\n\nWhich stylistic device?",
+      "antwort": "Anaphora – Anapher\n\nDie Sätze beginnen mit denselben Wörtern: „It is time to“.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-parallelism-3",
+      "frage": "The more you read, the more you understand.\n\nWhich stylistic device?",
+      "antwort": "Parallelism – Parallelismus\n\nBeide Teile sind gleich gebaut: the more + you + Verb.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-antithesis-3",
+      "frage": "Some people dream of success, while others wake up and work hard for it.\n\nWhich stylistic device?",
+      "antwort": "Antithesis – Antithese (Gegensatz)\n\nGegensatz dream – wake up and work, in zwei parallelen Satzteilen.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-chiasm-3",
+      "frage": "When the going gets tough, the tough get going.\n\nWhich stylistic device?",
+      "antwort": "Chiasm – Chiasmus\n\ngoing – tough / tough – going: die Begriffe werden über Kreuz wiederholt.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-tricolon-3",
+      "frage": "Our school needs better teachers, smaller classes and modern equipment.\n\nWhich stylistic device?",
+      "antwort": "Triple / Tricolon – Dreierfigur / Trikolon\n\nDrei parallele Forderungen.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-climax-3",
+      "frage": "This is a mistake, a disaster, a catastrophe!\n\nWhich stylistic device?",
+      "antwort": "Climax – Klimax (Steigerung)\n\nDie Wörter werden immer stärker.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-anticlimax-3",
+      "frage": "She was brilliant, beautiful, admired by everyone – and quite good at table tennis.\n\nWhich stylistic device?",
+      "antwort": "Anticlimax – Antiklimax\n\nDas letzte Glied fällt ins Banale ab und wirkt komisch.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-enumeration-3",
+      "frage": "He was rude, lazy, arrogant, unreliable and dishonest.\n\nWhich stylistic device?",
+      "antwort": "Enumeration – Aufzählung\n\nAufzählung von Eigenschaften; keine klare Steigerung.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-ellipsis-3",
+      "frage": "“Where are you going?” – “Home.”\n\nWhich stylistic device?",
+      "antwort": "Ellipsis – Ellipse (Auslassung)\n\nDie Antwort lässt „I am going“ weg.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-inversion-3",
+      "frage": "Into the room walked a tall stranger.\n\nWhich stylistic device?",
+      "antwort": "Inversion – Inversion (Umstellung)\n\nNormal wäre „A tall stranger walked into the room.“",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-parataxis-3",
+      "frage": "It was cold. The streets were empty. A dog barked somewhere.\n\nWhich stylistic device?",
+      "antwort": "Parataxis – Parataxe (Reihung von Hauptsätzen)\n\nLauter einfache Hauptsätze ohne Nebensätze.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-hypotaxis-3",
+      "frage": "The report, which was published yesterday, claims that young people who spend more than four hours online every day are more likely to feel lonely.\n\nWhich stylistic device?",
+      "antwort": "Hypotaxis – Hypotaxe (Satzgefüge)\n\nViele eingeschobene Nebensätze (which, that, who).",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-allusion-3",
+      "frage": "The small start-up took on the tech giant – a real David versus Goliath story.\n\nWhich stylistic device?",
+      "antwort": "Allusion – Anspielung\n\nAnspielung auf die Bibel: der Kleine besiegt den Riesen.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-euphemism-3",
+      "frage": "My uncle is currently between jobs.\n\nWhich stylistic device?",
+      "antwort": "Euphemism – Euphemismus (Beschönigung)\n\nBeschönigend für „arbeitslos“.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-hyperbole-3",
+      "frage": "I’m so tired I could sleep for a year.\n\nWhich stylistic device?",
+      "antwort": "Hyperbole – Hyperbel (Übertreibung)\n\nMaßlose Übertreibung der Müdigkeit.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-understatement-3",
+      "frage": "Climbing Mount Everest without oxygen is a bit of a challenge.\n\nWhich stylistic device?",
+      "antwort": "Understatement – Untertreibung\n\nEine lebensgefährliche Leistung wird nur „a bit of a challenge“ genannt.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-irony-3",
+      "frage": "My phone died just when I needed it. Perfect timing.\n\nWhich stylistic device?",
+      "antwort": "Irony – Ironie\n\n„Perfect timing“ meint das Gegenteil: schlechter könnte der Zeitpunkt nicht sein.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-paradox-3",
+      "frage": "I must be cruel only to be kind. (Shakespeare, Hamlet)\n\nWhich stylistic device?",
+      "antwort": "Paradox – Paradoxon\n\nScheinbarer Widerspruch: grausam sein, um gut zu sein.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-oxymoron-3",
+      "frage": "The new comedy is seriously funny.\n\nWhich stylistic device?",
+      "antwort": "Oxymoron – Oxymoron\n\n„seriously“ und „funny“ stehen widersprüchlich direkt nebeneinander.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-pun-3",
+      "frage": "The teacher who lost her glasses couldn’t control her pupils.\n\nWhich stylistic device?",
+      "antwort": "Pun – Wortspiel\n\n„pupils“ heißt Schüler und Pupillen.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-rhetorical-question-3",
+      "frage": "Is that really the kind of world we want to leave to our children?\n\nWhich stylistic device?",
+      "antwort": "Rhetorical question – Rhetorische Frage\n\nDie Antwort („nein“) ist offensichtlich.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-simile-4",
+      "frage": "His promises were as fragile as glass.\n\nWhich stylistic device?",
+      "antwort": "Simile – Vergleich (mit like / as)\n\nVergleich mit „as … as“: die Versprechen sind so zerbrechlich wie Glas.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-metaphor-4",
+      "frage": "For many teenagers, their smartphone is a prison they carry in their pocket.\n\nWhich stylistic device?",
+      "antwort": "Metaphor – Metapher\n\nDas Smartphone wird ohne Vergleichswort mit einem Gefängnis gleichgesetzt.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-personification-4",
+      "frage": "New York is a city that never sleeps.\n\nWhich stylistic device?",
+      "antwort": "Personification – Personifikation / Vermenschlichung\n\nDer Stadt wird ein menschliches Verhalten (schlafen) zugeschrieben.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-synecdoche-4",
+      "frage": "The factory has just hired fifty new hands.\n\nWhich stylistic device?",
+      "antwort": "Synecdoche – Synekdoche (pars pro toto / totum pro parte)\n\nPars pro toto: die Hände stehen für die Arbeiter.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-symbol-4",
+      "frage": "The single red rose he left on her desk said more than any letter could.\n\nWhich stylistic device?",
+      "antwort": "Symbol – Symbol\n\nDie rote Rose steht für Liebe.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Imagery",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-alliteration-4",
+      "frage": "Fake facts and fear fill our feeds.\n\nWhich stylistic device?",
+      "antwort": "Alliteration – Alliteration\n\nDer f-Laut steht fünfmal am Wortanfang.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-assonance-4",
+      "frage": "She keeps eating cheese and peaches.\n\nWhich stylistic device?",
+      "antwort": "Assonance – Assonanz (Vokal-Wiederholung)\n\nDer lange i-Laut wiederholt sich: she, keeps, eating, cheese, peaches.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-onomatopoeia-4",
+      "frage": "The leaves rustled and the old floorboards creaked.\n\nWhich stylistic device?",
+      "antwort": "Onomatopoeia – Lautmalerei\n\n„rustled“ und „creaked“ klingen wie das Rascheln und Knarren.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-rhyme-4",
+      "frage": "Hey hey, ho ho, / fossil fuels have got to go!\n\nWhich stylistic device?",
+      "antwort": "Rhyme – Reim\n\nDer Slogan reimt: ho – go. Der Reim macht ihn eingängig.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Sound",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-anaphora-4",
+      "frage": "Not today, not tomorrow, not next year, not ever will we give up.\n\nWhich stylistic device?",
+      "antwort": "Anaphora – Anapher\n\n„Not“ steht immer am Anfang. Weil es sich steigert, ist es auch eine Climax.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-parallelism-4",
+      "frage": "She spent her mornings at the office and her evenings at the gym.\n\nWhich stylistic device?",
+      "antwort": "Parallelism – Parallelismus\n\nGleicher Bau in beiden Teilen: her + Tageszeit + at the + Ort.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-antithesis-4",
+      "frage": "Our country is rich in resources but poor in ideas.\n\nWhich stylistic device?",
+      "antwort": "Antithesis – Antithese (Gegensatz)\n\nGegensatz rich – poor im gleichen Bau: Adjektiv + in + Nomen.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-chiasm-4",
+      "frage": "The powerful rarely help the weak, but the weak always help the powerful.\n\nWhich stylistic device?",
+      "antwort": "Chiasm – Chiasmus\n\na-b-b-a: powerful – weak / weak – powerful.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-tricolon-4",
+      "frage": "Education, education, education. (Tony Blair)\n\nWhich stylistic device?",
+      "antwort": "Triple / Tricolon – Dreierfigur / Trikolon\n\nDreimal dasselbe Wort – eine Dreierfigur, die das Thema betont.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-climax-4",
+      "frage": "One person can make a difference, a group can change a city, a movement can change the world.\n\nWhich stylistic device?",
+      "antwort": "Climax – Klimax (Steigerung)\n\nSteigerung: person – group – movement und difference – city – world.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-anticlimax-4",
+      "frage": "For God, for country, and for Yale!\n\nWhich stylistic device?",
+      "antwort": "Anticlimax – Antiklimax\n\nNach Gott und Vaterland wirkt die Universität lächerlich klein.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-enumeration-4",
+      "frage": "Smartphones, tablets, laptops, smartwatches – screens are everywhere.\n\nWhich stylistic device?",
+      "antwort": "Enumeration – Aufzählung\n\nAufzählung, die die Menge der Bildschirme zeigt.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-ellipsis-4",
+      "frage": "My brother studies medicine, my sister law.\n\nWhich stylistic device?",
+      "antwort": "Ellipsis – Ellipse (Auslassung)\n\nIm zweiten Teil fehlt „studies“.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-inversion-4",
+      "frage": "Strange are the ways of the world.\n\nWhich stylistic device?",
+      "antwort": "Inversion – Inversion (Umstellung)\n\nDas Adjektiv steht zur Betonung vor dem Verb.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-parataxis-4",
+      "frage": "Rain fell. The bus was late. Tom waited. Nobody came.\n\nWhich stylistic device?",
+      "antwort": "Parataxis – Parataxe (Reihung von Hauptsätzen)\n\nSehr kurze Hauptsätze erzeugen einen abgehackten Rhythmus.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-hypotaxis-4",
+      "frage": "If governments do not act now, while there is still time, the damage that climate change causes may become so severe that it cannot be repaired.\n\nWhich stylistic device?",
+      "antwort": "Hypotaxis – Hypotaxe (Satzgefüge)\n\nLanges Satzgefüge mit if-, while- und that-Sätzen.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Structure",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-allusion-4",
+      "frage": "With cameras on every corner, Big Brother is watching us.\n\nWhich stylistic device?",
+      "antwort": "Allusion – Anspielung\n\nAnspielung auf George Orwells Roman „1984“ (totale Überwachung).",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-euphemism-4",
+      "frage": "The minister has been a little economical with the truth.\n\nWhich stylistic device?",
+      "antwort": "Euphemism – Euphemismus (Beschönigung)\n\nBeschönigend für „Er hat gelogen.“",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-hyperbole-4",
+      "frage": "The queue outside the new shop was a mile long.\n\nWhich stylistic device?",
+      "antwort": "Hyperbole – Hyperbel (Übertreibung)\n\nÜbertreibung der Länge der Schlange.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-understatement-4",
+      "frage": "After breaking both legs, he admitted that skiing hadn’t gone perfectly that day.\n\nWhich stylistic device?",
+      "antwort": "Understatement – Untertreibung\n\nEin schwerer Unfall wird nur als „nicht perfekt“ beschrieben.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-irony-4",
+      "frage": "The fire station burned down last night.\n\nWhich stylistic device?",
+      "antwort": "Irony – Ironie\n\nSituationsironie: ausgerechnet die Feuerwehr brennt ab – das Gegenteil von dem, was man erwartet.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-paradox-4",
+      "frage": "The only rule here is that there are no rules.\n\nWhich stylistic device?",
+      "antwort": "Paradox – Paradoxon\n\nDie Aussage widerspricht sich selbst.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-oxymoron-4",
+      "frage": "Our kitchen before Christmas is pure organised chaos.\n\nWhich stylistic device?",
+      "antwort": "Oxymoron – Oxymoron\n\n„organised“ und „chaos“ widersprechen sich.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-pun-4",
+      "frage": "I’m reading a book about anti-gravity. It’s impossible to put down.\n\nWhich stylistic device?",
+      "antwort": "Pun – Wortspiel\n\n„put down“: das Buch weglegen – und es fällt wegen Antigravitation nicht herunter.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-erkennen-rhetorical-question-4",
+      "frage": "Do we really need another shopping centre in this town?\n\nWhich stylistic device?",
+      "antwort": "Rhetorical question – Rhetorische Frage\n\nDie Frage drückt die Meinung „nein“ aus; eine Antwort wird nicht erwartet.",
+      "quelle": "Eigene Beispielsätze zu „How to: Stylistic devices“",
+      "tags": [
+        "Others",
+        "Erkennen"
+      ]
+    }
+  ]
+}
