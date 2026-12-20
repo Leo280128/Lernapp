@@ -1,9 +1,10 @@
 {
   "id": "en1-stylistic-devices-reden",
-  "titel": "Stylistic Devices in Reden",
+  "titel": "Stylistic Devices aus Reden",
   "bereich": "Analysis · Stylistic Devices",
   "baustein": "pflicht",
   "aufgaben": [],
+  "setAnzahl": 2,
   "karten": [
     {
       "id": "en1-stylistic-devices-reden-epistrophe",

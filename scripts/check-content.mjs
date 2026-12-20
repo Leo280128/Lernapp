@@ -187,6 +187,8 @@ if (!fs.existsSync(SUBJECTS)) {
         err(ort, `Themen-ID "${t.id}" darf nur a-z, 0-9 und - enthalten (wird Teil der URL)`)
       if (!istText(t.titel)) err(ort, 'fehlender "titel"')
       if (!istText(t.bereich)) err(ort, 'fehlender "bereich"')
+      if (t.setAnzahl !== undefined && !(Number.isInteger(t.setAnzahl) && t.setAnzahl > 0))
+        err(ort, '"setAnzahl" muss eine ganze Zahl größer 0 sein')
       if (t.grundlagen !== undefined && typeof t.grundlagen !== 'boolean') err(ort, '"grundlagen" muss true oder false sein')
       if (t.versuche !== undefined) {
         if (!Array.isArray(t.versuche)) err(ort, '"versuche" muss eine Liste sein')

@@ -91,6 +91,8 @@ export interface Thema {
   karten: Karte[]
   aufgaben: Aufgabe[]
   versuche?: Versuch[]
+  /** Feste Sets: dieses Thema in genau so viele gleich große Sets teilen statt nach „setGroesse“. */
+  setAnzahl?: number
 }
 
 export interface FachMeta {
