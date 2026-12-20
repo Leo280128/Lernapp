@@ -1,0 +1,449 @@
+{
+  "id": "en1-stylistic-devices-reden",
+  "titel": "Stylistic Devices in Reden",
+  "bereich": "Analysis · Stylistic Devices",
+  "baustein": "pflicht",
+  "aufgaben": [],
+  "karten": [
+    {
+      "id": "en1-stylistic-devices-reden-epistrophe",
+      "frage": "Epistrophe",
+      "antwort": "Epipher\n\nRepetition of a word or several words at the END of successive lines, clauses or sentences.\n\nEffect: Hammers home the repeated idea; the last word sticks in the listener’s mind.\n\nExamples:\n„… government of the people, by the people, for the people. (Lincoln)“\n„We were promised change. We waited for change. We are still waiting for change.“\n\nNicht verwechseln mit: Anaphora – dort steht die Wiederholung am ANFANG.",
+      "quelle": "Typische Redemittel für die Speech Analysis (nicht auf dem Blatt „How to: Stylistic devices“)",
+      "tags": [
+        "Structure",
+        "Reden"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-inclusive-language",
+      "frage": "Inclusive language (“we”, “us”, “our”)",
+      "antwort": "Wir-Form / einschließende Sprache\n\nThe speaker uses “we”, “us” and “our” to include the audience and present themselves as part of the group.\n\nEffect: Creates a sense of community and shared responsibility; the audience feels addressed and is more likely to agree.\n\nExamples:\n„Together we can change this town.“\n„This is our planet, and it is our job to protect it.“\n\nNicht verwechseln mit: Direct address – dort wird das Publikum mit „you“ direkt angesprochen.",
+      "quelle": "Typische Redemittel für die Speech Analysis (nicht auf dem Blatt „How to: Stylistic devices“)",
+      "tags": [
+        "Others",
+        "Reden"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-direct-address",
+      "frage": "Direct address / Appeal",
+      "antwort": "Direkte Anrede / Appell\n\nThe speaker speaks directly to the audience (“you”, “my friends”, “ladies and gentlemen”) and often uses imperatives to call them to action.\n\nEffect: Involves the listeners personally and motivates them to act.\n\nExamples:\n„Ask not what your country can do for you … (Kennedy)“\n„Go out and vote on Sunday!“\n\nNicht verwechseln mit: Inclusive language – dort schließt sich der Redner mit „we“ ein.",
+      "quelle": "Typische Redemittel für die Speech Analysis (nicht auf dem Blatt „How to: Stylistic devices“)",
+      "tags": [
+        "Others",
+        "Reden"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-repetition",
+      "frage": "Repetition",
+      "antwort": "Wiederholung\n\nA word or phrase is repeated several times (not necessarily at the beginning or end).\n\nEffect: Emphasizes a key idea and makes the message easy to remember.\n\nExamples:\n„Education, education, education.“\n„Never, never, never give up.“\n\nNicht verwechseln mit: Anaphora und Epistrophe – das sind Sonderfälle mit fester Stelle (Anfang bzw. Ende).",
+      "quelle": "Typische Redemittel für die Speech Analysis (nicht auf dem Blatt „How to: Stylistic devices“)",
+      "tags": [
+        "Structure",
+        "Reden"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u01",
+      "frage": "Student at a climate protest:\n“We were told to wait. We were told to be patient. We were told that someone else would fix it. Nobody did.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Anaphora; Tricolon; Parataxis am Ende\n\n„We were told“ steht dreimal am Satzanfang (Anapher, dreigliedrig = Tricolon). Der kurze Satz „Nobody did.“ bricht danach hart ab.\n\nEffect: The repetition stresses how often young people were put off; the short final sentence makes the disappointment hit hard.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u02",
+      "frage": "Mayor at a town meeting:\n“Do we really want our children to grow up next to a motorway?”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Rhetorical question; Inclusive language\n\nDie Antwort „nein“ ist klar; „we“ und „our children“ beziehen das Publikum ein.\n\nEffect: The question leads the audience to the speaker’s opinion without arguing openly and makes them feel personally affected.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u03",
+      "frage": "Union leader:\n“They have the money. They have the power. But we have the numbers.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Anaphora; Antithesis; Climax\n\n„They have“ wird am Anfang wiederholt; „they“ wird „we“ gegenübergestellt; der letzte Satz ist der Höhepunkt.\n\nEffect: The contrast between ‘them’ and ‘us’ unites the workers and builds up to a confident, motivating ending.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u04",
+      "frage": "Headteacher at a graduation ceremony:\n“Today is not an end. It is a beginning.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Antithesis; Parallelism\n\nGegensatz end – beginning in zwei gleich gebauten Sätzen.\n\nEffect: The contrast gives the moment a positive turn and is short enough to be remembered.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u05",
+      "frage": "Politician after an election defeat:\n“We lost a vote. We did not lose our values. We did not lose our hope. And we did not lose each other.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Anaphora; Antithesis; Inclusive language\n\n„We did not lose“ steht mehrfach am Anfang; dem verlorenen „vote“ werden die nicht verlorenen Werte gegenübergestellt; durchgehend „we“.\n\nEffect: The speaker turns a defeat into a message of strength and holds the group together.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u06",
+      "frage": "Activist:\n“This is not a crisis of the future. It is a crisis of the present.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Antithesis; Parallelism\n\nGegensatz future – present in zwei gleich gebauten Sätzen.\n\nEffect: It corrects a common view and creates urgency: the problem has to be solved now.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u07",
+      "frage": "Candidate:\n“Better schools, safer streets, stronger communities – that is what I will fight for.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Tricolon; Parallelism; Alliteration (schools, safer, streets, stronger)\n\nDrei gleich gebaute Teile (Komparativ + Nomen); mehrere s-Anfänge.\n\nEffect: The group of three sounds complete and convincing and works like a catchy slogan.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u08",
+      "frage": "Charity speaker:\n“Every minute, a child somewhere dies of hunger. Every minute. While we sit here and talk.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Repetition; Ellipsis; Inclusive language\n\n„Every minute“ wird wiederholt; „Every minute.“ und der while-Teil sind unvollständige Sätze; „we“ schließt das Publikum ein.\n\nEffect: The repetition and the short, broken sentences create shock and make the audience feel responsible.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u09",
+      "frage": "Speaker at a peace rally:\n“Hatred builds walls. Love builds bridges.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Antithesis; Parallelism; Metaphor\n\nHatred – love und walls – bridges stehen sich in gleich gebauten Sätzen gegenüber; Mauern und Brücken sind Metaphern.\n\nEffect: The clear contrast and the images make the message simple, emotional and memorable.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u10",
+      "frage": "Prime minister in a crisis:\n“We will not give in. We will not give up. We will not go back.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Anaphora; Tricolon; Alliteration (give, give, go)\n\n„We will not“ dreimal am Anfang; drei gleich gebaute Sätze; g-Laute.\n\nEffect: The speaker sounds determined and strong and gives the audience confidence.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u11",
+      "frage": "Environmental speaker:\n“The planet doesn’t need us. We need the planet.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Chiasm; Antithesis\n\nÜberkreuzte Stellung: planet – us / we – planet.\n\nEffect: The mirrored structure surprises the audience and shows clearly who depends on whom.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u12",
+      "frage": "Student representative:\n“Friends, look around you. Look at the person next to you. Together, we are stronger than any one of us alone.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Direct address / Appeal; Repetition; Inclusive language\n\n„Friends“ und die Imperative „look“ sprechen das Publikum direkt an; „look“ wird wiederholt; „together, we“ schafft Gemeinschaft.\n\nEffect: The audience is drawn into the speech and feels part of a strong group.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u13",
+      "frage": "Opposition leader:\n“The government promised us a golden age. What we got was a rusty old bicycle.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Metaphor; Antithesis; Irony\n\n„golden age“ und „rusty old bicycle“ sind Bilder; das Glänzende wird dem Kaputten gegenübergestellt; spöttischer Ton.\n\nEffect: The contrast makes fun of the government and makes the broken promises easy to picture.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u14",
+      "frage": "Campaigner against fast fashion:\n“Cheap clothes are never cheap. Someone, somewhere, always pays the price.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Paradox; Alliteration (someone, somewhere)\n\n„Cheap … never cheap“ widerspricht sich scheinbar; s-Anlaut.\n\nEffect: The paradox makes listeners stop and think about the hidden costs of fashion.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u15",
+      "frage": "Speaker at a protest:\n“Millions of people have lost their jobs, thousands have lost their homes – and the bank directors have lost a little of their bonus.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Anticlimax; Irony; Parallelism\n\nNach schweren Verlusten folgt etwas Lächerliches; die Aufzählung fällt bewusst ab.\n\nEffect: The sudden drop exposes the injustice and makes the bank directors look ridiculous.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u16",
+      "frage": "Minister:\n“Some difficult decisions will have to be made in the public sector.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Euphemism\n\n„difficult decisions“ klingt harmlos – gemeint sind Kürzungen und Entlassungen.\n\nEffect: The speaker hides an unpleasant truth to avoid anger; a critical listener should notice the manipulation.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u17",
+      "frage": "Coach before a final:\n“Nobody believed in us. Nobody gave us a chance. Nobody thought we would get this far. Well – here we are.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Anaphora; Climax; Inclusive language\n\n„Nobody“ dreimal am Anfang; die Spannung baut sich auf und löst sich im letzten Satz.\n\nEffect: The build-up creates pride and motivation before the game.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u18",
+      "frage": "Politician:\n“I have a plan for jobs, a plan for housing and a plan for our health service.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Tricolon; Repetition\n\nDrei gleich gebaute Teile; „a plan for“ wird wiederholt.\n\nEffect: The speaker appears well-prepared and competent; the rhythm makes the promise memorable.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u19",
+      "frage": "Speaker on social media:\n“We have a thousand friends online and not a single one to talk to.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Antithesis; Hyperbole\n\n„a thousand friends“ gegen „not a single one“; die Zahl ist übertrieben.\n\nEffect: The contrast criticizes how lonely people can be despite being constantly connected.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u20",
+      "frage": "Activist:\n“For decades, this river has been crying for help. Today, it is finally being heard.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Personification; Antithesis (for decades – today)\n\nDer Fluss „weint“ und ruft um Hilfe wie ein Mensch.\n\nEffect: The river becomes a victim the audience can feel sorry for, which creates emotional support for the cause.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u21",
+      "frage": "Speaker at a memorial:\n“They gave their today so that we could have our tomorrow.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Antithesis; Inclusive language; Metaphor\n\ntoday – tomorrow und they – we stehen sich gegenüber; „their today geben“ ist bildhaft für ihr Leben opfern.\n\nEffect: The sentence honours the dead and creates a feeling of gratitude and obligation.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u22",
+      "frage": "Candidate:\n“Is it fair that nurses work double shifts for half the pay? Is it fair that our teachers buy pens with their own money? Is it fair? No, it is not.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Rhetorical question; Anaphora; Antithesis (double – half)\n\nMehrere Fragen beginnen mit „Is it fair“; der Redner beantwortet sie selbst.\n\nEffect: The audience is led step by step to the speaker’s conclusion and becomes angry about the injustice.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u23",
+      "frage": "Mayor:\n“Our town is the heart of this region. When the heart stops, everything stops.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Metaphor; Repetition\n\nDie Stadt IST das Herz; „heart“ und „stops“ werden wiederholt.\n\nEffect: The image shows how important the town is and warns of the consequences of cuts.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u24",
+      "frage": "Student at a school board meeting:\n“You tell us to think for ourselves. Then you tell us what to think.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Antithesis; Irony; Direct address\n\nZwei gleich gebaute, widersprüchliche Sätze; „you“ spricht die Zuhörer direkt an.\n\nEffect: The contradiction exposes the adults’ hypocrisy in a short, sharp way.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u25",
+      "frage": "Climate scientist:\n“The house is on fire, and we are arguing about the colour of the curtains.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Metaphor; Irony\n\nDas brennende Haus steht für die Klimakrise, die Vorhänge für Nebensächlichkeiten.\n\nEffect: The image shows how absurd it is to discuss details while the main problem is ignored.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u26",
+      "frage": "Speaker at a rally:\n“We came for justice. We marched for justice. And we will not leave without justice.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Epistrophe; Tricolon; Climax\n\n„justice“ steht am Ende jedes Satzes (Epipher); drei Teile, die sich bis zum Entschluss steigern.\n\nEffect: The repeated final word becomes the key message and gives the speech a powerful rhythm.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u27",
+      "frage": "Minister after a scandal:\n“Mistakes were made.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Euphemism; Understatement\n\nPassiv ohne Täter und harmloses Wort für ein ernstes Fehlverhalten.\n\nEffect: The speaker avoids taking responsibility; the audience should notice this strategy.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u28",
+      "frage": "Speaker at a refugee welcome event:\n“They did not come to take our jobs. They came to save their lives.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Antithesis; Parallelism\n\nZwei gleich gebaute Sätze mit gegensätzlichem Inhalt.\n\nEffect: The speaker corrects a prejudice and creates sympathy for refugees.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u29",
+      "frage": "Teacher at a debate:\n“This is not about left or right. It is about right or wrong.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Antithesis; Pun\n\n„right“ bedeutet erst politisch rechts, dann richtig – Wortspiel; dazu der Gegensatz der beiden Sätze.\n\nEffect: The play on words is memorable and moves the debate from party politics to morality.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u30",
+      "frage": "Speaker at a protest against job cuts:\n“The managers took the profits. The workers took the risks. And now the workers take the blame.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Anaphora (The … took); Antithesis; Climax\n\nGleicher Satzbau mit „took/take“; managers und workers stehen sich gegenüber; der letzte Satz ist der empörende Höhepunkt.\n\nEffect: The structure shows the injustice step by step and makes the audience angry.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u31",
+      "frage": "Candidate:\n“Like a ship without a captain, this country is drifting towards the rocks.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Simile\n\nVergleich mit „like“: das Land treibt wie ein führerloses Schiff.\n\nEffect: The image warns of danger and suggests that strong leadership – the speaker – is needed.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u32",
+      "frage": "Activist:\n“If not us, who? If not now, when?”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Rhetorical question; Parallelism; Ellipsis\n\nZwei gleich gebaute, verkürzte Fragen; die Antwort (wir, jetzt) ist klar.\n\nEffect: The short questions create urgency and call the audience to act immediately.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u33",
+      "frage": "Speaker at a school protest:\n“They cut the buses. They cut the libraries. They cut the youth clubs. And then they wonder why young people hang around in the streets.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Anaphora; Enumeration; Irony\n\n„They cut“ wiederholt am Anfang; mehrere Kürzungen werden aufgezählt; der letzte Satz ist spöttisch.\n\nEffect: The list shows how much has been taken away and makes the politicians’ surprise look ridiculous.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u34",
+      "frage": "Prime minister:\n“We shall never surrender. Never.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Repetition; Ellipsis\n\n„never“ wird wiederholt; „Never.“ ist ein unvollständiger Satz.\n\nEffect: The short repetition makes the statement sound absolutely determined.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u35",
+      "frage": "Speaker:\n“A million voices. One message. No more war.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Antithesis (a million – one); Ellipsis; Hyperbole\n\nKurze Satzfragmente ohne Verb; viele Stimmen gegen eine Botschaft.\n\nEffect: The fragments sound like a slogan and stress the unity of the movement.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u36",
+      "frage": "Youth speaker:\n“You say you love your children above all else, and yet you are stealing their future in front of their very eyes.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Antithesis; Direct address; Metaphor\n\nLiebe gegen „Zukunft stehlen“; „you“ spricht die Erwachsenen direkt an; Zukunft stehlen ist bildhaft.\n\nEffect: The accusation is direct and emotional and makes the adults feel guilty.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u37",
+      "frage": "Speaker at a fundraising dinner:\n“Small acts, when multiplied by millions of people, can transform the world.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Antithesis (small – millions); Climax\n\nKleine Taten werden Millionen Menschen und der ganzen Welt gegenübergestellt.\n\nEffect: The audience feels that their own small contribution matters.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u38",
+      "frage": "Opposition politician:\n“The minister calls this a small adjustment. Tell that to the 10,000 families who lost their homes.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Irony; Direct address / Appeal; Understatement (zitiert)\n\nDer Redner zitiert die Verharmlosung des Ministers und stellt ihr spöttisch die Folgen gegenüber; „Tell that …“ ist ein Imperativ.\n\nEffect: The speaker exposes the minister’s understatement and makes the real damage visible.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u39",
+      "frage": "Speaker at a women’s rights event:\n“She was told she was too young, then too old, then too loud, then too quiet. She was never told she was enough.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Enumeration; Antithesis; Parallelism\n\nViele „too …“-Urteile werden aufgezählt, teils widersprüchlich (young – old, loud – quiet); der letzte Satz stellt „enough“ dagegen.\n\nEffect: The list shows that women can never meet society’s expectations; the final sentence creates sympathy.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    },
+    {
+      "id": "en1-stylistic-devices-reden-u40",
+      "frage": "Campaigner:\n“Plastic in our oceans, plastic in our food, plastic in our bodies.”\n\nWhich stylistic device(s)? What is the effect?",
+      "antwort": "Anaphora / Repetition; Tricolon; Climax\n\n„plastic in our“ dreimal am Anfang; Steigerung von Ozean über Essen bis in den eigenen Körper.\n\nEffect: The build-up brings the problem closer and closer to the listener until it becomes personal.",
+      "quelle": "Eigene Redeausschnitte zum Üben",
+      "tags": [
+        "Reden",
+        "Üben"
+      ]
+    }
+  ]
+}
