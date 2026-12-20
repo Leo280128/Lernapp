@@ -100,12 +100,15 @@ export interface FachMeta {
   reihenfolge?: number
   /** Themen-IDs in Lernreihenfolge. */
   themen: string[]
+  /** Wenn gesetzt: Jedes Thema wird der Reihe nach in feste Sets mit so vielen Karten geteilt. */
+  setGroesse?: number
 }
 
 export interface Fach {
   id: string
   titel: string
   themen: Thema[]
+  setGroesse?: number
 }
 
 /** Karte oder Aufgabe, wie sie in Listen und Warteschlangen auftaucht. */

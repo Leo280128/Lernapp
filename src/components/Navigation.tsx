@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { BarChart3, FlaskConical, House, Search, Settings, Target, type LucideIcon } from 'lucide-react'
+import { BarChart3, FlaskConical, House, Layers, Search, Settings, Target, type LucideIcon } from 'lucide-react'
 import { faecher } from '../lib/content'
 import { letztesFach, merkeFach } from '../lib/fachwahl'
 import { datumVon, proTag, serie, useLog } from '../lib/log'
@@ -25,10 +25,11 @@ function useNavigationsziele() {
   const fach = imFach ?? faecher.find((f) => f.id === letztesFach())?.id ?? faecher[0]?.id
   const seite = imFach ? zweiter : erster
   const mitVersuchen = faecher.find((f) => f.id === (imFach ?? fach))?.themen.some((t) => (t.versuche?.length ?? 0) > 0) ?? false
-  const unterseiten = ['statistik', 'suche', 'versuche', 'schwachstellen', 'einstellungen']
+  const unterseiten = ['sets', 'statistik', 'suche', 'versuche', 'schwachstellen', 'einstellungen']
 
   const ziele: Ziel[] = [
     { to: `/${fach}`, label: 'Übersicht', kurz: 'Übersicht', Icon: House, aktiv: !!imFach && !unterseiten.includes(seite ?? '') },
+    { to: `/${fach}/sets`, label: 'Sets', kurz: 'Sets', Icon: Layers, aktiv: seite === 'sets' },
     { to: `/${fach}/statistik`, label: 'Statistik', kurz: 'Statistik', Icon: BarChart3, aktiv: seite === 'statistik' },
     { to: `/${fach}/suche`, label: 'Suche', kurz: 'Suche', Icon: Search, aktiv: seite === 'suche' },
     { to: `/${fach}/versuche`, label: 'Versuche', kurz: 'Versuche', Icon: FlaskConical, aktiv: seite === 'versuche' },

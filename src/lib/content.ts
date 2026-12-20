@@ -33,7 +33,7 @@ function ladeBasis(): Fach[] {
     // Reihenfolge aus meta.json; Themen ohne Eintrag dort hängen hinten an.
     const geordnet = meta.themen.flatMap((id) => nachId.get(id) ?? [])
     const rest = vorhanden.filter((t) => !meta.themen.includes(t.id))
-    return { id: meta.id, titel: meta.titel, themen: [...geordnet, ...rest] }
+    return { id: meta.id, titel: meta.titel, themen: [...geordnet, ...rest], setGroesse: meta.setGroesse }
   })
 }
 

@@ -5,6 +5,7 @@ import { logStore, type Log } from './log'
 import { eigeneStore, type EigeneStand } from './eigene'
 import { notizenStore, type NotizenStand } from './notizen'
 import { progressStore, type Progress } from './progress'
+import { setsStore, type SetsStand } from './sets'
 import { beiAenderung } from './store'
 import { STANDARD_SUPABASE } from './sync-config'
 
@@ -55,6 +56,7 @@ export interface Stand {
   log: Log
   notizen: NotizenStand
   eigene?: EigeneStand
+  sets?: SetsStand
   ziele: Lernziele
 }
 
@@ -65,6 +67,7 @@ export function aktuellerStand(): Stand {
     log: logStore.get(),
     notizen: notizenStore.get(),
     eigene: eigeneStore.get(),
+    sets: setsStore.get(),
     ziele: zieleStore.get(),
   }
 }
@@ -90,6 +93,7 @@ export function fuehreZusammen(a: Stand, b: Partial<Stand>): Stand {
       themen: neuere(a.eigene?.themen ?? {}, b.eigene?.themen ?? {}, (x) => x.t),
       weg: neuere(a.eigene?.weg ?? {}, b.eigene?.weg ?? {}, (x) => x.t),
     },
+    sets: { sets: neuere(a.sets?.sets ?? {}, b.sets?.sets ?? {}, (x) => x.t) },
     ziele: (b.ziele?.t ?? 0) > a.ziele.t ? { ...a.ziele, ...b.ziele } : a.ziele,
   }
 }
@@ -110,6 +114,7 @@ function uebernehmen(s: Stand) {
   logStore.ersetze(s.log)
   notizenStore.ersetze(s.notizen)
   if (s.eigene) eigeneStore.ersetze(s.eigene)
+  if (s.sets) setsStore.ersetze(s.sets)
   zieleStore.ersetze(s.ziele)
 }
 

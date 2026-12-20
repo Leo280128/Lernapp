@@ -12,6 +12,7 @@ import AufgabeDetail from './screens/AufgabeDetail'
 import Einstellungen from './screens/Einstellungen'
 import KartenLernen from './screens/KartenLernen'
 import Schwachstellen from './screens/Schwachstellen'
+import { SetDetail, SetsListe } from './screens/Sets'
 import Statistik from './screens/Statistik'
 import Suche from './screens/Suche'
 import ThemaSeite from './screens/ThemaSeite'
@@ -73,6 +74,8 @@ export default function App() {
               <Route path="/:fach/versuche" element={<Versuche />} />
               <Route path="/:fach/statistik" element={<Statistik />} />
               <Route path="/:fach/suche" element={<Suche />} />
+              <Route path="/:fach/sets" element={<SetsListe />} />
+              <Route path="/:fach/sets/:set" element={<SetDetail />} />
               <Route path="/:fach/:thema" element={<ThemaSeite />} />
               <Route path="/:fach/:thema/aufgabe/:aufgabe" element={<AufgabeNeu />} />
               <Route path="*" element={<NichtGefunden />} />

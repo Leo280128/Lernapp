@@ -4,6 +4,7 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
 import { WebLinks } from '../components/Versuch'
 import { MarkeKnopf, NotizFeld } from '../components/Notiz'
+import { SetKnopf } from '../components/SetWahl'
 import { Bild, knopfPrimaer, knopfSekundaer, NichtGefunden, Punkt, Quelle, StufenKnoepfe } from '../components/ui'
 import { aktuelleAuswahl } from '../lib/auswahl'
 import { findeFach, kartenItems } from '../lib/content'
@@ -14,16 +15,22 @@ import { istRueckwaerts, richtungStore } from '../lib/richtung'
 import { istFaellig, jetzt } from '../lib/wiederholung'
 import { aktuellerStand, bewerten, stufeVon } from '../lib/progress'
 import { lernReihenfolge } from '../lib/queue'
+import { findeSetIn, setsStore } from '../lib/sets'
 import { STUFEN } from '../lib/stufen'
 import { itemId, type Fach, type LernItem } from '../types'
 
 /** Karten pro Runde. Kurze Runden halten die Konzentration hoch. */
 const RUNDE = 20
 
-type Modus = 'alle' | 'schwach' | 'faellig' | 'marken'
+type Modus = 'alle' | 'schwach' | 'faellig' | 'marken' | 'set'
 
-function baueStapel(fach: Fach, themaId: string | null, modus: Modus): LernItem[] {
+function baueStapel(fach: Fach, themaId: string | null, modus: Modus, setId: string | null): LernItem[] {
   const stand = aktuellerStand()
+  // Ein Set wird immer ganz gelernt, in neuer Reihenfolge, schwere Karten eher vorne.
+  if (modus === 'set') {
+    const ids = new Set(findeSetIn(fach, setsStore.get(), setId)?.karten ?? [])
+    return lernReihenfolge(kartenItems(fach.themen).filter((i) => ids.has(itemId(i))), stand)
+  }
   // Ohne bestimmtes Thema: die auf der Übersicht ausgewählten Themen.
   const themen = themaId ? fach.themen.filter((t) => t.id === themaId) : aktuelleAuswahl(fach)
   let items = kartenItems(themen)
@@ -52,11 +59,12 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const navigate = useNavigate()
   const themaId = sp.get('thema')
   const nur = sp.get('nur')
-  const modus: Modus = nur === 'schwach' || nur === 'faellig' || nur === 'marken' ? nur : 'alle'
-  const zurueck = themaId ? `/${fach.id}/${themaId}` : `/${fach.id}`
+  const setId = sp.get('set')
+  const modus: Modus = setId ? 'set' : nur === 'schwach' || nur === 'faellig' || nur === 'marken' ? nur : 'alle'
+  const zurueck = setId ? `/${fach.id}/sets/${setId}` : themaId ? `/${fach.id}/${themaId}` : `/${fach.id}`
 
   // Reihenfolge wird nur zu Beginn einer Runde festgelegt, nicht nach jeder Bewertung.
-  const [stapel, setStapel] = useState(() => baueStapel(fach, themaId, modus))
+  const [stapel, setStapel] = useState(() => baueStapel(fach, themaId, modus, setId))
   const [pos, setPos] = useState(0)
   // Richtung bei Vokabelkarten gilt für die ganze Runde.
   const [richtung] = useState(() => richtungStore.get())
@@ -89,7 +97,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   }, [])
 
   const neueRunde = () => {
-    setStapel(baueStapel(fach, themaId, modus))
+    setStapel(baueStapel(fach, themaId, modus, setId))
     setPos(0)
     setOffen(false)
     setGesehen(false)
@@ -152,7 +160,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
           </div>
           <div className="mt-10 flex gap-2">
             <button type="button" onClick={neueRunde} className={knopfPrimaer}>
-              Neue Runde
+              {modus === 'set' ? 'Set wiederholen' : 'Neue Runde'}
             </button>
             <Link to={zurueck} className={knopfSekundaer}>
               Fertig
@@ -236,9 +244,12 @@ function Lernrunde({ fach }: { fach: Fach }) {
                 <WebLinks links={karte.links} />
                 <Quelle>{karte.quelle}</Quelle>
               </div>
-              <div className="mt-4 flex items-center gap-2">
-                <MarkeKnopf id={karte.id} className="-ml-2" />
-                <span className="text-xs text-muted">Merken</span>
+              <div className="mt-4 flex flex-wrap items-center gap-x-4">
+                <div className="flex items-center gap-2">
+                  <MarkeKnopf id={karte.id} className="-ml-2" />
+                  <span className="text-xs text-muted">Merken</span>
+                </div>
+                <SetKnopf fach={fach.id} karte={karte.id} />
               </div>
               <NotizFeld id={karte.id} />
             </div>
@@ -291,6 +302,7 @@ const LEER: Record<Modus, [string, string]> = {
   schwach: ['Keine schwachen Karten mehr.', 'Alles auf „sicher“ oder noch neu.'],
   faellig: ['Nichts fällig.', 'Alle Wiederholungen für heute sind erledigt.'],
   marken: ['Noch nichts gemerkt.', 'Setze bei einer Karte das Lesezeichen, dann taucht sie hier auf.'],
+  set: ['Das Set ist leer.', ''],
 }
 
 /** Auf dem Rundenende: wie weit das Tagesziel ist. */

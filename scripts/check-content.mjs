@@ -160,6 +160,8 @@ if (!fs.existsSync(SUBJECTS)) {
     if (!meta) continue
     if (meta.id !== fachId) err(metaOrt, `"id" ist "${meta.id}", Ordner heißt "${fachId}"`)
     if (!istText(meta.titel)) err(metaOrt, 'fehlender "titel"')
+    if (meta.setGroesse !== undefined && !(Number.isInteger(meta.setGroesse) && meta.setGroesse > 0))
+      err(metaOrt, '"setGroesse" muss eine ganze Zahl größer 0 sein')
     if (!Array.isArray(meta.themen)) {
       err(metaOrt, '"themen" muss eine Liste sein')
       continue
