@@ -35,6 +35,292 @@
       "Anregungen: gentechnisch veränderte Nutzpflanzen, deskriptive und normative Aussagen beim Bewerten"
     ]
   },
-  "karten": [],
-  "aufgaben": []
+  "karten": [
+    {
+      "id": "lt2-gentechnik-k01",
+      "frage": "Wie ist das Erbgut einer Bakterienzelle organisiert?",
+      "antwort": "Ein ringförmiges Bakterienchromosom liegt frei im Cytoplasma (Nucleoid, keine Kernhülle, keine Histone). Zusätzlich gibt es kleine ringförmige Plasmide, die sich unabhängig vom Chromosom vermehren und oft Zusatzgene tragen, z.B. Antibiotikaresistenzgene.",
+      "quelle": "Bio-Notizen (Pages): Bakterienzelle – Ringchromosom, Plasmid"
+    },
+    {
+      "id": "lt2-gentechnik-k02",
+      "frage": "Wie vermehren sich Bakterien?",
+      "antwort": "Durch Zweiteilung: Das Ringchromosom wird repliziert, die Zelle streckt sich, eine Querwand teilt sie in zwei genetisch identische Tochterzellen. Unter guten Bedingungen teilt sich E. coli etwa alle 20 Minuten – deshalb eignen sich Bakterien als „Produktionsanlagen“.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k03",
+      "frage": "Was ist Transformation bei Bakterien?",
+      "antwort": "Ein Bakterium nimmt freie DNA aus der Umgebung auf (z.B. von abgestorbenen Bakterien) und baut sie ein. In der Gentechnik nutzt man das, um Plasmide mit Fremdgen in Bakterien zu bringen (z.B. durch Hitzeschock oder Elektroporation).",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k04",
+      "frage": "Was ist Konjugation?",
+      "antwort": "Übertragung von DNA (meist eines Plasmids) über eine Plasmabrücke (Sexpilus) von einer Spender- in eine Empfängerzelle. So verbreiten sich z.B. Antibiotikaresistenzen schnell zwischen Bakterien.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k05",
+      "frage": "Was ist Transduktion?",
+      "antwort": "Ein Bakteriophage verpackt beim Zusammenbau versehentlich Bakterien-DNA und überträgt sie beim nächsten Befall auf ein anderes Bakterium.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k06",
+      "frage": "Warum ist Rekombination für Bakterien wichtig, obwohl sie sich ungeschlechtlich vermehren?",
+      "antwort": "Durch Transformation, Konjugation und Transduktion (horizontaler Gentransfer) entstehen neue Genkombinationen. Bakterien können sich so schnell anpassen, z.B. Antibiotikaresistenzen übernehmen.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k07",
+      "frage": "Wie ist ein Bakteriophage gebaut, und warum ist er auf Bakterien angewiesen?",
+      "antwort": "Kopf aus Proteinhülle (Kapsid) mit der Erbsubstanz (meist DNA), dazu Schwanz und Schwanzfasern zum Andocken. Phagen haben keinen eigenen Stoffwechsel und können sich nur mithilfe der Enzyme und Ribosomen einer Wirtszelle vermehren.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k08",
+      "frage": "Wie läuft der lytische Zyklus eines Phagen ab?",
+      "antwort": "1. Adsorption: Andocken an Rezeptoren der Bakterienzelle.\n2. Injektion der Phagen-DNA.\n3. Synthese: Die Wirtszelle stellt Phagen-DNA und Phagenproteine her, die Bakterien-DNA wird abgebaut.\n4. Zusammenbau neuer Phagen.\n5. Lyse: Die Zelle platzt, die neuen Phagen werden frei.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k09",
+      "frage": "Wie unterscheidet sich der lysogene vom lytischen Zyklus?",
+      "antwort": "Beim lysogenen Zyklus wird die Phagen-DNA in das Bakterienchromosom eingebaut (Prophage) und bei jeder Zellteilung mitvererbt, ohne die Zelle zu zerstören. Durch Stress (z.B. UV-Strahlung) kann der Prophage ausgeschnitten werden und in den lytischen Zyklus wechseln.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k10",
+      "frage": "Wie vermehrt sich das HI-Virus in der Wirtszelle?",
+      "antwort": "HIV dockt an die Immunzelle an (Rezeptor CD4 und Co-Rezeptor CCR5) und schleust seine RNA und Enzyme ein. Die reverse Transkriptase schreibt die Virus-RNA in DNA um (komplementäre Basenpaarung), die Integrase baut diese DNA in das Wirtsgenom ein. Die Zelle stellt dann neue Virusbestandteile her.",
+      "quelle": "GoodNotes: Hausaufgabe „CRISPR-Cas9 gegen HIV“ (Abituraufgabe Berlin 2021)"
+    },
+    {
+      "id": "lt2-gentechnik-k11",
+      "frage": "Was passiert, wenn man die viruseigenen Enzyme von HIV hemmt?",
+      "antwort": "Ohne reverse Transkriptase kann die Virus-RNA nicht in DNA umgeschrieben werden, ohne Integrase nicht ins Wirtsgenom eingebaut werden. Das Virus kann sich dann kaum oder gar nicht mehr vermehren – so wirken viele HIV-Medikamente.",
+      "quelle": "GoodNotes: Hausaufgabe „CRISPR-Cas9 gegen HIV“ (Abituraufgabe Berlin 2021)"
+    },
+    {
+      "id": "lt2-gentechnik-k12",
+      "frage": "Was sind Onkoviren? Nenne ein Beispiel.",
+      "antwort": "Viren, die beim Menschen Krebs auslösen können, z.B. HPV16 und HPV18 (Gebärmutterhalskrebs). Ihr Genom wird in die Wirts-DNA integriert; Virusproteine schalten Kontrollproteine des Zellzyklus aus, sodass sich die Zelle unkontrolliert teilt.",
+      "quelle": "GoodNotes: Bio 12 (Mitschrift)"
+    },
+    {
+      "id": "lt2-gentechnik-k13",
+      "frage": "Was sind Restriktionsenzyme (Restriktionsendonukleasen)?",
+      "antwort": "Bakterielle Enzyme, die eine bestimmte, meist palindromische Basensequenz (4–8 Basenpaare) erkennen und die DNA dort in beiden Strängen schneiden (Schlüssel-Schloss-Prinzip). Bakterien nutzen sie natürlich zur Abwehr fremder Phagen-DNA.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k14",
+      "frage": "Was sind „sticky ends“? Erkläre am Beispiel EcoRI.",
+      "antwort": "EcoRI erkennt GAATTC und schneidet versetzt zwischen G und A. So entstehen überhängende, komplementäre Einzelstrangenden („klebrige Enden“). Sie können sich mit jedem anderen Stück paaren, das mit demselben Enzym geschnitten wurde. Schneidet ein Enzym gerade durch, entstehen glatte Enden (blunt ends).",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k15",
+      "frage": "Warum schneidet man Spender-DNA und Plasmid mit demselben Restriktionsenzym?",
+      "antwort": "Nur dann entstehen zueinander passende (komplementäre) klebrige Enden. Das Fremdgen kann sich über Basenpaarung in das geöffnete Plasmid einlagern – in der Kursarbeit: EPO-Gen und Plasmid beide mit EcoRI.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k16",
+      "frage": "Welche Aufgabe hat die DNA-Ligase in der Gentechnik?",
+      "antwort": "Sie verknüpft das Zucker-Phosphat-Rückgrat von Fremdgen und Plasmid (Phosphodiesterbindungen). So entsteht ein geschlossenes rekombinantes Plasmid.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k17",
+      "frage": "Was ist ein Vektor, und was braucht ein Plasmid als Vektor?",
+      "antwort": "Ein Vektor (Genfähre) bringt Fremd-DNA in eine Wirtszelle, z.B. ein Plasmid oder ein Virus. Ein Plasmid-Vektor braucht einen Replikationsursprung, Markergene zur Auswahl (z.B. Ampicillin- und Tetracyclinresistenz) und passende Schnittstellen für Restriktionsenzyme.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k18",
+      "frage": "Wie stellt man ein menschliches Protein (z.B. EPO oder Insulin) mit Bakterien her?",
+      "antwort": "1. Gen isolieren (als cDNA).\n2. Gen und Plasmid mit demselben Restriktionsenzym schneiden.\n3. Mit Ligase zum rekombinanten Plasmid verknüpfen.\n4. Transformation: Bakterien nehmen das Plasmid auf.\n5. Selektion der Bakterien mit Fremdgen.\n6. Vermehrung im Fermenter, Protein ernten und reinigen.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k19",
+      "frage": "Warum verwendet man für Bakterien cDNA statt des Gens aus dem Zellkern?",
+      "antwort": "Eukaryotische Gene enthalten Introns. Bakterien können nicht spleißen und würden ein falsches Protein bilden. Deshalb schreibt man die reife mRNA mit reverser Transkriptase in DNA um (cDNA) – sie enthält nur die Exons.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k20",
+      "frage": "Wie findet man Bakterien, die ein Plasmid aufgenommen haben?",
+      "antwort": "Man setzt sie auf einen Nährboden mit Antibiotikum. Nur Bakterien mit Plasmid tragen das Resistenzgen und überleben – alle anderen sterben ab.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k21",
+      "frage": "Wie erkennt man Bakterien mit rekombinantem Plasmid (Insertionsinaktivierung, Stempeltechnik)?",
+      "antwort": "Das Fremdgen wird in ein Resistenzgen eingebaut, z.B. ins Tetracyclin-Resistenzgen – das Gen wird dadurch zerstört. Kolonien werden erst auf Ampicillin-Nährboden gezogen und dann mit einem Stempel auf Tetracyclin-Nährboden übertragen. Kolonien, die dort fehlen, sind ampicillinresistent, aber tetracyclinempfindlich: Sie enthalten das Fremdgen.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k22",
+      "frage": "Kursarbeit EPO: Warum ist die Auswahl der richtigen Bakterien problematisch, wenn mit EcoRI geschnitten wird?",
+      "antwort": "Die EcoRI-Schnittstelle liegt außerhalb beider Resistenzgene. Das Fremdgen zerstört also kein Resistenzgen. Bakterien mit leerem Plasmid und mit EPO-Plasmid sind beide gegen Ampicillin UND Tetracyclin resistent – man kann sie nicht unterscheiden. Mit BamHI (im Tet-Gen) oder PstI (im Amp-Gen) wäre Insertionsinaktivierung möglich.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k23",
+      "frage": "Wie funktioniert die Gelelektrophorese?",
+      "antwort": "DNA ist durch die Phosphatgruppen negativ geladen und wandert im elektrischen Feld durch das Gel von der Kathode (−) zur Anode (+). Kleine Fragmente kommen schneller und weiter voran als große. Ein Größenmarker zeigt die Länge der Fragmente in Basenpaaren.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k24",
+      "frage": "Wie läuft die PCR (Polymerasekettenreaktion) ab?",
+      "antwort": "1. Denaturierung (ca. 95 °C): Die DNA-Stränge trennen sich.\n2. Annealing (ca. 55 °C): Primer lagern sich an.\n3. Elongation (ca. 72 °C): Die hitzestabile Taq-Polymerase verlängert die Primer.\nJeder Zyklus verdoppelt die DNA: nach n Zyklen 2ⁿ Kopien.",
+      "quelle": "GoodNotes: Bio 12 (Mitschrift) – PCR bei Chorea Huntington (CAG-Wiederholungen)"
+    },
+    {
+      "id": "lt2-gentechnik-k25",
+      "frage": "Was ist ein gentechnisch veränderter (transgener) Organismus? Nenne Beispiele.",
+      "antwort": "Ein Organismus, dessen Erbgut gezielt gentechnisch verändert wurde, oft mit einem Gen einer anderen Art (transgen). Beispiele: Bakterien, die menschliches Insulin oder EPO bilden; Bt-Mais mit einem Bakteriengen gegen Fraßinsekten; Kartoffeln, die sich per RNA-Interferenz gegen den Kartoffelkäfer schützen.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k26",
+      "frage": "Wie schützt sich eine gentechnisch veränderte Kartoffel per RNA-Interferenz vor dem Kartoffelkäfer?",
+      "antwort": "Die Pflanze bildet doppelsträngige RNA (dsRNA), die zur mRNA eines lebenswichtigen Käfer-Gens passt. Frisst der Käfer die Blätter, zerschneidet sein Dicer die dsRNA, der RISC-Komplex bindet einen Strang und baut die passende Käfer-mRNA ab. Das lebenswichtige Protein fehlt – der Käfer stirbt.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k27",
+      "frage": "Kursarbeit: Warum wirkt die dsRNA besser, wenn sie in den Chloroplasten statt im Zellkern hergestellt wird?",
+      "antwort": "Chloroplasten haben kein RNAi-System, und die dsRNA kann sie nicht verlassen. Sie bleibt dort lang und unzerschnitten erhalten. Im Zellkern-Ansatz zerlegt das pflanzeneigene RNAi-System die dsRNA zu kurzen siRNAs – Insekten brauchen aber dsRNA von mindestens 60 Basenpaaren. Deshalb starben im Versuch fast alle Larven, die Chloroplasten-veränderte Blätter fraßen.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-k28",
+      "frage": "Woher stammt CRISPR-Cas, und welche Aufgabe hat es in Bakterien?",
+      "antwort": "CRISPR-Cas kommt nur bei Bakterien (und Archaeen) vor und dient der Abwehr von Phagen – es funktioniert wie ein Immungedächtnis. Im CRISPR-Abschnitt wechseln sich gleiche Wiederholungen (Repeats) mit Stücken früherer Phagen-DNA (Spacer) ab; dazu kommen Cas-Gene, ein eigener Promotor und die tracrRNA. Dringt der Phage erneut ein, erkennt die Spacer-RNA seine DNA und Cas schneidet sie.",
+      "quelle": "GoodNotes: Bio 12 (Mitschrift)"
+    },
+    {
+      "id": "lt2-gentechnik-k29",
+      "frage": "Wie funktioniert CRISPR-Cas9 als Genschere? (Nur LF)",
+      "antwort": "Eine Leit-RNA (guide RNA) ist komplementär zur Zielsequenz und führt das Enzym Cas9 dorthin. Cas9 schneidet die DNA neben einer kurzen PAM-Sequenz in beiden Strängen. Die Zelle repariert den Bruch: Entweder fehlerhaft durch Verknüpfen der Enden (das Gen wird ausgeschaltet) oder genau nach einer mitgelieferten DNA-Vorlage (gezieltes Verändern oder Einfügen).",
+      "quelle": "GoodNotes: Bio 12 (Mitschrift)"
+    },
+    {
+      "id": "lt2-gentechnik-k30",
+      "frage": "Welche Vorteile hat CRISPR-Cas9 gegenüber älteren gentechnischen Methoden? (Nur LF)",
+      "antwort": "Sehr präzise (Schnitt an genau gewählter Stelle), schnell, günstig, mehrere Gene gleichzeitig veränderbar und in fast allen Organismen einsetzbar. Für monogenetische Erkrankungen besonders geeignet, weil nur ein Gen verändert werden muss.",
+      "quelle": "GoodNotes: Hausaufgabe „CRISPR-Cas9 gegen HIV“ (Abituraufgabe Berlin 2021)"
+    },
+    {
+      "id": "lt2-gentechnik-k31",
+      "frage": "Welche Risiken hat CRISPR-Cas9? (Nur LF)",
+      "antwort": "Off-target-Effekte: Auch falsche, gesunde Gene können erkannt und geschnitten werden – das kann neue Erkrankungen auslösen. Eingriffe an Embryonen (Keimbahn) werden an alle Nachkommen vererbt. Langzeitfolgen sind unbekannt, und der Einsatz beim Menschen ist ethisch umstritten.",
+      "quelle": "GoodNotes: Hausaufgabe „CRISPR-Cas9 gegen HIV“ (Abituraufgabe Berlin 2021)"
+    },
+    {
+      "id": "lt2-gentechnik-k32",
+      "frage": "Was ist die CCR5-Δ32-Mutation, und warum schützt sie vor HIV?",
+      "antwort": "Eine Deletion von 32 Basen im CCR5-Gen. Sie verschiebt das Leseraster. Dem Rezeptor fehlen die membrandurchdringenden Bereiche, er bleibt im Cytoplasma und gelangt nicht an die Zelloberfläche. HIV braucht CCR5 als Co-Rezeptor zum Andocken – homozygote Träger (gut 1 % der Europäer) sind deshalb weitgehend resistent.",
+      "quelle": "GoodNotes: Hausaufgabe „CRISPR-Cas9 gegen HIV“ (Abituraufgabe Berlin 2021)"
+    },
+    {
+      "id": "lt2-gentechnik-k33",
+      "frage": "Warum könnte man mit CRISPR-Cas9 gegen HIV vorgehen, und was spricht dagegen? (Nur LF)",
+      "antwort": "Dafür: Die CCR5-Δ32-Mutation ist monogenetisch – CRISPR müsste nur ein Gen gezielt verändern; behandelte Menschen wären HIV-resistent. Dagegen: Off-target-Risiken, unbekannte Langzeitfolgen, CCR5 schützt auch vor anderen Infektionen, und Eingriffe an Embryonen sind ethisch hoch umstritten.",
+      "quelle": "GoodNotes: Hausaufgabe „CRISPR-Cas9 gegen HIV“ (Abituraufgabe Berlin 2021)"
+    },
+    {
+      "id": "lt2-gentechnik-k34",
+      "frage": "Was ist ein Gene Drive? (Nur LF)",
+      "antwort": "Ein mit CRISPR-Cas9 eingebautes genetisches Element, das sich selbst auf das homologe Chromosom kopiert. Es wird dadurch an fast alle Nachkommen vererbt statt nur an 50 % und breitet sich schnell in einer Population aus. Beispiel: Malaria-Mücken unfruchtbar machen. Risiko: Die Ausbreitung lässt sich kaum stoppen; Folgen für das Ökosystem sind unklar.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k35",
+      "frage": "Welche Chancen bietet die Gentechnik?",
+      "antwort": "Medikamente wie Insulin oder EPO in großer Menge und rein; Gentherapie von Erbkrankheiten; Pflanzen, die gegen Schädlinge, Krankheiten oder Trockenheit resistent sind; weniger Pestizide; höhere Erträge; neue Möglichkeiten in der Forschung.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k36",
+      "frage": "Welche Risiken hat die Gentechnik, besonders bei gentechnisch veränderten Pflanzen?",
+      "antwort": "Unkontrollierte Ausbreitung durch Auskreuzen in Wildpflanzen; Schädlinge können resistent werden; Folgen für Nicht-Zielorganismen und Ökosysteme; unbekannte Langzeitwirkungen; Abhängigkeit von Saatgutkonzernen durch Patente.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k37",
+      "frage": "Was unterscheidet somatische Gentherapie von Keimbahntherapie?",
+      "antwort": "Somatische Gentherapie verändert Körperzellen eines Patienten – die Veränderung wird nicht vererbt. Keimbahntherapie verändert Keimzellen oder Embryonen – die Veränderung wird an alle Nachkommen weitergegeben. In Deutschland ist die Keimbahntherapie durch das Embryonenschutzgesetz verboten.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k38",
+      "frage": "Was ist der Unterschied zwischen deskriptiven und normativen Aussagen beim Bewerten?",
+      "antwort": "Deskriptiv: beschreibt, was ist – überprüfbar („Bt-Mais bildet ein Gift gegen den Maiszünsler.“).\nNormativ: sagt, was sein soll – enthält eine Wertung („Bt-Mais sollte verboten werden.“).\nBeim Bewerten trennt man beides und begründet normative Urteile mit Werten (z.B. Gesundheit, Naturschutz, Freiheit).",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt2-gentechnik-a01",
+      "titel": "EPO-Herstellung mit Plasmid (Kursarbeit)",
+      "schwierigkeit": 2,
+      "aufgabe": "Eine Firma will Erythropoetin (EPO) mit Bakterien herstellen. Das EPO-Gen wurde mit EcoRI ausgeschnitten, deshalb soll auch das Plasmid mit EcoRI geschnitten werden. Das Plasmid trägt ein Ampicillin- und ein Tetracyclin-Resistenzgen; die EcoRI-Schnittstelle liegt außerhalb beider Gene, PstI liegt im Ampicillin-, BamHI im Tetracyclin-Resistenzgen. Erkläre stichpunktartig, wie das EPO-Gen in die Bakterien gelangt, und begründe, warum die Auswahl der Bakterien mit Fremdgen problematisch ist.",
+      "schritte": [
+        {
+          "titel": "Schneiden",
+          "inhalt": "EPO-Gen und Plasmid mit EcoRI schneiden – es entstehen komplementäre klebrige Enden."
+        },
+        {
+          "titel": "Verknüpfen",
+          "inhalt": "Das EPO-Gen lagert sich über Basenpaarung ins Plasmid ein; die DNA-Ligase schließt das Rückgrat – rekombinantes Plasmid."
+        },
+        {
+          "titel": "Transformation",
+          "inhalt": "Bakterien nehmen das Plasmid auf (z.B. nach Hitzeschock)."
+        },
+        {
+          "titel": "Selektion",
+          "inhalt": "Auf Antibiotika-Nährboden überleben nur Bakterien mit Plasmid."
+        },
+        {
+          "titel": "Problem",
+          "inhalt": "Da EcoRI außerhalb der Resistenzgene schneidet, bleiben beide Gene intakt. Bakterien mit leerem und mit EPO-Plasmid sind gleich resistent – Insertionsinaktivierung und Stempeltechnik funktionieren nicht."
+        }
+      ],
+      "ergebnis": "Bakterien mit und ohne EPO-Gen lassen sich nicht unterscheiden. Lösung: in einem Resistenzgen schneiden (BamHI oder PstI), dann zeigt die Stempeltechnik die rekombinanten Kolonien.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    },
+    {
+      "id": "lt2-gentechnik-a02",
+      "titel": "Kartoffelkäfer und RNA-Interferenz (Kursarbeit)",
+      "schwierigkeit": 3,
+      "aufgabe": "Kartoffelpflanzen wurden so verändert, dass sie dsRNA gegen ein lebenswichtiges Gen des Kartoffelkäfers bilden – einmal über veränderte DNA im Zellkern, einmal über veränderte DNA in den Chloroplasten (diese haben kein RNAi-System; die dsRNA kann sie nicht verlassen). Insekten brauchen dsRNA von mindestens 60 Basenpaaren. Im Gel zeigt der Zellkern-Ansatz vor allem kurze siRNA, der Chloroplasten-Ansatz lange dsRNA. Larven, die Chloroplasten-veränderte Blätter fraßen, waren nach etwa 5 Tagen alle tot. Erkläre die Ergebnisse.",
+      "schritte": [
+        {
+          "titel": "RNAi im Käfer",
+          "inhalt": "Der Käfer nimmt dsRNA auf, Dicer zerschneidet sie, RISC baut die passende Käfer-mRNA ab – das lebenswichtige Protein fehlt."
+        },
+        {
+          "titel": "Zellkern-Ansatz",
+          "inhalt": "Die dsRNA gelangt ins Cytoplasma und wird vom pflanzeneigenen RNAi-System zu kurzer siRNA zerlegt. Zu kurz für die Insekten – geringe Wirkung."
+        },
+        {
+          "titel": "Chloroplasten-Ansatz",
+          "inhalt": "Ohne RNAi-System bleibt die lange dsRNA in den Chloroplasten erhalten und reichert sich an."
+        },
+        {
+          "titel": "Gelelektrophorese deuten",
+          "inhalt": "Kurze Fragmente (siRNA) wandern weiter zur Anode als lange dsRNA – daher die unterschiedlichen Banden."
+        }
+      ],
+      "ergebnis": "Nur die lange, in den Chloroplasten geschützte dsRNA löst im Käfer wirksam RNAi aus – deshalb ist dieser Ansatz tödlich für die Larven.",
+      "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    }
+  ]
 }
