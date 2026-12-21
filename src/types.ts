@@ -93,6 +93,8 @@ export interface Thema {
   versuche?: Versuch[]
   /** Feste Sets: dieses Thema in genau so viele gleich große Sets teilen statt nach „setGroesse“. */
   setAnzahl?: number
+  /** Feste Sets zu einem Unterthema, z.B. CRISPR-Cas. Gelten auch ohne „setGroesse“. */
+  sets?: { id: string; titel: string; karten: string[] }[]
 }
 
 export interface FachMeta {

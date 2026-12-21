@@ -187,6 +187,17 @@ if (!fs.existsSync(SUBJECTS)) {
         err(ort, `Themen-ID "${t.id}" darf nur a-z, 0-9 und - enthalten (wird Teil der URL)`)
       if (!istText(t.titel)) err(ort, 'fehlender "titel"')
       if (!istText(t.bereich)) err(ort, 'fehlender "bereich"')
+      if (t.sets !== undefined) {
+        const ids = new Set((t.karten ?? []).map((k) => k.id))
+        if (!Array.isArray(t.sets)) err(ort, '"sets" muss eine Liste sein')
+        else t.sets.forEach((s, i) => {
+          const so = `${ort} set ${s?.id ?? i + 1}`
+          if (typeof s?.id !== 'string' || !/^[a-z0-9-]+$/.test(s.id)) err(so, '"id" fehlt oder enthält mehr als a-z, 0-9 und -')
+          if (!istText(s?.titel)) err(so, 'fehlender "titel"')
+          if (!Array.isArray(s?.karten) || s.karten.length === 0) err(so, '"karten" muss eine nicht-leere Liste sein')
+          else s.karten.filter((k) => !ids.has(k)).forEach((k) => err(so, `Karte "${k}" gibt es in diesem Thema nicht`))
+        })
+      }
       if (t.setAnzahl !== undefined && !(Number.isInteger(t.setAnzahl) && t.setAnzahl > 0))
         err(ort, '"setAnzahl" muss eine ganze Zahl größer 0 sein')
       if (t.grundlagen !== undefined && typeof t.grundlagen !== 'boolean') err(ort, '"grundlagen" muss true oder false sein')

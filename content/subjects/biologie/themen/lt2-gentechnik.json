@@ -35,6 +35,27 @@
       "Anregungen: gentechnisch veränderte Nutzpflanzen, deskriptive und normative Aussagen beim Bewerten"
     ]
   },
+  "sets": [
+    {
+      "id": "crispr-cas",
+      "titel": "CRISPR-Cas",
+      "karten": [
+        "lt2-gentechnik-k28",
+        "lt2-gentechnik-k39",
+        "lt2-gentechnik-k40",
+        "lt2-gentechnik-k41",
+        "lt2-gentechnik-k29",
+        "lt2-gentechnik-k42",
+        "lt2-gentechnik-k30",
+        "lt2-gentechnik-k31",
+        "lt2-gentechnik-k32",
+        "lt2-gentechnik-k33",
+        "lt2-gentechnik-k43",
+        "lt2-gentechnik-k44",
+        "lt2-gentechnik-k34"
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt2-gentechnik-k01",
@@ -262,6 +283,42 @@
       "id": "lt2-gentechnik-k38",
       "frage": "Was ist der Unterschied zwischen deskriptiven und normativen Aussagen beim Bewerten?",
       "antwort": "Deskriptiv: beschreibt, was ist – überprüfbar („Bt-Mais bildet ein Gift gegen den Maiszünsler.“).\nNormativ: sagt, was sein soll – enthält eine Wertung („Bt-Mais sollte verboten werden.“).\nBeim Bewerten trennt man beides und begründet normative Urteile mit Werten (z.B. Gesundheit, Naturschutz, Freiheit).",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k39",
+      "frage": "Wie läuft die CRISPR-Abwehr in Bakterien in drei Schritten ab? (Nur LF)",
+      "antwort": "1. Speichern: Nach einem Phagenbefall baut das Bakterium ein Stück Phagen-DNA als neuen Spacer in seinen CRISPR-Abschnitt ein – das „Gedächtnis“.\n2. Ablesen: Der CRISPR-Abschnitt wird transkribiert und in einzelne crRNAs zerschnitten (mithilfe der tracrRNA und einer RNase).\n3. Abwehr: Dringt derselbe Phage erneut ein, bindet die passende crRNA mit Cas an seine DNA, und Cas zerschneidet sie.",
+      "quelle": "GoodNotes: Bio 12 (Mitschrift), ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k40",
+      "frage": "Woraus besteht die Leit-RNA (guide RNA) bei CRISPR-Cas9? (Nur LF)",
+      "antwort": "Aus der crRNA, deren etwa 20 Basen komplementär zur Ziel-DNA sind und die Schnittstelle bestimmen, und der tracrRNA, die als Gerüst Cas9 bindet. Im Labor werden beide zu einer einzigen Leit-RNA verbunden. Will man ein anderes Gen verändern, tauscht man nur die 20 Basen aus.",
+      "quelle": "GoodNotes: Bio 12 (Mitschrift), ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k41",
+      "frage": "Was ist die PAM-Sequenz, und warum ist sie wichtig? (Nur LF)",
+      "antwort": "Eine kurze Basenfolge direkt neben der Zielsequenz (bei Cas9: NGG). Cas9 schneidet nur, wenn diese PAM vorhanden ist. In Bakterien schützt das den eigenen CRISPR-Abschnitt: Die gespeicherten Spacer haben keine PAM und werden deshalb nicht geschnitten.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k42",
+      "frage": "Wie repariert die Zelle den Schnitt von Cas9, und was folgt daraus? (Nur LF)",
+      "antwort": "Nicht-homologe Endverknüpfung: Die Enden werden einfach wieder verbunden, oft mit kleinen Insertionen oder Deletionen – Rasterschub, das Gen wird ausgeschaltet (Knockout).\nHomologe Reparatur: Ist eine DNA-Vorlage dabei, wird nach ihr repariert – so kann man gezielt Basen austauschen oder ein Gen einfügen.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k43",
+      "frage": "Wie wird CRISPR-Cas9 schon zur Therapie eingesetzt? (Nur LF)",
+      "antwort": "Somatisch bei Sichelzellanämie und β-Thalassämie: Blutstammzellen werden entnommen, außerhalb des Körpers mit CRISPR-Cas9 verändert, sodass sie wieder fetales Hämoglobin bilden, und dem Patienten zurückgegeben. Die Therapie ist seit 2023/24 zugelassen. Die Veränderung wird nicht vererbt.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k44",
+      "frage": "Was geschah 2018 bei den „CRISPR-Babys“, und warum war das so umstritten? (Nur LF)",
+      "antwort": "Der Forscher He Jiankui veränderte in China mit CRISPR-Cas9 das CCR5-Gen von Embryonen, um HIV-Resistenz zu erzeugen; Zwillinge wurden geboren. Es war ein Eingriff in die Keimbahn ohne medizinische Notwendigkeit, mit unklaren Off-target-Folgen und ohne ausreichende Aufklärung. Er wurde weltweit verurteilt, He kam ins Gefängnis.",
       "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
     }
   ],

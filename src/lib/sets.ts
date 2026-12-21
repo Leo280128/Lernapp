@@ -81,12 +81,22 @@ export interface SetEintrag {
   thema?: string
 }
 
-/** Feste Sets: jedes Thema der Reihe nach in Stücke zu `setGroesse` Karten,
+/** Feste Sets: benannte Sets aus den Themen („sets“), dazu – wenn das Fach
+ *  „setGroesse“ hat – jedes Thema der Reihe nach in Stücke zu `setGroesse` Karten,
  *  oder – wenn das Thema `setAnzahl` hat – in so viele gleich große Stücke. */
 export function festeSets(fach: Fach): SetEintrag[] {
+  const benannt = fach.themen.flatMap((thema) =>
+    (thema.sets ?? []).map((s) => ({
+      id: `fest-${thema.id}-${s.id}`,
+      name: s.titel,
+      karten: s.karten,
+      fest: true,
+      thema: thema.titel,
+    })),
+  )
   const n = fach.setGroesse
-  if (!n) return []
-  return fach.themen.flatMap((thema) => {
+  if (!n) return benannt
+  return [...benannt, ...fach.themen.flatMap((thema) => {
     const ids = thema.karten.map((k) => k.id)
     const groesse = thema.setAnzahl ? Math.ceil(ids.length / thema.setAnzahl) : n
     const stuecke = Math.ceil(ids.length / groesse)
@@ -97,7 +107,7 @@ export function festeSets(fach: Fach): SetEintrag[] {
       fest: true,
       thema: thema.titel,
     }))
-  })
+  })]
 }
 
 export function eigeneSets(s: SetsStand, fach: string): SetEintrag[] {
