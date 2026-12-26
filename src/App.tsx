@@ -3,7 +3,7 @@ import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from '
 import { MotionConfig } from 'framer-motion'
 import { GlassFold } from './components/GlassFold'
 import { FARBEN, KORN, SCHLEIER, TEMPO, useDunkel, useHintergrund } from './lib/hintergrund'
-import { FachLeiste, Seitenleiste, Tabbar } from './components/Navigation'
+import { Seitenleiste, Tabbar } from './components/Navigation'
 import { NichtGefunden } from './components/ui'
 import { aktualisiereInhalt, faecher } from './lib/content'
 import { useEigene } from './lib/eigene'
@@ -64,7 +64,6 @@ export default function App() {
           )}
           <Seitenleiste />
           <Inhalt>
-            <FachLeiste />
             <Routes>
               <Route path="/" element={<Start />} />
               <Route path="/einstellungen" element={<Einstellungen />} />

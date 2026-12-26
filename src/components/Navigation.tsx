@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { BarChart3, ChevronDown, FlaskConical, House, Layers, Search, Settings, Target, type LucideIcon } from 'lucide-react'
 import { faecher } from '../lib/content'
@@ -9,8 +9,8 @@ import { jetzt } from '../lib/wiederholung'
 import { titelKlasse } from './ui'
 
 /* Aufbau wie im Lern-Tracker: ab 1100px eine Seitenleiste, darunter (Handy,
-   iPad) eine Leiste am unteren Rand; die Fächerwahl steht auf dem iPad oben,
-   auf dem Handy im Titel der Übersicht. */
+   iPad) eine Leiste am unteren Rand; das Fach wechselt man
+   dort über den Titel der Übersicht. */
 
 interface Ziel {
   to: string
@@ -95,48 +95,16 @@ export function Seitenleiste() {
   )
 }
 
-/** Fächerwahl oben auf dem iPad. Auf dem Handy ausgeblendet: Dort wechselt man
- *  das Fach über den Titel der Übersicht (FachTitel). */
-export function FachLeiste() {
-  const { imFach } = useNavigationsziele()
-
-  useEffect(() => {
-    if (imFach) merkeFach(imFach)
-  }, [imFach])
-
-  if (faecher.length < 2) return null
-  return (
-    <nav
-      aria-label="Fach wählen"
-      className="sticky top-0 z-30 hidden border-b border-line bg-bg/85 pt-[env(safe-area-inset-top)] backdrop-blur-md md:block min-[1100px]:hidden"
-    >
-      <div className="mx-auto flex max-w-5xl items-center gap-1 overflow-x-auto px-3 py-2 [scrollbar-width:none]">
-        {faecher.map((f) => (
-          <NavLink
-            key={f.id}
-            to={`/${f.id}`}
-            className={`shrink-0 rounded-full border px-4 py-1.5 text-sm font-medium transition ${
-              f.id === imFach ? 'border-accent/30 bg-accent-soft text-accent-ink' : 'border-transparent text-muted hover:text-ink'
-            }`}
-          >
-            {f.titel}
-          </NavLink>
-        ))}
-      </div>
-    </nav>
-  )
-}
-
-/** Titel der Übersicht. Auf dem Handy ist er zugleich die Fächerwahl: Darüber liegt
- *  ein unsichtbares Auswahlfeld, das die gewohnte Auswahl des Geräts öffnet. */
+/** Titel der Übersicht. Ohne Seitenleiste (Handy, iPad hochkant) ist er zugleich
+ *  die Fächerwahl: Darüber liegt ein unsichtbares Auswahlfeld, das die gewohnte Auswahl des Geräts öffnet. */
 export function FachTitel({ id, titel }: { id: string; titel: string }) {
   const navigate = useNavigate()
   return (
-    <div className="relative rounded-xl focus-within:outline-2 focus-within:outline-offset-4 focus-within:outline-accent md:outline-none">
+    <div className="relative rounded-xl focus-within:outline-2 focus-within:outline-offset-4 focus-within:outline-accent">
       <h1 className={`${titelKlasse} flex items-center gap-2`}>
         {titel}
         {faecher.length > 1 && (
-          <span className="mt-1 grid size-8 shrink-0 place-items-center rounded-full bg-accent-soft text-accent-ink md:hidden" aria-hidden="true">
+          <span className="mt-1 grid size-8 shrink-0 place-items-center rounded-full bg-accent-soft text-accent-ink min-[1100px]:hidden" aria-hidden="true">
             <ChevronDown className="size-5" />
           </span>
         )}
@@ -146,7 +114,7 @@ export function FachTitel({ id, titel }: { id: string; titel: string }) {
           aria-label="Fach wechseln"
           value={id}
           onChange={(e) => navigate(`/${e.target.value}`)}
-          className="absolute inset-0 size-full cursor-pointer appearance-none text-base opacity-0 md:hidden"
+          className="absolute inset-0 size-full cursor-pointer appearance-none text-base opacity-0 min-[1100px]:hidden"
         >
           {faecher.map((f) => (
             <option key={f.id} value={f.id}>
@@ -161,7 +129,13 @@ export function FachTitel({ id, titel }: { id: string; titel: string }) {
 
 /** Leiste unten; in der Lernrunde ausgeblendet, dort stehen die Bewertungsknöpfe. */
 export function Tabbar() {
-  const { ziele, inLernrunde } = useNavigationsziele()
+  const { ziele, imFach, inLernrunde } = useNavigationsziele()
+
+  // Zuletzt geöffnetes Fach merken; die Leiste ist auf jeder Seite eingebunden.
+  useEffect(() => {
+    if (imFach) merkeFach(imFach)
+  }, [imFach])
+
   if (inLernrunde) return null
   return (
     <nav
