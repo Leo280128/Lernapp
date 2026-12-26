@@ -199,7 +199,6 @@ export default function ThemaSeite() {
                     {k.formel && <Formel tex={k.formel} className="text-ink" />}
                     <Bild pfad={k.bild} />
                     <WebLinks links={k.links} />
-                    <Quelle>{k.quelle}</Quelle>
                     <div className="mt-3 flex items-center gap-2">
                       <MarkeKnopf id={k.id} className="-ml-2" />
                       <span className="text-xs">Merken</span>

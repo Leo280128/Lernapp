@@ -6,7 +6,7 @@ import { Formel, Text } from '../components/Mathe'
 import { WebLinks } from '../components/Versuch'
 import { MarkeKnopf, NotizFeld } from '../components/Notiz'
 import { SetKnopf } from '../components/SetWahl'
-import { Bild, knopfPrimaer, knopfSekundaer, NichtGefunden, Punkt, Quelle, StufenKnoepfe } from '../components/ui'
+import { Bild, knopfPrimaer, knopfSekundaer, NichtGefunden, Punkt, StufenKnoepfe } from '../components/ui'
 import { aktuelleAuswahl } from '../lib/auswahl'
 import { findeFach, kartenItems } from '../lib/content'
 import { datumVon, proTag, logStore } from '../lib/log'
@@ -243,7 +243,6 @@ function Lernrunde({ fach }: { fach: Fach }) {
                 {karte.formel && <Formel tex={karte.formel} className="mt-3" />}
                 <Bild pfad={karte.bild} />
                 <WebLinks links={karte.links} />
-                <Quelle>{karte.quelle}</Quelle>
               </div>
               <div className="mt-4 flex flex-wrap items-center gap-x-4">
                 <div className="flex items-center gap-2">
