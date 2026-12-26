@@ -3,8 +3,9 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { MotionConfig } from 'framer-motion'
 import { Check } from 'lucide-react'
 import HeuteKarte from '../components/HeuteKarte'
+import { FachTitel } from '../components/Navigation'
 import { Karte3D, Karte3DEintrag, Karte3DRaster } from '../components/Karte3D'
-import { Balken, knopfPrimaer, knopfSekundaer, Legende, titelKlasse, NichtGefunden, Seite } from '../components/ui'
+import { Balken, knopfPrimaer, knopfSekundaer, Legende, NichtGefunden, Seite } from '../components/ui'
 import { umschalten, useAuswahl } from '../lib/auswahl'
 import { alleItems, findeFach, kartenItems } from '../lib/content'
 import { legeThemaAn } from '../lib/eigene'
@@ -132,7 +133,7 @@ export default function Uebersicht() {
     <MotionConfig reducedMotion="user">
       <Seite breit>
         <header className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 pt-10 pb-8">
-          <h1 className={titelKlasse}>{fach.titel}</h1>
+          <FachTitel id={fach.id} titel={fach.titel} />
         </header>
 
         <HeuteKarte fachId={fach.id} themen={auswahl} />

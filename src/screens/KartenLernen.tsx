@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState, type ReactNode } from 'react'
 import { motion, MotionConfig } from 'framer-motion'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { Rotate3d } from 'lucide-react'
 import { Formel, Text } from '../components/Mathe'
 import { WebLinks } from '../components/Versuch'
 import { MarkeKnopf, NotizFeld } from '../components/Notiz'
@@ -286,10 +287,13 @@ function Lernrunde({ fach }: { fach: Fach }) {
               setOffen(true)
               setGesehen(true)
             }}
-            className={`${knopfPrimaer} h-14 w-full`}
+            className="antwort-knopf"
           >
-            Antwort zeigen
-            <span className="ml-2 hidden font-normal opacity-60 sm:inline">Leertaste</span>
+            <span>Antwort zeigen</span>
+            <kbd className="hidden sm:inline">Leertaste</kbd>
+            <span className="antwort-knopf__icon" aria-hidden="true">
+              <Rotate3d className="size-5" strokeWidth={1.9} />
+            </span>
           </button>
         )}
       </div>

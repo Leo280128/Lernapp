@@ -433,6 +433,78 @@
 .view > :nth-child(n + 6) { --enter: 340ms; }
 
 /* =====================================================================
+   „Antwort zeigen“: die eine große Aktion der Lernrunde, deshalb als
+   Einzige kräftig gefüllt. Rechts das Umdreh-Symbol, das sich mitdreht.
+   ===================================================================== */
+.antwort-knopf {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 3.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0 3.75rem;
+  border-radius: 1.25rem;
+  color: var(--pill-ink);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--pill) 86%, white), var(--pill) 62%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.38),
+    inset 0 0 0 1px rgb(255 255 255 / 0.1),
+    0 1px 2px rgb(13 20 36 / 0.2),
+    0 14px 28px -12px color-mix(in srgb, var(--pill) 70%, transparent);
+  transition:
+    transform 0.18s var(--ease-out),
+    filter 0.18s;
+}
+.antwort-knopf:focus-visible {
+  border-radius: 1.25rem;
+  outline-offset: 3px;
+}
+.antwort-knopf:active {
+  transform: scale(0.975);
+  filter: brightness(0.95);
+}
+.antwort-knopf kbd {
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  opacity: 0.8;
+}
+.antwort-knopf__icon {
+  position: absolute;
+  right: 0.625rem;
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border-radius: 0.8rem;
+  background: color-mix(in srgb, var(--pill-ink) 16%, transparent);
+}
+.antwort-knopf__icon svg {
+  transition: transform 0.5s var(--ease-out);
+}
+.antwort-knopf:active .antwort-knopf__icon svg {
+  transform: rotateY(180deg);
+}
+@media (any-hover: hover) and (any-pointer: fine) {
+  .antwort-knopf:hover {
+    filter: brightness(1.05);
+  }
+  .antwort-knopf:hover .antwort-knopf__icon svg {
+    transform: rotateY(180deg);
+  }
+}
+
+/* =====================================================================
    KaTeX
    ===================================================================== */
 .katex {

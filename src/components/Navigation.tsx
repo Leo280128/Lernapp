@@ -1,14 +1,16 @@
 import { useEffect } from 'react'
-import { Link, NavLink, useLocation } from 'react-router-dom'
+import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { BarChart3, FlaskConical, House, Layers, Search, Settings, Target, type LucideIcon } from 'lucide-react'
+import { BarChart3, ChevronDown, FlaskConical, House, Layers, Search, Settings, Target, type LucideIcon } from 'lucide-react'
 import { faecher } from '../lib/content'
 import { letztesFach, merkeFach } from '../lib/fachwahl'
 import { datumVon, proTag, serie, useLog } from '../lib/log'
 import { jetzt } from '../lib/wiederholung'
+import { titelKlasse } from './ui'
 
 /* Aufbau wie im Lern-Tracker: ab 1100px eine Seitenleiste, darunter (Handy,
-   iPad) eine Leiste am unteren Rand und oben die Fächerwahl. */
+   iPad) eine Leiste am unteren Rand; die Fächerwahl steht auf dem iPad oben,
+   auf dem Handy im Titel der Übersicht. */
 
 interface Ziel {
   to: string
@@ -93,7 +95,8 @@ export function Seitenleiste() {
   )
 }
 
-/** Fächerwahl oben auf Handy und iPad. */
+/** Fächerwahl oben auf dem iPad. Auf dem Handy ausgeblendet: Dort wechselt man
+ *  das Fach über den Titel der Übersicht (FachTitel). */
 export function FachLeiste() {
   const { imFach } = useNavigationsziele()
 
@@ -105,7 +108,7 @@ export function FachLeiste() {
   return (
     <nav
       aria-label="Fach wählen"
-      className="sticky top-0 z-30 border-b border-line bg-bg/85 pt-[env(safe-area-inset-top)] backdrop-blur-md min-[1100px]:hidden"
+      className="sticky top-0 z-30 hidden border-b border-line bg-bg/85 pt-[env(safe-area-inset-top)] backdrop-blur-md md:block min-[1100px]:hidden"
     >
       <div className="mx-auto flex max-w-5xl items-center gap-1 overflow-x-auto px-3 py-2 [scrollbar-width:none]">
         {faecher.map((f) => (
@@ -121,6 +124,38 @@ export function FachLeiste() {
         ))}
       </div>
     </nav>
+  )
+}
+
+/** Titel der Übersicht. Auf dem Handy ist er zugleich die Fächerwahl: Darüber liegt
+ *  ein unsichtbares Auswahlfeld, das die gewohnte Auswahl des Geräts öffnet. */
+export function FachTitel({ id, titel }: { id: string; titel: string }) {
+  const navigate = useNavigate()
+  return (
+    <div className="relative rounded-xl focus-within:outline-2 focus-within:outline-offset-4 focus-within:outline-accent md:outline-none">
+      <h1 className={`${titelKlasse} flex items-center gap-2`}>
+        {titel}
+        {faecher.length > 1 && (
+          <span className="mt-1 grid size-8 shrink-0 place-items-center rounded-full bg-accent-soft text-accent-ink md:hidden" aria-hidden="true">
+            <ChevronDown className="size-5" />
+          </span>
+        )}
+      </h1>
+      {faecher.length > 1 && (
+        <select
+          aria-label="Fach wechseln"
+          value={id}
+          onChange={(e) => navigate(`/${e.target.value}`)}
+          className="absolute inset-0 size-full cursor-pointer appearance-none text-base opacity-0 md:hidden"
+        >
+          {faecher.map((f) => (
+            <option key={f.id} value={f.id}>
+              {f.titel}
+            </option>
+          ))}
+        </select>
+      )}
+    </div>
   )
 }
 
