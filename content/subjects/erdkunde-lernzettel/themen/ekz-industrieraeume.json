@@ -1,0 +1,371 @@
+{
+  "id": "ekz-industrieraeume",
+  "titel": "Industrieräume",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Innovation"
+    },
+    {
+      "art": "text",
+      "text": "Produktinnovation: Neues oder verbessertes Produkt"
+    },
+    {
+      "art": "text",
+      "text": "Prozessinnovation: Neues Verfahren oder neue Organisation"
+    },
+    {
+      "art": "text",
+      "text": "→ Sichert Wettbewerbsfähigkeit und Wachstum, verdrängt aber alte Industriezweige."
+    },
+    {
+      "art": "h2",
+      "text": "Theorie der langen Wellen (Kondratjew)"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/wirtschaft-4.png"
+    },
+    {
+      "art": "text",
+      "text": "Kernaussage: Basisinnovationen lösen Wellen von Auf- und Abschwung aus (40 bis 60 Jahre, zuletzt kürzer)."
+    },
+    {
+      "art": "text",
+      "text": "Phasen: Aufschwung → Rezession → Depression → Erholung"
+    },
+    {
+      "art": "text",
+      "text": "Räumliche Folge: Neue Zentren entstehen, alte verlieren: England → Deutschland, USA → Japan → global"
+    },
+    {
+      "art": "text",
+      "text": "Kritik: Dauer und Ursachen sind umstritten, für Prognosen kaum geeignet."
+    },
+    {
+      "art": "h2",
+      "text": "Produktionskonzepte"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "",
+        "Fordismus (früher)",
+        "Postfordismus (heute)"
+      ],
+      "zeilen": [
+        [
+          "Produktion",
+          "Fließband, starre Maschinen",
+          "Flexibel, computergesteuert"
+        ],
+        [
+          "Produkte",
+          "Wenige, standardisiert",
+          "Viele Varianten"
+        ],
+        [
+          "Fertigungstiefe",
+          "Hoch",
+          "Gering, viele Zulieferer"
+        ],
+        [
+          "Lager",
+          "Groß",
+          "Klein, just in time"
+        ],
+        [
+          "Arbeit",
+          "Einfache Einzelschritte",
+          "Gruppenarbeit, höher qualifiziert"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Plattformstrategie: Verschiedene Modelle nutzen gleiche Bauteile"
+    },
+    {
+      "art": "text",
+      "text": "Fertigungstiefe: Anteil der Wertschöpfung, den ein Betrieb selbst erbringt (Autoindustrie: 70 bis 80 % durch Zulieferer)"
+    },
+    {
+      "art": "text",
+      "text": "Outsourcing: Teile oder Dienste an Drittfirmen vergeben → spart Kosten, aber Abhängigkeit und Verlust von Know-how"
+    },
+    {
+      "art": "text",
+      "text": "Just in time: Lieferung genau zum Bedarf (just in sequence: auch in richtiger Reihenfolge) → \"rollendes Lager\", aber mehr Verkehr und störanfällig (Corona)"
+    },
+    {
+      "art": "text",
+      "text": "Lean Production: Überflüssige Arbeitsschritte vermeiden → hohe Produktivität, Qualität und Vielfalt"
+    },
+    {
+      "art": "text",
+      "text": "Industrie 4.0: Vernetzte Smart Factory, Maschinen und Roboter steuern sich weitgehend selbst → schneller und flexibler"
+    },
+    {
+      "art": "text",
+      "text": "Nachhaltige Produktion: European Green Deal, Klimaneutralität der EU bis 2050"
+    },
+    {
+      "art": "h2",
+      "text": "Cluster"
+    },
+    {
+      "art": "text",
+      "text": "Definition (Porter): Räumliche Konzentration kooperierender und konkurrierender Unternehmen einer Branche, dazu Zulieferer, Dienstleister, Forschung und Staat"
+    },
+    {
+      "art": "text",
+      "text": "Verflechtung: Vertikal (Wertschöpfungskette) und horizontal (Wissensaustausch)"
+    },
+    {
+      "art": "text",
+      "text": "Wachstumsspirale: Betriebe → mehr Produktivität → Zuzug von Kapital und Fachkräften → Spezialisierung → neue Gründungen"
+    },
+    {
+      "art": "text",
+      "text": "Beispiel: Silicon Valley mit Stanford University → Spin-offs (Gründungen ehemaliger Mitarbeiter) und Start-ups"
+    },
+    {
+      "art": "text",
+      "text": "Risiko: Monostruktur"
+    },
+    {
+      "art": "h2",
+      "text": "Global Player"
+    },
+    {
+      "art": "text",
+      "text": "Unternehmen mit Tochterfirmen und Produktion in vielen Staaten."
+    },
+    {
+      "art": "text",
+      "text": "Global Sourcing: Weltweite Beschaffung von Teilen, Rohstoffen, Arbeit und Diensten"
+    },
+    {
+      "art": "text",
+      "text": "Motive: Zölle umgehen, neue Märkte, Rohstoffe sichern, niedrige Löhne und Steuern"
+    },
+    {
+      "art": "text",
+      "text": "ADI: Ausländische Direktinvestitionen (Firmen kaufen, gründen oder sich beteiligen)"
+    },
+    {
+      "art": "text",
+      "text": "Joint Venture: Gemeinschaftsunternehmen, Ausland bringt Kapital und Know-how, Inland Arbeitskräfte und Marktzugang"
+    },
+    {
+      "art": "text",
+      "text": "Kritik:"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Umsatz teils höher als das BIP ganzer Staaten → politischer Einfluss",
+        "Gewinnverlagerung in Niedrigsteuerländer",
+        "Verletzung von Arbeits-, Sozial- und Umweltstandards"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Sonderwirtschaftszonen"
+    },
+    {
+      "art": "text",
+      "text": "Abgegrenzte Gebiete mit Sonderrechten, um ADI anzulocken (z.B. Pudong in Shanghai)."
+    },
+    {
+      "art": "text",
+      "text": "Anreize: Zollfreiheit, Steuererlass, Infrastruktur, niedrige Umweltauflagen, eingeschränkte Gewerkschaftsrechte"
+    },
+    {
+      "art": "text",
+      "text": "Pro: Wachstum, Arbeitsplätze, Know-how"
+    },
+    {
+      "art": "text",
+      "text": "Kontra: Gewinne gehen ins Ausland, kaum Verflechtung mit heimischer Wirtschaft, Abwanderung bei besseren Bedingungen"
+    },
+    {
+      "art": "h2",
+      "text": "Virtuelle Unternehmen"
+    },
+    {
+      "art": "text",
+      "text": "Zeitlich begrenztes, digitales Netzwerk selbstständiger Firmen für einen Auftrag, nach außen wie ein einziges Unternehmen."
+    },
+    {
+      "art": "text",
+      "text": "Vorteile: Kernkompetenzen nutzen, flexibel, weltweit, geringe Kosten → löst sich nach dem Auftrag auf"
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-industrieraeume-01",
+      "frage": "Produkt- und Prozessinnovation: Was ist der Unterschied?",
+      "antwort": "Produktinnovation: Neues oder verbessertes Produkt\nProzessinnovation: Neues Verfahren oder neue Organisation\n→ Sichert Wettbewerbsfähigkeit und Wachstum, verdrängt aber alte Industriezweige.",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-02",
+      "frage": "Erkläre die Theorie der langen Wellen (Kondratjew).",
+      "antwort": "Kernaussage: Basisinnovationen lösen Wellen von Auf- und Abschwung aus (40 bis 60 Jahre, zuletzt kürzer).\nPhasen: Aufschwung → Rezession → Depression → Erholung\nRäumliche Folge: Neue Zentren entstehen, alte verlieren: England → Deutschland, USA → Japan → global",
+      "bild": "ek-lernzettel/wirtschaft-4.png",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-03",
+      "frage": "Kritik an der Theorie der langen Wellen?",
+      "antwort": "Dauer und Ursachen sind umstritten, für Prognosen kaum geeignet.",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-04",
+      "frage": "Vergleiche Fordismus und Postfordismus.",
+      "antwort": "Produktion:\n• Fordismus (früher): Fließband, starre Maschinen\n• Postfordismus (heute): Flexibel, computergesteuert\n\nProdukte:\n• Fordismus (früher): Wenige, standardisiert\n• Postfordismus (heute): Viele Varianten\n\nFertigungstiefe:\n• Fordismus (früher): Hoch\n• Postfordismus (heute): Gering, viele Zulieferer\n\nLager:\n• Fordismus (früher): Groß\n• Postfordismus (heute): Klein, just in time\n\nArbeit:\n• Fordismus (früher): Einfache Einzelschritte\n• Postfordismus (heute): Gruppenarbeit, höher qualifiziert",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-05",
+      "frage": "Plattformstrategie und Fertigungstiefe: Was ist das?",
+      "antwort": "Plattformstrategie: Verschiedene Modelle nutzen gleiche Bauteile\nFertigungstiefe: Anteil der Wertschöpfung, den ein Betrieb selbst erbringt (Autoindustrie: 70 bis 80 % durch Zulieferer)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-06",
+      "frage": "Outsourcing: Vor- und Nachteile?",
+      "antwort": "Teile oder Dienste an Drittfirmen vergeben → spart Kosten, aber Abhängigkeit und Verlust von Know-how",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-07",
+      "frage": "Was bedeutet Just in time, und was sind die Nachteile?",
+      "antwort": "Lieferung genau zum Bedarf (just in sequence: auch in richtiger Reihenfolge) → \"rollendes Lager\", aber mehr Verkehr und störanfällig (Corona)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-08",
+      "frage": "Was ist Lean Production?",
+      "antwort": "Überflüssige Arbeitsschritte vermeiden → hohe Produktivität, Qualität und Vielfalt",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-09",
+      "frage": "Was ist Industrie 4.0?",
+      "antwort": "Vernetzte Smart Factory, Maschinen und Roboter steuern sich weitgehend selbst → schneller und flexibler",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-10",
+      "frage": "Was ist ein Cluster? Nenne Verflechtungen und ein Beispiel.",
+      "antwort": "Definition (Porter): Räumliche Konzentration kooperierender und konkurrierender Unternehmen einer Branche, dazu Zulieferer, Dienstleister, Forschung und Staat\nVerflechtung: Vertikal (Wertschöpfungskette) und horizontal (Wissensaustausch)\nBeispiel: Silicon Valley mit Stanford University → Spin-offs (Gründungen ehemaliger Mitarbeiter) und Start-ups\nRisiko: Monostruktur",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-11",
+      "frage": "Wie funktioniert die Wachstumsspirale eines Clusters?",
+      "antwort": "Betriebe → mehr Produktivität → Zuzug von Kapital und Fachkräften → Spezialisierung → neue Gründungen",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-12",
+      "frage": "Global Player: Definition und Motive?",
+      "antwort": "Unternehmen mit Tochterfirmen und Produktion in vielen Staaten.\nMotive: Zölle umgehen, neue Märkte, Rohstoffe sichern, niedrige Löhne und Steuern",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-13",
+      "frage": "Global Sourcing, ADI, Joint Venture: Was ist das?",
+      "antwort": "Global Sourcing: Weltweite Beschaffung von Teilen, Rohstoffen, Arbeit und Diensten\nADI: Ausländische Direktinvestitionen (Firmen kaufen, gründen oder sich beteiligen)\nJoint Venture: Gemeinschaftsunternehmen, Ausland bringt Kapital und Know-how, Inland Arbeitskräfte und Marktzugang",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-14",
+      "frage": "Was wird an Global Playern kritisiert?",
+      "antwort": "Kritik:\n• Umsatz teils höher als das BIP ganzer Staaten → politischer Einfluss\n• Gewinnverlagerung in Niedrigsteuerländer\n• Verletzung von Arbeits-, Sozial- und Umweltstandards",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-15",
+      "frage": "Was sind Sonderwirtschaftszonen? Nenne Anreize, Pro und Kontra.",
+      "antwort": "Abgegrenzte Gebiete mit Sonderrechten, um ADI anzulocken (z.B. Pudong in Shanghai).\nAnreize: Zollfreiheit, Steuererlass, Infrastruktur, niedrige Umweltauflagen, eingeschränkte Gewerkschaftsrechte\nPro: Wachstum, Arbeitsplätze, Know-how\nKontra: Gewinne gehen ins Ausland, kaum Verflechtung mit heimischer Wirtschaft, Abwanderung bei besseren Bedingungen",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industrieraeume-16",
+      "frage": "Was ist ein virtuelles Unternehmen?",
+      "antwort": "Zeitlich begrenztes, digitales Netzwerk selbstständiger Firmen für einen Auftrag, nach außen wie ein einziges Unternehmen.\nVorteile: Kernkompetenzen nutzen, flexibel, weltweit, geringe Kosten → löst sich nach dem Auftrag auf",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

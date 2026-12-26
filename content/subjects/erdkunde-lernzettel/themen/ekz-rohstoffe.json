@@ -1,0 +1,435 @@
+{
+  "id": "ekz-rohstoffe",
+  "titel": "Rohstoffe",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Gliederung"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/ressourcen-4.png"
+    },
+    {
+      "art": "text",
+      "text": "Beispiel Sand: Nicht regenerierbar, in Deutschland der meistverbrauchte Rohstoff. Wüstensand ist zu rund für Beton → Dubai importiert Sand → Schmuggel, \"Sandraub\""
+    },
+    {
+      "art": "h2",
+      "text": "Reserven und Ressourcen"
+    },
+    {
+      "art": "text",
+      "text": "Reserven: Bekannte Vorkommen, mit heutiger Technik rentabel abbaubar"
+    },
+    {
+      "art": "text",
+      "text": "Ressourcen: Nachgewiesene oder vermutete Vorkommen, derzeit nicht gewinnbringend abbaubar"
+    },
+    {
+      "art": "text",
+      "text": "→ Steigende Preise und bessere Technik machen Ressourcen zu Reserven (z.B. Ölsande)."
+    },
+    {
+      "art": "text",
+      "text": "Verbrauch steigt: Bevölkerungswachstum und Industrialisierung"
+    },
+    {
+      "art": "text",
+      "text": "Cradle to Cradle: Rohstoffe werden nach dem Lebenszyklus vollständig in die Produktion zurückgeführt."
+    },
+    {
+      "art": "h2",
+      "text": "Hubbert-Kurve"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/ressourcen-5.png"
+    },
+    {
+      "art": "text",
+      "text": "Schätzt die künftige Verfügbarkeit eines Rohstoffs, für eine Lagerstätte, ein Land oder die Erde."
+    },
+    {
+      "art": "text",
+      "text": "→ Entscheidend ist das Fördermaximum, nicht das Ende der Förderung: Danach kann das Angebot der steigenden Nachfrage nicht mehr folgen."
+    },
+    {
+      "art": "text",
+      "text": "Kritik: Neue Technik (z.B. Fracking) und höhere Preise können das Maximum verschieben."
+    },
+    {
+      "art": "h2",
+      "text": "Globaler Rohstoffhandel"
+    },
+    {
+      "art": "text",
+      "text": "Voraussetzung: Billiger Massentransport → Rohstoffmärkte sind Weltmärkte"
+    },
+    {
+      "art": "text",
+      "text": "Konfliktpotenzial: Ungleiche Verteilung, Importabhängigkeit der Industrieländer, sinkende Reserven"
+    },
+    {
+      "art": "text",
+      "text": "OPEC (seit 1960): Erdölexportierende Länder sprechen Fördermenge und Preise ab → Einfluss auf den Weltmarkt"
+    },
+    {
+      "art": "h2",
+      "text": "Kohle, Erdöl und Erdgas"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "",
+        "Kohle",
+        "Erdöl und Erdgas"
+      ],
+      "zeilen": [
+        [
+          "Ausgangsstoff",
+          "Pflanzen aus Sumpfwäldern",
+          "Abgestorbene Meeresorganismen"
+        ],
+        [
+          "Alter",
+          "Karbon, 359 bis 299 Mio. Jahre",
+          "65 bis 500 Mio. Jahre"
+        ],
+        [
+          "Bedingungen",
+          "Feuchtwarmes Klima, hoher Grundwasserstand",
+          "Flache, schlecht durchlüftete Meeresbuchten"
+        ],
+        [
+          "Prozess",
+          "Absenkung → Überflutung → Luftabschluss → Inkohlung",
+          "Sauerstoffmangel → Faulschlamm, dann Sedimente, Druck, Wärme und anaerobe Bakterien"
+        ],
+        [
+          "Abfolge",
+          "Torf → Braunkohle → Steinkohle",
+          "Faulschlamm → Primärbitumen → Erdöl, Erdgas"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "ABBAU VON KOHLE"
+    },
+    {
+      "art": "text",
+      "text": "Tagebau: Flöze nahe der Oberfläche, billig, stark mechanisiert → zerstört Landschaft, Umsiedlungen (Rheinisches Revier)"
+    },
+    {
+      "art": "text",
+      "text": "Untertagebau: Tiefe Flöze, stabile Deckschichten, teurer"
+    },
+    {
+      "art": "text",
+      "text": "Kohleausstieg: Deutschland bis spätestens 2038"
+    },
+    {
+      "art": "h3",
+      "text": "FÖRDERUNG VON ERDÖL"
+    },
+    {
+      "art": "text",
+      "text": "Onshore: Bohrung an Land, bei hohem Druck sprudelt das Öl von selbst, sonst Tiefpumpen"
+    },
+    {
+      "art": "text",
+      "text": "Offshore: Unter dem Meeresboden, mit Bohr- und Förderplattformen"
+    },
+    {
+      "art": "text",
+      "text": "→ Kosten hängen von der Viskosität ab: dünnflüssig ist billig, zäh ist teuer."
+    },
+    {
+      "art": "h2",
+      "text": "Neue Fördertechnologien"
+    },
+    {
+      "art": "h3",
+      "text": "FRACKING"
+    },
+    {
+      "art": "text",
+      "text": "Verfahren: Horizontalbohrung in dichtes Schiefergestein → Wasser, Sand und Chemikalien unter hohem Druck → Risse → Gas oder Öl strömt aus"
+    },
+    {
+      "art": "text",
+      "text": "Rentabel: Erst ab ca. 70 US-Dollar pro Barrel, konventionelle Förderung (z.B. arabische Staaten) ist viel billiger"
+    },
+    {
+      "art": "text",
+      "text": "Risiken: Chemikalien im Grundwasser, kleine Erdbeben"
+    },
+    {
+      "art": "text",
+      "text": "Deutschland: Unkonventionelles Fracking seit 2017 verboten. Seit dem Ukrainekrieg neu diskutiert."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Pro: weniger Abhängigkeit von Lieferländern, bei hohen Preisen rentabel",
+        "Kontra: Umweltrisiken, wenige Arbeitsplätze, geringer Beitrag zur Versorgung"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "ÖLSANDE (ALBERTA, KANADA)"
+    },
+    {
+      "art": "text",
+      "text": "Ca. 10 % Bitumen, Abbau im Tagebau. Ca. zwei Drittel aller Erdölressourcen lagern in Ölsanden."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Teuer: ca. 28 statt 8 US-Dollar pro Barrel",
+        "Energie: ein Sechstel der gewonnenen Energie wird verbraucht",
+        "Wasser: 3 bis 6 Barrel pro Barrel Öl, giftige Absetzbecken",
+        "Klima: 3- bis 5-mal so viele Treibhausgase, Wald als CO2-Senke geht verloren"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Befürworter: Wirtschaftsaufschwung und Arbeitsplätze"
+    },
+    {
+      "art": "h2",
+      "text": "Metallische Rohstoffe"
+    },
+    {
+      "art": "h3",
+      "text": "ÜBERBLICK (nur grob)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Primäre Lagerstätten: magmatisch, Restschmelze erstarrt in Spalten → Erzgänge",
+        "Sekundäre Lagerstätten: sedimentär, verwittertes Material wird von Flüssen abgelagert (z.B. Gold in Kalifornien)",
+        "Nachfrage steigt: seltene Erden (Hightech), Lithium (Akkus für E-Autos)",
+        "Konfliktrohstoffe: Einnahmen finanzieren Kriege, z.B. DR Kongo",
+        "Lösungen: Ersatzstoffe (Glasfaser statt Kupfer), Recycling",
+        "Tiefsee: Manganknollen, Massivsulfide → Umweltfolgen nicht abschätzbar"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Syndromkonzept"
+    },
+    {
+      "art": "text",
+      "text": "Idee (WBGU): Nicht nachhaltige Umweltveränderungen wie Krankheitsbilder erfassen → Ursachen und Wechselwirkungen erkennen → Lösungen entwickeln"
+    },
+    {
+      "art": "text",
+      "text": "Neun Sphären: Hydro-, Atmo-, Pedo- und Biosphäre, Bevölkerung, Wirtschaft, psychosoziale Sphäre, Gesellschaft/Organisation, Wissenschaft/Technik"
+    },
+    {
+      "art": "h3",
+      "text": "RAUBBAUSYNDROM"
+    },
+    {
+      "art": "text",
+      "text": "Kern ist die Biosphäre: Mehr Verbrauch von Energie und Rohstoffen → Übernutzung und Umwandlung von Ökosystemen → geschädigte Ökosysteme"
+    },
+    {
+      "art": "text",
+      "text": "→ Folgen: Artenverlust, Erosion, Klimawandel, veränderter Wasserhaushalt, Landflucht"
+    },
+    {
+      "art": "text",
+      "text": "→ Gegenkräfte: Problembewusstsein, NGOs, Umweltschutz, neue Werkstoffe"
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-rohstoffe-01",
+      "frage": "Wie werden Rohstoffe gegliedert?",
+      "antwort": "Primärrohstoffe (aus der Natur): nicht regenerierbar (Energierohstoffe, Metalle, chemische und mineralische Rohstoffe, Baurohstoffe) oder regenerierbar (pflanzlich, tierisch, Holz)\nSekundärrohstoffe (Recycling): z.B. Altmetall, Glas, Papier",
+      "bild": "ek-lernzettel/ressourcen-4.png",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-02",
+      "frage": "Warum ist Sand ein knapper Rohstoff?",
+      "antwort": "Nicht regenerierbar, in Deutschland der meistverbrauchte Rohstoff. Wüstensand ist zu rund für Beton → Dubai importiert Sand → Schmuggel, \"Sandraub\"",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-03",
+      "frage": "Reserven und Ressourcen: Was ist der Unterschied?",
+      "antwort": "Reserven: Bekannte Vorkommen, mit heutiger Technik rentabel abbaubar\nRessourcen: Nachgewiesene oder vermutete Vorkommen, derzeit nicht gewinnbringend abbaubar\n→ Steigende Preise und bessere Technik machen Ressourcen zu Reserven (z.B. Ölsande).",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-04",
+      "frage": "Was bedeutet Cradle to Cradle?",
+      "antwort": "Rohstoffe werden nach dem Lebenszyklus vollständig in die Produktion zurückgeführt.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-05",
+      "frage": "Erkläre die Hubbert-Kurve und die Kritik daran.",
+      "antwort": "Schätzt die künftige Verfügbarkeit eines Rohstoffs, für eine Lagerstätte, ein Land oder die Erde.\n→ Entscheidend ist das Fördermaximum, nicht das Ende der Förderung: Danach kann das Angebot der steigenden Nachfrage nicht mehr folgen.\nKritik: Neue Technik (z.B. Fracking) und höhere Preise können das Maximum verschieben.",
+      "bild": "ek-lernzettel/ressourcen-5.png",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-06",
+      "frage": "Warum birgt der globale Rohstoffhandel Konfliktpotenzial?",
+      "antwort": "Voraussetzung: Billiger Massentransport → Rohstoffmärkte sind Weltmärkte\nKonfliktpotenzial: Ungleiche Verteilung, Importabhängigkeit der Industrieländer, sinkende Reserven",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-07",
+      "frage": "Was ist die OPEC?",
+      "antwort": "Erdölexportierende Länder sprechen Fördermenge und Preise ab → Einfluss auf den Weltmarkt",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-08",
+      "frage": "Vergleiche die Entstehung von Kohle mit der von Erdöl und Erdgas.",
+      "antwort": "Ausgangsstoff:\n• Kohle: Pflanzen aus Sumpfwäldern\n• Erdöl und Erdgas: Abgestorbene Meeresorganismen\n\nAlter:\n• Kohle: Karbon, 359 bis 299 Mio. Jahre\n• Erdöl und Erdgas: 65 bis 500 Mio. Jahre\n\nBedingungen:\n• Kohle: Feuchtwarmes Klima, hoher Grundwasserstand\n• Erdöl und Erdgas: Flache, schlecht durchlüftete Meeresbuchten\n\nProzess:\n• Kohle: Absenkung → Überflutung → Luftabschluss → Inkohlung\n• Erdöl und Erdgas: Sauerstoffmangel → Faulschlamm, dann Sedimente, Druck, Wärme und anaerobe Bakterien\n\nAbfolge:\n• Kohle: Torf → Braunkohle → Steinkohle\n• Erdöl und Erdgas: Faulschlamm → Primärbitumen → Erdöl, Erdgas",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-09",
+      "frage": "Tagebau und Untertagebau: Was ist der Unterschied?",
+      "antwort": "Tagebau: Flöze nahe der Oberfläche, billig, stark mechanisiert → zerstört Landschaft, Umsiedlungen (Rheinisches Revier)\nUntertagebau: Tiefe Flöze, stabile Deckschichten, teurer",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-10",
+      "frage": "Onshore- und Offshore-Förderung von Erdöl?",
+      "antwort": "Onshore: Bohrung an Land, bei hohem Druck sprudelt das Öl von selbst, sonst Tiefpumpen\nOffshore: Unter dem Meeresboden, mit Bohr- und Förderplattformen\n→ Kosten hängen von der Viskosität ab: dünnflüssig ist billig, zäh ist teuer.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-11",
+      "frage": "Wie funktioniert Fracking, und wann ist es rentabel?",
+      "antwort": "Verfahren: Horizontalbohrung in dichtes Schiefergestein → Wasser, Sand und Chemikalien unter hohem Druck → Risse → Gas oder Öl strömt aus\nRentabel: Erst ab ca. 70 US-Dollar pro Barrel, konventionelle Förderung (z.B. arabische Staaten) ist viel billiger",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-12",
+      "frage": "Risiken von Fracking, und wie ist die Lage in Deutschland?",
+      "antwort": "Risiken: Chemikalien im Grundwasser, kleine Erdbeben\nDeutschland: Unkonventionelles Fracking seit 2017 verboten. Seit dem Ukrainekrieg neu diskutiert.\n• Pro: weniger Abhängigkeit von Lieferländern, bei hohen Preisen rentabel\n• Kontra: Umweltrisiken, wenige Arbeitsplätze, geringer Beitrag zur Versorgung",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-13",
+      "frage": "Was sind die Nachteile der Ölsande in Alberta?",
+      "antwort": "Ca. 10 % Bitumen, Abbau im Tagebau. Ca. zwei Drittel aller Erdölressourcen lagern in Ölsanden.\n• Teuer: ca. 28 statt 8 US-Dollar pro Barrel\n• Energie: ein Sechstel der gewonnenen Energie wird verbraucht\n• Wasser: 3 bis 6 Barrel pro Barrel Öl, giftige Absetzbecken\n• Klima: 3- bis 5-mal so viele Treibhausgase, Wald als CO2-Senke geht verloren\n→ Befürworter: Wirtschaftsaufschwung und Arbeitsplätze",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-14",
+      "frage": "Primäre und sekundäre Lagerstätten metallischer Rohstoffe?",
+      "antwort": "• Primäre Lagerstätten: magmatisch, Restschmelze erstarrt in Spalten → Erzgänge\n• Sekundäre Lagerstätten: sedimentär, verwittertes Material wird von Flüssen abgelagert (z.B. Gold in Kalifornien)",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-15",
+      "frage": "Was sind Konfliktrohstoffe, und welche Lösungen gibt es bei knappen Metallen?",
+      "antwort": "• Konfliktrohstoffe: Einnahmen finanzieren Kriege, z.B. DR Kongo\n• Lösungen: Ersatzstoffe (Glasfaser statt Kupfer), Recycling",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-16",
+      "frage": "Was ist die Idee des Syndromkonzepts, und welche neun Sphären gibt es?",
+      "antwort": "Idee (WBGU): Nicht nachhaltige Umweltveränderungen wie Krankheitsbilder erfassen → Ursachen und Wechselwirkungen erkennen → Lösungen entwickeln\nNeun Sphären: Hydro-, Atmo-, Pedo- und Biosphäre, Bevölkerung, Wirtschaft, psychosoziale Sphäre, Gesellschaft/Organisation, Wissenschaft/Technik",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-17",
+      "frage": "Was ist das Raubbausyndrom?",
+      "antwort": "Kern ist die Biosphäre: Mehr Verbrauch von Energie und Rohstoffen → Übernutzung und Umwandlung von Ökosystemen → geschädigte Ökosysteme\n→ Folgen: Artenverlust, Erosion, Klimawandel, veränderter Wasserhaushalt, Landflucht\n→ Gegenkräfte: Problembewusstsein, NGOs, Umweltschutz, neue Werkstoffe",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-rohstoffe-18",
+      "frage": "Was ist am Tiefseebergbau und an der Nachfrage nach seltenen Erden wichtig?",
+      "antwort": "• Nachfrage steigt: seltene Erden (Hightech), Lithium (Akkus für E-Autos)\n• Tiefsee: Manganknollen, Massivsulfide → Umweltfolgen nicht abschätzbar",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

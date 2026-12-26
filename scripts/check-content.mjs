@@ -187,6 +187,25 @@ if (!fs.existsSync(SUBJECTS)) {
         err(ort, `Themen-ID "${t.id}" darf nur a-z, 0-9 und - enthalten (wird Teil der URL)`)
       if (!istText(t.titel)) err(ort, 'fehlender "titel"')
       if (!istText(t.bereich)) err(ort, 'fehlender "bereich"')
+      if (t.lernzettel !== undefined) {
+        if (!Array.isArray(t.lernzettel) || t.lernzettel.length === 0) err(ort, '"lernzettel" muss eine nicht-leere Liste sein')
+        else t.lernzettel.forEach((b, i) => {
+          const bo = `${ort} lernzettel ${i + 1}`
+          if (['h2', 'h3', 'text'].includes(b?.art)) {
+            if (!istText(b.text)) err(bo, 'fehlender "text"')
+            else pruefeText(bo, b.text)
+          } else if (b?.art === 'liste') {
+            if (!Array.isArray(b.punkte) || !b.punkte.length || !b.punkte.every(istText)) err(bo, '"punkte" muss eine Liste von Texten sein')
+            else b.punkte.forEach((p) => pruefeText(bo, p))
+          } else if (b?.art === 'tabelle') {
+            if (!Array.isArray(b.kopf) || !Array.isArray(b.zeilen) || !b.zeilen.every((z) => Array.isArray(z) && z.length === b.kopf.length))
+              err(bo, 'jede Zeile braucht so viele Zellen wie "kopf"')
+          } else if (b?.art === 'bild') {
+            if (!istText(b.bild)) err(bo, 'fehlendes "bild"')
+            else pruefeBild(bo, b.bild)
+          } else err(bo, `unbekannte "art" "${b?.art}"`)
+        })
+      }
       if (t.sets !== undefined) {
         const ids = new Set((t.karten ?? []).map((k) => k.id))
         if (!Array.isArray(t.sets)) err(ort, '"sets" muss eine Liste sein')

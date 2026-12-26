@@ -1,0 +1,183 @@
+{
+  "id": "ekz-zukunft",
+  "titel": "Zukunft der Landwirtschaft",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Warum ein Wandel nötig ist"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Verstärkter Treibhauseffekt",
+        "Eingriffe in Stoffkreisläufe (Wasser, Stickstoff, Phosphor)",
+        "Belastung durch Pflanzenschutzmittel",
+        "Verlust der Biodiversität (z.B. Bienensterben → Bestäubung von Hand in Teilen Chinas)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Weltagrarbericht: Kleinbäuerliche, vielfältige Landwirtschaft statt \"Wachse oder weiche\""
+    },
+    {
+      "art": "text",
+      "text": "→ Kleinbauern erzeugen auf 12 % der Fläche 35 % der Lebensmittel."
+    },
+    {
+      "art": "h2",
+      "text": "Ökologische Landwirtschaft"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/ressourcen-3.png"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Vielseitige Fruchtfolge, mechanischer Pflanzenschutz",
+        "Artgerechte Tierhaltung, an die Fläche angepasst",
+        "Keine Gentechnik, keine chemisch-synthetischen Pflanzenschutzmittel, kein synthetischer Stickstoffdünger"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Nachhaltigkeit: Ökologie (Biodiversität, Boden), Ökonomie (Wirtschaftlichkeit) und Soziales (Arbeitsplätze, ländlicher Raum) zusammen denken"
+    },
+    {
+      "art": "text",
+      "text": "Gegenargument: Konventionelle Landwirtschaft liefert höhere Erträge zur Bedarfsdeckung."
+    },
+    {
+      "art": "h2",
+      "text": "Handlungsmöglichkeiten"
+    },
+    {
+      "art": "h3",
+      "text": "FÜNF-PUNKTE-PLAN NACH FOLEY (nur grob)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Keine weitere Ausdehnung der Agrarfläche",
+        "Erträge bestehender Betriebe steigern",
+        "Wasser und Dünger effizienter nutzen",
+        "Ernährung umstellen",
+        "Lebensmittelverschwendung stoppen"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "STRATEGIEN (nur grob)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Politik: Gesetze und Anreize, z.B. für Ökolandbau (2020: 9,6 % der Fläche)",
+        "Zaï-Methode (Sahel): Löcher mit organischem Material → Termiten lockern den Boden → wieder fruchtbar",
+        "Alte Sorten und Rassen: weniger Ertrag, aber robuster",
+        "Neue Quellen: Insekten als Eiweiß, Algen als Nahrung und Rohstoff",
+        "Precision / Smart Farming: Sensoren, GPS, Drohnen → 10 % weniger Herbizide, 20 % weniger Treibstoff",
+        "Urban Gardening: Lebensmittel in der Stadt, z.B. Andernach",
+        "Aquaponik: Kreislauf aus Fisch- und Pflanzenzucht, Fischabfälle sind Dünger",
+        "Vertical Farming: Anbau in die Höhe, spart Fläche, wetterunabhängig",
+        "Zertifikate: Orientierung beim Kauf, aber ca. ein Drittel kaum vertrauenswürdig"
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-zukunft-01",
+      "frage": "Warum ist ein Wandel der Landwirtschaft nötig?",
+      "antwort": "• Verstärkter Treibhauseffekt\n• Eingriffe in Stoffkreisläufe (Wasser, Stickstoff, Phosphor)\n• Belastung durch Pflanzenschutzmittel\n• Verlust der Biodiversität (z.B. Bienensterben → Bestäubung von Hand in Teilen Chinas)",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-zukunft-02",
+      "frage": "Was fordert der Weltagrarbericht?",
+      "antwort": "Kleinbäuerliche, vielfältige Landwirtschaft statt \"Wachse oder weiche\"\n→ Kleinbauern erzeugen auf 12 % der Fläche 35 % der Lebensmittel.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-zukunft-03",
+      "frage": "Was kennzeichnet ökologische Landwirtschaft?",
+      "antwort": "• Vielseitige Fruchtfolge, mechanischer Pflanzenschutz\n• Artgerechte Tierhaltung, an die Fläche angepasst\n• Keine Gentechnik, keine chemisch-synthetischen Pflanzenschutzmittel, kein synthetischer Stickstoffdünger",
+      "bild": "ek-lernzettel/ressourcen-3.png",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-zukunft-04",
+      "frage": "Nachhaltigkeit in der Landwirtschaft: Welche drei Bereiche, und was ist das Gegenargument?",
+      "antwort": "Nachhaltigkeit: Ökologie (Biodiversität, Boden), Ökonomie (Wirtschaftlichkeit) und Soziales (Arbeitsplätze, ländlicher Raum) zusammen denken\nGegenargument: Konventionelle Landwirtschaft liefert höhere Erträge zur Bedarfsdeckung.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-zukunft-05",
+      "frage": "Nenne den Fünf-Punkte-Plan nach Foley.",
+      "antwort": "• Keine weitere Ausdehnung der Agrarfläche\n• Erträge bestehender Betriebe steigern\n• Wasser und Dünger effizienter nutzen\n• Ernährung umstellen\n• Lebensmittelverschwendung stoppen",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-zukunft-06",
+      "frage": "Was ist die Zaï-Methode?",
+      "antwort": "Löcher mit organischem Material → Termiten lockern den Boden → wieder fruchtbar",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-zukunft-07",
+      "frage": "Was ist Precision / Smart Farming?",
+      "antwort": "Sensoren, GPS, Drohnen → 10 % weniger Herbizide, 20 % weniger Treibstoff",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-zukunft-08",
+      "frage": "Urban Gardening, Aquaponik, Vertical Farming: Was ist das?",
+      "antwort": "• Urban Gardening: Lebensmittel in der Stadt, z.B. Andernach\n• Aquaponik: Kreislauf aus Fisch- und Pflanzenzucht, Fischabfälle sind Dünger\n• Vertical Farming: Anbau in die Höhe, spart Fläche, wetterunabhängig",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-zukunft-09",
+      "frage": "Alte Sorten, neue Quellen, Zertifikate: Was bringen sie?",
+      "antwort": "• Alte Sorten und Rassen: weniger Ertrag, aber robuster\n• Neue Quellen: Insekten als Eiweiß, Algen als Nahrung und Rohstoff\n• Zertifikate: Orientierung beim Kauf, aber ca. ein Drittel kaum vertrauenswürdig",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

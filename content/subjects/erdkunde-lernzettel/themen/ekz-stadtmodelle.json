@@ -1,0 +1,283 @@
+{
+  "id": "ekz-stadtmodelle",
+  "titel": "Stadtmodelle im Kulturraumvergleich",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "text",
+      "text": "Ähnliche Gründungsfaktoren, aber Kultur, Religion und Politik erzeugen verschiedene Strukturen. Kolonialismus und heute Verwestlichung überformen sie."
+    },
+    {
+      "art": "h2",
+      "text": "Die islamisch-orientalische Stadt (S. 347, M8, ansehen)"
+    },
+    {
+      "art": "text",
+      "text": "Rentenkapitalismus: Reiche Familien besitzen Land, Häuser und Produktionsmittel, verpachten sie und schöpfen die Gewinne (Renten) ab"
+    },
+    {
+      "art": "text",
+      "text": "Medina (Altstadt): Basar (Souk) und Hauptmoschee im Zentrum, Hauptstraßen zu den Toren, Stadtmauer"
+    },
+    {
+      "art": "text",
+      "text": "→ Wohnviertel mit engen Sackgassen und Innenhofhäusern, nach Herkunft und Religion getrennt"
+    },
+    {
+      "art": "text",
+      "text": "Kolonialzeit: Europäische Neustadt mit Abstand zur Altstadt → duale Struktur"
+    },
+    {
+      "art": "text",
+      "text": "Heute: Neues Zentrum (CBD) in der Neustadt, Medina verliert Funktionen → zweipolige Stadt, Villenvororte im Umland"
+    },
+    {
+      "art": "text",
+      "text": "Beispiel Marrakech (S. 346, M7): Medina mit Souk, dagegen Neustadt Guéliz mit Geschäftszentrum"
+    },
+    {
+      "art": "h2",
+      "text": "Die lateinamerikanische Stadt (S. 348 bis 349)"
+    },
+    {
+      "art": "text",
+      "text": "Kolonialstadt (S. 348, M11): Schachbrettgrundriss um die Plaza Mayor mit Kathedrale und Regierungsgebäuden"
+    },
+    {
+      "art": "text",
+      "text": "→ Oberschicht im Zentrum, Indigene am Rand: bauliches und soziales Kern-Rand-Gefälle"
+    },
+    {
+      "art": "h3",
+      "text": "PHASEN (S. 349, M12, ansehen)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Kompakte Stadt (1550 bis 1820): Kolonialstadt mit Kern-Rand-Gefälle",
+        "Sektorale Stadt (ca. 1920): Industrie und Arbeiterviertel in Sektoren nach außen, Oberschicht entlang der Ausfallstraßen",
+        "Polarisierte Stadt (ca. 1970): Marginalviertel am Rand wachsen mit der Stadt zusammen",
+        "Fragmentierte Stadt (ca. 2000): Barrios cerrados (Gated Communities), Malls und Business Parks inselartig verteilt"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Altstadt: Ober- und Mittelschicht ziehen weg → Häuser werden in Kleinwohnungen an Arme vermietet → Verfall"
+    },
+    {
+      "art": "text",
+      "text": "Beispiel Lima (S. 349, M13 bis M15): Plaza Mayor, Slums am Morro Solar, Hochhäuser in Miraflores (der Buchtext nennt \"M14\", gemeint ist M15)"
+    },
+    {
+      "art": "h2",
+      "text": "Die nordamerikanische Stadt (S. 350 bis 351)"
+    },
+    {
+      "art": "text",
+      "text": "Gridiron: Schachbrett nach Himmelsrichtungen, Ursprung ist die quadratische Landvermessung (S. 350, M16 und M17, der Buchtext nennt \"M6\", gemeint ist M17)"
+    },
+    {
+      "art": "text",
+      "text": "CBD: Seit Ende des 19. Jh. Bau in die Höhe (Stahlskelett, Fahrstuhl) → Skyline aus Office Towers"
+    },
+    {
+      "art": "text",
+      "text": "Urban Sprawl in Wellen: Wohnen in Vororten (Auto, Freeways) → Commercial Strips und Shopping Malls an Highways → Edge Cities mit mehr Arbeitsplätzen als Einwohnern"
+    },
+    {
+      "art": "text",
+      "text": "Ghettos: Minderheiten beziehen verlassene Innenstadtwohnungen → Mosaik segregierter Viertel"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/stadt-2.png"
+    },
+    {
+      "art": "text",
+      "text": "Dichtegradient (S. 351, M19, ansehen): 1900 steiler Gipfel im CBD → ab 1960 \"Krater\" im Zentrum → heute mehrere Gipfel = polyzentrische Stadt"
+    },
+    {
+      "art": "text",
+      "text": "Modell (S. 351, M18, ansehen): CBD → Übergangszone mit Parkplätzen, Ghettos, stellenweise Gentrification → Umland mit Vororten, Büroparks, Edge Cities"
+    },
+    {
+      "art": "h2",
+      "text": "Vergleich der Kulturräume"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Merkmal",
+        "Deutschland",
+        "Orient",
+        "Lateinamerika",
+        "Nordamerika"
+      ],
+      "zeilen": [
+        [
+          "Grundriss",
+          "Ringe um den mittelalterlichen Kern",
+          "Sackgassen der Medina, dazu Neustadt",
+          "Schachbrett um die Plaza",
+          "Gridiron"
+        ],
+        [
+          "Zentrum",
+          "City im Altstadtkern",
+          "Basar und Moschee, heute zweiter Pol (CBD)",
+          "Plaza Mayor, City wächst nach außen",
+          "CBD mit Hochhäusern"
+        ],
+        [
+          "Soziale Gliederung",
+          "Segregation, Gentrifizierung im Altbau",
+          "Viertel nach Religion und Herkunft",
+          "Kern-Rand-Gefälle → Fragmentierung",
+          "Ghettos innen, Wohlhabende im Umland"
+        ],
+        [
+          "Wandel heute",
+          "Sub- und Reurbanisierung",
+          "Verwestlichung, zweipolige Stadt",
+          "Barrios cerrados, Malls",
+          "Urban Sprawl, Edge Cities"
+        ]
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-stadtmodelle-01",
+      "frage": "Was ist Rentenkapitalismus?",
+      "antwort": "Reiche Familien besitzen Land, Häuser und Produktionsmittel, verpachten sie und schöpfen die Gewinne (Renten) ab",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-stadtmodelle-02",
+      "frage": "Wie ist die Medina der islamisch-orientalischen Stadt aufgebaut?",
+      "antwort": "Basar (Souk) und Hauptmoschee im Zentrum, Hauptstraßen zu den Toren, Stadtmauer\n→ Wohnviertel mit engen Sackgassen und Innenhofhäusern, nach Herkunft und Religion getrennt",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-stadtmodelle-03",
+      "frage": "Wie veränderte sich die orientalische Stadt seit der Kolonialzeit?",
+      "antwort": "Kolonialzeit: Europäische Neustadt mit Abstand zur Altstadt → duale Struktur\nHeute: Neues Zentrum (CBD) in der Neustadt, Medina verliert Funktionen → zweipolige Stadt, Villenvororte im Umland",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-stadtmodelle-04",
+      "frage": "Wie ist die lateinamerikanische Kolonialstadt aufgebaut?",
+      "antwort": "Schachbrettgrundriss um die Plaza Mayor mit Kathedrale und Regierungsgebäuden\n→ Oberschicht im Zentrum, Indigene am Rand: bauliches und soziales Kern-Rand-Gefälle",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-stadtmodelle-05",
+      "frage": "Nenne die vier Phasen der lateinamerikanischen Stadt.",
+      "antwort": "• Kompakte Stadt (1550 bis 1820): Kolonialstadt mit Kern-Rand-Gefälle\n• Sektorale Stadt (ca. 1920): Industrie und Arbeiterviertel in Sektoren nach außen, Oberschicht entlang der Ausfallstraßen\n• Polarisierte Stadt (ca. 1970): Marginalviertel am Rand wachsen mit der Stadt zusammen\n• Fragmentierte Stadt (ca. 2000): Barrios cerrados (Gated Communities), Malls und Business Parks inselartig verteilt",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-stadtmodelle-06",
+      "frage": "Gridiron und CBD: Was kennzeichnet die nordamerikanische Stadt?",
+      "antwort": "Gridiron: Schachbrett nach Himmelsrichtungen, Ursprung ist die quadratische Landvermessung (S. 350, M16 und M17, der Buchtext nennt \"M6\", gemeint ist M17)\nCBD: Seit Ende des 19. Jh. Bau in die Höhe (Stahlskelett, Fahrstuhl) → Skyline aus Office Towers",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-stadtmodelle-07",
+      "frage": "Was ist Urban Sprawl?",
+      "antwort": "Wohnen in Vororten (Auto, Freeways) → Commercial Strips und Shopping Malls an Highways → Edge Cities mit mehr Arbeitsplätzen als Einwohnern",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-stadtmodelle-08",
+      "frage": "Wie entstehen Ghettos in nordamerikanischen Städten?",
+      "antwort": "Minderheiten beziehen verlassene Innenstadtwohnungen → Mosaik segregierter Viertel",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-stadtmodelle-09",
+      "frage": "Wie verändert sich der Dichtegradient der nordamerikanischen Stadt?",
+      "antwort": "Dichtegradient (S. 351, M19, ansehen): 1900 steiler Gipfel im CBD → ab 1960 \"Krater\" im Zentrum → heute mehrere Gipfel = polyzentrische Stadt",
+      "bild": "ek-lernzettel/stadt-2.png",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-stadtmodelle-10",
+      "frage": "Vergleiche die Stadt in Deutschland, Orient, Lateinamerika und Nordamerika.",
+      "antwort": "Grundriss:\n• Deutschland: Ringe um den mittelalterlichen Kern\n• Orient: Sackgassen der Medina, dazu Neustadt\n• Lateinamerika: Schachbrett um die Plaza\n• Nordamerika: Gridiron\n\nZentrum:\n• Deutschland: City im Altstadtkern\n• Orient: Basar und Moschee, heute zweiter Pol (CBD)\n• Lateinamerika: Plaza Mayor, City wächst nach außen\n• Nordamerika: CBD mit Hochhäusern\n\nSoziale Gliederung:\n• Deutschland: Segregation, Gentrifizierung im Altbau\n• Orient: Viertel nach Religion und Herkunft\n• Lateinamerika: Kern-Rand-Gefälle → Fragmentierung\n• Nordamerika: Ghettos innen, Wohlhabende im Umland\n\nWandel heute:\n• Deutschland: Sub- und Reurbanisierung\n• Orient: Verwestlichung, zweipolige Stadt\n• Lateinamerika: Barrios cerrados, Malls\n• Nordamerika: Urban Sprawl, Edge Cities",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-stadtmodelle-11",
+      "frage": "Beispiele Marrakech und Lima: Was zeigen sie?",
+      "antwort": "Beispiel Marrakech (S. 346, M7): Medina mit Souk, dagegen Neustadt Guéliz mit Geschäftszentrum\nBeispiel Lima (S. 349, M13 bis M15): Plaza Mayor, Slums am Morro Solar, Hochhäuser in Miraflores (der Buchtext nennt \"M14\", gemeint ist M15)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-stadtmodelle-12",
+      "frage": "Was passiert mit der Altstadt in Lateinamerika?",
+      "antwort": "Ober- und Mittelschicht ziehen weg → Häuser werden in Kleinwohnungen an Arme vermietet → Verfall",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-stadtmodelle-13",
+      "frage": "Beschreibe das Modell der nordamerikanischen Stadt von innen nach außen.",
+      "antwort": "CBD → Übergangszone mit Parkplätzen, Ghettos, stellenweise Gentrification → Umland mit Vororten, Büroparks, Edge Cities",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

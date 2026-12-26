@@ -1,0 +1,30 @@
+{
+  "id": "erdkunde-lernzettel",
+  "titel": "EK Lernzettel",
+  "reihenfolge": 1.5,
+  "themen": [
+    "ekz-ziele",
+    "ekz-ebenen",
+    "ekz-konzepte",
+    "ekz-landwirtschaft",
+    "ekz-agrarhandel",
+    "ekz-zukunft",
+    "ekz-rohstoffe",
+    "ekz-energie",
+    "ekz-wasser",
+    "ekz-verstaedterung",
+    "ekz-laendlich",
+    "ekz-entwicklung",
+    "ekz-stadtmodelle",
+    "ekz-flaeche",
+    "ekz-umland",
+    "ekz-klausur",
+    "ekz-sektoren",
+    "ekz-industriestandorte",
+    "ekz-standortfaktoren",
+    "ekz-industrieraeume",
+    "ekz-tertiaer",
+    "ekz-tourismus",
+    "ekz-globalisierung"
+  ]
+}

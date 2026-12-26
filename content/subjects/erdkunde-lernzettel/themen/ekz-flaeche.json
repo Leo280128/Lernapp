@@ -1,0 +1,266 @@
+{
+  "id": "ekz-flaeche",
+  "titel": "Konkurrenz um Fläche in der Stadt",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "text",
+      "text": "Wer am meisten zahlen kann, setzt sich am begehrtesten Standort durch → Citybildung, Segregation, Gentrifizierung"
+    },
+    {
+      "art": "h2",
+      "text": "Die City (S. 354 bis 355)"
+    },
+    {
+      "art": "text",
+      "text": "Definition: Hauptgeschäftszentrum mit Bedeutungsüberschuss, versorgt Stadt und Umland mit Waren des langfristigen Bedarfs und speziellen Diensten (Kaufhäuser, Banken, Fachärzte, Verwaltung, Kultur)"
+    },
+    {
+      "art": "text",
+      "text": "Citybildung: Knappe Fläche → hohe Boden- und Mietpreise → nur zahlungskräftige Nutzungen bleiben, Bewohner werden verdrängt → Funktionsentmischung, hohe und dichte Bebauung"
+    },
+    {
+      "art": "text",
+      "text": "Beleg München (S. 355, M4 und M5): Immobilienpreise 2008 bis 2020 etwa verdoppelt. Einwohnerzahl der Innenstadt stagniert, Gesamtstadt wächst um ca. 25 %"
+    },
+    {
+      "art": "h3",
+      "text": "PROBLEME"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Größte Pendlerströme → Verkehrs- und Umweltbelastung",
+        "Filialisierung macht Innenstädte austauschbar",
+        "Onlinehandel zwingt sie, attraktiver zu werden"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Gründerzeitliche Wohnquartiere (S. 356 bis 357)"
+    },
+    {
+      "art": "text",
+      "text": "Industrialisierung: Mietskasernen mit fünf bis sechs Geschossen, Seitenflügeln, Hinterhäusern und Kleinstwohnungen. Vorne Wohnen, im Hinterhof Gewerbe (S. 356, M6)"
+    },
+    {
+      "art": "text",
+      "text": "Heute: Veraltete Ausstattung, dunkle, versiegelte Höfe → Besserverdienende ziehen weg, Studenten, Rentner und Migranten rücken nach"
+    },
+    {
+      "art": "text",
+      "text": "Sanierung: Entkernung (Hinterhäuser abreißen, Höfe begrünen, S. 357, M7) und Gentrifizierung verdrängen teils die Bewohner"
+    },
+    {
+      "art": "h2",
+      "text": "Segregation (S. 356 bis 357)"
+    },
+    {
+      "art": "text",
+      "text": "Definition: Räumliche Absonderung von Bevölkerungsgruppen → sozial, demographisch oder ethnisch einheitliche Viertel"
+    },
+    {
+      "art": "text",
+      "text": "Abwertungsspirale: Einkommensstärkere ziehen ins Umland → kaum Renovierung (Geldmangel der Mieter, Desinteresse der Vermieter) → Viertel wird abgewertet → nur noch für bestimmte Gruppen interessant → Segregation"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Sozial: nach Einkommen (Armutssegregation), v.a. in alten Arbeitervierteln und Sozialwohnungen",
+        "Demographisch: nach Alter und Haushaltstyp, junge Familien eher am Stadtrand",
+        "Ethnisch: nach Herkunft. Communities helfen beim Ankommen (Sprache, Netzwerk, eigene Betriebe), Gefahr der Abkapselung (Parallelgesellschaft)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Fragmentierte Stadt (S. 358 bis 359)"
+    },
+    {
+      "art": "text",
+      "text": "Megastädte im Globalen Süden: Extreme Polarisierung, Marginalviertel direkt neben Geschäftsvierteln (S. 358, M8)"
+    },
+    {
+      "art": "text",
+      "text": "Slums: Zuwanderung überfordert die Planung → informelle Siedlungen auf Restflächen (Hänge, Müllhalden, Bahndämme, Flussufer), schlechte Infrastruktur, informelle Wirtschaft, Kriminalität"
+    },
+    {
+      "art": "text",
+      "text": "Gated Communities: Abgeschottete Wohnanlagen der Wohlhabenden mit Zaun, Wachdienst und eigener Infrastruktur = extremste Form der Segregation"
+    },
+    {
+      "art": "text",
+      "text": "Ergebnis (S. 359, M9, ansehen): Stadt zerfällt in Bruchstücke → Konflikte, Verwundbarkeit, Verlust der Regierbarkeit"
+    },
+    {
+      "art": "text",
+      "text": "→ Auch in Industriestaaten (Bronx, \"Arcadia\" in Potsdam)"
+    },
+    {
+      "art": "h2",
+      "text": "Gentrifizierung (S. 359, M11, ansehen)"
+    },
+    {
+      "art": "text",
+      "text": "Definition: Aufwertung innenstadtnaher Altbauviertel mit Austausch der Bewohner, ein umgekehrter Segregationsprozess"
+    },
+    {
+      "art": "h3",
+      "text": "ABLAUF"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1 Pioniere: Studenten und Künstler ziehen wegen niedriger Mieten zu, renovieren einfach → Szeneviertel mit neuen Läden und Lokalen",
+        "2 Gentrifier: höheres Einkommen, Makler und Investoren sanieren aufwendig",
+        "3 Verdrängung: Mieten steigen, Alteingesessene und frühere Pioniere werden verdrängt oder \"entmietet\"",
+        "4 Supergentrifier: Luxussanierung verdrängt sogar die Gentrifier"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Gentrifizierungs-Karawane: Verdrängte Pioniere ziehen ins nächste günstige Viertel → Prozess beginnt von vorn (nicht aus dem Buch)"
+    },
+    {
+      "art": "text",
+      "text": "Vergleich: Segregation = Abwertung und Entmischung. Gentrifizierung = Aufwertung und Verdrängung"
+    },
+    {
+      "art": "text",
+      "text": "→ Beide trennen die Stadt sozial."
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-flaeche-01",
+      "frage": "Was ist die City?",
+      "antwort": "Hauptgeschäftszentrum mit Bedeutungsüberschuss, versorgt Stadt und Umland mit Waren des langfristigen Bedarfs und speziellen Diensten (Kaufhäuser, Banken, Fachärzte, Verwaltung, Kultur)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-flaeche-02",
+      "frage": "Wie läuft Citybildung ab?",
+      "antwort": "Knappe Fläche → hohe Boden- und Mietpreise → nur zahlungskräftige Nutzungen bleiben, Bewohner werden verdrängt → Funktionsentmischung, hohe und dichte Bebauung",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-flaeche-03",
+      "frage": "Welche Probleme hat die City?",
+      "antwort": "• Größte Pendlerströme → Verkehrs- und Umweltbelastung\n• Filialisierung macht Innenstädte austauschbar\n• Onlinehandel zwingt sie, attraktiver zu werden",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-flaeche-04",
+      "frage": "Gründerzeitliche Wohnquartiere: damals, heute, Sanierung?",
+      "antwort": "Industrialisierung: Mietskasernen mit fünf bis sechs Geschossen, Seitenflügeln, Hinterhäusern und Kleinstwohnungen. Vorne Wohnen, im Hinterhof Gewerbe (S. 356, M6)\nHeute: Veraltete Ausstattung, dunkle, versiegelte Höfe → Besserverdienende ziehen weg, Studenten, Rentner und Migranten rücken nach\nSanierung: Entkernung (Hinterhäuser abreißen, Höfe begrünen, S. 357, M7) und Gentrifizierung verdrängen teils die Bewohner",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-flaeche-05",
+      "frage": "Was ist Segregation? Erkläre die Abwertungsspirale.",
+      "antwort": "Definition: Räumliche Absonderung von Bevölkerungsgruppen → sozial, demographisch oder ethnisch einheitliche Viertel\nAbwertungsspirale: Einkommensstärkere ziehen ins Umland → kaum Renovierung (Geldmangel der Mieter, Desinteresse der Vermieter) → Viertel wird abgewertet → nur noch für bestimmte Gruppen interessant → Segregation",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-flaeche-06",
+      "frage": "Nenne die drei Arten der Segregation.",
+      "antwort": "• Sozial: nach Einkommen (Armutssegregation), v.a. in alten Arbeitervierteln und Sozialwohnungen\n• Demographisch: nach Alter und Haushaltstyp, junge Familien eher am Stadtrand\n• Ethnisch: nach Herkunft. Communities helfen beim Ankommen (Sprache, Netzwerk, eigene Betriebe), Gefahr der Abkapselung (Parallelgesellschaft)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-flaeche-07",
+      "frage": "Was kennzeichnet die fragmentierte Stadt?",
+      "antwort": "Megastädte im Globalen Süden: Extreme Polarisierung, Marginalviertel direkt neben Geschäftsvierteln (S. 358, M8)\nErgebnis (S. 359, M9, ansehen): Stadt zerfällt in Bruchstücke → Konflikte, Verwundbarkeit, Verlust der Regierbarkeit\n→ Auch in Industriestaaten (Bronx, \"Arcadia\" in Potsdam)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-flaeche-08",
+      "frage": "Was sind Slums, und wo entstehen sie?",
+      "antwort": "Zuwanderung überfordert die Planung → informelle Siedlungen auf Restflächen (Hänge, Müllhalden, Bahndämme, Flussufer), schlechte Infrastruktur, informelle Wirtschaft, Kriminalität",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-flaeche-09",
+      "frage": "Was sind Gated Communities?",
+      "antwort": "Abgeschottete Wohnanlagen der Wohlhabenden mit Zaun, Wachdienst und eigener Infrastruktur = extremste Form der Segregation",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-flaeche-10",
+      "frage": "Was ist Gentrifizierung?",
+      "antwort": "Aufwertung innenstadtnaher Altbauviertel mit Austausch der Bewohner, ein umgekehrter Segregationsprozess",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-flaeche-11",
+      "frage": "Wie läuft Gentrifizierung ab?",
+      "antwort": "• 1 Pioniere: Studenten und Künstler ziehen wegen niedriger Mieten zu, renovieren einfach → Szeneviertel mit neuen Läden und Lokalen\n• 2 Gentrifier: höheres Einkommen, Makler und Investoren sanieren aufwendig\n• 3 Verdrängung: Mieten steigen, Alteingesessene und frühere Pioniere werden verdrängt oder \"entmietet\"\n• 4 Supergentrifier: Luxussanierung verdrängt sogar die Gentrifier\nGentrifizierungs-Karawane: Verdrängte Pioniere ziehen ins nächste günstige Viertel → Prozess beginnt von vorn (nicht aus dem Buch)\nVergleich: Segregation = Abwertung und Entmischung. Gentrifizierung = Aufwertung und Verdrängung\n→ Beide trennen die Stadt sozial.",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-flaeche-12",
+      "frage": "Segregation und Gentrifizierung im Vergleich?",
+      "antwort": "Segregation = Abwertung und Entmischung. Gentrifizierung = Aufwertung und Verdrängung\n→ Beide trennen die Stadt sozial.",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-flaeche-13",
+      "frage": "Wie zeigt sich Citybildung am Beispiel München?",
+      "antwort": "Immobilienpreise 2008 bis 2020 etwa verdoppelt. Einwohnerzahl der Innenstadt stagniert, Gesamtstadt wächst um ca. 25 %",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

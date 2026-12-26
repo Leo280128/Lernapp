@@ -28,6 +28,7 @@ export interface TrackerConfig {
 const NAMEN: Record<string, string[]> = {
   biologie: ['bio'],
   erdkunde: ['erd', 'geo'],
+  'erdkunde-lernzettel': ['erd', 'geo'],
   englisch: ['engl'],
 }
 

@@ -1,0 +1,279 @@
+{
+  "id": "ekz-agrarhandel",
+  "titel": "Agrarhandel",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Wertschöpfungskette"
+    },
+    {
+      "art": "text",
+      "text": "Saatgut, Maschinen → Produktion → Lagerung → Weiterverarbeitung → Handel und Transport → Einzelhandel → Verbraucher"
+    },
+    {
+      "art": "text",
+      "text": "Getreide weltweit (2020): 2,71 Mrd. t, davon 48 % Lebensmittel, 35 % Futtermittel, 17 % Sonstiges"
+    },
+    {
+      "art": "h2",
+      "text": "Agrarmarkt"
+    },
+    {
+      "art": "text",
+      "text": "EU: Weltgrößter Agrarexporteur, Binnenmarkt mit vier Freiheiten (Waren, Dienstleistungen, Arbeitskräfte, Kapital)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Export: Getreide, Milch, Fleisch, Bier, Wein, Spirituosen",
+        "Import: Obst, Gemüse, Fisch, Futtermittel, Ölsaaten, Kaffee, Kakao"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "WTO: Will den Handel liberalisieren, also Zölle und Handelsbeschränkungen abbauen → Konkurrenz senkt Kosten → mehr Wohlstand"
+    },
+    {
+      "art": "text",
+      "text": "Kritik (Weltagrarbericht): Verarbeiter und Händler gewinnen, Bauern profitieren kaum. Eine faire und nachhaltige Grundversorgung ist nicht gesichert."
+    },
+    {
+      "art": "text",
+      "text": "Marktkonzentration: Viele Bauern → wenige Konzerne (Nadelöhr) → viele Konsumenten"
+    },
+    {
+      "art": "text",
+      "text": "→ Marktmacht und höchste Profite liegen bei Handel und Verarbeitung."
+    },
+    {
+      "art": "h3",
+      "text": "FOLGEN FÜR ENTWICKLUNGSLÄNDER"
+    },
+    {
+      "art": "text",
+      "text": "Billigimporte: Z.B. gefrorene Hühnerteile aus Europa in Afrika → heimische Bauern verlieren Absatzmarkt und Existenz"
+    },
+    {
+      "art": "text",
+      "text": "Cash Crops: Export bringt Devisen und Steuern → weniger Anbau für die eigene Bevölkerung → Lebensmittelimporte → Abhängigkeit vom Weltmarkt"
+    },
+    {
+      "art": "text",
+      "text": "Welthandelsschere: In den ärmsten Ländern steigen die Agrarimporte viel stärker als die Agrarexporte."
+    },
+    {
+      "art": "h2",
+      "text": "Bioenergie und Agrartreibstoffe"
+    },
+    {
+      "art": "text",
+      "text": "Rohstoffe: Raps, Silomais, Holz, Stroh, Gülle, Klärschlamm → Strom, Wärme, Treibstoff"
+    },
+    {
+      "art": "text",
+      "text": "Pro: Nachwachsend, bei der Verbrennung wird nur so viel CO2 frei, wie die Pflanze aufgenommen hat"
+    },
+    {
+      "art": "text",
+      "text": "Kontra:"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Anbau, Aufbereitung und Rodung kosten Energie → Gesamtbilanz teils negativ",
+        "Konkurrenz zur Nahrung um Fläche und Wasser (\"Teller oder Tank\") → höhere Lebensmittelpreise",
+        "Monokulturen, Pestizide, Großbetriebe"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Zweite Generation: Algen und Zellulose (Holz, Stroh, Gras), effizienter, aber teils weiter in Flächenkonkurrenz"
+    },
+    {
+      "art": "h2",
+      "text": "Spekulation mit Nahrungsmitteln"
+    },
+    {
+      "art": "text",
+      "text": "Warenterminbörse: Preis für eine spätere Lieferung wird heute festgelegt → schützt beide Seiten vor Preisschwankungen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Vereinbarter Preis über Marktpreis: Verkäufer gewinnt",
+        "Vereinbarter Preis unter Marktpreis: Käufer gewinnt"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Problem: Anleger wetten auf steigende Preise, ohne die Ware zu wollen → können Preise treiben"
+    },
+    {
+      "art": "text",
+      "text": "Preisschocks: 2008 (Agrartreibstoffe, Spekulation) und 2022 (Ukrainekrieg) → Nahrung für Arme unbezahlbar"
+    },
+    {
+      "art": "h2",
+      "text": "Landgrabbing"
+    },
+    {
+      "art": "text",
+      "text": "Rechtmäßiger oder unrechtmäßiger Erwerb großer Landflächen durch nationale oder internationale Investoren (Kauf oder Pacht)."
+    },
+    {
+      "art": "text",
+      "text": "Ursachen: Boden ist begrenzt, Nachfrage nach Nahrung, Futter, Treibstoff und Fasern wächst. Starke Zunahme seit der Agrarkrise 2008."
+    },
+    {
+      "art": "text",
+      "text": "Ziel: Exportprodukte wie Palmöl, Soja, Baumwolle, Kaffee"
+    },
+    {
+      "art": "text",
+      "text": "Folgen: Kleinbauern mit nur informellen Landrechten verlieren Land und Existenz, Entschädigungen bleiben oft aus."
+    },
+    {
+      "art": "text",
+      "text": "Wo? V.a. wirtschaftlich schwache Länder, aber auch Rumänien, Litauen, Bulgarien und Ostdeutschland"
+    },
+    {
+      "art": "text",
+      "text": "Gegenmaßnahme: UN-Leitlinien von 2012 (Transparenz, Mitsprache) → nur freiwillig"
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-agrarhandel-01",
+      "frage": "Beschreibe die Wertschöpfungskette im Agrarhandel.",
+      "antwort": "Saatgut, Maschinen → Produktion → Lagerung → Weiterverarbeitung → Handel und Transport → Einzelhandel → Verbraucher",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-agrarhandel-02",
+      "frage": "Welche Rolle hat die EU auf dem Agrarmarkt?",
+      "antwort": "Weltgrößter Agrarexporteur, Binnenmarkt mit vier Freiheiten (Waren, Dienstleistungen, Arbeitskräfte, Kapital)\n• Export: Getreide, Milch, Fleisch, Bier, Wein, Spirituosen\n• Import: Obst, Gemüse, Fisch, Futtermittel, Ölsaaten, Kaffee, Kakao",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-agrarhandel-03",
+      "frage": "Was will die WTO im Agrarhandel, und was kritisiert der Weltagrarbericht?",
+      "antwort": "WTO: Will den Handel liberalisieren, also Zölle und Handelsbeschränkungen abbauen → Konkurrenz senkt Kosten → mehr Wohlstand\nKritik (Weltagrarbericht): Verarbeiter und Händler gewinnen, Bauern profitieren kaum. Eine faire und nachhaltige Grundversorgung ist nicht gesichert.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-agrarhandel-04",
+      "frage": "Was bedeutet Marktkonzentration im Agrarhandel?",
+      "antwort": "Viele Bauern → wenige Konzerne (Nadelöhr) → viele Konsumenten\n→ Marktmacht und höchste Profite liegen bei Handel und Verarbeitung.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-agrarhandel-05",
+      "frage": "Welche Folgen haben Billigimporte und Cash Crops für Entwicklungsländer?",
+      "antwort": "Billigimporte: Z.B. gefrorene Hühnerteile aus Europa in Afrika → heimische Bauern verlieren Absatzmarkt und Existenz\nCash Crops: Export bringt Devisen und Steuern → weniger Anbau für die eigene Bevölkerung → Lebensmittelimporte → Abhängigkeit vom Weltmarkt",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-agrarhandel-06",
+      "frage": "Was ist die Welthandelsschere?",
+      "antwort": "In den ärmsten Ländern steigen die Agrarimporte viel stärker als die Agrarexporte.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-agrarhandel-07",
+      "frage": "Pro und Kontra Bioenergie und Agrartreibstoffe?",
+      "antwort": "Pro: Nachwachsend, bei der Verbrennung wird nur so viel CO2 frei, wie die Pflanze aufgenommen hat\nKontra:\n• Anbau, Aufbereitung und Rodung kosten Energie → Gesamtbilanz teils negativ\n• Konkurrenz zur Nahrung um Fläche und Wasser (\"Teller oder Tank\") → höhere Lebensmittelpreise\n• Monokulturen, Pestizide, Großbetriebe",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-agrarhandel-08",
+      "frage": "Was sind Agrartreibstoffe der zweiten Generation?",
+      "antwort": "Algen und Zellulose (Holz, Stroh, Gras), effizienter, aber teils weiter in Flächenkonkurrenz",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-agrarhandel-09",
+      "frage": "Wie funktioniert eine Warenterminbörse?",
+      "antwort": "Preis für eine spätere Lieferung wird heute festgelegt → schützt beide Seiten vor Preisschwankungen\n• Vereinbarter Preis über Marktpreis: Verkäufer gewinnt\n• Vereinbarter Preis unter Marktpreis: Käufer gewinnt",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-agrarhandel-10",
+      "frage": "Warum ist Spekulation mit Nahrungsmitteln ein Problem?",
+      "antwort": "Problem: Anleger wetten auf steigende Preise, ohne die Ware zu wollen → können Preise treiben\nPreisschocks: 2008 (Agrartreibstoffe, Spekulation) und 2022 (Ukrainekrieg) → Nahrung für Arme unbezahlbar",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-agrarhandel-11",
+      "frage": "Was ist Landgrabbing, und was sind die Ursachen?",
+      "antwort": "Rechtmäßiger oder unrechtmäßiger Erwerb großer Landflächen durch nationale oder internationale Investoren (Kauf oder Pacht).\nUrsachen: Boden ist begrenzt, Nachfrage nach Nahrung, Futter, Treibstoff und Fasern wächst. Starke Zunahme seit der Agrarkrise 2008.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-agrarhandel-12",
+      "frage": "Folgen von Landgrabbing und Gegenmaßnahmen?",
+      "antwort": "Folgen: Kleinbauern mit nur informellen Landrechten verlieren Land und Existenz, Entschädigungen bleiben oft aus.\nGegenmaßnahme: UN-Leitlinien von 2012 (Transparenz, Mitsprache) → nur freiwillig\nWo? V.a. wirtschaftlich schwache Länder, aber auch Rumänien, Litauen, Bulgarien und Ostdeutschland",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-agrarhandel-13",
+      "frage": "Wofür wird Getreide weltweit genutzt?",
+      "antwort": "2,71 Mrd. t, davon 48 % Lebensmittel, 35 % Futtermittel, 17 % Sonstiges",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

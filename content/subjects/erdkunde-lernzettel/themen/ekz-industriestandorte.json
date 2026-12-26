@@ -1,0 +1,228 @@
+{
+  "id": "ekz-industriestandorte",
+  "titel": "Traditionelle Industriestandorte",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Industrialisierung"
+    },
+    {
+      "art": "text",
+      "text": "Arbeitsintensiv: Arbeit ist der größte Kostenfaktor (z.B. Bekleidung)"
+    },
+    {
+      "art": "text",
+      "text": "Kapitalintensiv: Kapital ist der größte Kostenfaktor (z.B. Auto, Chemie, Stahl)"
+    },
+    {
+      "art": "text",
+      "text": "Beginn: England, 18. Jh., Textilindustrie. Von der Manufaktur zur Fabrik"
+    },
+    {
+      "art": "text",
+      "text": "→ Dampfmaschine: Produktion wird unabhängig von Wasser- und Windkraft"
+    },
+    {
+      "art": "text",
+      "text": "→ Maschinen- und Eisenbahnbau: Nachfrage nach Kohle und Stahl steigt → Ballungsräume an Kohlevorkommen"
+    },
+    {
+      "art": "h2",
+      "text": "Montanindustrie"
+    },
+    {
+      "art": "text",
+      "text": "Bergbau sowie Eisen- und Stahlindustrie mit Zulieferern und Abnehmern."
+    },
+    {
+      "art": "text",
+      "text": "Verbundwirtschaft: Hütte, Stahl- und Walzwerk liegen nah beieinander → Roheisen bleibt heiß → spart Kosten"
+    },
+    {
+      "art": "text",
+      "text": "Monostruktur: Ein Industriezweig beherrscht die Region (Ruhrgebiet 1960: ca. 28 % der Beschäftigten) → krisenanfällig"
+    },
+    {
+      "art": "h3",
+      "text": "STANDORTWANDEL DER STAHLINDUSTRIE"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "18. Jh.: Erzbasis (Erz, Holzkohle, Wasser), z.B. Siegerland",
+        "19. Jh.: Kohlebasis, z.B. Ruhrgebiet",
+        "20. Jh.: nasse Hütten an Küsten und Wasserstraßen, z.B. Bremen, Duisburg",
+        "Ende 20. Jh.: internationale Arbeitsteilung, Verhüttung teils in Rohstoffländern (z.B. Brasilien)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "KRISEN"
+    },
+    {
+      "art": "text",
+      "text": "Kohlekrise (ab 1957): Erdöl und Erdgas, billige Importkohle, teurer Untertagebau, sinkender Verbrauch → Zechenschließungen"
+    },
+    {
+      "art": "text",
+      "text": "Stahlkrise (ab 1974): Billiger Stahl aus Schwellenländern, Ersatzstoffe (Kunststoff, Aluminium), veraltete Werke → Überproduktion, Preisverfall"
+    },
+    {
+      "art": "h3",
+      "text": "NEUSTRUKTURIERUNG"
+    },
+    {
+      "art": "text",
+      "text": "Diversifizierung: Neue Branchen außerhalb der Montanindustrie ansiedeln"
+    },
+    {
+      "art": "text",
+      "text": "Reindustrialisierung: Zukunftsbranchen, z.B. Logistik, Informationstechnik, Biomedizin"
+    },
+    {
+      "art": "text",
+      "text": "Tertiärisierung: Hochschulen, Dienstleister, Museen in Industriebauten (z.B. Zeche Zollverein)"
+    },
+    {
+      "art": "text",
+      "text": "Subventionen: Sichern Arbeitsplätze, verzögern aber den Wandel"
+    },
+    {
+      "art": "text",
+      "text": "Hemmnisse im Ruhrgebiet: Großunternehmen statt Mittelstand, wenig Bildungseinrichtungen, schlechtes Image, wenig Kooperation der Städte"
+    },
+    {
+      "art": "h2",
+      "text": "Textil- und Bekleidungsindustrie"
+    },
+    {
+      "art": "text",
+      "text": "Textil: Stoffe herstellen, kapitalintensiv. Bekleidung: Nähen, arbeitsintensiv"
+    },
+    {
+      "art": "text",
+      "text": "Aufstieg: Früher größter Arbeitgeber des produzierenden Gewerbes (z.B. Münsterland, Schwäbische Alb)"
+    },
+    {
+      "art": "text",
+      "text": "Krise: Internationalisierung → Bekleidung wird wegen niedriger Löhne v.a. nach Asien verlagert, Textil folgt als Zulieferer"
+    },
+    {
+      "art": "text",
+      "text": "→ Folgen vor Ort: Niedriglöhne, lange Arbeitszeiten (z.B. Bangladesch)"
+    },
+    {
+      "art": "text",
+      "text": "Chancen in Deutschland: Technische Textilien (Airbags, Schutzkleidung, Medizin), Automatisierung"
+    },
+    {
+      "art": "text",
+      "text": "Nachteile der Auslagerung: Teure Container, instabile Lieferketten, steigende CO2-Preise"
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-industriestandorte-01",
+      "frage": "Arbeitsintensiv und kapitalintensiv: Was ist der Unterschied?",
+      "antwort": "Arbeitsintensiv: Arbeit ist der größte Kostenfaktor (z.B. Bekleidung)\nKapitalintensiv: Kapital ist der größte Kostenfaktor (z.B. Auto, Chemie, Stahl)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industriestandorte-02",
+      "frage": "Wie begann die Industrialisierung?",
+      "antwort": "England, 18. Jh., Textilindustrie. Von der Manufaktur zur Fabrik\n→ Dampfmaschine: Produktion wird unabhängig von Wasser- und Windkraft\n→ Maschinen- und Eisenbahnbau: Nachfrage nach Kohle und Stahl steigt → Ballungsräume an Kohlevorkommen",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industriestandorte-03",
+      "frage": "Was sind Montanindustrie und Verbundwirtschaft?",
+      "antwort": "Bergbau sowie Eisen- und Stahlindustrie mit Zulieferern und Abnehmern.\nVerbundwirtschaft: Hütte, Stahl- und Walzwerk liegen nah beieinander → Roheisen bleibt heiß → spart Kosten",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industriestandorte-04",
+      "frage": "Was ist eine Monostruktur?",
+      "antwort": "Ein Industriezweig beherrscht die Region (Ruhrgebiet 1960: ca. 28 % der Beschäftigten) → krisenanfällig",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industriestandorte-05",
+      "frage": "Beschreibe den Standortwandel der Stahlindustrie.",
+      "antwort": "• 18. Jh.: Erzbasis (Erz, Holzkohle, Wasser), z.B. Siegerland\n• 19. Jh.: Kohlebasis, z.B. Ruhrgebiet\n• 20. Jh.: nasse Hütten an Küsten und Wasserstraßen, z.B. Bremen, Duisburg\n• Ende 20. Jh.: internationale Arbeitsteilung, Verhüttung teils in Rohstoffländern (z.B. Brasilien)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industriestandorte-06",
+      "frage": "Ursachen von Kohle- und Stahlkrise?",
+      "antwort": "Kohlekrise (ab 1957): Erdöl und Erdgas, billige Importkohle, teurer Untertagebau, sinkender Verbrauch → Zechenschließungen\nStahlkrise (ab 1974): Billiger Stahl aus Schwellenländern, Ersatzstoffe (Kunststoff, Aluminium), veraltete Werke → Überproduktion, Preisverfall",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industriestandorte-07",
+      "frage": "Diversifizierung, Reindustrialisierung, Tertiärisierung: Wie wird neu strukturiert?",
+      "antwort": "Diversifizierung: Neue Branchen außerhalb der Montanindustrie ansiedeln\nReindustrialisierung: Zukunftsbranchen, z.B. Logistik, Informationstechnik, Biomedizin\nTertiärisierung: Hochschulen, Dienstleister, Museen in Industriebauten (z.B. Zeche Zollverein)\nSubventionen: Sichern Arbeitsplätze, verzögern aber den Wandel",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industriestandorte-08",
+      "frage": "Was hemmte den Wandel im Ruhrgebiet?",
+      "antwort": "Großunternehmen statt Mittelstand, wenig Bildungseinrichtungen, schlechtes Image, wenig Kooperation der Städte",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industriestandorte-09",
+      "frage": "Textil und Bekleidung: Unterschied und Krise?",
+      "antwort": "Textil: Stoffe herstellen, kapitalintensiv. Bekleidung: Nähen, arbeitsintensiv\nKrise: Internationalisierung → Bekleidung wird wegen niedriger Löhne v.a. nach Asien verlagert, Textil folgt als Zulieferer\n→ Folgen vor Ort: Niedriglöhne, lange Arbeitszeiten (z.B. Bangladesch)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-industriestandorte-10",
+      "frage": "Welche Chancen hat die Textilindustrie in Deutschland, und was spricht gegen Auslagerung?",
+      "antwort": "Chancen in Deutschland: Technische Textilien (Airbags, Schutzkleidung, Medizin), Automatisierung\nNachteile der Auslagerung: Teure Container, instabile Lieferketten, steigende CO2-Preise",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,338 @@
+{
+  "id": "ekz-ziele",
+  "titel": "Ziele und Handlungsfelder",
+  "bereich": "Raumplanung",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Grundlagen"
+    },
+    {
+      "art": "text",
+      "text": "Raumplanung (Raumordnung): Staatliche Aufgabe, Nutzungsansprüche an den Raum planvoll zu ordnen und Konflikte auszugleichen"
+    },
+    {
+      "art": "text",
+      "text": "Flächennutzungskonflikt: Akteure haben unterschiedliche Ansprüche an dieselbe Fläche"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Windkraftunternehmen gegen Naturschützer",
+        "Landwirt gegen Eigenheimbesitzer",
+        "Pendler (neue Straße) gegen Anlieger (Erholungsfläche)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Grundsatz: Fläche ist begrenzt, Gemeinwohl steht über Einzelinteressen"
+    },
+    {
+      "art": "text",
+      "text": "→ Ziel: sozial, ökologisch und ökonomisch nachhaltiges Zusammenleben, auch für folgende Generationen"
+    },
+    {
+      "art": "h2",
+      "text": "Leitbilder"
+    },
+    {
+      "art": "text",
+      "text": "Leitbilder geben den groben Rahmen vor und werden in Plänen und Programmen konkretisiert."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Klimawandel und Energiewende gestalten: Anpassung an Klimafolgen, Ausbau erneuerbarer Energien und Netze steuern",
+        "Daseinsvorsorge sichern: Versorgung überall in zumutbarer Entfernung, Disparitäten abbauen",
+        "Wettbewerbsfähigkeit stärken: v.a. Metropolregionen fördern",
+        "Raumnutzungen steuern und nachhaltig entwickeln: Freiflächen und Rohstoffe schonen"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Seit Ende 2025 ergänzt (nicht im Buch): \"Flächenbedarfe und Flächenkonkurrenzen gestalten\""
+    },
+    {
+      "art": "text",
+      "text": "Drei Prinzipien: Ausgleich (Disparitäten), Wachstum (Wirtschaft), Stabilität (Naturhaushalt, Energie)"
+    },
+    {
+      "art": "text",
+      "text": "→ Zielkonflikt: Ausgleich fördert schwache Räume, Wachstum fördert starke Räume."
+    },
+    {
+      "art": "text",
+      "text": "Gleichwertige Lebensverhältnisse: Nicht Gleichheit, sondern Abbau von Nachteilen. Niemand soll wegen Arbeit oder Umweltbelastung wegziehen müssen."
+    },
+    {
+      "art": "text",
+      "text": "→ Noch nicht erreicht: Unterschiede zwischen Ost und West, v.a. bei Demographie und Infrastruktur"
+    },
+    {
+      "art": "h2",
+      "text": "Sechs Handlungsfelder"
+    },
+    {
+      "art": "h3",
+      "text": "1 DEMOGRAPHISCHER WANDEL"
+    },
+    {
+      "art": "text",
+      "text": "Schrumpfende Regionen: Bestand erfassen → erhalten, erneuern oder abreißen (vorausschauendes Bestandsmanagement)"
+    },
+    {
+      "art": "text",
+      "text": "Wachsende Regionen: Wohnungsnot, Verkehr und Integration bewältigen"
+    },
+    {
+      "art": "h3",
+      "text": "2 KLIMAWANDEL UND ENERGIEWENDE"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Hochwasser: Rückhalteräume (Retentionsräume) sichern",
+        "Hitze: Frischluftschneisen und Freiräume in Städten",
+        "Trockenheit: Wasserreserven sichern, Wasserhaushalt der Böden verbessern",
+        "CO2-Senken: Wälder und Moore erhalten",
+        "Energie: Flächen für Wind, Sonne, Biogas und Stromtrassen festlegen → oft Bürgerprotest"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "3 NATÜRLICHE LEBENSGRUNDLAGEN"
+    },
+    {
+      "art": "text",
+      "text": "Ziel: Zersiedelung und Überlastung von Räumen vermeiden"
+    },
+    {
+      "art": "text",
+      "text": "Flächenverbrauch: Ca. 48 ha pro Tag (Mittel 2022 bis 2025), Ziel 2030: unter 30 ha (Umweltministerium: 20 ha)"
+    },
+    {
+      "art": "text",
+      "text": "→ Flächenverbrauch ist nicht gleich Versiegelung: Nur knapp die Hälfte der Siedlungs- und Verkehrsfläche ist versiegelt."
+    },
+    {
+      "art": "text",
+      "text": "Folgen: Verlust naturnaher Flächen und biologischer Vielfalt"
+    },
+    {
+      "art": "h3",
+      "text": "4 VERKEHRSINFRASTRUKTUR"
+    },
+    {
+      "art": "text",
+      "text": "Ursache: Globalisierung → mehr Verkehrsströme"
+    },
+    {
+      "art": "text",
+      "text": "Maßnahmen: Logistikstandorte (Straße, Schiene, Wasser), Anbindung an überregionale Achsen"
+    },
+    {
+      "art": "text",
+      "text": "→ Konflikt mit Handlungsfeld 3 (Flächenverbrauch)"
+    },
+    {
+      "art": "h3",
+      "text": "5 EINBINDUNG IN EUROPA"
+    },
+    {
+      "art": "text",
+      "text": "Grund: Pendler, Versorgung und Umweltbelastung machen nicht an Grenzen halt"
+    },
+    {
+      "art": "text",
+      "text": "Vertrag von Lissabon (2009): Territorialer Zusammenhalt ist Ziel der EU"
+    },
+    {
+      "art": "text",
+      "text": "Euregios: Grenzüberschreitende Zusammenarbeit"
+    },
+    {
+      "art": "h3",
+      "text": "6 BÜRGERBETEILIGUNG"
+    },
+    {
+      "art": "text",
+      "text": "Anlass: Proteste gegen Großprojekte (z.B. Stuttgart 21)"
+    },
+    {
+      "art": "text",
+      "text": "Voraussetzung: Transparenz, also frühe und verständliche Information"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Bürgerforum: Austausch über Onlineplattformen",
+        "Digitale Karte (GIS): Rückmeldungen direkt am Ort eintragen",
+        "BürgerJoker: Community-Plattform für Bürger, Politik und Verwaltung, erkennt früh Unmut",
+        "Aktivierende Befragung: Interviews, die zum Mitmachen motivieren",
+        "Mediation: neutrale Partei vermittelt, freiwillig"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Ziel: Akzeptanz, weniger Verzögerungen"
+    },
+    {
+      "art": "text",
+      "text": "Kritik: Kostet Zeit, oft beteiligen sich nur bestimmte Gruppen."
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-ziele-01",
+      "frage": "Was ist Raumplanung (Raumordnung)?",
+      "antwort": "Staatliche Aufgabe, Nutzungsansprüche an den Raum planvoll zu ordnen und Konflikte auszugleichen",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-02",
+      "frage": "Was ist ein Flächennutzungskonflikt? Nenne Beispiele.",
+      "antwort": "Akteure haben unterschiedliche Ansprüche an dieselbe Fläche\n• Windkraftunternehmen gegen Naturschützer\n• Landwirt gegen Eigenheimbesitzer\n• Pendler (neue Straße) gegen Anlieger (Erholungsfläche)",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-03",
+      "frage": "Welcher Grundsatz und welches Ziel leiten die Raumplanung?",
+      "antwort": "Fläche ist begrenzt, Gemeinwohl steht über Einzelinteressen\n→ Ziel: sozial, ökologisch und ökonomisch nachhaltiges Zusammenleben, auch für folgende Generationen",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-04",
+      "frage": "Was sind Leitbilder der Raumplanung, und welche vier gibt es?",
+      "antwort": "Leitbilder geben den groben Rahmen vor und werden in Plänen und Programmen konkretisiert.\n• Klimawandel und Energiewende gestalten: Anpassung an Klimafolgen, Ausbau erneuerbarer Energien und Netze steuern\n• Daseinsvorsorge sichern: Versorgung überall in zumutbarer Entfernung, Disparitäten abbauen\n• Wettbewerbsfähigkeit stärken: v.a. Metropolregionen fördern\n• Raumnutzungen steuern und nachhaltig entwickeln: Freiflächen und Rohstoffe schonen\n→ Seit Ende 2025 ergänzt (nicht im Buch): \"Flächenbedarfe und Flächenkonkurrenzen gestalten\"",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-05",
+      "frage": "Welche drei Prinzipien stecken hinter den Leitbildern, und wo liegt der Zielkonflikt?",
+      "antwort": "Ausgleich (Disparitäten), Wachstum (Wirtschaft), Stabilität (Naturhaushalt, Energie)\n→ Zielkonflikt: Ausgleich fördert schwache Räume, Wachstum fördert starke Räume.",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-06",
+      "frage": "Was bedeutet „gleichwertige Lebensverhältnisse“?",
+      "antwort": "Nicht Gleichheit, sondern Abbau von Nachteilen. Niemand soll wegen Arbeit oder Umweltbelastung wegziehen müssen.\n→ Noch nicht erreicht: Unterschiede zwischen Ost und West, v.a. bei Demographie und Infrastruktur",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-07",
+      "frage": "Nenne die sechs Handlungsfelder der Raumplanung.",
+      "antwort": "1 Demographischer Wandel\n2 Klimawandel und Energiewende\n3 Natürliche Lebensgrundlagen\n4 Verkehrsinfrastruktur\n5 Einbindung in Europa\n6 Bürgerbeteiligung",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-08",
+      "frage": "Demographischer Wandel: Was braucht es in schrumpfenden, was in wachsenden Regionen?",
+      "antwort": "Schrumpfende Regionen: Bestand erfassen → erhalten, erneuern oder abreißen (vorausschauendes Bestandsmanagement)\nWachsende Regionen: Wohnungsnot, Verkehr und Integration bewältigen",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-09",
+      "frage": "Welche Aufgaben hat die Raumplanung bei Klimawandel und Energiewende?",
+      "antwort": "• Hochwasser: Rückhalteräume (Retentionsräume) sichern\n• Hitze: Frischluftschneisen und Freiräume in Städten\n• Trockenheit: Wasserreserven sichern, Wasserhaushalt der Böden verbessern\n• CO2-Senken: Wälder und Moore erhalten\n• Energie: Flächen für Wind, Sonne, Biogas und Stromtrassen festlegen → oft Bürgerprotest",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-10",
+      "frage": "Wie hoch ist der Flächenverbrauch in Deutschland, und was ist das Ziel?",
+      "antwort": "Ca. 48 ha pro Tag (Mittel 2022 bis 2025), Ziel 2030: unter 30 ha (Umweltministerium: 20 ha)\n→ Flächenverbrauch ist nicht gleich Versiegelung: Nur knapp die Hälfte der Siedlungs- und Verkehrsfläche ist versiegelt.",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-11",
+      "frage": "Was ist das Ziel beim Handlungsfeld „Natürliche Lebensgrundlagen“, und welche Folgen hat Flächenverbrauch?",
+      "antwort": "Ziel: Zersiedelung und Überlastung von Räumen vermeiden\nFolgen: Verlust naturnaher Flächen und biologischer Vielfalt",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-12",
+      "frage": "Handlungsfeld Verkehrsinfrastruktur: Ursache, Maßnahmen, Konflikt?",
+      "antwort": "Ursache: Globalisierung → mehr Verkehrsströme\nMaßnahmen: Logistikstandorte (Straße, Schiene, Wasser), Anbindung an überregionale Achsen\n→ Konflikt mit Handlungsfeld 3 (Flächenverbrauch)",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-13",
+      "frage": "Warum muss Raumplanung in Europa eingebunden sein?",
+      "antwort": "Grund: Pendler, Versorgung und Umweltbelastung machen nicht an Grenzen halt\nVertrag von Lissabon (2009): Territorialer Zusammenhalt ist Ziel der EU\nEuregios: Grenzüberschreitende Zusammenarbeit",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-14",
+      "frage": "Welche Formen der Bürgerbeteiligung gibt es?",
+      "antwort": "Transparenz, also frühe und verständliche Information\n• Bürgerforum: Austausch über Onlineplattformen\n• Digitale Karte (GIS): Rückmeldungen direkt am Ort eintragen\n• BürgerJoker: Community-Plattform für Bürger, Politik und Verwaltung, erkennt früh Unmut\n• Aktivierende Befragung: Interviews, die zum Mitmachen motivieren\n• Mediation: neutrale Partei vermittelt, freiwillig\n→ Ziel: Akzeptanz, weniger Verzögerungen",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ziele-15",
+      "frage": "Was spricht für, was gegen Bürgerbeteiligung?",
+      "antwort": "Anlass: Proteste gegen Großprojekte (z.B. Stuttgart 21)\n→ Ziel: Akzeptanz, weniger Verzögerungen\nKritik: Kostet Zeit, oft beteiligen sich nur bestimmte Gruppen.",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

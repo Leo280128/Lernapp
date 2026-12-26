@@ -113,7 +113,7 @@ export default function Suche() {
                         <NotizHinweis id={id} />
                       </summary>
                       <div className="pt-3 pl-5 text-muted">
-                        <Text>{i.karte.antwort}</Text>
+                        <Text className="whitespace-pre-line">{i.karte.antwort}</Text>
                         {i.karte.formel && <Formel tex={i.karte.formel} className="text-ink" />}
                         <div className="mt-3 flex items-center gap-2">
                           <MarkeKnopf id={id} className="-ml-2" />

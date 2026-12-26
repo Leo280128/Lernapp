@@ -1,0 +1,189 @@
+{
+  "id": "ekz-umland",
+  "titel": "Stadt-Umland-Beziehungen",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "text",
+      "text": "Bevölkerung und Arbeitsplätze verlagern sich in Wellen zwischen Kernstadt und Umland."
+    },
+    {
+      "art": "h2",
+      "text": "Ursachen der Suburbanisierung (S. 360)"
+    },
+    {
+      "art": "text",
+      "text": "Wohlstand (Wirtschaftswunder), Wohnungsnot nach dem Krieg, Wunsch nach Wohnen im Grünen → Bauboom am Stadtrand (Eigenheime, Großwohnsiedlungen)"
+    },
+    {
+      "art": "text",
+      "text": "→ Kernstadt verliert Einwohner"
+    },
+    {
+      "art": "text",
+      "text": "Voraussetzung: Auto und ÖPNV"
+    },
+    {
+      "art": "text",
+      "text": "Dekonzentration: Zeitversetzt folgen Industrie, Handel und Dienstleistungen, weil in der Stadt Flächen fehlen und Mieten hoch sind"
+    },
+    {
+      "art": "h2",
+      "text": "Großwohnsiedlungen (S. 360, M12: Hamburg-Steilshoop, ansehen)"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Vorteile",
+        "Nachteile"
+      ],
+      "zeilen": [
+        [
+          "Viel Wohnraum, günstig gebaut (Betonfertigteile)",
+          "Monotone Bauweise, kaum in die Landschaft eingebunden"
+        ],
+        [
+          "Kurze Wege zu Schulen, Kitas, Einkaufszentrum",
+          "Wohnen dominiert, wenig Arbeitsplätze → \"Schlafstadt\""
+        ],
+        [
+          "Grünflächen, Trennung von Auto- und Fußverkehr",
+          "Anonymität, wenig Identifikation → Abwanderung, Segregation"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Heute: Teils Leerstand (v.a. in den neuen Bundesländern) → Rückbau"
+    },
+    {
+      "art": "h2",
+      "text": "Folgen für Kernstadt und Umland (S. 361)"
+    },
+    {
+      "art": "text",
+      "text": "Kernstadt: Weniger Einwohner, Kaufkraft und Steuereinnahmen, aber weiter hohe Kosten für Kultur und Infrastruktur, die der Speckgürtel mitnutzt"
+    },
+    {
+      "art": "text",
+      "text": "Zersiedelung: Siedlungsbrei ohne klare Grenze zwischen Stadt und Umland"
+    },
+    {
+      "art": "text",
+      "text": "Pendler: Mehr Verkehr und Umweltbelastung"
+    },
+    {
+      "art": "h2",
+      "text": "Phasenmodell der Stadtregion (S. 361, M13 und M14, ansehen)"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/stadt-3.png"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Urbanisierung: Kernstadt wächst am stärksten, auf Kosten des Umlands",
+        "Suburbanisierung: Umland wächst am stärksten, Kernstadt beginnt zu schrumpfen",
+        "Desurbanisierung: Kernstadt und Umland schrumpfen, das ländliche Hinterland gewinnt",
+        "Reurbanisierung: Kernstadt wächst wieder, auf Kosten von Umland und Hinterland",
+        "Neue Suburbanität (Prognose): Stadtrand und Umland wachsen erneut"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Lesehilfe: Kurven zeigen die relative Veränderung, keine Einwohnerzahlen. Über null Wachstum, unter null Schrumpfung."
+    },
+    {
+      "art": "h2",
+      "text": "Reurbanisierung (S. 361)"
+    },
+    {
+      "art": "text",
+      "text": "Ursachen: Höhere Energie- und Fahrtkosten. Empty-Nest-Generation (Kinder ausgezogen, Haus zu groß) zieht zurück in die kompakte Stadt der kurzen Wege"
+    },
+    {
+      "art": "text",
+      "text": "Flächen: Konversionsflächen (frühere Hafen-, Industrie- und Kasernenflächen), z.B. HafenCity Hamburg (S. 361, M15)"
+    },
+    {
+      "art": "text",
+      "text": "Folgekette: Großstadtregionen wachsen → Flächen werden knapp → Boden- und Mietpreise steigen (Verdrängungsdruck) → neue Suburbanität am Stadtrand"
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-umland-01",
+      "frage": "Ursachen und Voraussetzung der Suburbanisierung?",
+      "antwort": "Wohlstand (Wirtschaftswunder), Wohnungsnot nach dem Krieg, Wunsch nach Wohnen im Grünen → Bauboom am Stadtrand (Eigenheime, Großwohnsiedlungen)\n→ Kernstadt verliert Einwohner\nVoraussetzung: Auto und ÖPNV",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-umland-02",
+      "frage": "Was bedeutet Dekonzentration im Umland?",
+      "antwort": "Zeitversetzt folgen Industrie, Handel und Dienstleistungen, weil in der Stadt Flächen fehlen und Mieten hoch sind",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-umland-03",
+      "frage": "Vor- und Nachteile von Großwohnsiedlungen?",
+      "antwort": "Vorteile:\n• Viel Wohnraum, günstig gebaut (Betonfertigteile)\n• Kurze Wege zu Schulen, Kitas, Einkaufszentrum\n• Grünflächen, Trennung von Auto- und Fußverkehr\n\nNachteile:\n• Monotone Bauweise, kaum in die Landschaft eingebunden\n• Wohnen dominiert, wenig Arbeitsplätze → \"Schlafstadt\"\n• Anonymität, wenig Identifikation → Abwanderung, Segregation\nHeute: Teils Leerstand (v.a. in den neuen Bundesländern) → Rückbau",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-umland-04",
+      "frage": "Folgen der Suburbanisierung für Kernstadt und Umland?",
+      "antwort": "Kernstadt: Weniger Einwohner, Kaufkraft und Steuereinnahmen, aber weiter hohe Kosten für Kultur und Infrastruktur, die der Speckgürtel mitnutzt\nZersiedelung: Siedlungsbrei ohne klare Grenze zwischen Stadt und Umland\nPendler: Mehr Verkehr und Umweltbelastung",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-umland-05",
+      "frage": "Erkläre das Phasenmodell der Stadtregion.",
+      "antwort": "• Urbanisierung: Kernstadt wächst am stärksten, auf Kosten des Umlands\n• Suburbanisierung: Umland wächst am stärksten, Kernstadt beginnt zu schrumpfen\n• Desurbanisierung: Kernstadt und Umland schrumpfen, das ländliche Hinterland gewinnt\n• Reurbanisierung: Kernstadt wächst wieder, auf Kosten von Umland und Hinterland\n• Neue Suburbanität (Prognose): Stadtrand und Umland wachsen erneut\n→ Lesehilfe: Kurven zeigen die relative Veränderung, keine Einwohnerzahlen. Über null Wachstum, unter null Schrumpfung.",
+      "bild": "ek-lernzettel/stadt-3.png",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-umland-06",
+      "frage": "Ursachen und Flächen der Reurbanisierung?",
+      "antwort": "Ursachen: Höhere Energie- und Fahrtkosten. Empty-Nest-Generation (Kinder ausgezogen, Haus zu groß) zieht zurück in die kompakte Stadt der kurzen Wege\nFlächen: Konversionsflächen (frühere Hafen-, Industrie- und Kasernenflächen), z.B. HafenCity Hamburg (S. 361, M15)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-umland-07",
+      "frage": "Warum folgt auf Reurbanisierung eine neue Suburbanität?",
+      "antwort": "Großstadtregionen wachsen → Flächen werden knapp → Boden- und Mietpreise steigen (Verdrängungsdruck) → neue Suburbanität am Stadtrand",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

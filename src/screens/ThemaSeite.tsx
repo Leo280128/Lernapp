@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { LernzettelAnsicht } from '../components/Lernzettel'
 import { Formel, Text } from '../components/Mathe'
 import { MarkeKnopf, NotizFeld, NotizHinweis } from '../components/Notiz'
 import { VersuchListe, WebLinks } from '../components/Versuch'
@@ -68,7 +69,7 @@ function KarteNeu({ fach, thema }: { fach: string; thema: string }) {
   )
 }
 
-type Tab = 'karten' | 'aufgaben' | 'versuche' | 'lehrplan'
+type Tab = 'lernzettel' | 'karten' | 'aufgaben' | 'versuche' | 'lehrplan'
 
 export default function ThemaSeite() {
   const params = useParams()
@@ -81,14 +82,16 @@ export default function ThemaSeite() {
   const eigenesThema = thema.id.startsWith('eigenes-thema-')
 
   // Ohne Inhalte ist der Lehrplan das Einzige, was es zu sehen gibt.
-  const standard: Tab = !eigenesThema && thema.karten.length === 0 && thema.aufgaben.length === 0 ? 'lehrplan' : 'karten'
+  const lernzettel = thema.lernzettel
+  const standard: Tab = lernzettel ? 'lernzettel' : !eigenesThema && thema.karten.length === 0 && thema.aufgaben.length === 0 ? 'lehrplan' : 'karten'
   const gewuenscht = sp.get('tab')
   const versuche = thema.versuche ?? []
   const tabs: [Tab, string, number | null][] = [
+    ...(lernzettel ? [['lernzettel', 'Lernzettel', null] as [Tab, string, null]] : []),
     ['karten', 'Karten', thema.karten.length],
-    ['aufgaben', 'Aufgaben', thema.aufgaben.length],
+    ...(lernzettel && thema.aufgaben.length === 0 ? [] : [['aufgaben', 'Aufgaben', thema.aufgaben.length] as [Tab, string, number]]),
     ...(versuche.length > 0 ? [['versuche', 'Versuche', versuche.length] as [Tab, string, number]] : []),
-    ['lehrplan', 'Lehrplan', null],
+    ...(lernzettel && !thema.lehrplan ? [] : [['lehrplan', 'Lehrplan', null] as [Tab, string, null]]),
   ]
   const tab: Tab = tabs.find(([id]) => id === gewuenscht)?.[0] ?? standard
   const vKarten = verteilung(progress, thema.karten.map((k) => k.id))
@@ -105,7 +108,8 @@ export default function ThemaSeite() {
         titel={thema.titel}
         unter={
           <>
-            {thema.bereich} · {thema.baustein === 'pflicht' ? 'Pflichtbaustein' : <BausteinMarke className="align-[0.1em]" />}
+            {thema.bereich}
+            {!lernzettel && <> · {thema.baustein === 'pflicht' ? 'Pflichtbaustein' : <BausteinMarke className="align-[0.1em]" />}</>}
           </>
         }
       />
@@ -128,7 +132,9 @@ export default function ThemaSeite() {
         ))}
       </div>
 
-      {tab === 'lehrplan' ? (
+      {tab === 'lernzettel' && lernzettel ? (
+        <LernzettelAnsicht bloecke={lernzettel} />
+      ) : tab === 'lehrplan' ? (
         <LehrplanAnsicht lehrplan={thema.lehrplan} />
       ) : tab === 'versuche' ? (
         <VersuchListe versuche={versuche} />
@@ -189,7 +195,7 @@ export default function ThemaSeite() {
                     </svg>
                   </summary>
                   <div className="pt-3 pl-5 text-muted">
-                    <Text>{k.antwort}</Text>
+                    <Text className="whitespace-pre-line">{k.antwort}</Text>
                     {k.formel && <Formel tex={k.formel} className="text-ink" />}
                     <Bild pfad={k.bild} />
                     <WebLinks links={k.links} />

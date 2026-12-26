@@ -1,0 +1,386 @@
+{
+  "id": "ekz-globalisierung",
+  "titel": "Globalisierung",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Begriff"
+    },
+    {
+      "art": "text",
+      "text": "Raum-zeitliche Ausdehnung ökonomischer, sozialer und kultureller Praktiken über Staatsgrenzen hinweg."
+    },
+    {
+      "art": "text",
+      "text": "→ Führt nicht nur zur Angleichung, sondern kann auch Unterschiede verstärken."
+    },
+    {
+      "art": "text",
+      "text": "Warenhandel: Wert seit 1950 mehr als 360-fach gestiegen"
+    },
+    {
+      "art": "text",
+      "text": "ADI: Dauerhafter Einfluss auf Betriebe im Ausland, starkes Wachstum seit den 1980ern"
+    },
+    {
+      "art": "text",
+      "text": "Portfolioinvestitionen: Reine Geldanlage (Aktien, Fonds) ohne Betriebsaufbau"
+    },
+    {
+      "art": "text",
+      "text": "Finanzialisierung: Finanzsektor gewinnt gegenüber der Realwirtschaft an Bedeutung"
+    },
+    {
+      "art": "h2",
+      "text": "Voraussetzungen"
+    },
+    {
+      "art": "h3",
+      "text": "TECHNISCH"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Container: genormte Maße → schneller, billiger Umschlag. Ca. 90 % der Handelstonnage per Schiff",
+        "Kommunikation: Satelliten, Glasfaser, Internet",
+        "Hub-and-Spoke: Verkehr wird an Knoten gebündelt → bessere Auslastung (Hub Ports und Feeder Ports)"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/wirtschaft-6.png"
+    },
+    {
+      "art": "h3",
+      "text": "POLITISCH"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Abbau von Zöllen und Handelshemmnissen durch WTO und GATT, dazu IWF und Weltbank",
+        "Freihandelszonen: EU-Binnenmarkt, ASEAN, USMCA (bis 2020 NAFTA)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Kritik: Abbau von Arbeits-, Umwelt- und Verbraucherschutz, verwundbare Lieferketten (Corona, Ukrainekrieg)"
+    },
+    {
+      "art": "h2",
+      "text": "Gewinner und Verlierer"
+    },
+    {
+      "art": "text",
+      "text": "Triade: EU, Nordamerika, Ost- und Südostasien → über vier Fünftel des Welthandels"
+    },
+    {
+      "art": "text",
+      "text": "Exporte 2021: Waren: China, USA, Deutschland. Dienstleistungen: USA, Großbritannien, China"
+    },
+    {
+      "art": "text",
+      "text": "BRICS: Brasilien, Russland, Indien, China, Südafrika. Anteil am Warenhandel ca. 7 % (2000) → fast 20 % (2020)"
+    },
+    {
+      "art": "text",
+      "text": "→ Seit 2024/25 erweitert: Ägypten, Äthiopien, Iran, VAE, Indonesien"
+    },
+    {
+      "art": "text",
+      "text": "Next Eleven: Mögliche Nachfolger, z.B. Vietnam, Bangladesch, Indonesien, Türkei"
+    },
+    {
+      "art": "text",
+      "text": "Verlierer: Länder, die nur von ein oder zwei Exportgütern abhängen"
+    },
+    {
+      "art": "h2",
+      "text": "Modelle des Handels"
+    },
+    {
+      "art": "text",
+      "text": "Smith (absoluter Vorteil): Jedes Land produziert, was es am günstigsten herstellt"
+    },
+    {
+      "art": "text",
+      "text": "Ricardo (komparativer Vorteil): Handel lohnt sich auch, wenn ein Land alles günstiger herstellt. Jedes spezialisiert sich auf das Gut mit dem relativ größten Vorteil."
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Arbeiter für",
+        "1.000 Rollen Tuch",
+        "1.000 Fass Wein",
+        "Spezialisierung"
+      ],
+      "zeilen": [
+        [
+          "Großbritannien",
+          "100",
+          "120",
+          "2.200 Tuch"
+        ],
+        [
+          "Portugal",
+          "90",
+          "80",
+          "2.125 Wein"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Mit gleich vielen Arbeitern entstehen 200 Rollen Tuch und 125 Fass Wein mehr als ohne Handel (je 2.000)."
+    },
+    {
+      "art": "text",
+      "text": "Faktorausstattung: Länder exportieren, wofür sie reichlich Arbeit, Kapital, Wissen oder Boden haben"
+    },
+    {
+      "art": "text",
+      "text": "Grenze: Ähnliche Länder tauschen ähnliche Güter (Autos: Deutschland, Frankreich) → Vorlieben der Konsumenten"
+    },
+    {
+      "art": "h2",
+      "text": "Terms of Trade"
+    },
+    {
+      "art": "text",
+      "text": "Verhältnis der Exportgüterpreise zu den Importgüterpreisen."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Steigen: weniger Exporte nötig für gleich viele Importe → Vorteil",
+        "Sinken: mehr Exporte nötig → Nachteil, Verschuldung"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Globaler Süden: Lange Verschlechterung, da Rohstoffe billig und Industriewaren teuer waren"
+    },
+    {
+      "art": "text",
+      "text": "Seit 2000: Rohstoffboom (China, Indien) → besser für Rohstoffexporteure, weniger für Agrarländer"
+    },
+    {
+      "art": "text",
+      "text": "Asien: ToT sanken trotz Industrie, da einfache Industriewaren billiger wurden → Ausgleich über Menge und Produktivität"
+    },
+    {
+      "art": "h2",
+      "text": "Multinationale Unternehmen"
+    },
+    {
+      "art": "text",
+      "text": "MNU: Hierarchisch vom Heimatland gesteuert, häufiger"
+    },
+    {
+      "art": "text",
+      "text": "TNU: Globaler Verbund, dezentral gesteuert"
+    },
+    {
+      "art": "text",
+      "text": "→ Verhandlungsmacht gegenüber Staaten durch Arbeitsplätze und Drohung mit Abwanderung"
+    },
+    {
+      "art": "h2",
+      "text": "Globale Warenketten"
+    },
+    {
+      "art": "text",
+      "text": "Die Lead Firm steuert die Kette, selbstständige Zulieferer erledigen einzelne Schritte."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Produzentendominiert: Hersteller mit Technologievorsprung (z.B. Autoindustrie)",
+        "Käuferdominiert: Marken und Handel geben Preise vor (z.B. Bekleidung)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Folgen im Globalen Süden: Zulieferer sind austauschbar und abhängig → niedrige Löhne, Sicherheitsmängel, Umweltschäden"
+    },
+    {
+      "art": "text",
+      "text": "Race to the bottom: Staaten und Lieferanten unterbieten sich bei Preisen und Standards"
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-globalisierung-01",
+      "frage": "Was ist Globalisierung?",
+      "antwort": "Raum-zeitliche Ausdehnung ökonomischer, sozialer und kultureller Praktiken über Staatsgrenzen hinweg.\n→ Führt nicht nur zur Angleichung, sondern kann auch Unterschiede verstärken.",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-02",
+      "frage": "ADI, Portfolioinvestitionen, Finanzialisierung: Was ist das?",
+      "antwort": "ADI: Dauerhafter Einfluss auf Betriebe im Ausland, starkes Wachstum seit den 1980ern\nPortfolioinvestitionen: Reine Geldanlage (Aktien, Fonds) ohne Betriebsaufbau\nFinanzialisierung: Finanzsektor gewinnt gegenüber der Realwirtschaft an Bedeutung",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-03",
+      "frage": "Technische Voraussetzungen der Globalisierung?",
+      "antwort": "• Container: genormte Maße → schneller, billiger Umschlag. Ca. 90 % der Handelstonnage per Schiff\n• Kommunikation: Satelliten, Glasfaser, Internet",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-04",
+      "frage": "Was ist Hub-and-Spoke?",
+      "antwort": "Hub-and-Spoke: Verkehr wird an Knoten gebündelt → bessere Auslastung (Hub Ports und Feeder Ports)",
+      "bild": "ek-lernzettel/wirtschaft-6.png",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-05",
+      "frage": "Politische Voraussetzungen der Globalisierung und Kritik?",
+      "antwort": "• Abbau von Zöllen und Handelshemmnissen durch WTO und GATT, dazu IWF und Weltbank\n• Freihandelszonen: EU-Binnenmarkt, ASEAN, USMCA (bis 2020 NAFTA)\nKritik: Abbau von Arbeits-, Umwelt- und Verbraucherschutz, verwundbare Lieferketten (Corona, Ukrainekrieg)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-06",
+      "frage": "Was ist die Triade?",
+      "antwort": "EU, Nordamerika, Ost- und Südostasien → über vier Fünftel des Welthandels",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-07",
+      "frage": "Was sind BRICS und Next Eleven?",
+      "antwort": "BRICS: Brasilien, Russland, Indien, China, Südafrika. Anteil am Warenhandel ca. 7 % (2000) → fast 20 % (2020)\n→ Seit 2024/25 erweitert: Ägypten, Äthiopien, Iran, VAE, Indonesien\nNext Eleven: Mögliche Nachfolger, z.B. Vietnam, Bangladesch, Indonesien, Türkei",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-08",
+      "frage": "Wer sind Verlierer der Globalisierung?",
+      "antwort": "Länder, die nur von ein oder zwei Exportgütern abhängen",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-09",
+      "frage": "Smith und Ricardo: absoluter und komparativer Vorteil?",
+      "antwort": "Smith (absoluter Vorteil): Jedes Land produziert, was es am günstigsten herstellt\nRicardo (komparativer Vorteil): Handel lohnt sich auch, wenn ein Land alles günstiger herstellt. Jedes spezialisiert sich auf das Gut mit dem relativ größten Vorteil.",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-10",
+      "frage": "Rechenbeispiel zu Ricardo: Was bringt die Spezialisierung?",
+      "antwort": "Großbritannien:\n• 1.000 Rollen Tuch: 100\n• 1.000 Fass Wein: 120\n• Spezialisierung: 2.200 Tuch\n\nPortugal:\n• 1.000 Rollen Tuch: 90\n• 1.000 Fass Wein: 80\n• Spezialisierung: 2.125 Wein\n→ Mit gleich vielen Arbeitern entstehen 200 Rollen Tuch und 125 Fass Wein mehr als ohne Handel (je 2.000).",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-11",
+      "frage": "Faktorausstattung: Was besagt sie, und wo liegt die Grenze?",
+      "antwort": "Faktorausstattung: Länder exportieren, wofür sie reichlich Arbeit, Kapital, Wissen oder Boden haben\nGrenze: Ähnliche Länder tauschen ähnliche Güter (Autos: Deutschland, Frankreich) → Vorlieben der Konsumenten",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-12",
+      "frage": "Was sind Terms of Trade?",
+      "antwort": "Verhältnis der Exportgüterpreise zu den Importgüterpreisen.\n• Steigen: weniger Exporte nötig für gleich viele Importe → Vorteil\n• Sinken: mehr Exporte nötig → Nachteil, Verschuldung",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-13",
+      "frage": "Wie entwickelten sich die Terms of Trade im Globalen Süden?",
+      "antwort": "Globaler Süden: Lange Verschlechterung, da Rohstoffe billig und Industriewaren teuer waren\nSeit 2000: Rohstoffboom (China, Indien) → besser für Rohstoffexporteure, weniger für Agrarländer\nAsien: ToT sanken trotz Industrie, da einfache Industriewaren billiger wurden → Ausgleich über Menge und Produktivität",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-14",
+      "frage": "MNU und TNU: Was ist der Unterschied?",
+      "antwort": "MNU: Hierarchisch vom Heimatland gesteuert, häufiger\nTNU: Globaler Verbund, dezentral gesteuert\n→ Verhandlungsmacht gegenüber Staaten durch Arbeitsplätze und Drohung mit Abwanderung",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-15",
+      "frage": "Globale Warenketten: Wer steuert sie, und welche zwei Typen gibt es?",
+      "antwort": "Die Lead Firm steuert die Kette, selbstständige Zulieferer erledigen einzelne Schritte.\n• Produzentendominiert: Hersteller mit Technologievorsprung (z.B. Autoindustrie)\n• Käuferdominiert: Marken und Handel geben Preise vor (z.B. Bekleidung)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-16",
+      "frage": "Folgen globaler Warenketten im Globalen Süden?",
+      "antwort": "Folgen im Globalen Süden: Zulieferer sind austauschbar und abhängig → niedrige Löhne, Sicherheitsmängel, Umweltschäden\nRace to the bottom: Staaten und Lieferanten unterbieten sich bei Preisen und Standards",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-globalisierung-17",
+      "frage": "Welche Länder exportieren am meisten (2021)?",
+      "antwort": "Waren: China, USA, Deutschland. Dienstleistungen: USA, Großbritannien, China",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,311 @@
+{
+  "id": "ekz-wasser",
+  "titel": "Wasser",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Wasserknappheit"
+    },
+    {
+      "art": "text",
+      "text": "Bedarf pro Kopf und Tag: 3 bis 5 l Trinkwasser, 20 bis 40 l Sanitärwasser, ca. 3.600 l für Nahrungsmittel"
+    },
+    {
+      "art": "text",
+      "text": "Physikalisch: Zu wenig Wasser vorhanden, zeitlich und räumlich ungleich verteilt"
+    },
+    {
+      "art": "text",
+      "text": "Ökonomisch: Wasser ist da, aber Geld und Infrastruktur fehlen (z.B. in Afrika)"
+    },
+    {
+      "art": "text",
+      "text": "Qualitativ: Wasser ist verschmutzt, die Selbstreinigung ist überlastet"
+    },
+    {
+      "art": "text",
+      "text": "Ursachen: Bevölkerungswachstum, Verstädterung, Industrie, Bewässerung, Klimawandel"
+    },
+    {
+      "art": "text",
+      "text": "Folgen: Krankheiten (Cholera, Typhus), Konflikte in grenzüberschreitenden Einzugsgebieten"
+    },
+    {
+      "art": "text",
+      "text": "→ Ca. 2,5 Mrd. Menschen ohne ausreichendes Sanitärwasser, daher SDG 6"
+    },
+    {
+      "art": "text",
+      "text": "Eutrophierung: Dünger gelangt ins Gewässer → Algenwachstum → Abbau verbraucht Sauerstoff → Tiere und Pflanzen sterben"
+    },
+    {
+      "art": "h2",
+      "text": "Wasserwirtschaft"
+    },
+    {
+      "art": "text",
+      "text": "Zielbewusste Ordnung aller Eingriffe in ober- und unterirdisches Wasser nach Menge, Güte und Ökologie."
+    },
+    {
+      "art": "text",
+      "text": "Aufgaben: Flussbau, Stauseen, Wasserkraft, Trinkwasser, Be- und Entwässerung, Abwasser, Freizeitnutzung"
+    },
+    {
+      "art": "text",
+      "text": "Trinkwassergewinnung: Grundwasser, Uferfiltration (Flusswasser sickert durch den Untergrund), künstliche Grundwasseranreicherung"
+    },
+    {
+      "art": "text",
+      "text": "Fernwasser: Ausgleich zwischen Regionen, z.B. Bodensee → Stuttgart"
+    },
+    {
+      "art": "h3",
+      "text": "KLÄRWERK"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Mechanisch: Rechen, Sandfang, Vorklärbecken → grobe und absetzbare Stoffe",
+        "Biologisch: Bakterien im Belebtschlamm bauen mit Sauerstoff organische Stoffe ab, danach Nachklärbecken",
+        "Chemisch: Eisen- oder Aluminiumsalze fällen Phosphat aus"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Virtuelles Wasser"
+    },
+    {
+      "art": "text",
+      "text": "Menge Wasser, die in einem Produkt enthalten ist oder für seine Herstellung verbraucht wird."
+    },
+    {
+      "art": "text",
+      "text": "Beispiele: 1 kg Weizen 1.300 l, 1 T-Shirt 2.000 l, 1 kg Rindfleisch 15.400 l"
+    },
+    {
+      "art": "text",
+      "text": "Handel mit virtuellem Wasser: Trockene Länder importieren wasserintensive Güter und produzieren wassersparende"
+    },
+    {
+      "art": "text",
+      "text": "→ Schont Süßwasser, sichert die Versorgung, entschärft Konflikte. In der Praxis kaum gezielt umgesetzt."
+    },
+    {
+      "art": "h2",
+      "text": "Privatisierung"
+    },
+    {
+      "art": "text",
+      "text": "Seit den 1990ern: Konzerne übernehmen Wasserwerke in Metropolen des Globalen Südens, da Staaten überfordert sind. Dazu kommt der Markt für Flaschenwasser."
+    },
+    {
+      "art": "text",
+      "text": "Folgen: Höhere Preise → Arme werden ausgeschlossen, Qualität und Nachhaltigkeit leiden"
+    },
+    {
+      "art": "text",
+      "text": "Gegenbewegung: Rekommunalisierung, über 90 % wieder in öffentlicher Hand"
+    },
+    {
+      "art": "text",
+      "text": "Menschenrecht auf Wasser: Seit 2010 von der UN-Vollversammlung anerkannt"
+    },
+    {
+      "art": "h2",
+      "text": "Nachhaltiger Umgang mit Wasser"
+    },
+    {
+      "art": "text",
+      "text": "Prinzip: Nur so viel verbrauchen, wie sich natürlich erneuert"
+    },
+    {
+      "art": "text",
+      "text": "Verbrauch weltweit: Landwirtschaft 70 %, Industrie 19 %, Haushalte 11 %"
+    },
+    {
+      "art": "text",
+      "text": "→ Größtes Sparpotenzial in der Landwirtschaft"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Tröpfchenbewässerung: 90 % statt ca. 40 % Effizienz (Gräben, Beregnung)",
+        "Bodenhilfsstoffe, die Wasser speichern",
+        "Anbau passend zum Klima (Negativbeispiel: Baumwolle am Aralsee)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "IWRM (Integriertes Wasserressourcen-Management): nachhaltig, friedlich, bezahlbar für alle"
+    },
+    {
+      "art": "h3",
+      "text": "EU-WASSERRAHMENRICHTLINIE (2000)"
+    },
+    {
+      "art": "text",
+      "text": "Ziel: Guter Zustand von Oberflächengewässern und Grundwasser, Bewirtschaftung nach Einzugsgebieten statt Grenzen"
+    },
+    {
+      "art": "text",
+      "text": "Kriterien: Biologie, Chemie und Gewässerstruktur (z.B. Ufer, Fließtempo)"
+    },
+    {
+      "art": "text",
+      "text": "Maßnahme: Renaturierung begradigter Flüsse (z.B. Erft)"
+    },
+    {
+      "art": "text",
+      "text": "Bilanz: Ziel für 2015 EU-weit zu ca. 50 % verfehlt, in Deutschland 2021 erst zu 8 % erreicht"
+    },
+    {
+      "art": "text",
+      "text": "Nitrat: EuGH verurteilte Deutschland 2018 wegen zu hoher Werte (Gülle, Dünger)."
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-wasser-01",
+      "frage": "Nenne die drei Arten der Wasserknappheit.",
+      "antwort": "Physikalisch: Zu wenig Wasser vorhanden, zeitlich und räumlich ungleich verteilt\nÖkonomisch: Wasser ist da, aber Geld und Infrastruktur fehlen (z.B. in Afrika)\nQualitativ: Wasser ist verschmutzt, die Selbstreinigung ist überlastet",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-02",
+      "frage": "Ursachen und Folgen von Wasserknappheit?",
+      "antwort": "Ursachen: Bevölkerungswachstum, Verstädterung, Industrie, Bewässerung, Klimawandel\nFolgen: Krankheiten (Cholera, Typhus), Konflikte in grenzüberschreitenden Einzugsgebieten\n→ Ca. 2,5 Mrd. Menschen ohne ausreichendes Sanitärwasser, daher SDG 6",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-03",
+      "frage": "Wie viel Wasser braucht ein Mensch pro Tag?",
+      "antwort": "3 bis 5 l Trinkwasser, 20 bis 40 l Sanitärwasser, ca. 3.600 l für Nahrungsmittel",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-04",
+      "frage": "Was ist Eutrophierung?",
+      "antwort": "Dünger gelangt ins Gewässer → Algenwachstum → Abbau verbraucht Sauerstoff → Tiere und Pflanzen sterben",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-05",
+      "frage": "Was ist Wasserwirtschaft, und welche Aufgaben hat sie?",
+      "antwort": "Zielbewusste Ordnung aller Eingriffe in ober- und unterirdisches Wasser nach Menge, Güte und Ökologie.\nAufgaben: Flussbau, Stauseen, Wasserkraft, Trinkwasser, Be- und Entwässerung, Abwasser, Freizeitnutzung",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-06",
+      "frage": "Wie wird Trinkwasser gewonnen, und was ist Fernwasser?",
+      "antwort": "Trinkwassergewinnung: Grundwasser, Uferfiltration (Flusswasser sickert durch den Untergrund), künstliche Grundwasseranreicherung\nFernwasser: Ausgleich zwischen Regionen, z.B. Bodensee → Stuttgart",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-07",
+      "frage": "Nenne die drei Reinigungsstufen im Klärwerk.",
+      "antwort": "• Mechanisch: Rechen, Sandfang, Vorklärbecken → grobe und absetzbare Stoffe\n• Biologisch: Bakterien im Belebtschlamm bauen mit Sauerstoff organische Stoffe ab, danach Nachklärbecken\n• Chemisch: Eisen- oder Aluminiumsalze fällen Phosphat aus",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-08",
+      "frage": "Was ist virtuelles Wasser? Nenne Beispiele.",
+      "antwort": "Menge Wasser, die in einem Produkt enthalten ist oder für seine Herstellung verbraucht wird.\nBeispiele: 1 kg Weizen 1.300 l, 1 T-Shirt 2.000 l, 1 kg Rindfleisch 15.400 l",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-09",
+      "frage": "Was bringt der Handel mit virtuellem Wasser?",
+      "antwort": "Trockene Länder importieren wasserintensive Güter und produzieren wassersparende\n→ Schont Süßwasser, sichert die Versorgung, entschärft Konflikte. In der Praxis kaum gezielt umgesetzt.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-10",
+      "frage": "Privatisierung von Wasser: Hintergrund, Folgen, Gegenbewegung?",
+      "antwort": "Seit den 1990ern: Konzerne übernehmen Wasserwerke in Metropolen des Globalen Südens, da Staaten überfordert sind. Dazu kommt der Markt für Flaschenwasser.\nFolgen: Höhere Preise → Arme werden ausgeschlossen, Qualität und Nachhaltigkeit leiden\nGegenbewegung: Rekommunalisierung, über 90 % wieder in öffentlicher Hand\nMenschenrecht auf Wasser: Seit 2010 von der UN-Vollversammlung anerkannt",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-11",
+      "frage": "Wie verteilt sich der Wasserverbrauch weltweit?",
+      "antwort": "Landwirtschaft 70 %, Industrie 19 %, Haushalte 11 %\n→ Größtes Sparpotenzial in der Landwirtschaft",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-12",
+      "frage": "Wie lässt sich Wasser in der Landwirtschaft sparen?",
+      "antwort": "• Tröpfchenbewässerung: 90 % statt ca. 40 % Effizienz (Gräben, Beregnung)\n• Bodenhilfsstoffe, die Wasser speichern\n• Anbau passend zum Klima (Negativbeispiel: Baumwolle am Aralsee)",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-13",
+      "frage": "Was ist IWRM?",
+      "antwort": "IWRM (Integriertes Wasserressourcen-Management): nachhaltig, friedlich, bezahlbar für alle",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-wasser-14",
+      "frage": "Ziel, Kriterien und Bilanz der EU-Wasserrahmenrichtlinie?",
+      "antwort": "Ziel: Guter Zustand von Oberflächengewässern und Grundwasser, Bewirtschaftung nach Einzugsgebieten statt Grenzen\nKriterien: Biologie, Chemie und Gewässerstruktur (z.B. Ufer, Fließtempo)\nMaßnahme: Renaturierung begradigter Flüsse (z.B. Erft)\nBilanz: Ziel für 2015 EU-weit zu ca. 50 % verfehlt, in Deutschland 2021 erst zu 8 % erreicht\nNitrat: EuGH verurteilte Deutschland 2018 wegen zu hoher Werte (Gülle, Dünger).",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

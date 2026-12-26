@@ -1,0 +1,169 @@
+{
+  "id": "ekz-laendlich",
+  "titel": "Stadt und ländlicher Raum",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "text",
+      "text": "Stadt und Land sind kein Gegensatz mehr, sondern Enden eines Kontinuums. Das Land ist Ergänzungsraum der Stadt, beide hängen voneinander ab (S. 325)."
+    },
+    {
+      "art": "h2",
+      "text": "Ungleiche Bevölkerungsverteilung (S. 335, M1)"
+    },
+    {
+      "art": "text",
+      "text": "70 % der Weltbevölkerung leben auf 7 % der Festlandfläche."
+    },
+    {
+      "art": "text",
+      "text": "Gunsträume: Im Nachtbild helle Ballungen"
+    },
+    {
+      "art": "text",
+      "text": "Ungunsträume: Zu kalt, zu trocken, zu gebirgig, schlechte Böden, wenig Ressourcen und Arbeitsplätze, schwer erreichbar"
+    },
+    {
+      "art": "text",
+      "text": "→ Dünn besiedelt: Polargebiete, Hochgebirge, Wüsten, tropische Regenwälder"
+    },
+    {
+      "art": "h2",
+      "text": "Bevölkerungsdichte und Stadt-Land-Kontinuum (S. 335, M2)"
+    },
+    {
+      "art": "text",
+      "text": "Bevölkerungsdichte: Einwohner pro km², nur ein Durchschnitt mit geringer Aussagekraft (Deutschland 233, Berlin 4.112, Landkreis Uckermark 38)"
+    },
+    {
+      "art": "text",
+      "text": "Stadt-Land-Kontinuum: Städtische Lebensformen gibt es auch auf dem Land → Übergangsformen statt klarer Trennung"
+    },
+    {
+      "art": "h2",
+      "text": "Was ist eine Stadt? (S. 336 bis 337)"
+    },
+    {
+      "art": "h3",
+      "text": "STADTBEGRIFFE"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Statistisch: Einwohnerzahl, Schwellenwerte weltweit verschieden (Deutschland 2.000, Japan 50.000) → kaum vergleichbar (S. 336, M5)",
+        "Historisch-juristisch: Stadtmauer, kompakte Bebauung, Münz- und Stapelrecht, nichtlandwirtschaftliche Berufe",
+        "Soziologisch: Vielfalt von Gruppen, Milieus und Haushaltsformen",
+        "Funktionsräumlich: Viertel mit je einer Hauptfunktion, untereinander vernetzt",
+        "Geographisch (umfassendster Begriff): Größe, kompakte und dichte Bebauung, innere Gliederung, Dominanz von Industrie und Dienstleistungen, Einpendlerüberschuss, Zentralität, städtische Lebensformen"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Daseinsgrundfunktionen (S. 337, M8): Wohnen, arbeiten, sich versorgen, sich bilden, sich erholen, am Verkehr teilnehmen, in Gemeinschaft leben"
+    },
+    {
+      "art": "text",
+      "text": "Großstadt: Über 100.000 Einwohner"
+    },
+    {
+      "art": "text",
+      "text": "Agglomeration: Über 250.000 Einwohner und über 1.000 Einwohner/km² (S. 336, M6 und M7)"
+    },
+    {
+      "art": "h2",
+      "text": "Der ländliche Raum (S. 337)"
+    },
+    {
+      "art": "text",
+      "text": "Früher: Lieferte vor allem Agrar-, Forst- und Bergbauprodukte für die Städte"
+    },
+    {
+      "art": "text",
+      "text": "Heute multifunktional:"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Standort flächenintensiver Industrie",
+        "Wohnort ehemaliger Städter (günstiges Bauland, weniger Umweltbelastung)",
+        "Raum für Deponien, Kraftwerke, erneuerbare Energien und Verkehrstrassen",
+        "Erholungs- und Tourismusraum",
+        "Ökologischer Ausgleichsraum (Frisch- und Kaltluft)"
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-laendlich-01",
+      "frage": "Was ist das Stadt-Land-Kontinuum?",
+      "antwort": "Stadt und Land sind kein Gegensatz mehr, sondern Enden eines Kontinuums. Das Land ist Ergänzungsraum der Stadt, beide hängen voneinander ab (S. 325).\nStadt-Land-Kontinuum: Städtische Lebensformen gibt es auch auf dem Land → Übergangsformen statt klarer Trennung",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-laendlich-02",
+      "frage": "Wie ist die Weltbevölkerung verteilt, und was sind Ungunsträume?",
+      "antwort": "70 % der Weltbevölkerung leben auf 7 % der Festlandfläche.\nUngunsträume: Zu kalt, zu trocken, zu gebirgig, schlechte Böden, wenig Ressourcen und Arbeitsplätze, schwer erreichbar\n→ Dünn besiedelt: Polargebiete, Hochgebirge, Wüsten, tropische Regenwälder",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-laendlich-03",
+      "frage": "Was sagt die Bevölkerungsdichte aus?",
+      "antwort": "Einwohner pro km², nur ein Durchschnitt mit geringer Aussagekraft (Deutschland 233, Berlin 4.112, Landkreis Uckermark 38)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-laendlich-04",
+      "frage": "Nenne die fünf Stadtbegriffe.",
+      "antwort": "• Statistisch: Einwohnerzahl, Schwellenwerte weltweit verschieden (Deutschland 2.000, Japan 50.000) → kaum vergleichbar (S. 336, M5)\n• Historisch-juristisch: Stadtmauer, kompakte Bebauung, Münz- und Stapelrecht, nichtlandwirtschaftliche Berufe\n• Soziologisch: Vielfalt von Gruppen, Milieus und Haushaltsformen\n• Funktionsräumlich: Viertel mit je einer Hauptfunktion, untereinander vernetzt\n• Geographisch (umfassendster Begriff): Größe, kompakte und dichte Bebauung, innere Gliederung, Dominanz von Industrie und Dienstleistungen, Einpendlerüberschuss, Zentralität, städtische Lebensformen",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-laendlich-05",
+      "frage": "Nenne die Daseinsgrundfunktionen.",
+      "antwort": "Wohnen, arbeiten, sich versorgen, sich bilden, sich erholen, am Verkehr teilnehmen, in Gemeinschaft leben",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-laendlich-06",
+      "frage": "Großstadt und Agglomeration: Ab welchen Werten?",
+      "antwort": "Großstadt: Über 100.000 Einwohner\nAgglomeration: Über 250.000 Einwohner und über 1.000 Einwohner/km² (S. 336, M6 und M7)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-laendlich-07",
+      "frage": "Welche Funktionen hat der ländliche Raum früher und heute?",
+      "antwort": "Früher: Lieferte vor allem Agrar-, Forst- und Bergbauprodukte für die Städte\nHeute multifunktional:\n• Standort flächenintensiver Industrie\n• Wohnort ehemaliger Städter (günstiges Bauland, weniger Umweltbelastung)\n• Raum für Deponien, Kraftwerke, erneuerbare Energien und Verkehrstrassen\n• Erholungs- und Tourismusraum\n• Ökologischer Ausgleichsraum (Frisch- und Kaltluft)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

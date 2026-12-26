@@ -1,0 +1,373 @@
+{
+  "id": "ekz-verstaedterung",
+  "titel": "Verstädterung weltweit",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "text",
+      "text": "Roter Faden: Bevölkerungswachstum und Landflucht im Globalen Süden → Verstädterung und Metropolisierung → Megastädte mit Chancen und Risiken → Stadtstrukturen je nach Kulturraum → Konkurrenz um Fläche (City, Segregation, Gentrifizierung) → Verlagerung zwischen Kernstadt und Umland"
+    },
+    {
+      "art": "text",
+      "text": "Hinweis: Seite und M-Nummer verweisen auf Diercke Geographie, Kap. 7. \"Ansehen\" heißt: Modell oder Karte im Buch anschauen."
+    },
+    {
+      "art": "text",
+      "text": "Seit 2007 leben mehr Menschen in Städten als auf dem Land. Das Wachstum findet fast nur noch im Globalen Süden statt."
+    },
+    {
+      "art": "h2",
+      "text": "Begriffe"
+    },
+    {
+      "art": "text",
+      "text": "Verstädterung (quantitativ): Zunahme der Stadtbevölkerung (Geburtenüberschuss und Zuwanderung), der Zahl und der Fläche der Städte"
+    },
+    {
+      "art": "text",
+      "text": "Verstädterungsrate: Jährliches Wachstum in %"
+    },
+    {
+      "art": "text",
+      "text": "Verstädterungsgrad: Anteil der Stadtbevölkerung an der Gesamtbevölkerung in % (S. 327, M2)"
+    },
+    {
+      "art": "text",
+      "text": "Urbanisierung (qualitativ): Ausbreitung städtischer Lebens- und Verhaltensweisen, z.B. durch Suburbanisierung, Medien, Internet"
+    },
+    {
+      "art": "text",
+      "text": "→ Achtung: In den Phasenmodellen (S. 343, M2 und S. 361, M13) heißt \"Urbanisierung\" die Phase, in der die Kernstadt auf Kosten des Umlands wächst."
+    },
+    {
+      "art": "text",
+      "text": "Megastadt / Metastadt: Agglomeration mit über 10 / über 20 Mio. Einwohnern"
+    },
+    {
+      "art": "h2",
+      "text": "Entwicklung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Landbevölkerung: 70 % (1950) → 45 % (heute) → voraussichtlich 32 % (2050)",
+        "Hoher Verstädterungsgrad: Nord- und Lateinamerika, Europa (74 bis 82 %)",
+        "Niedriger Verstädterungsgrad: Afrika und Asien (ca. 43 bis 50 %), dort wachsen die Städte aber am schnellsten (S. 327, M2)",
+        "33 Megastädte: meist im Globalen Süden, Ballung in Süd- und Ostasien (S. 328, M3, ansehen)",
+        "Fast die Hälfte der Stadtbewohner lebt in Städten unter 500.000 Einwohnern, nur jeder Achte in einer Megastadt",
+        "Am schnellsten wachsen Städte mit 0,5 bis 1 Mio. Einwohnern"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Ursachen im Globalen Süden"
+    },
+    {
+      "art": "text",
+      "text": "Prozesskette (S. 327, M1, ansehen): Hohe Geburtenrate (traditionelle Normen, Armut) und schnell sinkende Sterberate durch externe Hilfe → extreme Bevölkerungszunahme → massenhafte Landflucht → unkontrolliertes Wachstum meist einer Stadt → Megastadt mit Slums, informellem Sektor, Fragmentierung"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Push-Faktoren (Land)",
+        "Pull-Faktoren (Stadt)"
+      ],
+      "zeilen": [
+        [
+          "Armut, Hunger, Arbeitslosigkeit",
+          "Industrie durch ausländische Investoren"
+        ],
+        [
+          "Großgrundbesitz, Plantagen, Mechanisierung",
+          "Oberschicht und staatlich geförderte Infrastruktur"
+        ],
+        [
+          "Agrarische Überbevölkerung, keine Bildung und Krankenpflege",
+          "Großer tertiärer, informeller Sektor"
+        ],
+        [
+          "Ökologische Katastrophen, politische Spannungen",
+          "\"Fiktive Attraktivität\": Angebot oft nur vermeintlich"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Eigenwachstum: Zuwanderer sind jung und leben nach ländlichen Normen weiter (Kinder haben dieselbe Funktion wie auf dem Land). Jede Frauengeneration ist zahlreicher als die vorige → Städte wachsen auch bei sinkender Geburtenziffer stark."
+    },
+    {
+      "art": "h2",
+      "text": "Metropolisierung (S. 328 bis 329)"
+    },
+    {
+      "art": "text",
+      "text": "Primacy Index: Einwohner der größten geteilt durch Einwohner der zweitgrößten Stadt"
+    },
+    {
+      "art": "text",
+      "text": "→ Wert über 2: Primatstadt (Beispiel: 9 Mio. geteilt durch 3 Mio. = 3)"
+    },
+    {
+      "art": "text",
+      "text": "Funktionale Primacy: Primatstadt bündelt Wirtschaft (Konzernsitze, Scharnier zur Weltwirtschaft), Politik (Hauptstadt), Bildung, Kultur und beste Infrastruktur"
+    },
+    {
+      "art": "text",
+      "text": "Metropolisierung: Primatstadt zieht Firmen und Menschen an → Abwanderung aus dem Hinterland → übermächtige Metropole bremst andere Städte"
+    },
+    {
+      "art": "text",
+      "text": "Folgen: Räumliche Disparität zwischen Metropole und übrigem Land → Polarisierung, in der Stadt Marginalisierung armer Gruppen. Austauschbare Skylines verdecken das (S. 329, M4)."
+    },
+    {
+      "art": "h2",
+      "text": "Megastädte"
+    },
+    {
+      "art": "h3",
+      "text": "RISIKEN UND CHANCEN (S. 330, M6, ansehen)"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Bereich",
+        "Risiken",
+        "Chancen"
+      ],
+      "zeilen": [
+        [
+          "Bevölkerung",
+          "Rasches Wachstum, Krankheiten",
+          "Sinkende Geburtenrate"
+        ],
+        [
+          "Soziales",
+          "Armut, Fragmentierung, Kriminalität",
+          "Bildung, Gleichstellung"
+        ],
+        [
+          "Wirtschaft",
+          "Arbeitslosigkeit, informeller Sektor",
+          "Agglomerationsvorteile, Arbeitskräfte"
+        ],
+        [
+          "Politik",
+          "Korruption, Verlust der Regierbarkeit",
+          "NGOs, Partizipation"
+        ],
+        [
+          "Umwelt",
+          "Verschmutzung, Müll, Verwundbarkeit",
+          "Recycling, Katastrophenschutz"
+        ],
+        [
+          "Ressourcen",
+          "Flächenausdehnung, Versiegelung",
+          "Geringer Flächenverbrauch pro Kopf"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Stoffwechsel: Stadt nimmt Luft, Energie, Wasser und Nahrung auf und gibt Abfall ab → belastet nahe und ferne Räume (S. 330)"
+    },
+    {
+      "art": "text",
+      "text": "Dichte als Chance: Hohe Nachfragedichte macht Infrastruktur erst bezahlbar (ÖPNV, Ver- und Entsorgung, Schulen, Kliniken)"
+    },
+    {
+      "art": "text",
+      "text": "Regierbarkeit: Abhängig u.a. von Wachstum, Fragmentierung und lokaler Handlungsautonomie (S. 331, M7)"
+    },
+    {
+      "art": "h3",
+      "text": "NACHHALTIGE STADTENTWICKLUNG (S. 331, M8)"
+    },
+    {
+      "art": "text",
+      "text": "Voraussetzung: Lokale Handlungsspielräume und Beteiligung aller Gruppen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Ökonomisch: vielfältige Wirtschaft",
+        "Sozial: Wohnraum, Basisinfrastruktur",
+        "Ökologisch: Stadtwachstum kontrollieren, Freiflächen sichern"
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-verstaedterung-01",
+      "frage": "Was ist der rote Faden beim Thema „Stadt und Land“?",
+      "antwort": "Bevölkerungswachstum und Landflucht im Globalen Süden → Verstädterung und Metropolisierung → Megastädte mit Chancen und Risiken → Stadtstrukturen je nach Kulturraum → Konkurrenz um Fläche (City, Segregation, Gentrifizierung) → Verlagerung zwischen Kernstadt und Umland",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-02",
+      "frage": "Was bedeutet Verstädterung (quantitativ)?",
+      "antwort": "Zunahme der Stadtbevölkerung (Geburtenüberschuss und Zuwanderung), der Zahl und der Fläche der Städte",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-03",
+      "frage": "Verstädterungsrate und Verstädterungsgrad: Was ist der Unterschied?",
+      "antwort": "Verstädterungsrate: Jährliches Wachstum in %\nVerstädterungsgrad: Anteil der Stadtbevölkerung an der Gesamtbevölkerung in % (S. 327, M2)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-04",
+      "frage": "Was bedeutet Urbanisierung (qualitativ)?",
+      "antwort": "Ausbreitung städtischer Lebens- und Verhaltensweisen, z.B. durch Suburbanisierung, Medien, Internet\n→ Achtung: In den Phasenmodellen (S. 343, M2 und S. 361, M13) heißt \"Urbanisierung\" die Phase, in der die Kernstadt auf Kosten des Umlands wächst.",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-05",
+      "frage": "Ab wann spricht man von Megastadt und Metastadt?",
+      "antwort": "Agglomeration mit über 10 / über 20 Mio. Einwohnern",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-06",
+      "frage": "Wie entwickelt sich die Verstädterung weltweit?",
+      "antwort": "Seit 2007 leben mehr Menschen in Städten als auf dem Land. Das Wachstum findet fast nur noch im Globalen Süden statt.\n• Landbevölkerung: 70 % (1950) → 45 % (heute) → voraussichtlich 32 % (2050)\n• Hoher Verstädterungsgrad: Nord- und Lateinamerika, Europa (74 bis 82 %)\n• Niedriger Verstädterungsgrad: Afrika und Asien (ca. 43 bis 50 %), dort wachsen die Städte aber am schnellsten (S. 327, M2)\n• 33 Megastädte: meist im Globalen Süden, Ballung in Süd- und Ostasien (S. 328, M3, ansehen)\n• Fast die Hälfte der Stadtbewohner lebt in Städten unter 500.000 Einwohnern, nur jeder Achte in einer Megastadt\n• Am schnellsten wachsen Städte mit 0,5 bis 1 Mio. Einwohnern",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-07",
+      "frage": "Prozesskette: Warum wachsen Städte im Globalen Süden so stark?",
+      "antwort": "Prozesskette (S. 327, M1, ansehen): Hohe Geburtenrate (traditionelle Normen, Armut) und schnell sinkende Sterberate durch externe Hilfe → extreme Bevölkerungszunahme → massenhafte Landflucht → unkontrolliertes Wachstum meist einer Stadt → Megastadt mit Slums, informellem Sektor, Fragmentierung",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-08",
+      "frage": "Nenne Push- und Pull-Faktoren der Landflucht.",
+      "antwort": "Push-Faktoren (Land):\n• Armut, Hunger, Arbeitslosigkeit\n• Großgrundbesitz, Plantagen, Mechanisierung\n• Agrarische Überbevölkerung, keine Bildung und Krankenpflege\n• Ökologische Katastrophen, politische Spannungen\n\nPull-Faktoren (Stadt):\n• Industrie durch ausländische Investoren\n• Oberschicht und staatlich geförderte Infrastruktur\n• Großer tertiärer, informeller Sektor\n• \"Fiktive Attraktivität\": Angebot oft nur vermeintlich",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-09",
+      "frage": "Warum wachsen Städte auch bei sinkender Geburtenziffer (Eigenwachstum)?",
+      "antwort": "Zuwanderer sind jung und leben nach ländlichen Normen weiter (Kinder haben dieselbe Funktion wie auf dem Land). Jede Frauengeneration ist zahlreicher als die vorige → Städte wachsen auch bei sinkender Geburtenziffer stark.",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-10",
+      "frage": "Was ist der Primacy Index, und wann ist eine Stadt Primatstadt?",
+      "antwort": "Einwohner der größten geteilt durch Einwohner der zweitgrößten Stadt\n→ Wert über 2: Primatstadt (Beispiel: 9 Mio. geteilt durch 3 Mio. = 3)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-11",
+      "frage": "Was bedeutet funktionale Primacy?",
+      "antwort": "Primatstadt bündelt Wirtschaft (Konzernsitze, Scharnier zur Weltwirtschaft), Politik (Hauptstadt), Bildung, Kultur und beste Infrastruktur",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-12",
+      "frage": "Was ist Metropolisierung, und welche Folgen hat sie?",
+      "antwort": "Metropolisierung: Primatstadt zieht Firmen und Menschen an → Abwanderung aus dem Hinterland → übermächtige Metropole bremst andere Städte\nFolgen: Räumliche Disparität zwischen Metropole und übrigem Land → Polarisierung, in der Stadt Marginalisierung armer Gruppen. Austauschbare Skylines verdecken das (S. 329, M4).",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-13",
+      "frage": "Risiken und Chancen von Megastädten?",
+      "antwort": "Bevölkerung:\n• Risiken: Rasches Wachstum, Krankheiten\n• Chancen: Sinkende Geburtenrate\n\nSoziales:\n• Risiken: Armut, Fragmentierung, Kriminalität\n• Chancen: Bildung, Gleichstellung\n\nWirtschaft:\n• Risiken: Arbeitslosigkeit, informeller Sektor\n• Chancen: Agglomerationsvorteile, Arbeitskräfte\n\nPolitik:\n• Risiken: Korruption, Verlust der Regierbarkeit\n• Chancen: NGOs, Partizipation\n\nUmwelt:\n• Risiken: Verschmutzung, Müll, Verwundbarkeit\n• Chancen: Recycling, Katastrophenschutz\n\nRessourcen:\n• Risiken: Flächenausdehnung, Versiegelung\n• Chancen: Geringer Flächenverbrauch pro Kopf",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-14",
+      "frage": "Warum kann Dichte in Megastädten eine Chance sein?",
+      "antwort": "Hohe Nachfragedichte macht Infrastruktur erst bezahlbar (ÖPNV, Ver- und Entsorgung, Schulen, Kliniken)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-15",
+      "frage": "Was meint der „Stoffwechsel“ einer Stadt?",
+      "antwort": "Stadt nimmt Luft, Energie, Wasser und Nahrung auf und gibt Abfall ab → belastet nahe und ferne Räume (S. 330)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-16",
+      "frage": "Was gehört zu nachhaltiger Stadtentwicklung?",
+      "antwort": "Lokale Handlungsspielräume und Beteiligung aller Gruppen\n• Ökonomisch: vielfältige Wirtschaft\n• Sozial: Wohnraum, Basisinfrastruktur\n• Ökologisch: Stadtwachstum kontrollieren, Freiflächen sichern",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-verstaedterung-17",
+      "frage": "Wovon hängt die Regierbarkeit einer Megastadt ab?",
+      "antwort": "Abhängig u.a. von Wachstum, Fragmentierung und lokaler Handlungsautonomie (S. 331, M7)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

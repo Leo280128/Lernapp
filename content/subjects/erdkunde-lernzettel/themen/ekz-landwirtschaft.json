@@ -1,0 +1,528 @@
+{
+  "id": "ekz-landwirtschaft",
+  "titel": "Landwirtschaft und Ernährung",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Globales Ernährungssystem"
+    },
+    {
+      "art": "h3",
+      "text": "MODELL (nur grob)"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/ressourcen-1.png"
+    },
+    {
+      "art": "text",
+      "text": "→ Alles ist vernetzt: Ändert sich ein Element, ändern sich die anderen mit (z.B. Förderung von Biokraftstoffen → weniger Fläche für Nahrung)."
+    },
+    {
+      "art": "text",
+      "text": "Herausforderung: Ca. 9,7 Mrd. Menschen im Jahr 2050 → produktiver, nachhaltiger und sozial gerechter produzieren"
+    },
+    {
+      "art": "text",
+      "text": "Erfolge: Höhere Produktivität, Versorgungssicherheit, größere Vielfalt"
+    },
+    {
+      "art": "text",
+      "text": "Negative Folgen: Überproduktion, belastete Ökosysteme, Benachteiligung der Produzenten im Globalen Süden"
+    },
+    {
+      "art": "h2",
+      "text": "Grundlagen der Landwirtschaft"
+    },
+    {
+      "art": "text",
+      "text": "Produktionsfaktoren: Boden, Nutztiere und Nutzpflanzen, Wasser, Arbeit, Kapital, Know-how"
+    },
+    {
+      "art": "text",
+      "text": "Neolithische Revolution: Vor ca. 12.000 Jahren, u.a. im Fruchtbaren Halbmond. Übergang von aneignender (Jagen, Sammeln) zu produzierender Landnutzung → Sesshaftigkeit → Kulturlandschaften"
+    },
+    {
+      "art": "h3",
+      "text": "FUNKTIONEN"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Erzeugung und Versorgung",
+        "Beschäftigung und Erwerb",
+        "Ausgleich (z.B. Grundwasserneubildung, Landschaftspflege)",
+        "Freizeit und Erholung",
+        "Freiraum (z.B. Schutzraum für Flora und Fauna)",
+        "Kultur (Wahrung soziokultureller Werte)",
+        "Entsorgung (z.B. Klärschlamm)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Nutzungskonflikte möglich, z.B. Ernährung gegen Naturschutz"
+    },
+    {
+      "art": "text",
+      "text": "Industrieländer: Ernährungsfunktion verliert an Gewicht, geringer Anteil an BIP und Beschäftigung"
+    },
+    {
+      "art": "text",
+      "text": "Entwicklungsländer: Umgekehrt, der primäre Sektor ist oft wichtigster Arbeitgeber"
+    },
+    {
+      "art": "h2",
+      "text": "Strukturwandel in Deutschland"
+    },
+    {
+      "art": "text",
+      "text": "Kern: Weniger, aber größere Betriebe mit weniger Beschäftigten bei steigender Produktivität"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Merkmal",
+        "früher",
+        "2020"
+      ],
+      "zeilen": [
+        [
+          "Anzahl der Betriebe",
+          "1.046.000 (1970)",
+          "262.800"
+        ],
+        [
+          "Fläche pro Betrieb",
+          "11,1 ha (1970)",
+          "63,2 ha"
+        ],
+        [
+          "Anteil an den Erwerbstätigen",
+          "24,3 % (1950)",
+          "1,3 %"
+        ],
+        [
+          "Anteil an der Bruttowertschöpfung",
+          "11,3 % (1950)",
+          "0,7 %"
+        ],
+        [
+          "Ein Landwirt ernährt",
+          "10 Menschen (1950)",
+          "über 140"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Ursachen: Mechanisierung, Rationalisierung, Mineraldünger, Pestizide, Tier- und Pflanzenzucht, bessere Logistik"
+    },
+    {
+      "art": "text",
+      "text": "Räumliche Folgen: Getreide auf Gunsträumen, Grünland wird auf Ungunsträume verdrängt, Höfe werden in die Flur verlagert"
+    },
+    {
+      "art": "text",
+      "text": "Konzentration: Rund 10 % der Betriebe bewirtschaften über ein Drittel der Fläche"
+    },
+    {
+      "art": "h2",
+      "text": "Thünensche Ringe"
+    },
+    {
+      "art": "text",
+      "text": "Kernaussage: Die Entfernung zum Marktort bestimmt, welche Nutzung sich lohnt."
+    },
+    {
+      "art": "text",
+      "text": "Lagerente = Marktpreis minus Produktionskosten minus Transportkosten"
+    },
+    {
+      "art": "text",
+      "text": "→ Sie sinkt mit der Entfernung, da die Transportkosten steigen."
+    },
+    {
+      "art": "text",
+      "text": "→ Jeder Standort erhält die Nutzung mit der höchsten Lagerente."
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/ressourcen-2.png"
+    },
+    {
+      "art": "h3",
+      "text": "ANNAHMEN"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Homogene Fläche mit einem einzigen, zentralen Marktort",
+        "Transportkosten steigen proportional zur Entfernung",
+        "Landwirt als Homo oeconomicus (maximiert seinen Gewinn)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "ANORDNUNG"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Innen: hoher Marktpreis, aber hohe Transportkosten (Milch, Gemüse)",
+        "Außen: niedrige Transportkosten (Getreide, Wolle, Fette)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Kritik: Transport ist heute billig und schnell → Entfernung verliert an Bedeutung (z.B. Erdbeeren aus Spanien). Naturräumliche und kulturelle Unterschiede sind ausgeblendet."
+    },
+    {
+      "art": "h2",
+      "text": "Formen der Landwirtschaft"
+    },
+    {
+      "art": "text",
+      "text": "Haupterwerbsbetrieb: Mindestens 50 % des Einkommens aus der Landwirtschaft, darunter Nebenerwerbsbetrieb"
+    },
+    {
+      "art": "text",
+      "text": "Intensiv: Höchstmöglicher Einsatz von Produktionsmitteln → maximaler Ertrag bei geringen Kosten"
+    },
+    {
+      "art": "text",
+      "text": "Extensiv: Geringer Einsatz von Betriebsmitteln (z.B. extensive Weidewirtschaft)"
+    },
+    {
+      "art": "text",
+      "text": "Subsistenzwirtschaft: Selbstversorgung ohne Marktorientierung und Arbeitsteilung, in reiner Form kaum noch vorhanden"
+    },
+    {
+      "art": "h3",
+      "text": "WIRTSCHAFTSWEISEN (nur grob)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Konventionell: maximale Effizienz, offenes System mit Stoffeintrag von außen (z.B. Futter)",
+        "Integriert: Gleichgewicht zwischen Ökologie und Ökonomie",
+        "Industrialisiert: spezialisierte, kapitalintensive Massenproduktion",
+        "Ökologisch: geschlossener Stoffkreislauf, strengere Vorschriften",
+        "Nachhaltig: effizient, ohne Ressourcen künftiger Generationen zu gefährden"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "AGROBUSINESS (nur grob)"
+    },
+    {
+      "art": "text",
+      "text": "Verflechtung aller drei Wirtschaftssektoren, vom Rohstofflieferanten bis zum Einzelhandel."
+    },
+    {
+      "art": "text",
+      "text": "Bsp. Schwein: Futter, Dünger, Maschinen → Zucht → Mast → Schlachtung → Verarbeitung → Handel → Verbraucher"
+    },
+    {
+      "art": "text",
+      "text": "→ Dazu kommen Dienstleistungen wie Tierarzt, Beratung und Banken."
+    },
+    {
+      "art": "h2",
+      "text": "Intensivierung"
+    },
+    {
+      "art": "text",
+      "text": "Produktion steigern, zwei Wege:"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Anbaufläche ausweiten: Rodung, Trockenlegung, Bewässerung, Neuland",
+        "Intensivieren: mehr Ertrag auf gleicher Fläche (heute entscheidend)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Maßnahmen: Dünger, Pestizide, Hochertragssorten, Gentechnik, Mechanisierung, Spezialisierung, Kapital, Kooperationen"
+    },
+    {
+      "art": "text",
+      "text": "Erfolg: Weizen 2.580 → 7.880 kg/ha, Milch 2.480 → 8.457 kg pro Kuh und Jahr (1950 → 2020)"
+    },
+    {
+      "art": "text",
+      "text": "Grüne Revolution: Hochertragssorten, Dünger, Pestizide und Bewässerung gegen den Hunger → erfolgreich, aber mit ökologischen und sozialen Folgen"
+    },
+    {
+      "art": "h3",
+      "text": "ANTIBIOTIKA"
+    },
+    {
+      "art": "text",
+      "text": "Arzneimittel, zugleich Mastmittel (zur Mast in der EU seit 2006 verboten)"
+    },
+    {
+      "art": "text",
+      "text": "Problem: Dichter Viehbesatz → ganzer Bestand wird behandelt, auch gesunde Tiere → resistente Keime → Übertragung auf den Menschen (z.B. über Fleisch) → Medikamente wirken nicht mehr"
+    },
+    {
+      "art": "text",
+      "text": "Lösungen: Reserveantibiotika im Stall verbieten, Antibiotika verteuern"
+    },
+    {
+      "art": "h3",
+      "text": "GRÜNE GENTECHNIK"
+    },
+    {
+      "art": "text",
+      "text": "Ziel: Höhere Erträge durch verändertes Erbgut (v.a. Soja, Mais, Baumwolle, Raps)"
+    },
+    {
+      "art": "text",
+      "text": "Transgen: Artfremde Gene werden eingebaut."
+    },
+    {
+      "art": "text",
+      "text": "CRISPR/Cas9: DNA wird gezielt geschnitten, Gene werden eingefügt, entfernt oder ausgeschaltet."
+    },
+    {
+      "art": "text",
+      "text": "Pro:"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Höhere Erträge, auch für Kleinbauern und in Ungunstgebieten",
+        "Resistenz gegen Trockenheit und Insekten, mehr Nährstoffe",
+        "Teilweise weniger Pflanzenschutzmittel nötig"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Kontra:"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Resistente \"Superunkräuter\" → mehr Herbizide",
+        "Unkontrollierte Ausbreitung in benachbarte Lebensräume",
+        "Folgen für den Menschen laut Buch nicht ausreichend untersucht"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Regelung: In Deutschland seit 2012 kein kommerzieller Anbau, Lebensmittel ab 0,9 % Anteil kennzeichnungspflichtig"
+    },
+    {
+      "art": "text",
+      "text": "→ Gentechnik allein löst das Hungerproblem nicht."
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-landwirtschaft-01",
+      "frage": "Beschreibe das globale Ernährungssystem.",
+      "antwort": "→ Alles ist vernetzt: Ändert sich ein Element, ändern sich die anderen mit (z.B. Förderung von Biokraftstoffen → weniger Fläche für Nahrung).\nHerausforderung: Ca. 9,7 Mrd. Menschen im Jahr 2050 → produktiver, nachhaltiger und sozial gerechter produzieren\nErfolge: Höhere Produktivität, Versorgungssicherheit, größere Vielfalt\nNegative Folgen: Überproduktion, belastete Ökosysteme, Benachteiligung der Produzenten im Globalen Süden",
+      "bild": "ek-lernzettel/ressourcen-1.png",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-02",
+      "frage": "Welche Produktionsfaktoren braucht die Landwirtschaft?",
+      "antwort": "Produktionsfaktoren: Boden, Nutztiere und Nutzpflanzen, Wasser, Arbeit, Kapital, Know-how",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-03",
+      "frage": "Was war die Neolithische Revolution?",
+      "antwort": "Vor ca. 12.000 Jahren, u.a. im Fruchtbaren Halbmond. Übergang von aneignender (Jagen, Sammeln) zu produzierender Landnutzung → Sesshaftigkeit → Kulturlandschaften",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-04",
+      "frage": "Welche Funktionen hat die Landwirtschaft?",
+      "antwort": "• Erzeugung und Versorgung\n• Beschäftigung und Erwerb\n• Ausgleich (z.B. Grundwasserneubildung, Landschaftspflege)\n• Freizeit und Erholung\n• Freiraum (z.B. Schutzraum für Flora und Fauna)\n• Kultur (Wahrung soziokultureller Werte)\n• Entsorgung (z.B. Klärschlamm)\n→ Nutzungskonflikte möglich, z.B. Ernährung gegen Naturschutz",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-05",
+      "frage": "Welche Bedeutung hat die Landwirtschaft in Industrie- und in Entwicklungsländern?",
+      "antwort": "Industrieländer: Ernährungsfunktion verliert an Gewicht, geringer Anteil an BIP und Beschäftigung\nEntwicklungsländer: Umgekehrt, der primäre Sektor ist oft wichtigster Arbeitgeber",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-06",
+      "frage": "Strukturwandel der Landwirtschaft in Deutschland: Kern und Zahlen?",
+      "antwort": "Kern: Weniger, aber größere Betriebe mit weniger Beschäftigten bei steigender Produktivität\nAnzahl der Betriebe:\n• früher: 1.046.000 (1970)\n• 2020: 262.800\n\nFläche pro Betrieb:\n• früher: 11,1 ha (1970)\n• 2020: 63,2 ha\n\nAnteil an den Erwerbstätigen:\n• früher: 24,3 % (1950)\n• 2020: 1,3 %\n\nAnteil an der Bruttowertschöpfung:\n• früher: 11,3 % (1950)\n• 2020: 0,7 %\n\nEin Landwirt ernährt:\n• früher: 10 Menschen (1950)\n• 2020: über 140",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-07",
+      "frage": "Ursachen und räumliche Folgen des landwirtschaftlichen Strukturwandels?",
+      "antwort": "Ursachen: Mechanisierung, Rationalisierung, Mineraldünger, Pestizide, Tier- und Pflanzenzucht, bessere Logistik\nRäumliche Folgen: Getreide auf Gunsträumen, Grünland wird auf Ungunsträume verdrängt, Höfe werden in die Flur verlagert\nKonzentration: Rund 10 % der Betriebe bewirtschaften über ein Drittel der Fläche",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-08",
+      "frage": "Kernaussage der Thünenschen Ringe, und wie berechnet man die Lagerente?",
+      "antwort": "Kernaussage: Die Entfernung zum Marktort bestimmt, welche Nutzung sich lohnt.\nLagerente = Marktpreis minus Produktionskosten minus Transportkosten\n→ Sie sinkt mit der Entfernung, da die Transportkosten steigen.\n→ Jeder Standort erhält die Nutzung mit der höchsten Lagerente.\n→ Jeder Standort erhält die Nutzung mit der höchsten Lagerente.",
+      "bild": "ek-lernzettel/ressourcen-2.png",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-09",
+      "frage": "Welche Annahmen macht Thünen?",
+      "antwort": "• Homogene Fläche mit einem einzigen, zentralen Marktort\n• Transportkosten steigen proportional zur Entfernung\n• Landwirt als Homo oeconomicus (maximiert seinen Gewinn)",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-10",
+      "frage": "Was wird nach Thünen innen, was außen angebaut? Was ist die Kritik?",
+      "antwort": "• Innen: hoher Marktpreis, aber hohe Transportkosten (Milch, Gemüse)\n• Außen: niedrige Transportkosten (Getreide, Wolle, Fette)\nKritik: Transport ist heute billig und schnell → Entfernung verliert an Bedeutung (z.B. Erdbeeren aus Spanien). Naturräumliche und kulturelle Unterschiede sind ausgeblendet.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-11",
+      "frage": "Haupterwerb, intensiv, extensiv, Subsistenz: Erkläre die Formen der Landwirtschaft.",
+      "antwort": "Haupterwerbsbetrieb: Mindestens 50 % des Einkommens aus der Landwirtschaft, darunter Nebenerwerbsbetrieb\nIntensiv: Höchstmöglicher Einsatz von Produktionsmitteln → maximaler Ertrag bei geringen Kosten\nExtensiv: Geringer Einsatz von Betriebsmitteln (z.B. extensive Weidewirtschaft)\nSubsistenzwirtschaft: Selbstversorgung ohne Marktorientierung und Arbeitsteilung, in reiner Form kaum noch vorhanden",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-12",
+      "frage": "Nenne fünf Wirtschaftsweisen in der Landwirtschaft.",
+      "antwort": "• Konventionell: maximale Effizienz, offenes System mit Stoffeintrag von außen (z.B. Futter)\n• Integriert: Gleichgewicht zwischen Ökologie und Ökonomie\n• Industrialisiert: spezialisierte, kapitalintensive Massenproduktion\n• Ökologisch: geschlossener Stoffkreislauf, strengere Vorschriften\n• Nachhaltig: effizient, ohne Ressourcen künftiger Generationen zu gefährden",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-13",
+      "frage": "Was ist Agrobusiness?",
+      "antwort": "Verflechtung aller drei Wirtschaftssektoren, vom Rohstofflieferanten bis zum Einzelhandel.\nBsp. Schwein: Futter, Dünger, Maschinen → Zucht → Mast → Schlachtung → Verarbeitung → Handel → Verbraucher\n→ Dazu kommen Dienstleistungen wie Tierarzt, Beratung und Banken.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-14",
+      "frage": "Auf welchen zwei Wegen lässt sich die Agrarproduktion steigern, und mit welchen Maßnahmen?",
+      "antwort": "Produktion steigern, zwei Wege:\n• Anbaufläche ausweiten: Rodung, Trockenlegung, Bewässerung, Neuland\n• Intensivieren: mehr Ertrag auf gleicher Fläche (heute entscheidend)\nMaßnahmen: Dünger, Pestizide, Hochertragssorten, Gentechnik, Mechanisierung, Spezialisierung, Kapital, Kooperationen",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-15",
+      "frage": "Was war die Grüne Revolution?",
+      "antwort": "Hochertragssorten, Dünger, Pestizide und Bewässerung gegen den Hunger → erfolgreich, aber mit ökologischen und sozialen Folgen",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-16",
+      "frage": "Warum sind Antibiotika in der Tierhaltung ein Problem?",
+      "antwort": "Problem: Dichter Viehbesatz → ganzer Bestand wird behandelt, auch gesunde Tiere → resistente Keime → Übertragung auf den Menschen (z.B. über Fleisch) → Medikamente wirken nicht mehr\nLösungen: Reserveantibiotika im Stall verbieten, Antibiotika verteuern",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-17",
+      "frage": "Transgen und CRISPR/Cas9 in der grünen Gentechnik: Was ist der Unterschied?",
+      "antwort": "Transgen: Artfremde Gene werden eingebaut.\nCRISPR/Cas9: DNA wird gezielt geschnitten, Gene werden eingefügt, entfernt oder ausgeschaltet.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-18",
+      "frage": "Pro und Kontra grüne Gentechnik?",
+      "antwort": "Pro:\n• Höhere Erträge, auch für Kleinbauern und in Ungunstgebieten\n• Resistenz gegen Trockenheit und Insekten, mehr Nährstoffe\n• Teilweise weniger Pflanzenschutzmittel nötig\nKontra:\n• Resistente \"Superunkräuter\" → mehr Herbizide\n• Unkontrollierte Ausbreitung in benachbarte Lebensräume\n• Folgen für den Menschen laut Buch nicht ausreichend untersucht",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-19",
+      "frage": "Wie ist grüne Gentechnik in Deutschland geregelt?",
+      "antwort": "In Deutschland seit 2012 kein kommerzieller Anbau, Lebensmittel ab 0,9 % Anteil kennzeichnungspflichtig\n→ Gentechnik allein löst das Hungerproblem nicht.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-landwirtschaft-20",
+      "frage": "Wie stark stiegen die Erträge durch Intensivierung (1950 bis 2020)?",
+      "antwort": "Weizen 2.580 → 7.880 kg/ha, Milch 2.480 → 8.457 kg pro Kuh und Jahr (1950 → 2020)",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

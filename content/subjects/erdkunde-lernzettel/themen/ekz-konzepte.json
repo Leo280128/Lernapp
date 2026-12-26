@@ -1,0 +1,380 @@
+{
+  "id": "ekz-konzepte",
+  "titel": "Konzepte der Raumplanung",
+  "bereich": "Raumplanung",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Zentrale Orte (Christaller, 1930er)"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/raumplanung-2.png"
+    },
+    {
+      "art": "text",
+      "text": "Zentraler Ort: Versorgt nicht nur die eigene Bevölkerung, sondern auch das Umland"
+    },
+    {
+      "art": "text",
+      "text": "Bedeutungsüberschuss: Angebot über den eigenen Bedarf hinaus"
+    },
+    {
+      "art": "text",
+      "text": "Warum Sechsecke? Keine Überlappung der Marktgebiete und keine Versorgungslücken"
+    },
+    {
+      "art": "text",
+      "text": "Annahmen: Gleichförmiger Raum, vollkommene Marktwirtschaft, Homo oeconomicus"
+    },
+    {
+      "art": "text",
+      "text": "Hierarchie: Höhere Stufen bieten immer auch das Angebot der niedrigeren"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Stufe",
+        "Einwohner",
+        "Schule",
+        "Gesundheit"
+      ],
+      "zeilen": [
+        [
+          "Oberzentrum",
+          "über 100.000",
+          "Universität, Hochschule",
+          "Spezialkliniken, Fachärzte"
+        ],
+        [
+          "Mittelzentrum",
+          "über 20.000",
+          "Gymnasium, Realschule, Berufsschule",
+          "Krankenhaus der Regelversorgung"
+        ],
+        [
+          "Unterzentrum",
+          "über 3.000",
+          "Grund- und Hauptschule",
+          "Allgemeinärzte"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Anwendung: Ausstattung erfassen → Engpässe erkennen → Infrastruktur durch Mittel erhalten oder schaffen"
+    },
+    {
+      "art": "text",
+      "text": "→ Entspricht dem Leitbild \"Daseinsvorsorge sichern\"."
+    },
+    {
+      "art": "text",
+      "text": "Kritik: Räume sind nie gleichförmig, Onlinehandel und Mobilität fehlen. Flächenhafte Förderung (\"Gießkanne\") ist bei schrumpfender Bevölkerung kaum bezahlbar."
+    },
+    {
+      "art": "h2",
+      "text": "Entwicklungsachsen"
+    },
+    {
+      "art": "text",
+      "text": "Idee: Verkehrs- und Kommunikationsbänder verbinden zentrale Orte"
+    },
+    {
+      "art": "text",
+      "text": "Hoffnung: Bessere Anbindung → Standortvorteile → Impulse für angrenzende Räume"
+    },
+    {
+      "art": "text",
+      "text": "→ Periphere Räume profitieren nur mit Haltepunkt (z.B. ICE Köln-Rhein/Main, Montabaur)."
+    },
+    {
+      "art": "h3",
+      "text": "BEISPIEL FOC MONTABAUR"
+    },
+    {
+      "art": "text",
+      "text": "Lage: Outlet Center direkt an ICE-Bahnhof und A3, Einzugsbereich 60 bis 90 Minuten Fahrzeit"
+    },
+    {
+      "art": "text",
+      "text": "Konflikt: Koblenz, Diez und Limburg klagten, da sie Kaufkraftverlust fürchteten"
+    },
+    {
+      "art": "text",
+      "text": "Urteil (2009): Klage abgewiesen, aber Verkaufsfläche auf 10.000 m² begrenzt"
+    },
+    {
+      "art": "text",
+      "text": "→ Benachbarte zentrale Orte dürfen nicht wesentlich geschwächt werden."
+    },
+    {
+      "art": "h2",
+      "text": "Wachstumspole"
+    },
+    {
+      "art": "text",
+      "text": "Grundlage: Polarisationstheorie, Wachstum verläuft räumlich ungleich und verstärkt sich selbst"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/raumplanung-3.png"
+    },
+    {
+      "art": "text",
+      "text": "Prinzip: Wenige starke Standorte konzentriert fördern"
+    },
+    {
+      "art": "text",
+      "text": "Spreadingeffekte: Entwicklung strahlt auf das Umland aus"
+    },
+    {
+      "art": "text",
+      "text": "Beispiele: Sonderwirtschaftszonen in China, Enterprise Zones in Großbritannien, GRW"
+    },
+    {
+      "art": "text",
+      "text": "Kritik: Statt Ausstrahlung droht Sogwirkung (Backwash-Effekte): Arbeitskräfte und Kapital wandern aus dem Umland ab → Disparitäten wachsen"
+    },
+    {
+      "art": "h2",
+      "text": "Metropolregionen"
+    },
+    {
+      "art": "text",
+      "text": "Prinzip: \"Stärken stärken\", entspricht dem Leitbild \"Wettbewerbsfähigkeit stärken\""
+    },
+    {
+      "art": "text",
+      "text": "Definition: Gebiete, deren Funktionen über nationale Grenzen ausstrahlen, Motoren der Entwicklung"
+    },
+    {
+      "art": "text",
+      "text": "→ Elf in Deutschland (z.B. Rhein-Neckar, Frankfurt Rhein-Main), dazu Grenzregionen im Westen"
+    },
+    {
+      "art": "h2",
+      "text": "Endogene Regionalentwicklung"
+    },
+    {
+      "art": "text",
+      "text": "Prinzip: Alternative zur Förderung von Wachstumsregionen, nutzt eigene Stärken peripherer Räume (Ausstattung, Lage)"
+    },
+    {
+      "art": "text",
+      "text": "Regionales Standortmarketing: Ganze Region gemeinsam vermarkten"
+    },
+    {
+      "art": "text",
+      "text": "→ Image, Logo und regionale Identität, Bürger werden früh beteiligt"
+    },
+    {
+      "art": "h2",
+      "text": "Vorranggebiete"
+    },
+    {
+      "art": "text",
+      "text": "Teilräume, in denen eine bestimmte Nutzung ausdrücklich Vorrang hat."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Landwirtschaft und nachwachsende Rohstoffe (gute Böden)",
+        "Erholung und Tourismus (Küste, Gebirge)",
+        "Ökologischer Ausgleich (Schutzgebiete)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "SCHUTZSTATUS"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Stark: Naturschutzgebiet, Nationalpark",
+        "Mittel: Landschaftsschutzgebiet, Biosphärenreservat (Kulturlandschaft erhalten)",
+        "Schwach: Naturpark (Erholung überwiegt)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Konzepte im Vergleich"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Konzept",
+        "Prinzip",
+        "Leitbild"
+      ],
+      "zeilen": [
+        [
+          "Zentrale Orte",
+          "Ausgleich",
+          "Daseinsvorsorge sichern"
+        ],
+        [
+          "Wachstumspole, Metropolregionen",
+          "Wachstum",
+          "Wettbewerbsfähigkeit stärken"
+        ],
+        [
+          "Endogene Entwicklung",
+          "Eigene Stärken",
+          "Zwischen Ausgleich und Wachstum"
+        ],
+        [
+          "Vorranggebiete",
+          "Stabilität",
+          "Raumnutzungen steuern und nachhaltig entwickeln"
+        ]
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-konzepte-01",
+      "frage": "Was ist ein zentraler Ort, und was heißt Bedeutungsüberschuss?",
+      "antwort": "Zentraler Ort: Versorgt nicht nur die eigene Bevölkerung, sondern auch das Umland\nBedeutungsüberschuss: Angebot über den eigenen Bedarf hinaus",
+      "bild": "ek-lernzettel/raumplanung-2.png",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-02",
+      "frage": "Warum Sechsecke bei Christaller, und welche Annahmen macht das Modell?",
+      "antwort": "Warum Sechsecke? Keine Überlappung der Marktgebiete und keine Versorgungslücken\nAnnahmen: Gleichförmiger Raum, vollkommene Marktwirtschaft, Homo oeconomicus",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-03",
+      "frage": "Was unterscheidet Ober-, Mittel- und Unterzentrum?",
+      "antwort": "Hierarchie: Höhere Stufen bieten immer auch das Angebot der niedrigeren\nOberzentrum:\n• Einwohner: über 100.000\n• Schule: Universität, Hochschule\n• Gesundheit: Spezialkliniken, Fachärzte\n\nMittelzentrum:\n• Einwohner: über 20.000\n• Schule: Gymnasium, Realschule, Berufsschule\n• Gesundheit: Krankenhaus der Regelversorgung\n\nUnterzentrum:\n• Einwohner: über 3.000\n• Schule: Grund- und Hauptschule\n• Gesundheit: Allgemeinärzte",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-04",
+      "frage": "Wie wird das Konzept der zentralen Orte angewendet?",
+      "antwort": "Ausstattung erfassen → Engpässe erkennen → Infrastruktur durch Mittel erhalten oder schaffen\n→ Entspricht dem Leitbild \"Daseinsvorsorge sichern\".",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-05",
+      "frage": "Kritik am Konzept der zentralen Orte?",
+      "antwort": "Räume sind nie gleichförmig, Onlinehandel und Mobilität fehlen. Flächenhafte Förderung (\"Gießkanne\") ist bei schrumpfender Bevölkerung kaum bezahlbar.",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-06",
+      "frage": "Was ist die Idee der Entwicklungsachsen, und wer profitiert?",
+      "antwort": "Idee: Verkehrs- und Kommunikationsbänder verbinden zentrale Orte\nHoffnung: Bessere Anbindung → Standortvorteile → Impulse für angrenzende Räume\n→ Periphere Räume profitieren nur mit Haltepunkt (z.B. ICE Köln-Rhein/Main, Montabaur).",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-07",
+      "frage": "Beispiel FOC Montabaur: Lage, Konflikt, Urteil?",
+      "antwort": "Lage: Outlet Center direkt an ICE-Bahnhof und A3, Einzugsbereich 60 bis 90 Minuten Fahrzeit\nKonflikt: Koblenz, Diez und Limburg klagten, da sie Kaufkraftverlust fürchteten\nUrteil (2009): Klage abgewiesen, aber Verkaufsfläche auf 10.000 m² begrenzt\n→ Benachbarte zentrale Orte dürfen nicht wesentlich geschwächt werden.",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-08",
+      "frage": "Erkläre das Konzept der Wachstumspole.",
+      "antwort": "Grundlage: Polarisationstheorie, Wachstum verläuft räumlich ungleich und verstärkt sich selbst\nPrinzip: Wenige starke Standorte konzentriert fördern\nBeispiele: Sonderwirtschaftszonen in China, Enterprise Zones in Großbritannien, GRW",
+      "bild": "ek-lernzettel/raumplanung-3.png",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-09",
+      "frage": "Spreading- und Backwash-Effekte: Was ist der Unterschied?",
+      "antwort": "Spreadingeffekte: Entwicklung strahlt auf das Umland aus\nKritik: Statt Ausstrahlung droht Sogwirkung (Backwash-Effekte): Arbeitskräfte und Kapital wandern aus dem Umland ab → Disparitäten wachsen",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-10",
+      "frage": "Was sind Metropolregionen, und welches Prinzip steckt dahinter?",
+      "antwort": "Prinzip: \"Stärken stärken\", entspricht dem Leitbild \"Wettbewerbsfähigkeit stärken\"\nDefinition: Gebiete, deren Funktionen über nationale Grenzen ausstrahlen, Motoren der Entwicklung\n→ Elf in Deutschland (z.B. Rhein-Neckar, Frankfurt Rhein-Main), dazu Grenzregionen im Westen",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-11",
+      "frage": "Was ist endogene Regionalentwicklung?",
+      "antwort": "Prinzip: Alternative zur Förderung von Wachstumsregionen, nutzt eigene Stärken peripherer Räume (Ausstattung, Lage)\nRegionales Standortmarketing: Ganze Region gemeinsam vermarkten\n→ Image, Logo und regionale Identität, Bürger werden früh beteiligt",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-12",
+      "frage": "Was sind Vorranggebiete?",
+      "antwort": "Teilräume, in denen eine bestimmte Nutzung ausdrücklich Vorrang hat.\n• Landwirtschaft und nachwachsende Rohstoffe (gute Böden)\n• Erholung und Tourismus (Küste, Gebirge)\n• Ökologischer Ausgleich (Schutzgebiete)",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-13",
+      "frage": "Ordne Schutzgebiete nach der Stärke ihres Schutzstatus.",
+      "antwort": "• Stark: Naturschutzgebiet, Nationalpark\n• Mittel: Landschaftsschutzgebiet, Biosphärenreservat (Kulturlandschaft erhalten)\n• Schwach: Naturpark (Erholung überwiegt)",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-konzepte-14",
+      "frage": "Welches Konzept gehört zu welchem Prinzip und Leitbild?",
+      "antwort": "Zentrale Orte:\n• Prinzip: Ausgleich\n• Leitbild: Daseinsvorsorge sichern\n\nWachstumspole, Metropolregionen:\n• Prinzip: Wachstum\n• Leitbild: Wettbewerbsfähigkeit stärken\n\nEndogene Entwicklung:\n• Prinzip: Eigene Stärken\n• Leitbild: Zwischen Ausgleich und Wachstum\n\nVorranggebiete:\n• Prinzip: Stabilität\n• Leitbild: Raumnutzungen steuern und nachhaltig entwickeln",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,271 @@
+{
+  "id": "ekz-tertiaer",
+  "titel": "Tertiärer Sektor",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Arten von Dienstleistungen"
+    },
+    {
+      "art": "text",
+      "text": "Personenbezogen: Für Einzelpersonen (Friseur, Arzt, Schule)"
+    },
+    {
+      "art": "text",
+      "text": "Unternehmensorientiert: Für Firmen (Werbung, Beratung, Sicherheit), wächst stärker"
+    },
+    {
+      "art": "h2",
+      "text": "Ursachen der Tertiärisierung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Wirtschaftswachstum: Industrie braucht mehr Dienstleistungen",
+        "Outsourcing: teils nur statistische Verschiebung",
+        "Innovation: kürzere Produktlebenszyklen → mehr Forschung und Beratung",
+        "Globalisierung: mehr Logistik und spezialisierte Beratung",
+        "Wohlstand: Nachfrage nach Freizeit, Bildung, Gesundheit",
+        "Demographie: kleine Haushalte und Alterung → Betreuung und Pflege"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Digitalisierung"
+    },
+    {
+      "art": "text",
+      "text": "Folgen: Routineberufe fallen weg, kreative und soziale Berufe bleiben gefragt. Dienste werden standortunabhängig (z.B. Callcenter in Indien)."
+    },
+    {
+      "art": "text",
+      "text": "Crowdsourcing: Einzelne Aufgaben werden online ausgeschrieben → flexibel, aber kaum abgesichert"
+    },
+    {
+      "art": "text",
+      "text": "Homeoffice: Mehr Freiheit, aber ständige Erreichbarkeit"
+    },
+    {
+      "art": "text",
+      "text": "Niedriglohn: V.a. bei einfachen Diensten (Gastronomie, Handel), Frauen besonders betroffen"
+    },
+    {
+      "art": "h2",
+      "text": "Standorte von Dienstleistern"
+    },
+    {
+      "art": "h3",
+      "text": "PERSONENBEZOGEN"
+    },
+    {
+      "art": "text",
+      "text": "Entscheidend: Nähe zum Kunden, Erreichbarkeit, Passantenfrequenz, Kaufkraft, Image, Bodenpreis"
+    },
+    {
+      "art": "text",
+      "text": "→ Je spezieller das Angebot, desto größer der Einzugsbereich und desto zentraler der Standort."
+    },
+    {
+      "art": "text",
+      "text": "Konkurrenzanziehung: Ähnliche Läden locken zusammen mehr Kunden an (z.B. Boutiquen)"
+    },
+    {
+      "art": "h3",
+      "text": "UNTERNEHMENSORIENTIERT"
+    },
+    {
+      "art": "text",
+      "text": "Entscheidend: Verkehrsanbindung, Fachkräfte, Kommunikationsnetz, Image, Face-to-Face-Kontakte"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Urbanisation Economies: Vorteile der Großstadt (Nahverkehr, Hotels, Dienstleister)",
+        "Localisation Economies: Vorteile durch Nähe zur gleichen Branche (Kontakte, Personal, Synergien)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "STANDORTMUSTER"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Unterzentrum: täglicher Bedarf (Supermarkt, Friseur, Post)",
+        "Mittelzentrum: mittelfristiger Bedarf, Bildung, Gesundheit",
+        "Oberzentrum: alle Dienste, auch unternehmensorientierte",
+        "Global City: Konzernzentralen, Banken, internationale Organisationen"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Einzelhandel im Wandel"
+    },
+    {
+      "art": "text",
+      "text": "Trend: Vom Bedienungsladen zu Selbstbedienung, größeren Flächen und wenigen großen Unternehmen"
+    },
+    {
+      "art": "text",
+      "text": "Filialisierung: Ketten mit einheitlichem Sortiment und zentraler Werbung sind billiger → verdrängen inhabergeführte Läden"
+    },
+    {
+      "art": "text",
+      "text": "Grüne Wiese: Discounter und Fachmärkte am Stadtrand (billiger Boden, Parkplätze, Auto, Suburbanisierung)"
+    },
+    {
+      "art": "text",
+      "text": "Shopping Mall: Einheitlich geplant und gemanagt, Einkauf als Erlebnis"
+    },
+    {
+      "art": "text",
+      "text": "Onlinehandel: Durch Corona verstärkt → Leerstand, v.a. in Mittel- und Unterzentren"
+    },
+    {
+      "art": "text",
+      "text": "Chancen: Online und Laden verbinden, Innenstadt für Wohnen, Kultur und Bildung nutzen"
+    },
+    {
+      "art": "h2",
+      "text": "Global Cities"
+    },
+    {
+      "art": "text",
+      "text": "Knotenpunkte der Weltwirtschaft mit Kommandofunktion: Global Player, Finanzen, hochwertige Dienste."
+    },
+    {
+      "art": "text",
+      "text": "Warum Konzentration? Vertrauliche Informationen, persönliche Kontakte, Infrastruktur"
+    },
+    {
+      "art": "text",
+      "text": "Modell nach Bronger: Acht Indikatoren aus Wirtschaft, Finanzen, Handel und Verkehr, Internationalität (max. 800 Punkte)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Über 300 Punkte: Global City (2012: New York, Tokio, Paris, Perlflussdelta mit Hongkong, London, Peking)",
+        "100 bis 300 Punkte: teilweise globale Kommandofunktion (z.B. Frankfurt)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Folgen: Wachsende Finanzviertel, hohe Mieten, Verdrängung von Normalverdienern"
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-tertiaer-01",
+      "frage": "Personenbezogene und unternehmensorientierte Dienstleistungen?",
+      "antwort": "Personenbezogen: Für Einzelpersonen (Friseur, Arzt, Schule)\nUnternehmensorientiert: Für Firmen (Werbung, Beratung, Sicherheit), wächst stärker",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tertiaer-02",
+      "frage": "Ursachen der Tertiärisierung?",
+      "antwort": "• Wirtschaftswachstum: Industrie braucht mehr Dienstleistungen\n• Outsourcing: teils nur statistische Verschiebung\n• Innovation: kürzere Produktlebenszyklen → mehr Forschung und Beratung\n• Globalisierung: mehr Logistik und spezialisierte Beratung\n• Wohlstand: Nachfrage nach Freizeit, Bildung, Gesundheit\n• Demographie: kleine Haushalte und Alterung → Betreuung und Pflege",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tertiaer-03",
+      "frage": "Wie verändert die Digitalisierung die Dienstleistungen?",
+      "antwort": "Folgen: Routineberufe fallen weg, kreative und soziale Berufe bleiben gefragt. Dienste werden standortunabhängig (z.B. Callcenter in Indien).\nCrowdsourcing: Einzelne Aufgaben werden online ausgeschrieben → flexibel, aber kaum abgesichert\nHomeoffice: Mehr Freiheit, aber ständige Erreichbarkeit\nNiedriglohn: V.a. bei einfachen Diensten (Gastronomie, Handel), Frauen besonders betroffen",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tertiaer-04",
+      "frage": "Welche Standortfaktoren zählen für personenbezogene Dienstleister?",
+      "antwort": "Entscheidend: Nähe zum Kunden, Erreichbarkeit, Passantenfrequenz, Kaufkraft, Image, Bodenpreis\n→ Je spezieller das Angebot, desto größer der Einzugsbereich und desto zentraler der Standort.\nKonkurrenzanziehung: Ähnliche Läden locken zusammen mehr Kunden an (z.B. Boutiquen)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tertiaer-05",
+      "frage": "Welche Standortfaktoren zählen für unternehmensorientierte Dienstleister?",
+      "antwort": "Verkehrsanbindung, Fachkräfte, Kommunikationsnetz, Image, Face-to-Face-Kontakte",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tertiaer-06",
+      "frage": "Urbanisation Economies und Localisation Economies?",
+      "antwort": "• Urbanisation Economies: Vorteile der Großstadt (Nahverkehr, Hotels, Dienstleister)\n• Localisation Economies: Vorteile durch Nähe zur gleichen Branche (Kontakte, Personal, Synergien)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tertiaer-07",
+      "frage": "Welche Dienste gibt es in Unter-, Mittel-, Oberzentrum und Global City?",
+      "antwort": "• Unterzentrum: täglicher Bedarf (Supermarkt, Friseur, Post)\n• Mittelzentrum: mittelfristiger Bedarf, Bildung, Gesundheit\n• Oberzentrum: alle Dienste, auch unternehmensorientierte\n• Global City: Konzernzentralen, Banken, internationale Organisationen",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tertiaer-08",
+      "frage": "Wie wandelt sich der Einzelhandel?",
+      "antwort": "Trend: Vom Bedienungsladen zu Selbstbedienung, größeren Flächen und wenigen großen Unternehmen\nFilialisierung: Ketten mit einheitlichem Sortiment und zentraler Werbung sind billiger → verdrängen inhabergeführte Läden\nGrüne Wiese: Discounter und Fachmärkte am Stadtrand (billiger Boden, Parkplätze, Auto, Suburbanisierung)\nOnlinehandel: Durch Corona verstärkt → Leerstand, v.a. in Mittel- und Unterzentren\nChancen: Online und Laden verbinden, Innenstadt für Wohnen, Kultur und Bildung nutzen",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tertiaer-09",
+      "frage": "Was sind Global Cities, und warum konzentriert sich dort so viel?",
+      "antwort": "Knotenpunkte der Weltwirtschaft mit Kommandofunktion: Global Player, Finanzen, hochwertige Dienste.\nWarum Konzentration? Vertrauliche Informationen, persönliche Kontakte, Infrastruktur",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tertiaer-10",
+      "frage": "Wie misst Bronger Global Cities?",
+      "antwort": "Acht Indikatoren aus Wirtschaft, Finanzen, Handel und Verkehr, Internationalität (max. 800 Punkte)\n• Über 300 Punkte: Global City (2012: New York, Tokio, Paris, Perlflussdelta mit Hongkong, London, Peking)\n• 100 bis 300 Punkte: teilweise globale Kommandofunktion (z.B. Frankfurt)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tertiaer-11",
+      "frage": "Was ist eine Shopping Mall, und welche Folgen haben Global Cities für Bewohner?",
+      "antwort": "Shopping Mall: Einheitlich geplant und gemanagt, Einkauf als Erlebnis\nFolgen: Wachsende Finanzviertel, hohe Mieten, Verdrängung von Normalverdienern",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

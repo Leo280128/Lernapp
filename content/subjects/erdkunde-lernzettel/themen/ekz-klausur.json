@@ -1,0 +1,33 @@
+{
+  "id": "ekz-klausur",
+  "titel": "Klausur-Check",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Typische Aufgaben"
+    },
+    {
+      "art": "text",
+      "text": "Keine Vorhersage: Hierzu stellt das Buch selbst Aufgaben."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Städtewachstum im Globalen Süden: Gründe für das starke Wachstum erläutern",
+        "Primacy: demographische Primacy untersuchen, Folgen für Disparitäten darstellen",
+        "Megastädte: Chancen und Risiken beurteilen",
+        "Stadt und Land: geographischen Stadtbegriff beurteilen, Funktionen von Stadt und Land gegenüberstellen",
+        "Deutsche Stadt: nach Epochen gliedern, Daseinsgrundfunktionen zuordnen",
+        "Kulturraum-Modelle: Stadtkarte analysieren und mit dem Modell vergleichen, Kolonialstadt und mittelalterliche Stadt vergleichen",
+        "Nordamerika: Veränderung des Dichtegradienten erklären",
+        "City: Entwicklung von Bodenpreisen und Einwohnern erklären",
+        "Segregation, Gentrifizierung: Wirkungsschema erstellen, Verlauf erläutern, beide vergleichen",
+        "Stadt-Umland: Großwohnsiedlung analysieren, Bevölkerungsentwicklung der Stadtregion erklären"
+      ]
+    }
+  ],
+  "karten": [],
+  "aufgaben": []
+}

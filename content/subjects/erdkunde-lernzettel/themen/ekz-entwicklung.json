@@ -1,0 +1,144 @@
+{
+  "id": "ekz-entwicklung",
+  "titel": "Stadtentwicklung in Mitteleuropa",
+  "bereich": "Stadt und Land",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "text",
+      "text": "Städte wachsen wie ein Baumstamm in Ringen um ihren Kern. Jede Epoche hinterlässt eigene Spuren im Grundriss."
+    },
+    {
+      "art": "h2",
+      "text": "Standortfaktoren der Stadtgründung (S. 342)"
+    },
+    {
+      "art": "text",
+      "text": "Lagebedingt: Fruchtbares Land, Furt, geschützte Bucht als Hafen, Rohstoffe"
+    },
+    {
+      "art": "text",
+      "text": "Funktional: Kreuzung von Handelswegen, Übergang Flachland/Bergland, Umschlag Wasser/Land, Tagesetappe an Fernhandelsstraßen, Sitz von Feudalherren (Burg, Kloster)"
+    },
+    {
+      "art": "h2",
+      "text": "Phasen der Stadtentwicklung (S. 342 bis 343)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Römerzeit: erste Städte am Limes (Köln, Trier, Regensburg)",
+        "Mittelalter: die meisten Städte als Neugründungen, Gipfel um 1300 (S. 343, M1)",
+        "Industrialisierung: Hauptphase der Verstädterung, Mietskasernen für zugewanderte Fabrikarbeiter",
+        "Nach 1945: kaum Neugründungen, Wachstum ins Umland durch Einfamilienhäuser und Großwohnanlagen (Suburbanisierung), möglich durch Bahn und Auto"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Modell (S. 343, M2, ansehen): Urbanisierung = Kernstadt wächst auf Kosten des Umlands. Suburbanisierung = Umland wächst auf Kosten der Kernstadt."
+    },
+    {
+      "art": "h2",
+      "text": "Stadtbauepochen erkennen (S. 344, M4, ansehen)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Römerzeit: rechteckiger Grundriss, Straßenraster mit Achsen Nord-Süd und Ost-West, Forum, Mauer mit Toren",
+        "Mittelalter (8. bis 15. Jh.): enge, verwinkelte Gassen, Marktplatz, Rathaus, Kirche, meist ovale Mauer mit Graben",
+        "Frühe Neuzeit (17./18. Jh.): geometrische Achsen auf Schloss oder Residenz, Gärten, sternförmige Festungswerke",
+        "Industrialisierung (19. Jh.): Bahnhof, Fabriken, Rasterstraßen, Mietskasernen mit Hinterhöfen, Villenviertel",
+        "Moderne (20./21. Jh.): Sackgassen, lockere Bebauung, viel Grün, Großwohnsiedlungen, Trennung von Wohnen, Arbeiten und Einkaufen"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Modell der deutschen Stadt (S. 345, M5, ansehen)"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/stadt-1.png"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Mittelalterlicher Kern (Markt, Kirche, Rathaus): heute City, Altstadtviertel saniert, teils gentrifiziert",
+        "Frühere Wehranlage: heute Ringstraße und Grüngürtel",
+        "Industrialisierung: Bahnhof, Bahntrasse, Industrie, Arbeiterviertel, die Bahn wirkt als Trennlinie",
+        "Gegenwart: Wohngebiete mit sozialer Segregation, Umgehungsstraße, Einkaufszentren und Gewerbeparks am Rand"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Anwendung Münster (S. 345, M6, ansehen): Altstadt mit Dom (Mittelalter) → grüner Ring auf der früheren Befestigung → Schloss mit Garten im Westen (Frühe Neuzeit) → Bahntrasse im Osten (Industrialisierung) → äußere Stadtteile"
+    },
+    {
+      "art": "text",
+      "text": "→ Typische Aufgabe: nach Epochen gliedern und Daseinsgrundfunktionen zuordnen"
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-entwicklung-01",
+      "frage": "Welche Standortfaktoren spielten bei der Stadtgründung eine Rolle?",
+      "antwort": "Lagebedingt: Fruchtbares Land, Furt, geschützte Bucht als Hafen, Rohstoffe\nFunktional: Kreuzung von Handelswegen, Übergang Flachland/Bergland, Umschlag Wasser/Land, Tagesetappe an Fernhandelsstraßen, Sitz von Feudalherren (Burg, Kloster)",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-entwicklung-02",
+      "frage": "Nenne die Phasen der Stadtentwicklung in Mitteleuropa.",
+      "antwort": "• Römerzeit: erste Städte am Limes (Köln, Trier, Regensburg)\n• Mittelalter: die meisten Städte als Neugründungen, Gipfel um 1300 (S. 343, M1)\n• Industrialisierung: Hauptphase der Verstädterung, Mietskasernen für zugewanderte Fabrikarbeiter\n• Nach 1945: kaum Neugründungen, Wachstum ins Umland durch Einfamilienhäuser und Großwohnanlagen (Suburbanisierung), möglich durch Bahn und Auto",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-entwicklung-03",
+      "frage": "Woran erkennt man die Stadtbauepochen im Grundriss?",
+      "antwort": "• Römerzeit: rechteckiger Grundriss, Straßenraster mit Achsen Nord-Süd und Ost-West, Forum, Mauer mit Toren\n• Mittelalter (8. bis 15. Jh.): enge, verwinkelte Gassen, Marktplatz, Rathaus, Kirche, meist ovale Mauer mit Graben\n• Frühe Neuzeit (17./18. Jh.): geometrische Achsen auf Schloss oder Residenz, Gärten, sternförmige Festungswerke\n• Industrialisierung (19. Jh.): Bahnhof, Fabriken, Rasterstraßen, Mietskasernen mit Hinterhöfen, Villenviertel\n• Moderne (20./21. Jh.): Sackgassen, lockere Bebauung, viel Grün, Großwohnsiedlungen, Trennung von Wohnen, Arbeiten und Einkaufen",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-entwicklung-04",
+      "frage": "Beschreibe das Modell der deutschen Stadt.",
+      "antwort": "• Mittelalterlicher Kern (Markt, Kirche, Rathaus): heute City, Altstadtviertel saniert, teils gentrifiziert\n• Frühere Wehranlage: heute Ringstraße und Grüngürtel\n• Industrialisierung: Bahnhof, Bahntrasse, Industrie, Arbeiterviertel, die Bahn wirkt als Trennlinie\n• Gegenwart: Wohngebiete mit sozialer Segregation, Umgehungsstraße, Einkaufszentren und Gewerbeparks am Rand",
+      "bild": "ek-lernzettel/stadt-1.png",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-entwicklung-05",
+      "frage": "Wie lässt sich Münster nach Epochen gliedern?",
+      "antwort": "Altstadt mit Dom (Mittelalter) → grüner Ring auf der früheren Befestigung → Schloss mit Garten im Westen (Frühe Neuzeit) → Bahntrasse im Osten (Industrialisierung) → äußere Stadtteile\n→ Typische Aufgabe: nach Epochen gliedern und Daseinsgrundfunktionen zuordnen",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-entwicklung-06",
+      "frage": "Welches Bild beschreibt das Wachstum mitteleuropäischer Städte?",
+      "antwort": "Städte wachsen wie ein Baumstamm in Ringen um ihren Kern. Jede Epoche hinterlässt eigene Spuren im Grundriss.",
+      "quelle": "EK Abi Stadt und Land (Lernzettel)",
+      "tags": [
+        "Stadt und Land",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

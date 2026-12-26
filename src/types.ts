@@ -80,6 +80,13 @@ export interface Lehrplan {
   hinweise?: string[]
 }
 
+/** Ein Baustein eines Lernzettels, in der Reihenfolge des Originals. */
+export type LernzettelBlock =
+  | { art: 'h2' | 'h3' | 'text'; text: string }
+  | { art: 'liste'; punkte: string[] }
+  | { art: 'tabelle'; kopf: string[]; zeilen: string[][] }
+  | { art: 'bild'; bild: string }
+
 export interface Thema {
   id: string
   titel: string
@@ -88,6 +95,8 @@ export interface Thema {
   /** Einführungsphase: nur zum Wiederholen, standardmäßig nicht ausgewählt. */
   grundlagen?: boolean
   lehrplan?: Lehrplan
+  /** Lernzettel zum Lesen; steht dann als erster Reiter vor den Karten. */
+  lernzettel?: LernzettelBlock[]
   karten: Karte[]
   aufgaben: Aufgabe[]
   versuche?: Versuch[]

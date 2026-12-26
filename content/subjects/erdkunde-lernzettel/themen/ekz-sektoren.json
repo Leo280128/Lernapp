@@ -1,0 +1,188 @@
+{
+  "id": "ekz-sektoren",
+  "titel": "Wirtschaftssektoren",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Sektorale Gliederung"
+    },
+    {
+      "art": "text",
+      "text": "Primärer Sektor: Urproduktion (Land- und Forstwirtschaft, Fischerei, Bergbau ohne Aufbereitung)"
+    },
+    {
+      "art": "text",
+      "text": "Sekundärer Sektor: Güterproduktion (Industrie, Baugewerbe, Energieversorgung)"
+    },
+    {
+      "art": "text",
+      "text": "Tertiärer Sektor: Dienstleistungen (Handel, Verkehr, Bildung, Gesundheit)"
+    },
+    {
+      "art": "text",
+      "text": "Quartärer Sektor: Hochwertige Dienstleistungen, v.a. Forschung und Entwicklung (oft zum tertiären Sektor gezählt)"
+    },
+    {
+      "art": "h2",
+      "text": "Sektorenmodell nach Fourastié (1954)"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/wirtschaft-1.png"
+    },
+    {
+      "art": "text",
+      "text": "Kernaussage: Der Schwerpunkt der Beschäftigung verschiebt sich vom primären über den sekundären zum tertiären Sektor."
+    },
+    {
+      "art": "text",
+      "text": "Ursachen:"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Mechanisierung und Automatisierung steigern die Produktivität → Arbeitskräfte werden frei",
+        "Höheres Einkommen und mehr Freizeit → mehr Nachfrage nach Dienstleistungen",
+        "Mehr Arbeitsteilung → mehr Koordination nötig"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Kritik: Auch Dienstleistungen lassen sich rationalisieren (z.B. Online-Banking). Viele Länder des Globalen Südens überspringen die Industriephase, informelle Arbeit fehlt im Modell."
+    },
+    {
+      "art": "h2",
+      "text": "Wirtschaftlicher Strukturwandel"
+    },
+    {
+      "art": "text",
+      "text": "Langfristige Verschiebung von Bedeutung und Anteil der Sektoren, keine kurzfristige Konjunkturschwankung."
+    },
+    {
+      "art": "text",
+      "text": "Ursachen: Veränderte Nachfrage, Innovationen, Preise, internationale Arbeitsteilung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Sektoral: Agrar- → Industrie- → Dienstleistungsgesellschaft (Tertiärisierung)",
+        "Intrasektoral: Wandel innerhalb eines Sektors (z.B. Maschinen ersetzen schwere Arbeit)",
+        "Regional: Folge des sektoralen Wandels in einer Region (z.B. Ruhrgebiet)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Deutschland (2021): Beschäftigte primär 1,1 %, sekundär 23,8 %, tertiär 74,9 %"
+    },
+    {
+      "art": "h2",
+      "text": "Informelle Wirtschaft"
+    },
+    {
+      "art": "text",
+      "text": "Tätigkeiten ohne geregeltes Arbeitsverhältnis, ohne Steuern und ohne arbeitsrechtliche Sicherung, statistisch nicht erfasst."
+    },
+    {
+      "art": "text",
+      "text": "Beispiele: Schwarzarbeit, Schmuggel, Straßenverkauf, Nachbarschaftshilfe, Subsistenz"
+    },
+    {
+      "art": "text",
+      "text": "Industrieländer: Meist Nebenerwerb (Deutschland: ca. 16 % des BNE)"
+    },
+    {
+      "art": "text",
+      "text": "Globaler Süden: Überlebenswirtschaft, in einigen Ländern ca. 50 % des BNE"
+    },
+    {
+      "art": "text",
+      "text": "→ BIP und BNE sind für Ländervergleiche nur begrenzt aussagekräftig."
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-sektoren-01",
+      "frage": "Nenne die vier Wirtschaftssektoren mit Beispielen.",
+      "antwort": "Primärer Sektor: Urproduktion (Land- und Forstwirtschaft, Fischerei, Bergbau ohne Aufbereitung)\nSekundärer Sektor: Güterproduktion (Industrie, Baugewerbe, Energieversorgung)\nTertiärer Sektor: Dienstleistungen (Handel, Verkehr, Bildung, Gesundheit)\nQuartärer Sektor: Hochwertige Dienstleistungen, v.a. Forschung und Entwicklung (oft zum tertiären Sektor gezählt)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-sektoren-02",
+      "frage": "Kernaussage und Ursachen im Sektorenmodell nach Fourastié?",
+      "antwort": "Kernaussage: Der Schwerpunkt der Beschäftigung verschiebt sich vom primären über den sekundären zum tertiären Sektor.\nUrsachen:\n• Mechanisierung und Automatisierung steigern die Produktivität → Arbeitskräfte werden frei\n• Höheres Einkommen und mehr Freizeit → mehr Nachfrage nach Dienstleistungen\n• Mehr Arbeitsteilung → mehr Koordination nötig",
+      "bild": "ek-lernzettel/wirtschaft-1.png",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-sektoren-03",
+      "frage": "Kritik am Sektorenmodell nach Fourastié?",
+      "antwort": "Auch Dienstleistungen lassen sich rationalisieren (z.B. Online-Banking). Viele Länder des Globalen Südens überspringen die Industriephase, informelle Arbeit fehlt im Modell.",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-sektoren-04",
+      "frage": "Was ist wirtschaftlicher Strukturwandel, und was löst ihn aus?",
+      "antwort": "Langfristige Verschiebung von Bedeutung und Anteil der Sektoren, keine kurzfristige Konjunkturschwankung.\nUrsachen: Veränderte Nachfrage, Innovationen, Preise, internationale Arbeitsteilung",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-sektoren-05",
+      "frage": "Sektoraler, intrasektoraler und regionaler Strukturwandel?",
+      "antwort": "• Sektoral: Agrar- → Industrie- → Dienstleistungsgesellschaft (Tertiärisierung)\n• Intrasektoral: Wandel innerhalb eines Sektors (z.B. Maschinen ersetzen schwere Arbeit)\n• Regional: Folge des sektoralen Wandels in einer Region (z.B. Ruhrgebiet)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-sektoren-06",
+      "frage": "Wie verteilen sich die Beschäftigten in Deutschland auf die Sektoren (2021)?",
+      "antwort": "Beschäftigte primär 1,1 %, sekundär 23,8 %, tertiär 74,9 %",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-sektoren-07",
+      "frage": "Was ist informelle Wirtschaft?",
+      "antwort": "Tätigkeiten ohne geregeltes Arbeitsverhältnis, ohne Steuern und ohne arbeitsrechtliche Sicherung, statistisch nicht erfasst.\nBeispiele: Schwarzarbeit, Schmuggel, Straßenverkauf, Nachbarschaftshilfe, Subsistenz",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-sektoren-08",
+      "frage": "Welche Bedeutung hat informelle Wirtschaft in Industrieländern und im Globalen Süden?",
+      "antwort": "Industrieländer: Meist Nebenerwerb (Deutschland: ca. 16 % des BNE)\nGlobaler Süden: Überlebenswirtschaft, in einigen Ländern ca. 50 % des BNE\n→ BIP und BNE sind für Ländervergleiche nur begrenzt aussagekräftig.",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

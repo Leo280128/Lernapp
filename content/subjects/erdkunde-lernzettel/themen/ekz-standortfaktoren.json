@@ -1,0 +1,194 @@
+{
+  "id": "ekz-standortfaktoren",
+  "titel": "Standortfaktoren",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Industriestandorttheorie nach Weber (1909)"
+    },
+    {
+      "art": "text",
+      "text": "Kernaussage: Der optimale Standort liegt am Transportkostenminimalpunkt."
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/wirtschaft-2.png"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Reingewichtsmaterial: geht ganz ins Produkt ein (z.B. Garn)",
+        "Teilgewichtsverlustmaterial: geht teilweise ein (z.B. Erz)",
+        "Totalgewichtsverlustmaterial: geht nicht ein (z.B. Kohle als Energieträger)",
+        "Ubiquitäten: überall vorhanden, ohne Einfluss (Wasser, Luft)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Je mehr Gewichtsverlust, desto näher am Rohstoff. Je weniger, desto näher am Absatzmarkt."
+    },
+    {
+      "art": "text",
+      "text": "Abweichung: Wenn niedrige Arbeitskosten oder Agglomerationsvorteile die höheren Transportkosten ausgleichen"
+    },
+    {
+      "art": "text",
+      "text": "Kritik: Transport ist heute billig, weiche Faktoren, Politik und Umwelt fehlen."
+    },
+    {
+      "art": "h2",
+      "text": "Harte und weiche Standortfaktoren"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Hart (messbar, in der Bilanz)",
+        "Weich (subjektiv, indirekt)"
+      ],
+      "zeilen": [
+        [
+          "Rohstoffe, Energiekosten",
+          "Image, Wirtschaftsklima"
+        ],
+        [
+          "Flächen, Bodenpreise",
+          "Wohnqualität, Umwelt"
+        ],
+        [
+          "Verkehr, Infrastruktur",
+          "Freizeit und Kultur"
+        ],
+        [
+          "Arbeitskräfte, Lohnniveau",
+          "Bildungsangebote"
+        ],
+        [
+          "Steuern, Subventionen, Auflagen",
+          "Medizinische Versorgung"
+        ],
+        [
+          "Absatzmarkt, Agglomerationsvorteile",
+          "Mentalität, Offenheit"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Agglomerationsvorteile: Kostenvorteile durch die Nähe zu Betrieben gleicher oder anderer Branchen (Zulieferer, Fachkräfte, Kooperation)"
+    },
+    {
+      "art": "text",
+      "text": "→ Entscheidend ist die Gewichtung je nach Branche, z.B. per Nutzwertanalyse (Punktebewertung)."
+    },
+    {
+      "art": "text",
+      "text": "Maßstab: Staat und Kontinent (Recht, Steuern, Stabilität) → Region (Arbeits- und Absatzmarkt) → Gemeinde (Grundstücke)"
+    },
+    {
+      "art": "text",
+      "text": "Globalisierung: Billiger Transport und Internet → weltweite Standortwahl"
+    },
+    {
+      "art": "h2",
+      "text": "Produktlebenszyklus (Vernon, Hirsch)"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/wirtschaft-3.png"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Einführung: hohe Ausgaben für Entwicklung und Werbung → Verlust, Standort im Ballungsraum",
+        "Wachstum: Nachfrage und Gewinn steigen, Standort im Umland",
+        "Reife: Massenproduktion, höchster Gewinn, Rationalisierung",
+        "Schrumpfung: Nachfrage sinkt → Verlagerung in Billiglohnländer oder neues Produkt"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Produktion wandelt sich von humankapitalintensiv zu sachkapital- und arbeitsintensiv."
+    },
+    {
+      "art": "text",
+      "text": "Kritik: Nicht jedes Produkt durchläuft alle Phasen, Dauer kaum vorhersehbar."
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-standortfaktoren-01",
+      "frage": "Kernaussage der Industriestandorttheorie nach Weber?",
+      "antwort": "Kernaussage: Der optimale Standort liegt am Transportkostenminimalpunkt.\n→ Je mehr Gewichtsverlust, desto näher am Rohstoff. Je weniger, desto näher am Absatzmarkt.",
+      "bild": "ek-lernzettel/wirtschaft-2.png",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-standortfaktoren-02",
+      "frage": "Welche vier Materialarten unterscheidet Weber?",
+      "antwort": "• Reingewichtsmaterial: geht ganz ins Produkt ein (z.B. Garn)\n• Teilgewichtsverlustmaterial: geht teilweise ein (z.B. Erz)\n• Totalgewichtsverlustmaterial: geht nicht ein (z.B. Kohle als Energieträger)\n• Ubiquitäten: überall vorhanden, ohne Einfluss (Wasser, Luft)\n→ Je mehr Gewichtsverlust, desto näher am Rohstoff. Je weniger, desto näher am Absatzmarkt.",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-standortfaktoren-03",
+      "frage": "Wann weicht der Standort bei Weber ab, und was ist die Kritik?",
+      "antwort": "Abweichung: Wenn niedrige Arbeitskosten oder Agglomerationsvorteile die höheren Transportkosten ausgleichen\nKritik: Transport ist heute billig, weiche Faktoren, Politik und Umwelt fehlen.",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-standortfaktoren-04",
+      "frage": "Nenne harte und weiche Standortfaktoren.",
+      "antwort": "Hart (messbar, in der Bilanz):\n• Rohstoffe, Energiekosten\n• Flächen, Bodenpreise\n• Verkehr, Infrastruktur\n• Arbeitskräfte, Lohnniveau\n• Steuern, Subventionen, Auflagen\n• Absatzmarkt, Agglomerationsvorteile\n\nWeich (subjektiv, indirekt):\n• Image, Wirtschaftsklima\n• Wohnqualität, Umwelt\n• Freizeit und Kultur\n• Bildungsangebote\n• Medizinische Versorgung\n• Mentalität, Offenheit",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-standortfaktoren-05",
+      "frage": "Was sind Agglomerationsvorteile?",
+      "antwort": "Kostenvorteile durch die Nähe zu Betrieben gleicher oder anderer Branchen (Zulieferer, Fachkräfte, Kooperation)\n→ Entscheidend ist die Gewichtung je nach Branche, z.B. per Nutzwertanalyse (Punktebewertung).",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-standortfaktoren-06",
+      "frage": "Standortwahl: Welche Maßstabsebenen gibt es?",
+      "antwort": "Staat und Kontinent (Recht, Steuern, Stabilität) → Region (Arbeits- und Absatzmarkt) → Gemeinde (Grundstücke)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-standortfaktoren-07",
+      "frage": "Beschreibe den Produktlebenszyklus.",
+      "antwort": "• Einführung: hohe Ausgaben für Entwicklung und Werbung → Verlust, Standort im Ballungsraum\n• Wachstum: Nachfrage und Gewinn steigen, Standort im Umland\n• Reife: Massenproduktion, höchster Gewinn, Rationalisierung\n• Schrumpfung: Nachfrage sinkt → Verlagerung in Billiglohnländer oder neues Produkt\n→ Produktion wandelt sich von humankapitalintensiv zu sachkapital- und arbeitsintensiv.\nKritik: Nicht jedes Produkt durchläuft alle Phasen, Dauer kaum vorhersehbar.",
+      "bild": "ek-lernzettel/wirtschaft-3.png",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

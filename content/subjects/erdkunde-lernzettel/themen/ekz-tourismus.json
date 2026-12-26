@@ -1,0 +1,210 @@
+{
+  "id": "ekz-tourismus",
+  "titel": "Tourismus",
+  "bereich": "Wirtschaft",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Grundlagen"
+    },
+    {
+      "art": "text",
+      "text": "Bedeutung: Internationale Ankünfte 166 Mio. (1970) → 1,46 Mrd. (2019) → Corona-Einbruch → 1,52 Mrd. (2025)"
+    },
+    {
+      "art": "text",
+      "text": "Tourismusart (Warum?): Reiseinhalt, Motiv, Ziel (z.B. Geschäft, Erholung, Städtereise)"
+    },
+    {
+      "art": "text",
+      "text": "Tourismusform (Wie?): Dauer, Zeitpunkt, Verkehrsmittel, Organisation (Pauschal/Individual), Teilnehmer"
+    },
+    {
+      "art": "text",
+      "text": "Entwicklung: Privileg der Oberschicht → 1841 erste Pauschalreise (Thomas Cook) → Massentourismus nach 1945"
+    },
+    {
+      "art": "text",
+      "text": "→ Ursachen: Einkommen, mehr Urlaub, Auto, Flugzeug, Billigflieger, Internet"
+    },
+    {
+      "art": "h2",
+      "text": "Wirtschaftsfaktor"
+    },
+    {
+      "art": "text",
+      "text": "Anteil: Ca. 10 % des globalen BIP (2019), etwa jeder zehnte Arbeitsplatz"
+    },
+    {
+      "art": "text",
+      "text": "Multiprodukt: Zulieferer, Leistungsträger, Institutionen und Attraktionen wirken zusammen → strahlt auf viele Branchen aus"
+    },
+    {
+      "art": "text",
+      "text": "Risiken: Terror, Kriege, Epidemien, Katastrophen → Touristenströme verlagern sich meist nur"
+    },
+    {
+      "art": "h2",
+      "text": "Auswirkungen"
+    },
+    {
+      "art": "h3",
+      "text": "ÖKONOMISCH"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Direkt: Jobs und Einnahmen bei Unterkunft, Transport, Service",
+        "Indirekt: Vor- und nachgelagerte Branchen (z.B. Bau, Lebensmittel)",
+        "Induziert: Beschäftigte geben ihr Einkommen vor Ort aus",
+        "Katalytisch: Bekanntheit und Infrastruktur ziehen weitere Aktivitäten an, können aber auch hemmen (Overtourism, z.B. Venedig)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Sickerrate (leakage): Anteil der Einnahmen, der wieder abfließt (Importe, Baufirmen, Konzerngewinne)"
+    },
+    {
+      "art": "text",
+      "text": "→ Weniger entwickelte Regionen 40 bis 80 %, entwickelte 10 bis 20 %"
+    },
+    {
+      "art": "h3",
+      "text": "SOZIOKULTURELL"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Junge wandern in Touristenzentren ab → schlecht bezahlte Jobs, Landwirtschaft und Fischerei leiden",
+        "Akkulturation: Übernahme westlicher Lebensweise → Verlust von Traditionen und Identität"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "ÖKOLOGISCH"
+    },
+    {
+      "art": "text",
+      "text": "Flächenverbrauch, Übernutzung von Wasser, Abfall, Abwasser, Emissionen, Schäden an Flora und Fauna"
+    },
+    {
+      "art": "h2",
+      "text": "Modell nach Butler"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/wirtschaft-5.png"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1 Erkundung: wenige Pioniertouristen, kaum Infrastruktur",
+        "2 Erschließung: Mundpropaganda, lokale Akteure bauen aus",
+        "3 Entwicklung: externe Akteure übernehmen, Zahlen steigen stark",
+        "4 Konsolidierung: hohes Niveau, kaum neue Impulse",
+        "5 Stagnation: Tragfähigkeit erreicht, Probleme treten auf",
+        "6 Neuorientierung: Besucher bleiben aus → Defizite erkennen, gegensteuern",
+        "7 Erneuerung oder Verfall: neue Angebote oder sinkende Attraktivität"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Kritik: Idealtypisch, Krisen von außen und politische Steuerung fehlen."
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-tourismus-01",
+      "frage": "Tourismusart und Tourismusform: Was ist der Unterschied?",
+      "antwort": "Tourismusart (Warum?): Reiseinhalt, Motiv, Ziel (z.B. Geschäft, Erholung, Städtereise)\nTourismusform (Wie?): Dauer, Zeitpunkt, Verkehrsmittel, Organisation (Pauschal/Individual), Teilnehmer",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tourismus-02",
+      "frage": "Wie entwickelte sich der Tourismus, und warum?",
+      "antwort": "Entwicklung: Privileg der Oberschicht → 1841 erste Pauschalreise (Thomas Cook) → Massentourismus nach 1945\n→ Ursachen: Einkommen, mehr Urlaub, Auto, Flugzeug, Billigflieger, Internet\nBedeutung: Internationale Ankünfte 166 Mio. (1970) → 1,46 Mrd. (2019) → Corona-Einbruch → 1,52 Mrd. (2025)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tourismus-03",
+      "frage": "Wie wichtig ist der Tourismus für die Wirtschaft?",
+      "antwort": "Anteil: Ca. 10 % des globalen BIP (2019), etwa jeder zehnte Arbeitsplatz\nMultiprodukt: Zulieferer, Leistungsträger, Institutionen und Attraktionen wirken zusammen → strahlt auf viele Branchen aus",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tourismus-04",
+      "frage": "Direkte, indirekte, induzierte und katalytische Effekte des Tourismus?",
+      "antwort": "• Direkt: Jobs und Einnahmen bei Unterkunft, Transport, Service\n• Indirekt: Vor- und nachgelagerte Branchen (z.B. Bau, Lebensmittel)\n• Induziert: Beschäftigte geben ihr Einkommen vor Ort aus\n• Katalytisch: Bekanntheit und Infrastruktur ziehen weitere Aktivitäten an, können aber auch hemmen (Overtourism, z.B. Venedig)",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tourismus-05",
+      "frage": "Was ist die Sickerrate (leakage)?",
+      "antwort": "Anteil der Einnahmen, der wieder abfließt (Importe, Baufirmen, Konzerngewinne)\n→ Weniger entwickelte Regionen 40 bis 80 %, entwickelte 10 bis 20 %",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tourismus-06",
+      "frage": "Soziokulturelle Auswirkungen des Tourismus?",
+      "antwort": "• Junge wandern in Touristenzentren ab → schlecht bezahlte Jobs, Landwirtschaft und Fischerei leiden\n• Akkulturation: Übernahme westlicher Lebensweise → Verlust von Traditionen und Identität",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tourismus-07",
+      "frage": "Ökologische Auswirkungen des Tourismus?",
+      "antwort": "Flächenverbrauch, Übernutzung von Wasser, Abfall, Abwasser, Emissionen, Schäden an Flora und Fauna",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tourismus-08",
+      "frage": "Nenne die Phasen im Modell nach Butler.",
+      "antwort": "• 1 Erkundung: wenige Pioniertouristen, kaum Infrastruktur\n• 2 Erschließung: Mundpropaganda, lokale Akteure bauen aus\n• 3 Entwicklung: externe Akteure übernehmen, Zahlen steigen stark\n• 4 Konsolidierung: hohes Niveau, kaum neue Impulse\n• 5 Stagnation: Tragfähigkeit erreicht, Probleme treten auf\n• 6 Neuorientierung: Besucher bleiben aus → Defizite erkennen, gegensteuern\n• 7 Erneuerung oder Verfall: neue Angebote oder sinkende Attraktivität\nKritik: Idealtypisch, Krisen von außen und politische Steuerung fehlen.",
+      "bild": "ek-lernzettel/wirtschaft-5.png",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-tourismus-09",
+      "frage": "Welche Risiken gibt es für den Tourismus?",
+      "antwort": "Terror, Kriege, Epidemien, Katastrophen → Touristenströme verlagern sich meist nur",
+      "quelle": "EK Abi Wirtschaft (Lernzettel)",
+      "tags": [
+        "Wirtschaft",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

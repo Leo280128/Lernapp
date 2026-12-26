@@ -100,8 +100,10 @@ export default function Uebersicht() {
           }
           beschreibung={
             leer
-              ? 'Noch kein Material'
-              : `${t.karten.length} Karten · ${t.aufgaben.length} Aufgaben${t.versuche?.length ? ` · ${t.versuche.length} Versuche` : ''}`
+              ? t.lernzettel ? 'Lernzettel zum Lesen' : 'Noch kein Material'
+              : t.lernzettel
+                ? `Lernzettel · ${t.karten.length} Karten`
+                : `${t.karten.length} Karten · ${t.aufgaben.length} Aufgaben${t.versuche?.length ? ` · ${t.versuche.length} Versuche` : ''}`
           }
           unten={leer ? undefined : <Balken v={verteilung(progress, alleItems([t]).map(itemId))} spur="bg-white/20" />}
           aktion={

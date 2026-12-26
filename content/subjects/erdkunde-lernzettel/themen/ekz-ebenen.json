@@ -1,0 +1,376 @@
+{
+  "id": "ekz-ebenen",
+  "titel": "Ebenen und Akteure",
+  "bereich": "Raumplanung",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Gegenstromprinzip"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/raumplanung-1.png"
+    },
+    {
+      "art": "text",
+      "text": "Top-down: Höhere Ebene setzt Rahmen, prüft und genehmigt"
+    },
+    {
+      "art": "text",
+      "text": "Bottom-up: Untere Ebene bringt örtliche Gegebenheiten und Interessen ein"
+    },
+    {
+      "art": "text",
+      "text": "→ Einzelräume fügen sich in den Gesamtraum ein, werden aber berücksichtigt."
+    },
+    {
+      "art": "text",
+      "text": "Planungshoheit: Gemeinden gestalten ihre bauliche Entwicklung selbst (Grundgesetz), müssen aber übergeordnete Ziele beachten"
+    },
+    {
+      "art": "text",
+      "text": "Kooperativer Föderalismus: Bund, Länder und Kommunen arbeiten zusammen, nicht zentralistisch"
+    },
+    {
+      "art": "h2",
+      "text": "Bund"
+    },
+    {
+      "art": "text",
+      "text": "Rahmenkompetenz: Legt Ziele und Grundsätze im Raumordnungsgesetz fest"
+    },
+    {
+      "art": "text",
+      "text": "Zuständig: Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen (BMWSB)"
+    },
+    {
+      "art": "text",
+      "text": "RMK (im Buch MKRO): Raumentwicklungsministerkonferenz, stimmt Leitbilder zwischen Bund und Ländern ab"
+    },
+    {
+      "art": "h3",
+      "text": "EINFLUSS DURCH GELD"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Städtebauförderung: wertet benachteiligte Stadtteile auf (Programm \"Sozialer Zusammenhalt\")",
+        "GRW: Gemeinschaftsaufgabe \"Verbesserung der regionalen Wirtschaftsstruktur\", fördert Ansiedlung innovativer Unternehmen in schwachen Regionen (v.a. Ostdeutschland)",
+        "Bundesverkehrswegeplanung: Ausbau von Schiene, Straße und Wasserwegen"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Raumordnungsverfahren"
+    },
+    {
+      "art": "text",
+      "text": "Prüft Großvorhaben (Flughafen, ICE-Strecke, Autobahn, Shopping-Mall) auf Raum- und Umweltverträglichkeit."
+    },
+    {
+      "art": "text",
+      "text": "→ Heißt seit 2023 Raumverträglichkeitsprüfung."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Vorbereitung: Antragskonferenz, Planunterlagen erstellen und prüfen",
+        "Durchführung: Beteiligung von Öffentlichkeit und Trägern öffentlicher Belange (TÖB), Stellungnahmen, Erörterung",
+        "Abschluss: Gesamtschau → landesplanerische Feststellung"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Umweltprüfung: Folgen für Mensch, Tiere, Pflanzen, Boden, Wasser, Luft, Klima, Landschaft und Kulturgüter"
+    },
+    {
+      "art": "text",
+      "text": "Wirkung: Keine unmittelbare Rechtswirkung, muss aber in späteren Planungen berücksichtigt werden"
+    },
+    {
+      "art": "text",
+      "text": "→ Ausnahme Flughafen BER: Politik setzte sich über den empfohlenen Alternativstandort hinweg."
+    },
+    {
+      "art": "h2",
+      "text": "Land und Region"
+    },
+    {
+      "art": "text",
+      "text": "Landesentwicklungsplan: Zentrale Orte, Verkehrsachsen, Gebiete für Erholung, Landwirtschaft und Windenergie"
+    },
+    {
+      "art": "text",
+      "text": "Regionalplanung: Konkretisiert die Landesplanung, Bindeglied zwischen Land und Gemeinden (\"Dreh- und Angelpunkt\")"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "In Rheinland-Pfalz: regionale Planungsgemeinschaften",
+        "Weitere Aufgaben: Investoren beraten, Standortmarketing, innovative Milieus fördern"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Gewinnt an Bedeutung, da Regionen um Arbeitsplätze und Investitionen konkurrieren."
+    },
+    {
+      "art": "text",
+      "text": "Regionaler Flächennutzungsplan: Gilt über Gemeindegrenzen hinweg (z.B. Städteregion Ruhr, Frankfurt Rhein-Main)"
+    },
+    {
+      "art": "h2",
+      "text": "Gemeinde: Bauleitplanung"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "",
+        "Flächennutzungsplan",
+        "Bebauungsplan"
+      ],
+      "zeilen": [
+        [
+          "Art",
+          "Vorbereitend",
+          "Verbindlich"
+        ],
+        [
+          "Gebiet",
+          "Ganze Gemeinde",
+          "Teilgebiet"
+        ],
+        [
+          "Inhalt",
+          "Grundzüge der Nutzung",
+          "Art und Maß der Nutzung, Bauweise, Grün- und Verkehrsflächen"
+        ],
+        [
+          "Bindet",
+          "Behörden und TÖB",
+          "Alle Bauherren (Satzung)"
+        ],
+        [
+          "Maßstab",
+          "Ca. 1:10.000",
+          "1:500 oder 1:1.000"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Konflikte: Bauland schaffen und zugleich Zersiedelung vermeiden, Wohngebiete vor Belastung schützen"
+    },
+    {
+      "art": "text",
+      "text": "Ablauf Bebauungsplan: Aufstellungsbeschluss → Rohkonzept → frühe Bürgerbeteiligung → Vorentwurf → Anhörung der TÖB → Entwurf → öffentliche Auslegung → Prüfung der Anregungen → Satzungsbeschluss → Bekanntmachung (rechtskräftig)"
+    },
+    {
+      "art": "h2",
+      "text": "Europa"
+    },
+    {
+      "art": "text",
+      "text": "Ziel: Wirtschaftliche Unterschiede zwischen und innerhalb der Staaten abbauen"
+    },
+    {
+      "art": "text",
+      "text": "Umfang: Knapp 378 Mrd. Euro (2021 bis 2027), einer der größten Posten im EU-Haushalt"
+    },
+    {
+      "art": "text",
+      "text": "EFRE: Europäischer Fonds für regionale Entwicklung, wichtigstes Instrument"
+    },
+    {
+      "art": "text",
+      "text": "→ Europa soll wettbewerbsfähiger, grüner, vernetzter, sozialer und bürgernäher werden."
+    },
+    {
+      "art": "text",
+      "text": "Drei Kategorien: Weniger entwickelte Regionen (meiste Mittel), Übergangsregionen, stärker entwickelte Regionen"
+    },
+    {
+      "art": "text",
+      "text": "Eigenanteil: Regionen zahlen mit → sichert echtes Interesse"
+    },
+    {
+      "art": "text",
+      "text": "INTERREG: Fördert grenzüberschreitende Projekte (Verkehr, Arbeitsmarkt, Umwelt), z.B. im Donauraum"
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-ebenen-01",
+      "frage": "Erkläre das Gegenstromprinzip.",
+      "antwort": "Top-down: Höhere Ebene setzt Rahmen, prüft und genehmigt\nBottom-up: Untere Ebene bringt örtliche Gegebenheiten und Interessen ein\n→ Einzelräume fügen sich in den Gesamtraum ein, werden aber berücksichtigt.",
+      "bild": "ek-lernzettel/raumplanung-1.png",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-02",
+      "frage": "Was ist die Planungshoheit der Gemeinden?",
+      "antwort": "Gemeinden gestalten ihre bauliche Entwicklung selbst (Grundgesetz), müssen aber übergeordnete Ziele beachten",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-03",
+      "frage": "Was bedeutet kooperativer Föderalismus?",
+      "antwort": "Bund, Länder und Kommunen arbeiten zusammen, nicht zentralistisch",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-04",
+      "frage": "Welche Rolle hat der Bund in der Raumplanung?",
+      "antwort": "Rahmenkompetenz: Legt Ziele und Grundsätze im Raumordnungsgesetz fest\nZuständig: Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen (BMWSB)\nRMK (im Buch MKRO): Raumentwicklungsministerkonferenz, stimmt Leitbilder zwischen Bund und Ländern ab",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-05",
+      "frage": "Wie nimmt der Bund durch Geld Einfluss auf die Raumentwicklung?",
+      "antwort": "• Städtebauförderung: wertet benachteiligte Stadtteile auf (Programm \"Sozialer Zusammenhalt\")\n• GRW: Gemeinschaftsaufgabe \"Verbesserung der regionalen Wirtschaftsstruktur\", fördert Ansiedlung innovativer Unternehmen in schwachen Regionen (v.a. Ostdeutschland)\n• Bundesverkehrswegeplanung: Ausbau von Schiene, Straße und Wasserwegen",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-06",
+      "frage": "Was prüft das Raumordnungsverfahren, und wie heißt es heute?",
+      "antwort": "Prüft Großvorhaben (Flughafen, ICE-Strecke, Autobahn, Shopping-Mall) auf Raum- und Umweltverträglichkeit.\n→ Heißt seit 2023 Raumverträglichkeitsprüfung.",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-07",
+      "frage": "Wie läuft ein Raumordnungsverfahren ab?",
+      "antwort": "• Vorbereitung: Antragskonferenz, Planunterlagen erstellen und prüfen\n• Durchführung: Beteiligung von Öffentlichkeit und Trägern öffentlicher Belange (TÖB), Stellungnahmen, Erörterung\n• Abschluss: Gesamtschau → landesplanerische Feststellung",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-08",
+      "frage": "Welche Wirkung hat das Raumordnungsverfahren?",
+      "antwort": "Keine unmittelbare Rechtswirkung, muss aber in späteren Planungen berücksichtigt werden\n→ Ausnahme Flughafen BER: Politik setzte sich über den empfohlenen Alternativstandort hinweg.",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-09",
+      "frage": "Was regelt der Landesentwicklungsplan?",
+      "antwort": "Zentrale Orte, Verkehrsachsen, Gebiete für Erholung, Landwirtschaft und Windenergie",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-10",
+      "frage": "Welche Aufgabe hat die Regionalplanung?",
+      "antwort": "Konkretisiert die Landesplanung, Bindeglied zwischen Land und Gemeinden (\"Dreh- und Angelpunkt\")\n• In Rheinland-Pfalz: regionale Planungsgemeinschaften\n• Weitere Aufgaben: Investoren beraten, Standortmarketing, innovative Milieus fördern\n→ Gewinnt an Bedeutung, da Regionen um Arbeitsplätze und Investitionen konkurrieren.",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-11",
+      "frage": "Was ist ein regionaler Flächennutzungsplan?",
+      "antwort": "Gilt über Gemeindegrenzen hinweg (z.B. Städteregion Ruhr, Frankfurt Rhein-Main)",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-12",
+      "frage": "Vergleiche Flächennutzungsplan und Bebauungsplan.",
+      "antwort": "Art:\n• Flächennutzungsplan: Vorbereitend\n• Bebauungsplan: Verbindlich\n\nGebiet:\n• Flächennutzungsplan: Ganze Gemeinde\n• Bebauungsplan: Teilgebiet\n\nInhalt:\n• Flächennutzungsplan: Grundzüge der Nutzung\n• Bebauungsplan: Art und Maß der Nutzung, Bauweise, Grün- und Verkehrsflächen\n\nBindet:\n• Flächennutzungsplan: Behörden und TÖB\n• Bebauungsplan: Alle Bauherren (Satzung)\n\nMaßstab:\n• Flächennutzungsplan: Ca. 1:10.000\n• Bebauungsplan: 1:500 oder 1:1.000",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-13",
+      "frage": "Wie läuft die Aufstellung eines Bebauungsplans ab?",
+      "antwort": "Aufstellungsbeschluss → Rohkonzept → frühe Bürgerbeteiligung → Vorentwurf → Anhörung der TÖB → Entwurf → öffentliche Auslegung → Prüfung der Anregungen → Satzungsbeschluss → Bekanntmachung (rechtskräftig)",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-14",
+      "frage": "Welche Ziele verfolgt die EU-Regionalpolitik, und was ist der EFRE?",
+      "antwort": "Ziel: Wirtschaftliche Unterschiede zwischen und innerhalb der Staaten abbauen\nEFRE: Europäischer Fonds für regionale Entwicklung, wichtigstes Instrument\n→ Europa soll wettbewerbsfähiger, grüner, vernetzter, sozialer und bürgernäher werden.",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-15",
+      "frage": "Welche drei Kategorien von Regionen unterscheidet die EU-Förderung, und warum gibt es einen Eigenanteil?",
+      "antwort": "Drei Kategorien: Weniger entwickelte Regionen (meiste Mittel), Übergangsregionen, stärker entwickelte Regionen\nEigenanteil: Regionen zahlen mit → sichert echtes Interesse",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-16",
+      "frage": "Was ist INTERREG?",
+      "antwort": "Fördert grenzüberschreitende Projekte (Verkehr, Arbeitsmarkt, Umwelt), z.B. im Donauraum",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-ebenen-17",
+      "frage": "Welche Folgen prüft die Umweltprüfung?",
+      "antwort": "Folgen für Mensch, Tiere, Pflanzen, Boden, Wasser, Luft, Klima, Landschaft und Kulturgüter",
+      "quelle": "EK Abi Raumplanung (Lernzettel)",
+      "tags": [
+        "Raumplanung",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

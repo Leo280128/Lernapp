@@ -1,0 +1,254 @@
+{
+  "id": "ekz-energie",
+  "titel": "Energie",
+  "bereich": "Ressourcen",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Energieformen"
+    },
+    {
+      "art": "bild",
+      "bild": "ek-lernzettel/ressourcen-6.png"
+    },
+    {
+      "art": "text",
+      "text": "Beispiel Kohlekraftwerk: Kohle → Wasserdampf → Turbine → Generator → Strom"
+    },
+    {
+      "art": "h2",
+      "text": "Globale Energiewirtschaft"
+    },
+    {
+      "art": "text",
+      "text": "Entwicklung: Holz, Torf → Kohle (Industrialisierung) → Erdöl (Motoren) → zunehmend Strom"
+    },
+    {
+      "art": "text",
+      "text": "Verbrauch: Wächst langfristig um ca. 2,5 % pro Jahr, durch Wirtschaftswachstum und Lebensstandard"
+    },
+    {
+      "art": "text",
+      "text": "Ungleichheit: Ein Fünftel der Menschen verbraucht fast zwei Drittel der Energie. Pro Kopf 2020: Deutschland 149 GJ, Welt 72 GJ"
+    },
+    {
+      "art": "text",
+      "text": "Energieträger: Fossile dominieren weltweit weiterhin."
+    },
+    {
+      "art": "h3",
+      "text": "KRISEN"
+    },
+    {
+      "art": "text",
+      "text": "Corona (2020): Nachfrage bricht ein, v.a. bei Erdöl (Verkehr, Luftfahrt)"
+    },
+    {
+      "art": "text",
+      "text": "Ukrainekrieg (2022): Lieferstopps → Preise steigen, Abhängigkeit wird sichtbar"
+    },
+    {
+      "art": "text",
+      "text": "→ Dänemark: kurzfristig mehr Nordsee-Öl und -Gas, mehr Erneuerbare"
+    },
+    {
+      "art": "text",
+      "text": "→ Frankreich: Kernkraft und grüner Wasserstoff"
+    },
+    {
+      "art": "h2",
+      "text": "Erneuerbare Energien"
+    },
+    {
+      "art": "text",
+      "text": "Energiewende: Umbau von fossilen und nuklearen auf erneuerbare Energien. Durch Fukushima 2011 beschleunigt (Atomausstieg, abgeschlossen 2023)."
+    },
+    {
+      "art": "text",
+      "text": "Deutschland: Ca. 59 % des Stromverbrauchs (2026), Ziel 2030: mindestens 80 %"
+    },
+    {
+      "art": "h3",
+      "text": "FORMEN"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Wasser: Laufwasser-, Speicher- und Pumpspeicherkraftwerk, dazu Wellen und Gezeiten",
+        "Wind: onshore und offshore",
+        "Sonne: Fotovoltaik (Strom), Solarthermie (Wärme), Parabolrinnen und Solarturm (Dampf → Strom)",
+        "Biogas: Vergärung von Biomasse",
+        "Geothermie: Erdwärme aus Grundwasser oder heißem Gestein (Hot Dry Rock)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "HINDERNISSE"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Transport: Wind im Norden, Industrie im Süden → Trassen, Verluste",
+        "Akzeptanz: Protest gegen Trassen, Erdkabel sind teurer",
+        "Speicherung: nachts und bei Windstille fehlt Strom",
+        "Wirkungsgrad: Windkraft ca. 45 %, Solarzellen deutlich niedriger"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Lösungen: Pumpspeicherkraftwerke, Wasserstoff, Smart Grids"
+    },
+    {
+      "art": "h2",
+      "text": "Nachhaltige Energiewirtschaft"
+    },
+    {
+      "art": "text",
+      "text": "Zugang für alle: 2020 ca. 860 Mio. Menschen ohne Strom, v.a. in Subsahara-Afrika (dünn besiedelt, geringe Kaufkraft → Netzbau lohnt nicht)"
+    },
+    {
+      "art": "text",
+      "text": "→ Off-Grid-Lösungen: dezentral, ohne Stromnetz (z.B. Solaranlagen, Solarkocher)"
+    },
+    {
+      "art": "h3",
+      "text": "EFFIZIENZ STEIGERN"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Moderne Kraftwerke: über 50 % statt durchschnittlich 33 % Wirkungsgrad → weniger CO2",
+        "Kraft-Wärme-Kopplung: Abwärme der Stromerzeugung wird zum Heizen genutzt",
+        "Brennstoffzelle: Strom aus Wasserstoff und Sauerstoff, Wirkungsgrad 40 bis 70 %",
+        "Passivhaus, effizienter Transport, Digitalisierung (aber: Rechenzentren brauchen viel Strom)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Grüner Wasserstoff: Elektrolyse mit Ökostrom, speicherbar und transportierbar → nur so nachhaltig"
+    },
+    {
+      "art": "text",
+      "text": "Smart Grid: Intelligentes Netz stimmt viele kleine Erzeuger, Speicher und Verbraucher ab → gleicht Schwankungen aus"
+    },
+    {
+      "art": "text",
+      "text": "Standortvorteil: Z.B. Solarkraft in Marokko und Indien"
+    }
+  ],
+  "karten": [
+    {
+      "id": "ekz-energie-01",
+      "frage": "Von der Primär- zur Nutzenergie: Nenne die vier Stufen.",
+      "antwort": "Primärenergie (Kohle, Erdöl, Wind, Sonne)\n→ Sekundärenergie (Strom ab Kraftwerk, Benzin)\n→ Endenergie (Strom aus der Steckdose)\n→ Nutzenergie (Licht, Wärme, Bewegung)\nBei jeder Umwandlung gibt es Verluste (z.B. Abwärme, Transport).\nBeispiel Kohlekraftwerk: Kohle → Wasserdampf → Turbine → Generator → Strom",
+      "bild": "ek-lernzettel/ressourcen-6.png",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-energie-02",
+      "frage": "Wie haben sich Energieträger und Verbrauch weltweit entwickelt?",
+      "antwort": "Entwicklung: Holz, Torf → Kohle (Industrialisierung) → Erdöl (Motoren) → zunehmend Strom\nVerbrauch: Wächst langfristig um ca. 2,5 % pro Jahr, durch Wirtschaftswachstum und Lebensstandard\nEnergieträger: Fossile dominieren weltweit weiterhin.",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-energie-03",
+      "frage": "Wie ungleich ist der Energieverbrauch verteilt?",
+      "antwort": "Ein Fünftel der Menschen verbraucht fast zwei Drittel der Energie. Pro Kopf 2020: Deutschland 149 GJ, Welt 72 GJ",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-energie-04",
+      "frage": "Wie wirkten Corona und Ukrainekrieg auf die Energiewirtschaft?",
+      "antwort": "Corona (2020): Nachfrage bricht ein, v.a. bei Erdöl (Verkehr, Luftfahrt)\nUkrainekrieg (2022): Lieferstopps → Preise steigen, Abhängigkeit wird sichtbar\n→ Dänemark: kurzfristig mehr Nordsee-Öl und -Gas, mehr Erneuerbare\n→ Frankreich: Kernkraft und grüner Wasserstoff",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-energie-05",
+      "frage": "Was ist die Energiewende, und wo steht Deutschland?",
+      "antwort": "Energiewende: Umbau von fossilen und nuklearen auf erneuerbare Energien. Durch Fukushima 2011 beschleunigt (Atomausstieg, abgeschlossen 2023).\nDeutschland: Ca. 59 % des Stromverbrauchs (2026), Ziel 2030: mindestens 80 %",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-energie-06",
+      "frage": "Nenne die Formen erneuerbarer Energien.",
+      "antwort": "• Wasser: Laufwasser-, Speicher- und Pumpspeicherkraftwerk, dazu Wellen und Gezeiten\n• Wind: onshore und offshore\n• Sonne: Fotovoltaik (Strom), Solarthermie (Wärme), Parabolrinnen und Solarturm (Dampf → Strom)\n• Biogas: Vergärung von Biomasse\n• Geothermie: Erdwärme aus Grundwasser oder heißem Gestein (Hot Dry Rock)",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-energie-07",
+      "frage": "Welche Hindernisse gibt es beim Ausbau erneuerbarer Energien?",
+      "antwort": "• Transport: Wind im Norden, Industrie im Süden → Trassen, Verluste\n• Akzeptanz: Protest gegen Trassen, Erdkabel sind teurer\n• Speicherung: nachts und bei Windstille fehlt Strom\n• Wirkungsgrad: Windkraft ca. 45 %, Solarzellen deutlich niedriger\n→ Lösungen: Pumpspeicherkraftwerke, Wasserstoff, Smart Grids",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-energie-08",
+      "frage": "Warum haben viele Menschen keinen Strom, und was sind Off-Grid-Lösungen?",
+      "antwort": "2020 ca. 860 Mio. Menschen ohne Strom, v.a. in Subsahara-Afrika (dünn besiedelt, geringe Kaufkraft → Netzbau lohnt nicht)\n→ Off-Grid-Lösungen: dezentral, ohne Stromnetz (z.B. Solaranlagen, Solarkocher)",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-energie-09",
+      "frage": "Wie lässt sich die Energieeffizienz steigern?",
+      "antwort": "• Moderne Kraftwerke: über 50 % statt durchschnittlich 33 % Wirkungsgrad → weniger CO2\n• Kraft-Wärme-Kopplung: Abwärme der Stromerzeugung wird zum Heizen genutzt\n• Brennstoffzelle: Strom aus Wasserstoff und Sauerstoff, Wirkungsgrad 40 bis 70 %\n• Passivhaus, effizienter Transport, Digitalisierung (aber: Rechenzentren brauchen viel Strom)",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-energie-10",
+      "frage": "Was ist grüner Wasserstoff?",
+      "antwort": "Elektrolyse mit Ökostrom, speicherbar und transportierbar → nur so nachhaltig",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    },
+    {
+      "id": "ekz-energie-11",
+      "frage": "Was ist ein Smart Grid?",
+      "antwort": "Intelligentes Netz stimmt viele kleine Erzeuger, Speicher und Verbraucher ab → gleicht Schwankungen aus",
+      "quelle": "EK Abi Ressourcen (Lernzettel)",
+      "tags": [
+        "Ressourcen",
+        "Lernzettel"
+      ]
+    }
+  ],
+  "aufgaben": []
+}
