@@ -94,11 +94,6 @@
           "Abgestorbene Meeresorganismen"
         ],
         [
-          "Alter",
-          "Karbon, 359 bis 299 Mio. Jahre",
-          "65 bis 500 Mio. Jahre"
-        ],
-        [
           "Bedingungen",
           "Feuchtwarmes Klima, hoher Grundwasserstand",
           "Flache, schlecht durchlüftete Meeresbuchten"
@@ -121,15 +116,11 @@
     },
     {
       "art": "text",
-      "text": "Tagebau: Flöze nahe der Oberfläche, billig, stark mechanisiert → zerstört Landschaft, Umsiedlungen (Rheinisches Revier)"
+      "text": "Tagebau: Nahe der Oberfläche, billig, stark mechanisiert → zerstört Landschaft, Umsiedlungen"
     },
     {
       "art": "text",
-      "text": "Untertagebau: Tiefe Flöze, stabile Deckschichten, teurer"
-    },
-    {
-      "art": "text",
-      "text": "Kohleausstieg: Deutschland bis spätestens 2038"
+      "text": "Untertagebau: Tiefe, stabile Deckschichten, teurer"
     },
     {
       "art": "h3",
@@ -142,10 +133,6 @@
     {
       "art": "text",
       "text": "Offshore: Unter dem Meeresboden, mit Bohr- und Förderplattformen"
-    },
-    {
-      "art": "text",
-      "text": "→ Kosten hängen von der Viskosität ab: dünnflüssig ist billig, zäh ist teuer."
     },
     {
       "art": "h2",
@@ -168,10 +155,6 @@
       "text": "Risiken: Chemikalien im Grundwasser, kleine Erdbeben"
     },
     {
-      "art": "text",
-      "text": "Deutschland: Unkonventionelles Fracking seit 2017 verboten. Seit dem Ukrainekrieg neu diskutiert."
-    },
-    {
       "art": "liste",
       "punkte": [
         "Pro: weniger Abhängigkeit von Lieferländern, bei hohen Preisen rentabel",
@@ -180,19 +163,13 @@
     },
     {
       "art": "h3",
-      "text": "ÖLSANDE (ALBERTA, KANADA)"
-    },
-    {
-      "art": "text",
-      "text": "Ca. 10 % Bitumen, Abbau im Tagebau. Ca. zwei Drittel aller Erdölressourcen lagern in Ölsanden."
+      "text": "ÖLSANDE"
     },
     {
       "art": "liste",
       "punkte": [
-        "Teuer: ca. 28 statt 8 US-Dollar pro Barrel",
-        "Energie: ein Sechstel der gewonnenen Energie wird verbraucht",
-        "Wasser: 3 bis 6 Barrel pro Barrel Öl, giftige Absetzbecken",
-        "Klima: 3- bis 5-mal so viele Treibhausgase, Wald als CO2-Senke geht verloren"
+        "Teuer, energieaufwendig, wasseraufwendig",
+        "Klimaunfreundlich"
       ]
     },
     {
@@ -205,7 +182,7 @@
     },
     {
       "art": "h3",
-      "text": "ÜBERBLICK (nur grob)"
+      "text": "ÜBERBLICK"
     },
     {
       "art": "liste",
@@ -214,37 +191,8 @@
         "Sekundäre Lagerstätten: sedimentär, verwittertes Material wird von Flüssen abgelagert (z.B. Gold in Kalifornien)",
         "Nachfrage steigt: seltene Erden (Hightech), Lithium (Akkus für E-Autos)",
         "Konfliktrohstoffe: Einnahmen finanzieren Kriege, z.B. DR Kongo",
-        "Lösungen: Ersatzstoffe (Glasfaser statt Kupfer), Recycling",
-        "Tiefsee: Manganknollen, Massivsulfide → Umweltfolgen nicht abschätzbar"
+        "Lösungen: Ersatzstoffe (Glasfaser statt Kupfer), Recycling"
       ]
-    },
-    {
-      "art": "h2",
-      "text": "Syndromkonzept"
-    },
-    {
-      "art": "text",
-      "text": "Idee (WBGU): Nicht nachhaltige Umweltveränderungen wie Krankheitsbilder erfassen → Ursachen und Wechselwirkungen erkennen → Lösungen entwickeln"
-    },
-    {
-      "art": "text",
-      "text": "Neun Sphären: Hydro-, Atmo-, Pedo- und Biosphäre, Bevölkerung, Wirtschaft, psychosoziale Sphäre, Gesellschaft/Organisation, Wissenschaft/Technik"
-    },
-    {
-      "art": "h3",
-      "text": "RAUBBAUSYNDROM"
-    },
-    {
-      "art": "text",
-      "text": "Kern ist die Biosphäre: Mehr Verbrauch von Energie und Rohstoffen → Übernutzung und Umwandlung von Ökosystemen → geschädigte Ökosysteme"
-    },
-    {
-      "art": "text",
-      "text": "→ Folgen: Artenverlust, Erosion, Klimawandel, veränderter Wasserhaushalt, Landflucht"
-    },
-    {
-      "art": "text",
-      "text": "→ Gegenkräfte: Problembewusstsein, NGOs, Umweltschutz, neue Werkstoffe"
     }
   ],
   "karten": [
@@ -323,7 +271,7 @@
     {
       "id": "ekz-rohstoffe-08",
       "frage": "Vergleiche die Entstehung von Kohle mit der von Erdöl und Erdgas.",
-      "antwort": "Ausgangsstoff:\n• Kohle: Pflanzen aus Sumpfwäldern\n• Erdöl und Erdgas: Abgestorbene Meeresorganismen\n\nAlter:\n• Kohle: Karbon, 359 bis 299 Mio. Jahre\n• Erdöl und Erdgas: 65 bis 500 Mio. Jahre\n\nBedingungen:\n• Kohle: Feuchtwarmes Klima, hoher Grundwasserstand\n• Erdöl und Erdgas: Flache, schlecht durchlüftete Meeresbuchten\n\nProzess:\n• Kohle: Absenkung → Überflutung → Luftabschluss → Inkohlung\n• Erdöl und Erdgas: Sauerstoffmangel → Faulschlamm, dann Sedimente, Druck, Wärme und anaerobe Bakterien\n\nAbfolge:\n• Kohle: Torf → Braunkohle → Steinkohle\n• Erdöl und Erdgas: Faulschlamm → Primärbitumen → Erdöl, Erdgas",
+      "antwort": "Ausgangsstoff:\n• Kohle: Pflanzen aus Sumpfwäldern\n• Erdöl und Erdgas: Abgestorbene Meeresorganismen\n\nBedingungen:\n• Kohle: Feuchtwarmes Klima, hoher Grundwasserstand\n• Erdöl und Erdgas: Flache, schlecht durchlüftete Meeresbuchten\n\nProzess:\n• Kohle: Absenkung → Überflutung → Luftabschluss → Inkohlung\n• Erdöl und Erdgas: Sauerstoffmangel → Faulschlamm, dann Sedimente, Druck, Wärme und anaerobe Bakterien\n\nAbfolge:\n• Kohle: Torf → Braunkohle → Steinkohle\n• Erdöl und Erdgas: Faulschlamm → Primärbitumen → Erdöl, Erdgas",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -333,7 +281,7 @@
     {
       "id": "ekz-rohstoffe-09",
       "frage": "Tagebau und Untertagebau: Was ist der Unterschied?",
-      "antwort": "Tagebau: Flöze nahe der Oberfläche, billig, stark mechanisiert → zerstört Landschaft, Umsiedlungen (Rheinisches Revier)\nUntertagebau: Tiefe Flöze, stabile Deckschichten, teurer",
+      "antwort": "Tagebau: Nahe der Oberfläche, billig, stark mechanisiert → zerstört Landschaft, Umsiedlungen\nUntertagebau: Tiefe, stabile Deckschichten, teurer",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -343,7 +291,7 @@
     {
       "id": "ekz-rohstoffe-10",
       "frage": "Onshore- und Offshore-Förderung von Erdöl?",
-      "antwort": "Onshore: Bohrung an Land, bei hohem Druck sprudelt das Öl von selbst, sonst Tiefpumpen\nOffshore: Unter dem Meeresboden, mit Bohr- und Förderplattformen\n→ Kosten hängen von der Viskosität ab: dünnflüssig ist billig, zäh ist teuer.",
+      "antwort": "Onshore: Bohrung an Land, bei hohem Druck sprudelt das Öl von selbst, sonst Tiefpumpen\nOffshore: Unter dem Meeresboden, mit Bohr- und Förderplattformen",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -362,8 +310,8 @@
     },
     {
       "id": "ekz-rohstoffe-12",
-      "frage": "Risiken von Fracking, und wie ist die Lage in Deutschland?",
-      "antwort": "Risiken: Chemikalien im Grundwasser, kleine Erdbeben\nDeutschland: Unkonventionelles Fracking seit 2017 verboten. Seit dem Ukrainekrieg neu diskutiert.\n• Pro: weniger Abhängigkeit von Lieferländern, bei hohen Preisen rentabel\n• Kontra: Umweltrisiken, wenige Arbeitsplätze, geringer Beitrag zur Versorgung",
+      "frage": "Welche Risiken hat Fracking, und was spricht dafür und dagegen?",
+      "antwort": "Risiken: Chemikalien im Grundwasser, kleine Erdbeben\n• Pro: weniger Abhängigkeit von Lieferländern, bei hohen Preisen rentabel\n• Kontra: Umweltrisiken, wenige Arbeitsplätze, geringer Beitrag zur Versorgung",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -372,8 +320,8 @@
     },
     {
       "id": "ekz-rohstoffe-13",
-      "frage": "Was sind die Nachteile der Ölsande in Alberta?",
-      "antwort": "Ca. 10 % Bitumen, Abbau im Tagebau. Ca. zwei Drittel aller Erdölressourcen lagern in Ölsanden.\n• Teuer: ca. 28 statt 8 US-Dollar pro Barrel\n• Energie: ein Sechstel der gewonnenen Energie wird verbraucht\n• Wasser: 3 bis 6 Barrel pro Barrel Öl, giftige Absetzbecken\n• Klima: 3- bis 5-mal so viele Treibhausgase, Wald als CO2-Senke geht verloren\n→ Befürworter: Wirtschaftsaufschwung und Arbeitsplätze",
+      "frage": "Was sind die Nachteile der Ölsande, und was sagen Befürworter?",
+      "antwort": "• Teuer, energieaufwendig, wasseraufwendig\n• Klimaunfreundlich\n→ Befürworter: Wirtschaftsaufschwung und Arbeitsplätze",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -401,29 +349,9 @@
       ]
     },
     {
-      "id": "ekz-rohstoffe-16",
-      "frage": "Was ist die Idee des Syndromkonzepts, und welche neun Sphären gibt es?",
-      "antwort": "Idee (WBGU): Nicht nachhaltige Umweltveränderungen wie Krankheitsbilder erfassen → Ursachen und Wechselwirkungen erkennen → Lösungen entwickeln\nNeun Sphären: Hydro-, Atmo-, Pedo- und Biosphäre, Bevölkerung, Wirtschaft, psychosoziale Sphäre, Gesellschaft/Organisation, Wissenschaft/Technik",
-      "quelle": "EK Abi Ressourcen (Lernzettel)",
-      "tags": [
-        "Ressourcen",
-        "Lernzettel"
-      ]
-    },
-    {
-      "id": "ekz-rohstoffe-17",
-      "frage": "Was ist das Raubbausyndrom?",
-      "antwort": "Kern ist die Biosphäre: Mehr Verbrauch von Energie und Rohstoffen → Übernutzung und Umwandlung von Ökosystemen → geschädigte Ökosysteme\n→ Folgen: Artenverlust, Erosion, Klimawandel, veränderter Wasserhaushalt, Landflucht\n→ Gegenkräfte: Problembewusstsein, NGOs, Umweltschutz, neue Werkstoffe",
-      "quelle": "EK Abi Ressourcen (Lernzettel)",
-      "tags": [
-        "Ressourcen",
-        "Lernzettel"
-      ]
-    },
-    {
       "id": "ekz-rohstoffe-18",
-      "frage": "Was ist am Tiefseebergbau und an der Nachfrage nach seltenen Erden wichtig?",
-      "antwort": "• Nachfrage steigt: seltene Erden (Hightech), Lithium (Akkus für E-Autos)\n• Tiefsee: Manganknollen, Massivsulfide → Umweltfolgen nicht abschätzbar",
+      "frage": "Bei welchen metallischen Rohstoffen steigt die Nachfrage, und warum?",
+      "antwort": "Seltene Erden (Hightech), Lithium (Akkus für E-Autos)",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
