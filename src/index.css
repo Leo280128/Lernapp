@@ -433,9 +433,28 @@
 .view > :nth-child(n + 6) { --enter: 340ms; }
 
 /* =====================================================================
-   „Antwort zeigen“: die eine große Aktion der Lernrunde, deshalb als
-   Einzige kräftig gefüllt.
+   Hauptknöpfe: kräftig gefüllt mit Lichtkante. „Antwort zeigen“ ist die
+   große Fassung davon über die ganze Breite.
    ===================================================================== */
+.knopf-voll,
+.antwort-knopf {
+  color: var(--pill-ink);
+  letter-spacing: -0.012em;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--pill) 86%, white), var(--pill) 62%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.38),
+    inset 0 0 0 1px rgb(255 255 255 / 0.1),
+    0 1px 2px rgb(13 20 36 / 0.2),
+    0 14px 28px -12px color-mix(in srgb, var(--pill) 70%, transparent);
+}
+.knopf-voll {
+  cursor: pointer;
+  white-space: nowrap;
+}
+.knopf-voll:focus-visible {
+  border-radius: 0.95rem;
+  outline-offset: 3px;
+}
 .antwort-knopf {
   display: flex;
   width: 100%;
@@ -444,20 +463,12 @@
   justify-content: center;
   padding: 0 1.25rem;
   border-radius: 1.25rem;
-  color: var(--pill-ink);
   font-size: 1.0625rem;
   font-weight: 600;
-  letter-spacing: -0.012em;
   cursor: pointer;
   user-select: none;
   -webkit-user-select: none;
   touch-action: manipulation;
-  background: linear-gradient(180deg, color-mix(in srgb, var(--pill) 86%, white), var(--pill) 62%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.38),
-    inset 0 0 0 1px rgb(255 255 255 / 0.1),
-    0 1px 2px rgb(13 20 36 / 0.2),
-    0 14px 28px -12px color-mix(in srgb, var(--pill) 70%, transparent);
   transition:
     transform 0.18s var(--ease-out),
     filter 0.18s;
@@ -471,6 +482,7 @@
   filter: brightness(0.95);
 }
 @media (any-hover: hover) and (any-pointer: fine) {
+  .knopf-voll:hover,
   .antwort-knopf:hover {
     filter: brightness(1.05);
   }

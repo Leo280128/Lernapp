@@ -58,15 +58,22 @@ export function Seitenleiste() {
         </div>
       </div>
 
-      <nav aria-label="Fach wählen" className="rounded-[20px] border border-line bg-surface p-1.5">
+      <nav aria-label="Fach wählen" className="flex flex-col gap-0.5 rounded-[18px] bg-[var(--track)] p-1">
         {faecher.map((f) => (
           <Link
             key={f.id}
             to={`/${f.id}`}
             aria-current={f.id === imFach ? 'true' : undefined}
-            className={`block rounded-[15px] px-3 py-1.5 text-sm transition ${f.id === imFach ? 'bg-accent-soft font-medium text-accent-ink' : 'text-muted hover:text-ink'}`}
+            className={`relative flex min-h-10 items-center rounded-[14px] px-3 text-[0.89rem] transition-colors ${f.id === imFach ? 'font-semibold text-ink' : 'font-[550] text-[var(--ink-2)] hover:text-ink'}`}
           >
-            {f.titel}
+            {f.id === imFach && (
+              <motion.span
+                layoutId="fach-pille"
+                className="absolute inset-0 rounded-[14px] bg-[var(--surface-3)] shadow-[0_1px_3px_rgb(13_20_36/0.16)]"
+                transition={gleiten}
+              />
+            )}
+            <span className="relative">{f.titel}</span>
           </Link>
         ))}
       </nav>

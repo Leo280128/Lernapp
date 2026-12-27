@@ -138,30 +138,30 @@ export default function Uebersicht() {
 
         <HeuteKarte fachId={fach.id} themen={auswahl} />
 
-        <section className="rounded-2xl border border-line bg-surface p-5">
+        <section className="rounded-2xl border border-line bg-surface p-5 sm:p-6">
           <div className="flex items-center justify-between gap-4">
-            <div>
-              <h2 className="font-medium">Weiterlernen</h2>
-              <p className="text-sm text-muted">
+            <div className="min-w-0">
+              <h2 className="text-xl font-semibold tracking-tight">Weiterlernen</h2>
+              <p className="mt-0.5 text-sm text-muted">
                 {auswahl.length === 0
                   ? 'Kein Thema ausgewählt'
                   : `${alleAbi ? 'Alle Abi-Themen' : `${auswahl.length} ${auswahl.length === 1 ? 'Thema' : 'Themen'}`} gemischt, Lücken zuerst`}
               </p>
             </div>
             {anzahlKarten > 0 ? (
-              <Link to={`/${fach.id}/lernen`} className={knopfPrimaer}>
+              <Link to={`/${fach.id}/lernen`} className={`${knopfPrimaer} min-w-28 shrink-0`}>
                 Start
               </Link>
             ) : (
-              <span className={`${knopfPrimaer} pointer-events-none opacity-40`} aria-disabled="true">
+              <span className={`${knopfPrimaer} pointer-events-none min-w-28 shrink-0 opacity-40`} aria-disabled="true">
                 Start
               </span>
             )}
           </div>
           {anzahlKarten > 0 ? (
             <>
-              <Balken v={gesamt} className="mt-5" />
-              <Legende v={gesamt} className="mt-2.5" />
+              <Balken v={gesamt} className="mt-5 h-2.5" spur="bg-[var(--track)]" />
+              <Legende v={gesamt} className="mt-3" />
             </>
           ) : (
             <p className="mt-3 text-sm text-muted">
