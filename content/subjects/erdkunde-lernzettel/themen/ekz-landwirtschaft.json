@@ -22,15 +22,15 @@
     },
     {
       "art": "text",
-      "text": "Herausforderung: Ca. 9,7 Mrd. Menschen im Jahr 2050 → produktiver, nachhaltiger und sozial gerechter produzieren"
+      "text": "Herausforderung: Ca. 9,7 Mrd. Menschen im Jahr 2050 → Produktivitätssteigerung in LW nötig, TROTZDEM nachhaltiger produzieren"
     },
     {
       "art": "text",
-      "text": "Erfolge: Höhere Produktivität, Versorgungssicherheit, größere Vielfalt"
+      "text": "Positive Entwicklung: Höhere Produktivität (von 10 P. pro Bauer in 1950 auf 140 heute), global verbesserte Versorgungssicherheit"
     },
     {
       "art": "text",
-      "text": "Negative Folgen: Überproduktion, belastete Ökosysteme, Benachteiligung der Produzenten im Globalen Süden"
+      "text": "Negative Folgen: Überproduktion, belastete Ökosysteme, Benachteiligung der Produzenten in EL und SL"
     },
     {
       "art": "h2",
@@ -38,7 +38,7 @@
     },
     {
       "art": "text",
-      "text": "Produktionsfaktoren: Boden, Nutztiere und Nutzpflanzen, Wasser, Arbeit, Kapital, Know-how"
+      "text": "Produktionsfaktoren (Input): Boden, Nutztiere und Nutzpflanzen, Wasser, Arbeit, Kapital, Know-how"
     },
     {
       "art": "text",
@@ -53,9 +53,6 @@
       "punkte": [
         "Erzeugung und Versorgung",
         "Beschäftigung und Erwerb",
-        "Ausgleich (z.B. Grundwasserneubildung, Landschaftspflege)",
-        "Freizeit und Erholung",
-        "Freiraum (z.B. Schutzraum für Flora und Fauna)",
         "Kultur (Wahrung soziokultureller Werte)",
         "Entsorgung (z.B. Klärschlamm)"
       ]
@@ -74,7 +71,7 @@
     },
     {
       "art": "h2",
-      "text": "Strukturwandel in Deutschland"
+      "text": "Intra- und Intersektoraler Strukturwandel"
     },
     {
       "art": "text",
@@ -117,11 +114,15 @@
     },
     {
       "art": "text",
-      "text": "Ursachen: Mechanisierung, Rationalisierung, Mineraldünger, Pestizide, Tier- und Pflanzenzucht, bessere Logistik"
+      "text": "Ursachen: Drei Formen der Rationalisierung (möglichst viel Ertrag bei geringem Aufwand): 1. Mechanisierung und Digitalisierung → Ersetzung menschlicher Arbeit durch Technik, 2. Spezialisierung, 3. Betriebsvergrößerung und Massenproduktion"
     },
     {
       "art": "text",
-      "text": "Räumliche Folgen: Getreide auf Gunsträumen, Grünland wird auf Ungunsträume verdrängt, Höfe werden in die Flur verlagert"
+      "text": "Werkzeuge der Rationalisierung: Mineraldünger, Pestizide, Tier- und Pflanzenzucht, bessere Logistik"
+    },
+    {
+      "art": "text",
+      "text": "Räumliche Folgen: Anbau auf Gunsträumen, Grünland wird auf Ungunsträume verdrängt, Betriebe werden ins Umland (Flur) verlagert"
     },
     {
       "art": "text",
@@ -200,7 +201,7 @@
     },
     {
       "art": "h3",
-      "text": "WIRTSCHAFTSWEISEN (nur grob)"
+      "text": "WIRTSCHAFTSWEISEN"
     },
     {
       "art": "liste",
@@ -211,22 +212,6 @@
         "Ökologisch: geschlossener Stoffkreislauf, strengere Vorschriften",
         "Nachhaltig: effizient, ohne Ressourcen künftiger Generationen zu gefährden"
       ]
-    },
-    {
-      "art": "h3",
-      "text": "AGROBUSINESS (nur grob)"
-    },
-    {
-      "art": "text",
-      "text": "Verflechtung aller drei Wirtschaftssektoren, vom Rohstofflieferanten bis zum Einzelhandel."
-    },
-    {
-      "art": "text",
-      "text": "Bsp. Schwein: Futter, Dünger, Maschinen → Zucht → Mast → Schlachtung → Verarbeitung → Handel → Verbraucher"
-    },
-    {
-      "art": "text",
-      "text": "→ Dazu kommen Dienstleistungen wie Tierarzt, Beratung und Banken."
     },
     {
       "art": "h2",
@@ -245,11 +230,7 @@
     },
     {
       "art": "text",
-      "text": "Maßnahmen: Dünger, Pestizide, Hochertragssorten, Gentechnik, Mechanisierung, Spezialisierung, Kapital, Kooperationen"
-    },
-    {
-      "art": "text",
-      "text": "Erfolg: Weizen 2.580 → 7.880 kg/ha, Milch 2.480 → 8.457 kg pro Kuh und Jahr (1950 → 2020)"
+      "text": "(Maßnahmen: Dünger, Pestizide, Hochertragssorten, Gentechnik, Mechanisierung, Spezialisierung, Kapital, Kooperationen)"
     },
     {
       "art": "text",
@@ -324,7 +305,7 @@
     {
       "id": "ekz-landwirtschaft-01",
       "frage": "Beschreibe das globale Ernährungssystem.",
-      "antwort": "→ Alles ist vernetzt: Ändert sich ein Element, ändern sich die anderen mit (z.B. Förderung von Biokraftstoffen → weniger Fläche für Nahrung).\nHerausforderung: Ca. 9,7 Mrd. Menschen im Jahr 2050 → produktiver, nachhaltiger und sozial gerechter produzieren\nErfolge: Höhere Produktivität, Versorgungssicherheit, größere Vielfalt\nNegative Folgen: Überproduktion, belastete Ökosysteme, Benachteiligung der Produzenten im Globalen Süden",
+      "antwort": "→ Alles ist vernetzt: Ändert sich ein Element, ändern sich die anderen mit (z.B. Förderung von Biokraftstoffen → weniger Fläche für Nahrung).\nHerausforderung: Ca. 9,7 Mrd. Menschen im Jahr 2050 → Produktivitätssteigerung in LW nötig, TROTZDEM nachhaltiger produzieren\nPositive Entwicklung: Höhere Produktivität (von 10 P. pro Bauer in 1950 auf 140 heute), global verbesserte Versorgungssicherheit\nNegative Folgen: Überproduktion, belastete Ökosysteme, Benachteiligung der Produzenten in EL und SL",
       "bild": "ek-lernzettel/ressourcen-1.png",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
@@ -335,7 +316,7 @@
     {
       "id": "ekz-landwirtschaft-02",
       "frage": "Welche Produktionsfaktoren braucht die Landwirtschaft?",
-      "antwort": "Produktionsfaktoren: Boden, Nutztiere und Nutzpflanzen, Wasser, Arbeit, Kapital, Know-how",
+      "antwort": "Produktionsfaktoren (Input): Boden, Nutztiere und Nutzpflanzen, Wasser, Arbeit, Kapital, Know-how",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -355,7 +336,7 @@
     {
       "id": "ekz-landwirtschaft-04",
       "frage": "Welche Funktionen hat die Landwirtschaft?",
-      "antwort": "• Erzeugung und Versorgung\n• Beschäftigung und Erwerb\n• Ausgleich (z.B. Grundwasserneubildung, Landschaftspflege)\n• Freizeit und Erholung\n• Freiraum (z.B. Schutzraum für Flora und Fauna)\n• Kultur (Wahrung soziokultureller Werte)\n• Entsorgung (z.B. Klärschlamm)\n→ Nutzungskonflikte möglich, z.B. Ernährung gegen Naturschutz",
+      "antwort": "• Erzeugung und Versorgung\n• Beschäftigung und Erwerb\n• Kultur (Wahrung soziokultureller Werte)\n• Entsorgung (z.B. Klärschlamm)\n→ Nutzungskonflikte möglich, z.B. Ernährung gegen Naturschutz",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -385,7 +366,7 @@
     {
       "id": "ekz-landwirtschaft-07",
       "frage": "Ursachen und räumliche Folgen des landwirtschaftlichen Strukturwandels?",
-      "antwort": "Ursachen: Mechanisierung, Rationalisierung, Mineraldünger, Pestizide, Tier- und Pflanzenzucht, bessere Logistik\nRäumliche Folgen: Getreide auf Gunsträumen, Grünland wird auf Ungunsträume verdrängt, Höfe werden in die Flur verlagert\nKonzentration: Rund 10 % der Betriebe bewirtschaften über ein Drittel der Fläche",
+      "antwort": "Ursachen: Drei Formen der Rationalisierung (möglichst viel Ertrag bei geringem Aufwand): 1. Mechanisierung und Digitalisierung → Ersetzung menschlicher Arbeit durch Technik, 2. Spezialisierung, 3. Betriebsvergrößerung und Massenproduktion\nWerkzeuge der Rationalisierung: Mineraldünger, Pestizide, Tier- und Pflanzenzucht, bessere Logistik\nRäumliche Folgen: Anbau auf Gunsträumen, Grünland wird auf Ungunsträume verdrängt, Betriebe werden ins Umland (Flur) verlagert\nKonzentration: Rund 10 % der Betriebe bewirtschaften über ein Drittel der Fläche",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -444,19 +425,9 @@
       ]
     },
     {
-      "id": "ekz-landwirtschaft-13",
-      "frage": "Was ist Agrobusiness?",
-      "antwort": "Verflechtung aller drei Wirtschaftssektoren, vom Rohstofflieferanten bis zum Einzelhandel.\nBsp. Schwein: Futter, Dünger, Maschinen → Zucht → Mast → Schlachtung → Verarbeitung → Handel → Verbraucher\n→ Dazu kommen Dienstleistungen wie Tierarzt, Beratung und Banken.",
-      "quelle": "EK Abi Ressourcen (Lernzettel)",
-      "tags": [
-        "Ressourcen",
-        "Lernzettel"
-      ]
-    },
-    {
       "id": "ekz-landwirtschaft-14",
       "frage": "Auf welchen zwei Wegen lässt sich die Agrarproduktion steigern, und mit welchen Maßnahmen?",
-      "antwort": "Produktion steigern, zwei Wege:\n• Anbaufläche ausweiten: Rodung, Trockenlegung, Bewässerung, Neuland\n• Intensivieren: mehr Ertrag auf gleicher Fläche (heute entscheidend)\nMaßnahmen: Dünger, Pestizide, Hochertragssorten, Gentechnik, Mechanisierung, Spezialisierung, Kapital, Kooperationen",
+      "antwort": "Produktion steigern, zwei Wege:\n• Anbaufläche ausweiten: Rodung, Trockenlegung, Bewässerung, Neuland\n• Intensivieren: mehr Ertrag auf gleicher Fläche (heute entscheidend)\n(Maßnahmen: Dünger, Pestizide, Hochertragssorten, Gentechnik, Mechanisierung, Spezialisierung, Kapital, Kooperationen)",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -507,16 +478,6 @@
       "id": "ekz-landwirtschaft-19",
       "frage": "Wie ist grüne Gentechnik in Deutschland geregelt?",
       "antwort": "In Deutschland seit 2012 kein kommerzieller Anbau, Lebensmittel ab 0,9 % Anteil kennzeichnungspflichtig\n→ Gentechnik allein löst das Hungerproblem nicht.",
-      "quelle": "EK Abi Ressourcen (Lernzettel)",
-      "tags": [
-        "Ressourcen",
-        "Lernzettel"
-      ]
-    },
-    {
-      "id": "ekz-landwirtschaft-20",
-      "frage": "Wie stark stiegen die Erträge durch Intensivierung (1950 bis 2020)?",
-      "antwort": "Weizen 2.580 → 7.880 kg/ha, Milch 2.480 → 8.457 kg pro Kuh und Jahr (1950 → 2020)",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",

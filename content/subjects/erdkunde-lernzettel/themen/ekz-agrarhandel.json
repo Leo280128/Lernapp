@@ -22,14 +22,7 @@
     },
     {
       "art": "text",
-      "text": "EU: Weltgrößter Agrarexporteur, Binnenmarkt mit vier Freiheiten (Waren, Dienstleistungen, Arbeitskräfte, Kapital)"
-    },
-    {
-      "art": "liste",
-      "punkte": [
-        "Export: Getreide, Milch, Fleisch, Bier, Wein, Spirituosen",
-        "Import: Obst, Gemüse, Fisch, Futtermittel, Ölsaaten, Kaffee, Kakao"
-      ]
+      "text": "EU: Weltgrößter Agrarexporteur, Binnenmarkt mit Freiheiten (Waren, Dienstleistungen, Arbeitskräfte, Kapital)"
     },
     {
       "art": "text",
@@ -37,15 +30,11 @@
     },
     {
       "art": "text",
-      "text": "Kritik (Weltagrarbericht): Verarbeiter und Händler gewinnen, Bauern profitieren kaum. Eine faire und nachhaltige Grundversorgung ist nicht gesichert."
+      "text": "Kritik an Agrarwirtschaft: Verarbeiter und Händler gewinnen, Bauern profitieren kaum. Eine faire und nachhaltige Grundversorgung ist nicht gesichert."
     },
     {
       "art": "text",
-      "text": "Marktkonzentration: Viele Bauern → wenige Konzerne (Nadelöhr) → viele Konsumenten"
-    },
-    {
-      "art": "text",
-      "text": "→ Marktmacht und höchste Profite liegen bei Handel und Verarbeitung."
+      "text": "→ Profite liegen bei Großkonzernen des Handels und der Verarbeitung."
     },
     {
       "art": "h3",
@@ -57,7 +46,7 @@
     },
     {
       "art": "text",
-      "text": "Cash Crops: Export bringt Devisen und Steuern → weniger Anbau für die eigene Bevölkerung → Lebensmittelimporte → Abhängigkeit vom Weltmarkt"
+      "text": "Cash Crops: Export bringt hohen Umsatz → weniger Anbau für die eigene Bevölkerung → Lebensmittelimporte → Abhängigkeit vom Weltmarkt"
     },
     {
       "art": "text",
@@ -83,36 +72,8 @@
       "art": "liste",
       "punkte": [
         "Anbau, Aufbereitung und Rodung kosten Energie → Gesamtbilanz teils negativ",
-        "Konkurrenz zur Nahrung um Fläche und Wasser (\"Teller oder Tank\") → höhere Lebensmittelpreise",
-        "Monokulturen, Pestizide, Großbetriebe"
+        "Konkurrenz zur Nahrung um Fläche und Wasser → höhere Lebensmittelpreise"
       ]
-    },
-    {
-      "art": "text",
-      "text": "Zweite Generation: Algen und Zellulose (Holz, Stroh, Gras), effizienter, aber teils weiter in Flächenkonkurrenz"
-    },
-    {
-      "art": "h2",
-      "text": "Spekulation mit Nahrungsmitteln"
-    },
-    {
-      "art": "text",
-      "text": "Warenterminbörse: Preis für eine spätere Lieferung wird heute festgelegt → schützt beide Seiten vor Preisschwankungen"
-    },
-    {
-      "art": "liste",
-      "punkte": [
-        "Vereinbarter Preis über Marktpreis: Verkäufer gewinnt",
-        "Vereinbarter Preis unter Marktpreis: Käufer gewinnt"
-      ]
-    },
-    {
-      "art": "text",
-      "text": "Problem: Anleger wetten auf steigende Preise, ohne die Ware zu wollen → können Preise treiben"
-    },
-    {
-      "art": "text",
-      "text": "Preisschocks: 2008 (Agrartreibstoffe, Spekulation) und 2022 (Ukrainekrieg) → Nahrung für Arme unbezahlbar"
     },
     {
       "art": "h2",
@@ -120,7 +81,7 @@
     },
     {
       "art": "text",
-      "text": "Rechtmäßiger oder unrechtmäßiger Erwerb großer Landflächen durch nationale oder internationale Investoren (Kauf oder Pacht)."
+      "text": "Rechtmäßiger oder unrechtmäßiger Erwerb großer Landflächen durch nationale oder internationale Investoren"
     },
     {
       "art": "text",
@@ -137,10 +98,6 @@
     {
       "art": "text",
       "text": "Wo? V.a. wirtschaftlich schwache Länder, aber auch Rumänien, Litauen, Bulgarien und Ostdeutschland"
-    },
-    {
-      "art": "text",
-      "text": "Gegenmaßnahme: UN-Leitlinien von 2012 (Transparenz, Mitsprache) → nur freiwillig"
     }
   ],
   "karten": [
@@ -157,7 +114,7 @@
     {
       "id": "ekz-agrarhandel-02",
       "frage": "Welche Rolle hat die EU auf dem Agrarmarkt?",
-      "antwort": "Weltgrößter Agrarexporteur, Binnenmarkt mit vier Freiheiten (Waren, Dienstleistungen, Arbeitskräfte, Kapital)\n• Export: Getreide, Milch, Fleisch, Bier, Wein, Spirituosen\n• Import: Obst, Gemüse, Fisch, Futtermittel, Ölsaaten, Kaffee, Kakao",
+      "antwort": "Weltgrößter Agrarexporteur, Binnenmarkt mit Freiheiten (Waren, Dienstleistungen, Arbeitskräfte, Kapital)",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -166,18 +123,8 @@
     },
     {
       "id": "ekz-agrarhandel-03",
-      "frage": "Was will die WTO im Agrarhandel, und was kritisiert der Weltagrarbericht?",
-      "antwort": "WTO: Will den Handel liberalisieren, also Zölle und Handelsbeschränkungen abbauen → Konkurrenz senkt Kosten → mehr Wohlstand\nKritik (Weltagrarbericht): Verarbeiter und Händler gewinnen, Bauern profitieren kaum. Eine faire und nachhaltige Grundversorgung ist nicht gesichert.",
-      "quelle": "EK Abi Ressourcen (Lernzettel)",
-      "tags": [
-        "Ressourcen",
-        "Lernzettel"
-      ]
-    },
-    {
-      "id": "ekz-agrarhandel-04",
-      "frage": "Was bedeutet Marktkonzentration im Agrarhandel?",
-      "antwort": "Viele Bauern → wenige Konzerne (Nadelöhr) → viele Konsumenten\n→ Marktmacht und höchste Profite liegen bei Handel und Verarbeitung.",
+      "frage": "Was will die WTO im Agrarhandel, und was wird an der Agrarwirtschaft kritisiert?",
+      "antwort": "WTO: Will den Handel liberalisieren, also Zölle und Handelsbeschränkungen abbauen → Konkurrenz senkt Kosten → mehr Wohlstand\nKritik an Agrarwirtschaft: Verarbeiter und Händler gewinnen, Bauern profitieren kaum. Eine faire und nachhaltige Grundversorgung ist nicht gesichert.\n→ Profite liegen bei Großkonzernen des Handels und der Verarbeitung.",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -187,7 +134,7 @@
     {
       "id": "ekz-agrarhandel-05",
       "frage": "Welche Folgen haben Billigimporte und Cash Crops für Entwicklungsländer?",
-      "antwort": "Billigimporte: Z.B. gefrorene Hühnerteile aus Europa in Afrika → heimische Bauern verlieren Absatzmarkt und Existenz\nCash Crops: Export bringt Devisen und Steuern → weniger Anbau für die eigene Bevölkerung → Lebensmittelimporte → Abhängigkeit vom Weltmarkt",
+      "antwort": "Billigimporte: Z.B. gefrorene Hühnerteile aus Europa in Afrika → heimische Bauern verlieren Absatzmarkt und Existenz\nCash Crops: Export bringt hohen Umsatz → weniger Anbau für die eigene Bevölkerung → Lebensmittelimporte → Abhängigkeit vom Weltmarkt",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -207,37 +154,7 @@
     {
       "id": "ekz-agrarhandel-07",
       "frage": "Pro und Kontra Bioenergie und Agrartreibstoffe?",
-      "antwort": "Pro: Nachwachsend, bei der Verbrennung wird nur so viel CO2 frei, wie die Pflanze aufgenommen hat\nKontra:\n• Anbau, Aufbereitung und Rodung kosten Energie → Gesamtbilanz teils negativ\n• Konkurrenz zur Nahrung um Fläche und Wasser (\"Teller oder Tank\") → höhere Lebensmittelpreise\n• Monokulturen, Pestizide, Großbetriebe",
-      "quelle": "EK Abi Ressourcen (Lernzettel)",
-      "tags": [
-        "Ressourcen",
-        "Lernzettel"
-      ]
-    },
-    {
-      "id": "ekz-agrarhandel-08",
-      "frage": "Was sind Agrartreibstoffe der zweiten Generation?",
-      "antwort": "Algen und Zellulose (Holz, Stroh, Gras), effizienter, aber teils weiter in Flächenkonkurrenz",
-      "quelle": "EK Abi Ressourcen (Lernzettel)",
-      "tags": [
-        "Ressourcen",
-        "Lernzettel"
-      ]
-    },
-    {
-      "id": "ekz-agrarhandel-09",
-      "frage": "Wie funktioniert eine Warenterminbörse?",
-      "antwort": "Preis für eine spätere Lieferung wird heute festgelegt → schützt beide Seiten vor Preisschwankungen\n• Vereinbarter Preis über Marktpreis: Verkäufer gewinnt\n• Vereinbarter Preis unter Marktpreis: Käufer gewinnt",
-      "quelle": "EK Abi Ressourcen (Lernzettel)",
-      "tags": [
-        "Ressourcen",
-        "Lernzettel"
-      ]
-    },
-    {
-      "id": "ekz-agrarhandel-10",
-      "frage": "Warum ist Spekulation mit Nahrungsmitteln ein Problem?",
-      "antwort": "Problem: Anleger wetten auf steigende Preise, ohne die Ware zu wollen → können Preise treiben\nPreisschocks: 2008 (Agrartreibstoffe, Spekulation) und 2022 (Ukrainekrieg) → Nahrung für Arme unbezahlbar",
+      "antwort": "Pro: Nachwachsend, bei der Verbrennung wird nur so viel CO2 frei, wie die Pflanze aufgenommen hat\nKontra:\n• Anbau, Aufbereitung und Rodung kosten Energie → Gesamtbilanz teils negativ\n• Konkurrenz zur Nahrung um Fläche und Wasser → höhere Lebensmittelpreise",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -247,7 +164,7 @@
     {
       "id": "ekz-agrarhandel-11",
       "frage": "Was ist Landgrabbing, und was sind die Ursachen?",
-      "antwort": "Rechtmäßiger oder unrechtmäßiger Erwerb großer Landflächen durch nationale oder internationale Investoren (Kauf oder Pacht).\nUrsachen: Boden ist begrenzt, Nachfrage nach Nahrung, Futter, Treibstoff und Fasern wächst. Starke Zunahme seit der Agrarkrise 2008.",
+      "antwort": "Rechtmäßiger oder unrechtmäßiger Erwerb großer Landflächen durch nationale oder internationale Investoren\nUrsachen: Boden ist begrenzt, Nachfrage nach Nahrung, Futter, Treibstoff und Fasern wächst. Starke Zunahme seit der Agrarkrise 2008.",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -256,8 +173,8 @@
     },
     {
       "id": "ekz-agrarhandel-12",
-      "frage": "Folgen von Landgrabbing und Gegenmaßnahmen?",
-      "antwort": "Folgen: Kleinbauern mit nur informellen Landrechten verlieren Land und Existenz, Entschädigungen bleiben oft aus.\nGegenmaßnahme: UN-Leitlinien von 2012 (Transparenz, Mitsprache) → nur freiwillig\nWo? V.a. wirtschaftlich schwache Länder, aber auch Rumänien, Litauen, Bulgarien und Ostdeutschland",
+      "frage": "Welche Folgen hat Landgrabbing, und wo kommt es vor?",
+      "antwort": "Folgen: Kleinbauern mit nur informellen Landrechten verlieren Land und Existenz, Entschädigungen bleiben oft aus.\nWo? V.a. wirtschaftlich schwache Länder, aber auch Rumänien, Litauen, Bulgarien und Ostdeutschland",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
