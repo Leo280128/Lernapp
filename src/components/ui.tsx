@@ -125,7 +125,6 @@ export function StufenKnoepfe({
           }`}
         >
           {STUFEN[s].label}
-          <span className="mt-0.5 hidden text-[11px] font-normal text-muted sm:block">Taste {s}</span>
         </button>
       ))}
     </div>

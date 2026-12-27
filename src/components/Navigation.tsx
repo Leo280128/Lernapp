@@ -49,7 +49,9 @@ export function Seitenleiste() {
   const { aktuell: tage } = serie(proTag(useLog()), datumVon(jetzt()))
 
   return (
-    <aside className="sticky top-0 hidden h-dvh w-[246px] shrink-0 flex-col gap-4 overflow-y-auto py-6 pr-3.5 pl-5 min-[1100px]:flex">
+    // layoutRoot: Die Leiste klebt fest, die Seite scrollt daneben. Ohne das
+    // spränge die gleitende Markierung beim Wechsel auf gescrollter Seite.
+    <motion.aside layoutRoot className="sticky top-0 hidden h-dvh w-[246px] shrink-0 flex-col gap-4 overflow-y-auto py-6 pr-3.5 pl-5 min-[1100px]:flex">
       <div className="flex items-center gap-2.5 p-2">
         <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="size-[38px] shrink-0 rounded-[11px]" />
         <div className="min-w-0">
@@ -58,13 +60,13 @@ export function Seitenleiste() {
         </div>
       </div>
 
-      <nav aria-label="Fach wählen" className="flex flex-col gap-0.5 rounded-[18px] bg-[var(--track)] p-1 backdrop-blur-xl">
+      <nav aria-label="Fach wählen" className="flex flex-col gap-1 rounded-[18px] bg-[var(--track)] p-1 backdrop-blur-xl">
         {faecher.map((f) => (
           <Link
             key={f.id}
             to={`/${f.id}`}
             aria-current={f.id === imFach ? 'true' : undefined}
-            className={`relative flex min-h-10 items-center rounded-[14px] px-3 text-[0.89rem] transition-colors ${f.id === imFach ? 'font-semibold text-ink' : 'font-[550] text-[var(--ink-2)] hover:text-ink'}`}
+            className={`relative flex min-h-10 items-center rounded-[14px] px-3 text-[0.89rem] transition-colors ${f.id === imFach ? 'font-semibold text-ink' : 'font-[550] text-[var(--ink-2)] hover:bg-[var(--surface-2)] hover:text-ink'}`}
           >
             {f.id === imFach && (
               <motion.span
@@ -98,7 +100,7 @@ export function Seitenleiste() {
           </Link>
         ))}
       </nav>
-    </aside>
+    </motion.aside>
   )
 }
 
