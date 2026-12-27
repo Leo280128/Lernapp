@@ -44,14 +44,27 @@ function useNavigationsziele() {
 const pille = 'absolute inset-0 rounded-[15px] border border-accent/35 bg-accent-soft'
 const gleiten = { type: 'spring', stiffness: 420, damping: 36 } as const
 
+/** Gleitende Markierung hinter dem gewählten Eintrag einer Liste mit gleich
+ *  hohen Zeilen. Der Ort kommt aus dem Listenplatz statt aus einer Messung:
+ *  Beim Wechsel springt die Seite nach oben, eine Messung läge dann daneben. */
+function Marke({ platz, schritt, className }: { platz: number; schritt: number; className: string }) {
+  return (
+    <motion.span
+      aria-hidden="true"
+      className={`absolute ${className}`}
+      initial={false}
+      animate={{ y: Math.max(0, platz) * schritt, opacity: platz < 0 ? 0 : 1 }}
+      transition={gleiten}
+    />
+  )
+}
+
 export function Seitenleiste() {
   const { ziele, imFach } = useNavigationsziele()
   const { aktuell: tage } = serie(proTag(useLog()), datumVon(jetzt()))
 
   return (
-    // layoutRoot: Die Leiste klebt fest, die Seite scrollt daneben. Ohne das
-    // spränge die gleitende Markierung beim Wechsel auf gescrollter Seite.
-    <motion.aside layoutRoot className="sticky top-0 hidden h-dvh w-[246px] shrink-0 flex-col gap-4 overflow-y-auto py-6 pr-3.5 pl-5 min-[1100px]:flex">
+    <aside className="sticky top-0 hidden h-dvh w-[246px] shrink-0 flex-col gap-4 overflow-y-auto py-6 pr-3.5 pl-5 min-[1100px]:flex">
       <div className="flex items-center gap-2.5 p-2">
         <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="size-[38px] shrink-0 rounded-[11px]" />
         <div className="min-w-0">
@@ -60,47 +73,43 @@ export function Seitenleiste() {
         </div>
       </div>
 
-      <nav aria-label="Fach wählen" className="flex flex-col gap-1 rounded-[18px] bg-[var(--track)] p-1 backdrop-blur-xl">
+      <nav aria-label="Fach wählen" className="relative flex flex-col gap-[4px] rounded-[18px] bg-[var(--track)] p-[4px] backdrop-blur-xl">
+        <Marke
+          platz={faecher.findIndex((f) => f.id === imFach)}
+          schritt={44}
+          className="inset-x-[4px] top-[4px] h-[40px] rounded-[14px] bg-[var(--surface-3)] shadow-[0_1px_3px_rgb(13_20_36/0.16)]"
+        />
         {faecher.map((f) => (
           <Link
             key={f.id}
             to={`/${f.id}`}
             aria-current={f.id === imFach ? 'true' : undefined}
-            className={`relative flex min-h-10 items-center rounded-[14px] px-3 text-[0.89rem] transition-colors ${f.id === imFach ? 'font-semibold text-ink' : 'font-[550] text-[var(--ink-2)] hover:bg-[var(--surface-2)] hover:text-ink'}`}
+            className={`relative flex h-[40px] items-center rounded-[14px] px-3 text-[0.89rem] transition-colors ${f.id === imFach ? 'font-semibold text-ink' : 'font-[550] text-[var(--ink-2)] hover:bg-[var(--surface-2)] hover:text-ink'}`}
           >
-            {f.id === imFach && (
-              <motion.span
-                layoutId="fach-pille"
-                className="absolute inset-0 rounded-[14px] bg-[var(--surface-3)] shadow-[0_1px_3px_rgb(13_20_36/0.16)]"
-                transition={gleiten}
-              />
-            )}
-            <span className="relative">{f.titel}</span>
+            <span className="truncate">{f.titel}</span>
           </Link>
         ))}
       </nav>
 
-      <nav aria-label="Hauptnavigation" className="flex flex-col gap-1">
+      <nav aria-label="Hauptnavigation" className="relative flex flex-col gap-[4px]">
+        <Marke
+          platz={ziele.findIndex((z) => z.aktiv)}
+          schritt={46}
+          className="inset-x-0 top-0 h-[42px] rounded-[13px] bg-[var(--pill)] shadow-[var(--shadow)]"
+        />
         {ziele.map((z) => (
           <Link
             key={z.label}
             to={z.to}
             aria-current={z.aktiv ? 'page' : undefined}
-            className={`relative flex min-h-[42px] items-center gap-[11px] rounded-[13px] px-3 text-[0.89rem] font-[550] transition-colors ${z.aktiv ? 'font-semibold text-[var(--pill-ink)]' : 'text-[var(--ink-2)] hover:bg-[var(--surface-2)] hover:text-ink'}`}
+            className={`relative flex h-[42px] items-center gap-[11px] rounded-[13px] px-3 text-[0.89rem] font-[550] transition-colors ${z.aktiv ? 'font-semibold text-[var(--pill-ink)]' : 'text-[var(--ink-2)] hover:bg-[var(--surface-2)] hover:text-ink'}`}
           >
-            {z.aktiv && (
-              <motion.span
-                layoutId="seiten-pille"
-                className="absolute inset-0 rounded-[13px] bg-[var(--pill)] shadow-[var(--shadow)]"
-                transition={gleiten}
-              />
-            )}
-            <z.Icon className="relative size-[18px]" />
-            <span className="relative">{z.label}</span>
+            <z.Icon className="size-[18px] shrink-0" />
+            <span className="truncate">{z.label}</span>
           </Link>
         ))}
       </nav>
-    </motion.aside>
+    </aside>
   )
 }
 
