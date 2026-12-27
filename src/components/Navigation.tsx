@@ -58,7 +58,7 @@ export function Seitenleiste() {
         </div>
       </div>
 
-      <nav aria-label="Fach wählen" className="flex flex-col gap-0.5 rounded-[18px] bg-[var(--track)] p-1">
+      <nav aria-label="Fach wählen" className="flex flex-col gap-0.5 rounded-[18px] bg-[var(--track)] p-1 backdrop-blur-xl">
         {faecher.map((f) => (
           <Link
             key={f.id}

@@ -149,11 +149,11 @@ export default function Uebersicht() {
               </p>
             </div>
             {anzahlKarten > 0 ? (
-              <Link to={`/${fach.id}/lernen`} className={`${knopfPrimaer} min-w-28 shrink-0`}>
+              <Link to={`/${fach.id}/lernen`} className={`${knopfPrimaer} min-w-22 shrink-0 sm:min-w-28`}>
                 Start
               </Link>
             ) : (
-              <span className={`${knopfPrimaer} pointer-events-none min-w-28 shrink-0 opacity-40`} aria-disabled="true">
+              <span className={`${knopfPrimaer} pointer-events-none min-w-22 shrink-0 sm:min-w-28 opacity-40`} aria-disabled="true">
                 Start
               </span>
             )}
