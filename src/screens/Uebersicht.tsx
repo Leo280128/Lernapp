@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { MotionConfig } from 'framer-motion'
 import { Check } from 'lucide-react'
 import HeuteKarte from '../components/HeuteKarte'
+import { Magnet } from '../components/Magnet'
 import { FachTitel } from '../components/Navigation'
 import { Karte3D, Karte3DEintrag, Karte3DRaster } from '../components/Karte3D'
 import { Balken, knopfPrimaer, knopfSekundaer, Legende, NichtGefunden, Seite } from '../components/ui'
@@ -138,39 +139,43 @@ export default function Uebersicht() {
 
         <HeuteKarte fachId={fach.id} themen={auswahl} />
 
-        <section className="rounded-2xl border border-line bg-surface p-5 sm:p-6">
-          <div className="flex items-center justify-between gap-4">
-            <div className="min-w-0">
-              <h2 className="text-xl font-semibold tracking-tight">Weiterlernen</h2>
-              <p className="mt-0.5 text-sm text-muted">
-                {auswahl.length === 0
-                  ? 'Kein Thema ausgewählt'
-                  : `${alleAbi ? 'Alle Abi-Themen' : `${auswahl.length} ${auswahl.length === 1 ? 'Thema' : 'Themen'}`} gemischt, Lücken zuerst`}
-              </p>
+        <Magnet zug={5}>
+          <section className="rounded-2xl border border-line bg-surface p-5 sm:p-6">
+            <div className="flex items-center justify-between gap-4">
+              <div className="min-w-0">
+                <h2 className="text-xl font-semibold tracking-tight">Weiterlernen</h2>
+                <p className="mt-0.5 text-sm text-muted">
+                  {auswahl.length === 0
+                    ? 'Kein Thema ausgewählt'
+                    : `${alleAbi ? 'Alle Abi-Themen' : `${auswahl.length} ${auswahl.length === 1 ? 'Thema' : 'Themen'}`} gemischt, Lücken zuerst`}
+                </p>
+              </div>
+              {anzahlKarten > 0 ? (
+                <Magnet zug={9} className="-m-4 shrink-0 p-4">
+                  <Link to={`/${fach.id}/lernen`} className={`${knopfPrimaer} min-w-22 sm:min-w-28`}>
+                    Start
+                  </Link>
+                </Magnet>
+              ) : (
+                <span className={`${knopfPrimaer} pointer-events-none min-w-22 shrink-0 sm:min-w-28 opacity-40`} aria-disabled="true">
+                  Start
+                </span>
+              )}
             </div>
             {anzahlKarten > 0 ? (
-              <Link to={`/${fach.id}/lernen`} className={`${knopfPrimaer} min-w-22 shrink-0 sm:min-w-28`}>
-                Start
-              </Link>
+              <>
+                <Balken v={gesamt} className="mt-5 h-2.5" spur="bg-[var(--track)]" />
+                <Legende v={gesamt} className="mt-3" />
+              </>
             ) : (
-              <span className={`${knopfPrimaer} pointer-events-none min-w-22 shrink-0 sm:min-w-28 opacity-40`} aria-disabled="true">
-                Start
-              </span>
+              <p className="mt-3 text-sm text-muted">
+                {auswahl.length === 0
+                  ? 'Hake unten die Themen an, die du lernen willst.'
+                  : 'In deiner Auswahl gibt es noch keine Karten.'}
+              </p>
             )}
-          </div>
-          {anzahlKarten > 0 ? (
-            <>
-              <Balken v={gesamt} className="mt-5 h-2.5" spur="bg-[var(--track)]" />
-              <Legende v={gesamt} className="mt-3" />
-            </>
-          ) : (
-            <p className="mt-3 text-sm text-muted">
-              {auswahl.length === 0
-                ? 'Hake unten die Themen an, die du lernen willst.'
-                : 'In deiner Auswahl gibt es noch keine Karten.'}
-            </p>
-          )}
-        </section>
+          </section>
+        </Magnet>
 
         {fach.themen.some((t) => t.karten.some((k) => k.umgekehrt)) && (
           <div className="mt-4 flex flex-wrap items-center gap-3 text-sm">
