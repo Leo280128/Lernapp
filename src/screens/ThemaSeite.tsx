@@ -101,7 +101,7 @@ export default function ThemaSeite() {
   const basis = `/${fach.id}/lernen?thema=${thema.id}`
 
   return (
-    <Seite>
+    <Seite breit>
       <Kopf
         zurueck={`/${fach.id}`}
         zurueckText={fach.titel}
