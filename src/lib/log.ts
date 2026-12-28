@@ -29,7 +29,7 @@ function geraeteId(): string {
     return 'x'
   }
 }
-const GERAET = geraeteId()
+export const GERAET = geraeteId()
 
 export function datumVon(ms: number): string {
   const d = new Date(ms)

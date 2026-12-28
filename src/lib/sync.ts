@@ -8,6 +8,7 @@ import { progressStore, type Progress } from './progress'
 import { setsStore, type SetsStand } from './sets'
 import { beiAenderung } from './store'
 import { STANDARD_SUPABASE } from './sync-config'
+import { zeitStore, type Zeit } from './zeit'
 
 /** Geräte-Sync über Supabase: Ein Konto, eine Zeile mit dem gesamten Lernstand.
  *  Beim Abgleich wird pro Eintrag die jüngere Fassung genommen, es geht also
@@ -57,6 +58,7 @@ export interface Stand {
   notizen: NotizenStand
   eigene?: EigeneStand
   sets?: SetsStand
+  zeit?: Zeit
   ziele: Lernziele
 }
 
@@ -68,6 +70,7 @@ export function aktuellerStand(): Stand {
     notizen: notizenStore.get(),
     eigene: eigeneStore.get(),
     sets: setsStore.get(),
+    zeit: zeitStore.get(),
     ziele: zieleStore.get(),
   }
 }
@@ -95,6 +98,7 @@ export function fuehreZusammen(a: Stand, b: Partial<Stand>): Stand {
       weg: neuere(a.eigene?.weg ?? {}, b.eigene?.weg ?? {}, (x) => x.t),
     },
     sets: { sets: neuere(a.sets?.sets ?? {}, b.sets?.sets ?? {}, (x) => x.t) },
+    zeit: neuere(a.zeit ?? {}, b.zeit ?? {}, (ms) => ms),
     ziele: (b.ziele?.t ?? 0) > a.ziele.t ? { ...a.ziele, ...b.ziele } : a.ziele,
   }
 }
@@ -116,6 +120,7 @@ function uebernehmen(s: Stand) {
   notizenStore.ersetze(s.notizen)
   if (s.eigene) eigeneStore.ersetze(s.eigene)
   if (s.sets) setsStore.ersetze(s.sets)
+  if (s.zeit) zeitStore.ersetze(s.zeit)
   zieleStore.ersetze(s.ziele)
 }
 

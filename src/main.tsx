@@ -5,9 +5,11 @@ import './index.css'
 import App from './App'
 import { starteLernzeit } from './lib/lernzeit'
 import { starteSync } from './lib/sync'
+import { starteZeitmessung } from './lib/zeit'
 
 starteSync()
 starteLernzeit()
+starteZeitmessung()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

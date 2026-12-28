@@ -1,11 +1,12 @@
 import { Flame } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { Balken, Kopf, NichtGefunden, Seite } from '../components/ui'
-import { findeFach, kartenItems } from '../lib/content'
+import { faecher, findeFach, kartenItems } from '../lib/content'
 import { tageBis, useZiele } from '../lib/einstellungen'
 import { datumVon, proTag, serie, useLog, type Tag } from '../lib/log'
 import { useProgress, verteilung } from '../lib/progress'
 import { faelligAm, jetzt, tagStart, TAG } from '../lib/wiederholung'
+import { dauer, OHNE_FACH, useZeit, zeitProFach } from '../lib/zeit'
 import { itemId, type Thema } from '../types'
 
 const WOCHENTAGE = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So']
@@ -23,10 +24,45 @@ function Zahl({ wert, label }: { wert: string | number; label: string }) {
 function stufeFarbe(n: number, ziel: number): string {
   if (n <= 0) return 'bg-s0/40'
   const q = n / Math.max(1, ziel)
-  if (q < 0.25) return 'bg-s3/25'
-  if (q < 0.5) return 'bg-s3/50'
-  if (q < 1) return 'bg-s3/75'
-  return 'bg-s3'
+  if (q < 0.25) return 'bg-accent/25'
+  if (q < 0.5) return 'bg-accent/50'
+  if (q < 1) return 'bg-accent/75'
+  return 'bg-accent'
+}
+
+/** Wie lange die App offen und benutzt war: heute, diese Woche, gesamt und pro Fach. */
+function ZeitInDerApp() {
+  const zeit = useZeit()
+  const summe = (z: Record<string, number>) => Object.values(z).reduce((a, ms) => a + ms, 0)
+  const heute = tagStart(jetzt())
+  const gesamt = zeitProFach(zeit)
+  const zeilen = faecher.map((f) => ({ id: f.id, titel: f.titel, ms: gesamt[f.id] ?? 0 })).sort((a, b) => b.ms - a.ms)
+  if (gesamt[OHNE_FACH]) zeilen.push({ id: OHNE_FACH, titel: 'Einstellungen', ms: gesamt[OHNE_FACH] })
+  const max = Math.max(1, ...zeilen.map((z) => z.ms))
+
+  return (
+    <section className="mt-10">
+      <h2 className="font-medium">Zeit in der App</h2>
+      <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
+        <Zahl wert={dauer(summe(zeitProFach(zeit, datumVon(heute))))} label="Heute" />
+        <Zahl wert={dauer(summe(zeitProFach(zeit, datumVon(heute - 6 * TAG))))} label="Diese Woche" />
+        <Zahl wert={dauer(summe(gesamt))} label="Insgesamt" />
+      </div>
+      <ul className="mt-5 space-y-3.5">
+        {zeilen.map((z) => (
+          <li key={z.id}>
+            <div className="flex items-baseline justify-between gap-3 text-sm">
+              <span className="min-w-0 truncate">{z.titel}</span>
+              <span className="shrink-0 text-muted tabular-nums">{dauer(z.ms)}</span>
+            </div>
+            <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-[var(--track)]">
+              <div className="h-full rounded-full bg-accent" style={{ width: `${(z.ms / max) * 100}%` }} />
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
 }
 
 export default function Statistik() {
@@ -104,10 +140,12 @@ export default function Statistik() {
         <Zahl wert={quote === null ? '–' : `${quote} %`} label="Davon sicher" />
       </div>
 
+      <ZeitInDerApp />
+
       <section className="mt-10">
         <h2 className="font-medium">Lerntage</h2>
         <p className="mt-1 text-sm text-muted">
-          {lerntage} {lerntage === 1 ? 'Tag' : 'Tage'} gelernt, {gesamtBewertungen} Bewertungen insgesamt. Je dunkler, desto näher am Tagesziel.
+          {lerntage} {lerntage === 1 ? 'Tag' : 'Tage'} gelernt, {gesamtBewertungen} Bewertungen insgesamt. Je kräftiger das Blau, desto näher am Tagesziel.
         </p>
         <div className="mt-4 flex gap-1.5">
           <div className="grid grid-rows-7 gap-[3px] pr-1 text-[10px] leading-none text-muted" aria-hidden="true">
@@ -137,14 +175,14 @@ export default function Statistik() {
           {balken.map((b) => (
             <div key={b.ms} className="flex h-full flex-1 flex-col items-center justify-end gap-1.5" title={`${lang(new Date(b.ms))}: ${b.n}`}>
               <div
-                className={`w-full rounded-t-md ${b.n >= ziele.tagesziel ? 'bg-s3' : 'bg-ink/70'} ${b.n === 0 ? 'opacity-0' : ''}`}
+                className={`w-full rounded-t-md ${b.n >= ziele.tagesziel ? 'bg-accent' : 'bg-accent/45'} ${b.n === 0 ? 'opacity-0' : ''}`}
                 style={{ height: `${Math.max(4, (b.n / maxBalken) * 100)}%` }}
               />
               <span className="text-[10px] text-muted tabular-nums">{new Date(b.ms).getDate()}</span>
             </div>
           ))}
         </div>
-        <p className="mt-2 text-xs text-muted">Grün = Tagesziel von {ziele.tagesziel} erreicht.</p>
+        <p className="mt-2 text-xs text-muted">Kräftiges Blau = Tagesziel von {ziele.tagesziel} erreicht.</p>
       </section>
 
       <section className="mt-10">
