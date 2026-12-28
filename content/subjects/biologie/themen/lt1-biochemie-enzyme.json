@@ -280,6 +280,61 @@
       ]
     }
   ],
+  "sets": [
+    {
+      "id": "biochemische-grundlagen",
+      "titel": "Biochemische Grundlagen",
+      "karten": [
+        "lt1-biochemie-enzyme-k01",
+        "lt1-biochemie-enzyme-k39",
+        "lt1-biochemie-enzyme-k02",
+        "lt1-biochemie-enzyme-k40",
+        "lt1-biochemie-enzyme-k03",
+        "lt1-biochemie-enzyme-k04",
+        "lt1-biochemie-enzyme-k41",
+        "lt1-biochemie-enzyme-k05",
+        "lt1-biochemie-enzyme-k06",
+        "lt1-biochemie-enzyme-k07",
+        "lt1-biochemie-enzyme-k08",
+        "lt1-biochemie-enzyme-k09",
+        "lt1-biochemie-enzyme-k10",
+        "lt1-biochemie-enzyme-k11",
+        "lt1-biochemie-enzyme-k12",
+        "lt1-biochemie-enzyme-k13",
+        "lt1-biochemie-enzyme-k14",
+        "lt1-biochemie-enzyme-k15",
+        "lt1-biochemie-enzyme-k16",
+        "lt1-biochemie-enzyme-k17",
+        "lt1-biochemie-enzyme-k18"
+      ]
+    },
+    {
+      "id": "enzymatik",
+      "titel": "Enzymatik",
+      "karten": [
+        "lt1-biochemie-enzyme-k19",
+        "lt1-biochemie-enzyme-k20",
+        "lt1-biochemie-enzyme-k21",
+        "lt1-biochemie-enzyme-k22",
+        "lt1-biochemie-enzyme-k23",
+        "lt1-biochemie-enzyme-k24",
+        "lt1-biochemie-enzyme-k25",
+        "lt1-biochemie-enzyme-k26",
+        "lt1-biochemie-enzyme-k27",
+        "lt1-biochemie-enzyme-k28",
+        "lt1-biochemie-enzyme-k29",
+        "lt1-biochemie-enzyme-k30",
+        "lt1-biochemie-enzyme-k31",
+        "lt1-biochemie-enzyme-k32",
+        "lt1-biochemie-enzyme-k33",
+        "lt1-biochemie-enzyme-k34",
+        "lt1-biochemie-enzyme-k35",
+        "lt1-biochemie-enzyme-k36",
+        "lt1-biochemie-enzyme-k37",
+        "lt1-biochemie-enzyme-k38"
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt1-biochemie-enzyme-k01",
