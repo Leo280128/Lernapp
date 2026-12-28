@@ -21,7 +21,8 @@ import { findeSetIn, nimmAusSet, setsStore } from '../lib/sets'
 import { STUFEN } from '../lib/stufen'
 import { itemId, type Fach, type LernItem } from '../types'
 
-/** Karten pro Runde. Kurze Runden halten die Konzentration hoch. */
+/** Karten pro Runde bei fälligen, schwachen und gemerkten Karten. Ausgewählte
+ *  Themen und Sets werden dagegen immer ganz gelernt. */
 const RUNDE = 20
 
 type Modus = 'alle' | 'schwach' | 'faellig' | 'marken' | 'set'
@@ -39,7 +40,8 @@ function baueStapel(fach: Fach, themaId: string | null, modus: Modus, setId: str
   if (modus === 'schwach') items = items.filter((i) => [1, 2].includes(stufeVon(stand, itemId(i))))
   if (modus === 'faellig') items = items.filter((i) => istFaellig(stand[itemId(i)]))
   if (modus === 'marken') items = kartenItems(fach.themen).filter((i) => hatMarke(notizenStore.get(), itemId(i)))
-  return lernReihenfolge(items, stand).slice(0, RUNDE)
+  const stapel = lernReihenfolge(items, stand)
+  return modus === 'alle' ? stapel : stapel.slice(0, RUNDE)
 }
 
 /** Safari blendet die Rückseite einer gedrehten Karte nicht zuverlässig aus, wenn
