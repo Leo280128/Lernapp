@@ -87,8 +87,10 @@ function begriffVon(k: Karte): Begriff | null {
     const wort = absaetze[0].split(' – ')[0]
     return { karte: k, wort, hinweis: k.frage.split('\n\n')[0], gruppe: stilGruppe(wort) }
   }
-  if (k.antwort.includes('\n\nEffect: ') && k.frage.length < 40 && absaetze[1]?.length < 160)
-    return { karte: k, wort: k.frage, hinweis: ohneBegriff(absaetze[1], k.frage), gruppe: stilGruppe(k.frage) }
+  if (k.antwort.includes('\n\nEffect: ') && k.frage.length < 40 && absaetze[1]?.length < 160) {
+    const hinweis = ohneBegriff(absaetze[1], k.frage.replace(/\s*\(.*/, ''))
+    return (hinweis.match(/…/g)?.length ?? 0) > 1 ? null : { karte: k, wort: k.frage.replace(/\s*\(.*/, ''), hinweis, gruppe: stilGruppe(k.frage) }
+  }
 
   const m = k.frage.match(DEFINITION)
   if (!m || / und |Zusammenhang|rote Faden|Kritik|^(Problem|Nachteil|Vorteil|Ergebnis|Ziel|Aufgabe|Hauptaussage|Idee|Unterschied)/.test(m[2])) return null
