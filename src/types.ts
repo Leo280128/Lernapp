@@ -98,6 +98,8 @@ export interface Thema {
   /** Lernzettel zum Lesen; steht dann als erster Reiter vor den Karten. */
   lernzettel?: LernzettelBlock[]
   karten: Karte[]
+  /** Alle Karten-IDs samt gelöschter, damit feste Sets beim Löschen nicht verrutschen. */
+  alleKarten?: string[]
   aufgaben: Aufgabe[]
   versuche?: Versuch[]
   /** Feste Sets: dieses Thema in genau so viele gleich große Sets teilen statt nach „setGroesse“. */

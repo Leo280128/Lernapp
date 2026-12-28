@@ -208,7 +208,7 @@ export default function ThemaSeite() {
                       type="button"
                       className="mt-3 cursor-pointer text-xs underline hover:text-ink"
                       onClick={() => {
-                        if (confirm(k.id.startsWith('eigen-') ? 'Diese Karte löschen?' : 'Diese mitgelieferte Karte ausblenden? Sie wird auch aus allen Lernrunden entfernt.'))
+                        if (confirm('Diese Karte ganz aus der App löschen? In den Einstellungen kannst du sie zurückholen.'))
                           loescheKarte(k.id)
                       }}
                     >

@@ -31,7 +31,7 @@ export function SetsListe() {
   const [name, setName] = useState('')
   if (!fach) return <NichtGefunden />
 
-  const eigene = eigeneSets(stand, fach.id)
+  const eigene = eigeneSets(stand, fach)
   const feste = festeSets(fach)
   const gruppen = [...new Set(feste.map((s) => s.thema ?? ''))]
 

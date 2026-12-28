@@ -91,6 +91,7 @@ export function fuehreZusammen(a: Stand, b: Partial<Stand>): Stand {
     eigene: {
       karten: neuere(a.eigene?.karten ?? {}, b.eigene?.karten ?? {}, (x) => x.t),
       themen: neuere(a.eigene?.themen ?? {}, b.eigene?.themen ?? {}, (x) => x.t),
+      geaendert: neuere(a.eigene?.geaendert ?? {}, b.eigene?.geaendert ?? {}, (x) => x.t),
       weg: neuere(a.eigene?.weg ?? {}, b.eigene?.weg ?? {}, (x) => x.t),
     },
     sets: { sets: neuere(a.sets?.sets ?? {}, b.sets?.sets ?? {}, (x) => x.t) },

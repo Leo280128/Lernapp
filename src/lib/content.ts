@@ -1,5 +1,5 @@
 import { eigeneStore, istWeg, type EigeneStand } from './eigene'
-import type { Fach, FachMeta, LernItem, Thema } from '../types'
+import type { Fach, FachMeta, Karte, LernItem, Thema } from '../types'
 
 // Alle Inhalte werden beim Build eingebunden, damit die App offline vollständig ist.
 const metaDateien = import.meta.glob<FachMeta>('../../content/subjects/*/meta.json', {
@@ -39,6 +39,25 @@ function ladeBasis(): Fach[] {
 
 const basis: Fach[] = ladeBasis()
 
+/** Mitgelieferte Karte mit den eigenen Änderungen. Bei Vokabeln wird die
+ *  Gegenrichtung mitgeführt: Übersetzung, Wort und Beispielsatz stehen dort auch. */
+function mitAenderung(k: Karte, e: EigeneStand): Karte {
+  const neu = e.geaendert[k.id]
+  if (!neu) return k
+  const { frage, antwort } = neu
+  if (!k.umgekehrt) return { ...k, frage, antwort }
+  const [deutsch, ...rest] = antwort.split(/\n\s*\n/)
+  return {
+    ...k,
+    frage,
+    antwort,
+    umgekehrt: {
+      frage: [deutsch, ...k.umgekehrt.frage.split('\n\n').slice(1)].join('\n\n'),
+      antwort: [frage, ...rest.filter((x) => x.startsWith('Beispiel'))].join('\n\n'),
+    },
+  }
+}
+
 /** Mitgelieferte Inhalte plus eigene Karten/Themen, abzüglich gelöschter Karten.
  *  Das Array bleibt dasselbe Objekt und wird bei Änderungen neu gefüllt. */
 export const faecher: Fach[] = []
@@ -53,8 +72,15 @@ export function aktualisiereInhalt(e: EigeneStand = eigeneStore.get()) {
       .filter((t) => !istWeg(e, t.id))
       .map((t) => ({
         ...t,
+        alleKarten: [
+          ...t.karten.map((k) => k.id),
+          ...Object.entries(e.karten)
+            .filter(([, k]) => k.fach === f.id && k.thema === t.id)
+            .sort(([, a], [, b]) => a.t - b.t)
+            .map(([id]) => id),
+        ],
         karten: [
-          ...t.karten.filter((k) => !istWeg(e, k.id)),
+          ...t.karten.filter((k) => !istWeg(e, k.id)).map((k) => mitAenderung(k, e)),
           ...Object.entries(e.karten)
             .filter(([id, k]) => k.fach === f.id && k.thema === t.id && !istWeg(e, id))
             .sort(([, a], [, b]) => a.t - b.t)
@@ -79,6 +105,19 @@ export function aktualisiereInhalt(e: EigeneStand = eigeneStore.get()) {
   }
 }
 aktualisiereInhalt()
+
+/** Alles, was gelöscht oder aus einem festen Set genommen ist, zum Zurückholen. */
+export function entfernteKarten(e: EigeneStand): { key: string; frage: string; ausSet: boolean }[] {
+  const mitgeliefert = new Map(basis.flatMap((f) => f.themen.flatMap((t) => t.karten.map((k) => [k.id, k] as const))))
+  return Object.entries(e.weg)
+    .filter(([, w]) => w.an)
+    .sort(([, a], [, b]) => b.t - a.t)
+    .flatMap(([key]) => {
+      const id = key.split('|').at(-1)!
+      const frage = (e.karten[id] ?? e.geaendert[id] ?? mitgeliefert.get(id))?.frage
+      return frage ? [{ key, frage, ausSet: key.includes('|') }] : []
+    })
+}
 
 export function findeFach(id: string | undefined): Fach | undefined {
   return faecher.find((f) => f.id === id)

@@ -1,3 +1,4 @@
+import { eigeneStore, imSetWeg, istWeg, loescheKarte } from './eigene'
 import { erstelleStore } from './store'
 import type { Fach } from '../types'
 
@@ -29,11 +30,6 @@ export function setsVon(s: SetsStand, fach: string): [string, KartenSet][] {
   return Object.entries(s.sets)
     .filter(([, x]) => x.fach === fach && !x.weg)
     .sort(([a], [b]) => (a < b ? -1 : 1))
-}
-
-export function findeSet(s: SetsStand, id: string | undefined | null): KartenSet | undefined {
-  const x = id ? s.sets[id] : undefined
-  return x && !x.weg ? x : undefined
 }
 
 function aendere(id: string, f: (x: KartenSet) => KartenSet) {
@@ -85,6 +81,17 @@ export interface SetEintrag {
  *  „setGroesse“ hat – jedes Thema der Reihe nach in Stücke zu `setGroesse` Karten,
  *  oder – wenn das Thema `setAnzahl` hat – in so viele gleich große Stücke. */
 export function festeSets(fach: Fach): SetEintrag[] {
+  const da = vorhandene(fach)
+  const e = eigeneStore.get()
+  return festeAufteilung(fach).map((s) => ({
+    ...s,
+    karten: s.karten.filter((k) => da.has(k) && !istWeg(e, imSetWeg(s.id, k))),
+  }))
+}
+
+const vorhandene = (fach: Fach) => new Set(fach.themen.flatMap((t) => t.karten.map((k) => k.id)))
+
+function festeAufteilung(fach: Fach): SetEintrag[] {
   const benannt = fach.themen.flatMap((thema) =>
     (thema.sets ?? []).map((s) => ({
       id: `fest-${thema.id}-${s.id}`,
@@ -97,7 +104,7 @@ export function festeSets(fach: Fach): SetEintrag[] {
   const n = fach.setGroesse
   if (!n) return benannt
   return [...benannt, ...fach.themen.flatMap((thema) => {
-    const ids = thema.karten.map((k) => k.id)
+    const ids = thema.alleKarten ?? thema.karten.map((k) => k.id)
     const groesse = thema.setAnzahl ? Math.ceil(ids.length / thema.setAnzahl) : n
     const stuecke = Math.ceil(ids.length / groesse)
     return Array.from({ length: stuecke }, (_, i) => ({
@@ -110,14 +117,20 @@ export function festeSets(fach: Fach): SetEintrag[] {
   })]
 }
 
-export function eigeneSets(s: SetsStand, fach: string): SetEintrag[] {
-  return setsVon(s, fach).map(([id, x]) => ({ id, name: x.name, karten: x.karten, fest: false }))
+export function eigeneSets(s: SetsStand, fach: Fach): SetEintrag[] {
+  const da = vorhandene(fach)
+  return setsVon(s, fach.id).map(([id, x]) => ({ id, name: x.name, karten: x.karten.filter((k) => da.has(k)), fest: false }))
+}
+
+/** Karte aus einem Set nehmen, eigenes oder festes. In der App bleibt sie. */
+export function nimmAusSet(set: SetEintrag, karte: string) {
+  if (set.fest) loescheKarte(imSetWeg(set.id, karte))
+  else if (set.karten.includes(karte)) schalteKarteImSet(set.id, karte)
 }
 
 /** Ein Set dieses Fachs nach ID, festes oder eigenes. */
 export function findeSetIn(fach: Fach, s: SetsStand, id: string | null | undefined): SetEintrag | undefined {
   if (!id) return undefined
   if (id.startsWith('fest-')) return festeSets(fach).find((x) => x.id === id)
-  const x = findeSet(s, id)
-  return x && x.fach === fach.id ? { id, name: x.name, karten: x.karten, fest: false } : undefined
+  return eigeneSets(s, fach).find((x) => x.id === id)
 }

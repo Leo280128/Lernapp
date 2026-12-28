@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { Check, Layers, Plus } from 'lucide-react'
+import { istWeg, useEigene } from '../lib/eigene'
 import { istImSet, legeSetAn, schalteKarteImSet, setsVon, useSets } from '../lib/sets'
 
 /** Knopf „Set“ an einer Karte: klappt eine kleine Liste der Sets dieses Fachs
@@ -9,6 +10,7 @@ import { istImSet, legeSetAn, schalteKarteImSet, setsVon, useSets } from '../lib
  *  die aufgeklappte Liste nimmt darunter die ganze Breite ein. */
 export function SetKnopf({ fach, karte }: { fach: string; karte: string }) {
   const sets = setsVon(useSets(), fach)
+  const eigene = useEigene()
   const [offen, setOffen] = useState(false)
   const [name, setName] = useState('')
   const drin = sets.filter(([, s]) => istImSet(s, karte)).length
@@ -56,7 +58,7 @@ export function SetKnopf({ fach, karte }: { fach: string; karte: string }) {
                         {an && <Check className="size-3.5" />}
                       </span>
                       <span className="min-w-0 flex-1 truncate">{s.name}</span>
-                      <span className="text-xs text-muted tabular-nums">{s.karten.length}</span>
+                      <span className="text-xs text-muted tabular-nums">{s.karten.filter((k) => !istWeg(eigene, k)).length}</span>
                     </button>
                   </li>
                 )

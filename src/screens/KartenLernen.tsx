@@ -3,11 +3,13 @@ import { motion, MotionConfig } from 'framer-motion'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
 import { WebLinks } from '../components/Versuch'
+import { KarteBearbeiten, KartenMenue } from '../components/KartenMenue'
 import { MarkeKnopf, NotizFeld } from '../components/Notiz'
 import { SetKnopf } from '../components/SetWahl'
 import { Bild, knopfPrimaer, knopfSekundaer, NichtGefunden, Punkt, StufenKnoepfe } from '../components/ui'
 import { aktuelleAuswahl } from '../lib/auswahl'
-import { findeFach, kartenItems } from '../lib/content'
+import { aktualisiereInhalt, findeFach, kartenItems } from '../lib/content'
+import { aendereKarte, loescheKarte } from '../lib/eigene'
 import { datumVon, proTag, logStore } from '../lib/log'
 import { zieleStore } from '../lib/einstellungen'
 import { hatMarke, notizenStore } from '../lib/notizen'
@@ -15,7 +17,7 @@ import { istRueckwaerts, richtungStore } from '../lib/richtung'
 import { istFaellig, jetzt } from '../lib/wiederholung'
 import { aktuellerStand, bewerten, stufeVon } from '../lib/progress'
 import { lernReihenfolge } from '../lib/queue'
-import { findeSetIn, setsStore } from '../lib/sets'
+import { findeSetIn, nimmAusSet, setsStore } from '../lib/sets'
 import { STUFEN } from '../lib/stufen'
 import { itemId, type Fach, type LernItem } from '../types'
 
@@ -71,6 +73,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const [offen, setOffen] = useState(false)
   // Antwort schon gesehen? Dann ist bewerten auch möglich, wenn die Karte wieder umgedreht wurde.
   const [gesehen, setGesehen] = useState(false)
+  const [bearbeiten, setBearbeiten] = useState(false)
   const [ergebnis, setErgebnis] = useState({ 1: 0, 2: 0, 3: 0 })
 
   const item = stapel[pos]
@@ -96,6 +99,21 @@ function Lernrunde({ fach }: { fach: Fach }) {
     setGesehen(false)
   }, [])
 
+  /** Karte ist gelöscht oder nicht mehr im Set: weiter mit der nächsten. */
+  const nimmAusRunde = () => {
+    setStapel((s) => s.filter((_, i) => i !== pos))
+    setOffen(false)
+    setGesehen(false)
+  }
+
+  const speichere = (id: string, frage: string, antwort: string) => {
+    aendereKarte(id, frage, antwort)
+    aktualisiereInhalt()
+    const neu = kartenItems(findeFach(fach.id)?.themen ?? []).find((i) => itemId(i) === id)
+    if (neu) setStapel((s) => s.map((i) => (itemId(i) === id ? neu : i)))
+    setBearbeiten(false)
+  }
+
   const neueRunde = () => {
     setStapel(baueStapel(fach, themaId, modus, setId))
     setPos(0)
@@ -108,7 +126,8 @@ function Lernrunde({ fach }: { fach: Fach }) {
     function taste(e: KeyboardEvent) {
       if (e.metaKey || e.ctrlKey || e.altKey) return
       // Beim Tippen einer Notiz sollen Ziffern und Leertaste nichts bewerten.
-      if ((e.target as HTMLElement | null)?.closest('textarea, input')) return
+      if ((e.target as HTMLElement | null)?.closest('textarea, input, [data-eigene-tasten]')) return
+      if (bearbeiten) return
       if (e.key === 'Escape') return navigate(zurueck)
       if (fertig) return
       if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
@@ -125,7 +144,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
     }
     window.addEventListener('keydown', taste)
     return () => window.removeEventListener('keydown', taste)
-  }, [gesehen, fertig, waehle, gehe, navigate, zurueck])
+  }, [bearbeiten, gesehen, fertig, waehle, gehe, navigate, zurueck])
 
   // ---- Leerer Stapel / Rundenende -----------------------------------------
 
@@ -174,6 +193,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   // ---- Karte ----------------------------------------------------------------
 
   const stufe = stufeVon(aktuellerStand(), karte.id)
+  const set = modus === 'set' ? findeSetIn(fach, setsStore.get(), setId) : undefined
   const seite = karte.umgekehrt && istRueckwaerts(richtung, karte.id, pos) ? karte.umgekehrt : karte
 
   return (
@@ -182,7 +202,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
         <div className="flex flex-1 flex-col pb-2" style={{ perspective: '1600px' }}>
           {/* key: neue Karte = neues Element, damit sie nie sichtbar zurückdreht und die nächste Antwort verrät */}
           <motion.div
-            key={pos}
+            key={`${pos}-${karte.id}`}
             initial={false}
             animate={{ rotateY: offen ? 180 : 0 }}
             transition={{ duration: 0.55, ease: [0.4, 0, 0.2, 1] }}
@@ -221,10 +241,10 @@ function Lernrunde({ fach }: { fach: Fach }) {
               aria-hidden={!offen}
               onClick={(e) => {
                 // Knöpfe, Notizfeld und Links behalten ihre eigene Funktion.
-                if (!(e.target as HTMLElement).closest('button, a, textarea, label, input')) setOffen(false)
+                if (!bearbeiten && !(e.target as HTMLElement).closest('button, a, textarea, label, input')) setOffen(false)
               }}
               className={`flip-face flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
-                offen ? 'cursor-pointer' : 'pointer-events-none'
+                offen ? (bearbeiten ? '' : 'cursor-pointer') : 'pointer-events-none'
               }`}
               style={{
                 gridArea: '1 / 1',
@@ -234,63 +254,92 @@ function Lernrunde({ fach }: { fach: Fach }) {
                 ...halbzeit(offen),
               }}
             >
-              <p className="text-xs leading-snug whitespace-pre-line text-muted">
-                <Text>{seite.frage}</Text>
-              </p>
-              <div className="mt-4 border-t border-line pt-5 leading-relaxed whitespace-pre-line">
-                <Text>{seite.antwort}</Text>
-                {karte.formel && <Formel tex={karte.formel} className="mt-3" />}
-                <Bild pfad={karte.bild} />
-                <WebLinks links={karte.links} />
-              </div>
-              <div className="mt-4 flex flex-wrap items-center gap-x-4">
-                <div className="flex items-center gap-2">
-                  <MarkeKnopf id={karte.id} className="-ml-2" />
-                  <span className="text-xs text-muted">Merken</span>
+              {bearbeiten ? (
+                <KarteBearbeiten
+                  karte={karte}
+                  onSpeichern={(f, a) => speichere(karte.id, f, a)}
+                  onAbbrechen={() => setBearbeiten(false)}
+                />
+              ) : (
+                <>
+                <div className="flex flex-wrap items-start">
+                  <p className="w-0 flex-1 text-xs leading-snug whitespace-pre-line text-muted">
+                    <Text>{seite.frage}</Text>
+                  </p>
+                  <KartenMenue
+                    onBearbeiten={() => setBearbeiten(true)}
+                    onAusSet={
+                      set &&
+                      (() => {
+                        nimmAusSet(set, karte.id)
+                        nimmAusRunde()
+                      })
+                    }
+                    onLoeschen={() => {
+                      if (!confirm('Diese Karte ganz aus der App löschen? In den Einstellungen kannst du sie zurückholen.')) return
+                      loescheKarte(karte.id)
+                      nimmAusRunde()
+                    }}
+                  />
                 </div>
-                <SetKnopf fach={fach.id} karte={karte.id} />
-              </div>
-              <NotizFeld id={karte.id} />
+                <div className="mt-4 border-t border-line pt-5 leading-relaxed whitespace-pre-line">
+                  <Text>{seite.antwort}</Text>
+                  {karte.formel && <Formel tex={karte.formel} className="mt-3" />}
+                  <Bild pfad={karte.bild} />
+                  <WebLinks links={karte.links} />
+                </div>
+                <div className="mt-4 flex flex-wrap items-center gap-x-4">
+                  <div className="flex items-center gap-2">
+                    <MarkeKnopf id={karte.id} className="-ml-2" />
+                    <span className="text-xs text-muted">Merken</span>
+                  </div>
+                  <SetKnopf fach={fach.id} karte={karte.id} />
+                </div>
+                <NotizFeld id={karte.id} />
+                </>
+              )}
             </div>
           </motion.div>
         </div>
       </MotionConfig>
 
-      <Fussleiste>
-        <div className="mb-3 flex items-center justify-between text-sm">
-          <button
-            type="button"
-            onClick={() => gehe(-1)}
-            disabled={pos === 0}
-            aria-label="Vorherige Karte"
-            className="rounded-lg px-3 py-2 text-muted transition hover:text-ink disabled:pointer-events-none disabled:opacity-30"
-          >
-            ← Zurück
-          </button>
-          <button
-            type="button"
-            onClick={() => gehe(1)}
-            aria-label="Nächste Karte"
-            className="rounded-lg px-3 py-2 text-muted transition hover:text-ink"
-          >
-            {pos + 1 >= stapel.length ? 'Runde beenden →' : 'Weiter →'}
-          </button>
-        </div>
-        {gesehen ? (
-          <StufenKnoepfe onWahl={waehle} />
-        ) : (
-          <button
-            type="button"
-            onClick={() => {
-              setOffen(true)
-              setGesehen(true)
-            }}
-            className="antwort-knopf"
-          >
-            Antwort zeigen
-          </button>
-        )}
-      </Fussleiste>
+      {!bearbeiten && (
+        <Fussleiste>
+          <div className="mb-3 flex items-center justify-between text-sm">
+            <button
+              type="button"
+              onClick={() => gehe(-1)}
+              disabled={pos === 0}
+              aria-label="Vorherige Karte"
+              className="rounded-lg px-3 py-2 text-muted transition hover:text-ink disabled:pointer-events-none disabled:opacity-30"
+            >
+              ← Zurück
+            </button>
+            <button
+              type="button"
+              onClick={() => gehe(1)}
+              aria-label="Nächste Karte"
+              className="rounded-lg px-3 py-2 text-muted transition hover:text-ink"
+            >
+              {pos + 1 >= stapel.length ? 'Runde beenden →' : 'Weiter →'}
+            </button>
+          </div>
+          {gesehen ? (
+            <StufenKnoepfe onWahl={waehle} />
+          ) : (
+            <button
+              type="button"
+              onClick={() => {
+                setOffen(true)
+                setGesehen(true)
+              }}
+              className="antwort-knopf"
+            >
+              Antwort zeigen
+            </button>
+          )}
+        </Fussleiste>
+      )}
     </Rahmen>
   )
 }

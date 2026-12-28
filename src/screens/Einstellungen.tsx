@@ -1,9 +1,11 @@
 import { useRef, useState } from 'react'
+import { Text } from '../components/Mathe'
 import SyncPanel from '../components/SyncPanel'
 import ThemeSchalter from '../components/ThemeSchalter'
 import TrackerPanel from '../components/TrackerPanel'
 import { Kopf, knopfPrimaer, knopfSekundaer, Seite } from '../components/ui'
-import { alleItems, faecher } from '../lib/content'
+import { alleItems, entfernteKarten, faecher } from '../lib/content'
+import { stelleKarteWiederHer, useEigene } from '../lib/eigene'
 import { setzeZiele, useZiele } from '../lib/einstellungen'
 import { exportieren, importieren, stufeVon, useProgress, zuruecksetzen } from '../lib/progress'
 import { itemId } from '../types'
@@ -12,6 +14,7 @@ export default function Einstellungen() {
   const progress = useProgress()
   const datei = useRef<HTMLInputElement>(null)
   const [meldung, setMeldung] = useState<{ ok: boolean; text: string } | null>(null)
+  const entfernt = entfernteKarten(useEigene())
   const ziele = useZiele()
   const anzahl = Object.keys(progress).filter((id) => progress[id].stufe > 0).length
 
@@ -100,6 +103,25 @@ export default function Einstellungen() {
           </p>
         )}
       </section>
+
+      {entfernt.length > 0 && (
+        <section className="mt-12">
+          <h2 className="font-medium">Entfernte Karten</h2>
+          <ul className="mt-3">
+            {entfernt.map((k) => (
+              <li key={k.key} className="flex items-center justify-between gap-4 border-b border-line py-3 last:border-0">
+                <span className="min-w-0">
+                  <Text>{k.frage}</Text>
+                  <span className="block text-xs text-muted">{k.ausSet ? 'Aus einem Set entfernt' : 'Gelöscht'}</span>
+                </span>
+                <button type="button" onClick={() => stelleKarteWiederHer(k.key)} className="shrink-0 text-sm hover:underline">
+                  Zurückholen
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="mt-12">
         <h2 className="font-medium">Zurücksetzen</h2>
