@@ -23,7 +23,7 @@ function gruppiere<T>(liste: T[], schluessel: (x: T) => string): [string, T[]][]
   return [...gruppen]
 }
 
-const sachgebiet = (t: Thema) => themenOptik(t.id, t.bereich).sachgebiet.titel
+const sachgebiet = (t: Thema) => themenOptik(t.id, t.bereich).titel
 
 function ThemaNeu({ fach }: { fach: string }) {
   const [offen, setOffen] = useState(false)
@@ -81,15 +81,14 @@ export default function Uebersicht() {
 
   const karte = (t: Thema) => {
     const an = gewaehlt.has(t.id)
-    const { sachgebiet, Icon } = themenOptik(t.id, t.bereich)
+    const { thema } = themenOptik(t.id, t.bereich)
     const leer = t.karten.length + t.aufgaben.length === 0
     return (
       <Karte3DEintrag key={t.id}>
         <Karte3D
           titel={t.titel}
           to={`/${fach.id}/${t.id}`}
-          thema={sachgebiet.thema}
-          icon={<Icon />}
+          thema={thema}
           gedimmt={!an}
           oben={
             <>

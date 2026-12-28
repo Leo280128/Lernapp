@@ -1,7 +1,7 @@
 // 3D-Karte mit Neigung zur Maus, Lichtreflex und gestaffeltem Einblenden.
 // Angepasst aus der Vorlage "animated-3d-card" (framer-motion): als Link
 // aufs Thema, mit Platz für ein Auswahl-Häkchen und den Lernstand.
-import { useId, useState, type PointerEvent, type ReactNode } from 'react'
+import { useState, type PointerEvent, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import {
   motion,
@@ -34,8 +34,7 @@ interface Karte3DProps {
   titel: string
   to: string
   thema?: KartenThema
-  icon?: ReactNode
-  /** Kleine Zeile über dem Titel (z. B. Nummer, Baustein). */
+  /** Kleine Zeile ganz oben links (z. B. Nummer, Baustein). */
   oben?: ReactNode
   beschreibung?: ReactNode
   /** Unterer Abschluss (z. B. Fortschrittsbalken). */
@@ -45,10 +44,9 @@ interface Karte3DProps {
   gedimmt?: boolean
 }
 
-export function Karte3D({ titel, to, thema = 'slate', icon, oben, beschreibung, unten, aktion, gedimmt }: Karte3DProps) {
+export function Karte3D({ titel, to, thema = 'slate', oben, beschreibung, unten, aktion, gedimmt }: Karte3DProps) {
   const ruhig = useReducedMotion()
   const [hover, setHover] = useState(false)
-  const musterId = `muster-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`
   const { verlauf, glow } = KARTEN_THEMEN[thema]
 
   // Mausposition relativ zur Kartenmitte, -0.5 … 0.5
@@ -77,7 +75,7 @@ export function Karte3D({ titel, to, thema = 'slate', icon, oben, beschreibung, 
       onPointerEnter={(e) => e.pointerType === 'mouse' && setHover(true)}
       onPointerLeave={verlassen}
       whileTap={{ scale: 0.985 }}
-      style={{ rotateX, rotateY, transformPerspective: PERSPEKTIVE, transformStyle: 'preserve-3d' }}
+      style={{ rotateX, rotateY, transformPerspective: PERSPEKTIVE }}
       className="group relative h-full rounded-2xl shadow-lg ring-1 ring-white/10 transition-shadow duration-500 hover:shadow-2xl has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-accent"
     >
       {/* Leuchten hinter der Karte */}
@@ -90,7 +88,7 @@ export function Karte3D({ titel, to, thema = 'slate', icon, oben, beschreibung, 
         transition={{ duration: 0.4 }}
       />
 
-      {/* Hintergrund: Verlauf, Muster, Reflex (beschnitten) */}
+      {/* Hintergrund: Verlauf und Reflex (beschnitten) */}
       <div
         aria-hidden
         className={`absolute inset-0 overflow-hidden rounded-2xl transition-[filter,opacity] duration-300 ${gedimmt ? 'opacity-60 saturate-[.3]' : ''}`}
@@ -101,24 +99,6 @@ export function Karte3D({ titel, to, thema = 'slate', icon, oben, beschreibung, 
           animate={{ scale: hover ? 1.03 : 1 }}
           transition={{ duration: 0.4 }}
         />
-        <svg className="absolute -top-3 -right-3 size-36 text-white opacity-25" viewBox="0 0 100 100">
-          <defs>
-            <pattern id={musterId} width="14" height="14" patternUnits="userSpaceOnUse">
-              <circle cx="7" cy="7" r="1.1" fill="currentColor" />
-            </pattern>
-          </defs>
-          <rect width="100" height="100" fill={`url(#${musterId})`} />
-        </svg>
-        <motion.svg
-          viewBox="0 0 100 100"
-          className="absolute -right-6 -bottom-6 size-28 text-white opacity-15"
-          initial={false}
-          animate={{ rotate: hover ? 90 : 0 }}
-          transition={{ duration: 0.8, ease: [0.23, 1, 0.32, 1] }}
-        >
-          <rect x="20" y="20" width="60" height="60" rx="8" fill="none" stroke="currentColor" strokeWidth="1.2" />
-          <rect x="35" y="35" width="30" height="30" rx="4" fill="none" stroke="currentColor" strokeWidth="0.8" />
-        </motion.svg>
         {/* Abdunklung unten für lesbare Schrift */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/10 to-transparent" />
         <motion.div
@@ -131,23 +111,12 @@ export function Karte3D({ titel, to, thema = 'slate', icon, oben, beschreibung, 
         <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/15 via-transparent to-white/5" />
       </div>
 
-      {/* Inhalt, leicht nach vorne versetzt */}
+      {/* Inhalt. Kein translateZ: das schob Text und Häkchen je nach Spalte zum Rand. */}
       <div
-        className={`relative flex h-full min-h-52 flex-col justify-between gap-5 p-5 text-white transition-opacity duration-300 ${gedimmt ? 'opacity-70' : ''}`}
-        style={{ transform: 'translateZ(24px)' }}
+        className={`relative flex h-full min-h-44 flex-col justify-between gap-5 p-5 text-white transition-opacity duration-300 ${gedimmt ? 'opacity-70' : ''}`}
       >
-        {icon && (
-          <motion.div
-            className="grid size-11 place-items-center rounded-xl bg-white/15 ring-1 ring-white/25 backdrop-blur-sm [&>svg]:size-[22px]"
-            initial={false}
-            animate={{ rotate: hover ? -6 : 0, y: hover ? -2 : 0 }}
-            transition={{ type: 'spring', stiffness: 300, damping: 18 }}
-          >
-            {icon}
-          </motion.div>
-        )}
+        <div className="-mt-1 flex h-8 items-center gap-2 pr-10 text-[11px] font-medium tracking-wide text-white/75">{oben}</div>
         <div>
-          {oben && <div className="mb-1.5 flex items-center gap-2 text-[11px] font-medium tracking-wide text-white/75">{oben}</div>}
           <h3 className="text-[1.0625rem] leading-snug font-semibold tracking-tight text-balance drop-shadow-sm">
             {titel}
           </h3>
@@ -161,13 +130,10 @@ export function Karte3D({ titel, to, thema = 'slate', icon, oben, beschreibung, 
         to={to}
         aria-label={titel}
         className="absolute inset-0 rounded-2xl outline-none"
-        style={{ transform: 'translateZ(28px)' }}
       />
 
       {aktion && (
-        <div className="absolute top-4 right-4" style={{ transform: 'translateZ(32px)' }}>
-          {aktion}
-        </div>
+        <div className="absolute top-4 right-4">{aktion}</div>
       )}
     </motion.div>
   )
@@ -207,8 +173,6 @@ export function Karte3DRaster({ children }: { children: ReactNode }) {
 
 export function Karte3DEintrag({ children }: { children: ReactNode }) {
   return (
-    <motion.li variants={eintragVarianten} style={{ transformStyle: 'preserve-3d' }}>
-      {children}
-    </motion.li>
+    <motion.li variants={eintragVarianten}>{children}</motion.li>
   )
 }
