@@ -229,6 +229,15 @@
   }
 }
 
+/* iPad und iPhone zoomen beim Antippen in Felder mit Schrift unter 16px hinein. */
+@media (any-pointer: coarse) {
+  input,
+  textarea,
+  select {
+    font-size: max(16px, 1em);
+  }
+}
+
 /* =====================================================================
    Glas — ein Rezept, das alle Bausteine teilen.
    ===================================================================== */
