@@ -9,7 +9,7 @@ import { jetzt } from '../lib/wiederholung'
 import { titelKlasse } from './ui'
 
 /* Aufbau wie im Lern-Tracker: ab 1100px eine Seitenleiste, darunter (Handy,
-   iPad) eine Leiste am unteren Rand; das Fach wechselt man
+   iPad) eine schwebende Glasleiste unten; das Fach wechselt man
    dort über den Titel der Übersicht. */
 
 interface Ziel {
@@ -41,7 +41,6 @@ function useNavigationsziele() {
   return { ziele: ziele.filter((z) => mitVersuchen || z.label !== 'Versuche'), imFach, inLernrunde: seite === 'lernen' }
 }
 
-const pille = 'absolute inset-0 rounded-[15px] border border-accent/35 bg-accent-soft'
 const gleiten = { type: 'spring', stiffness: 420, damping: 36 } as const
 
 /** Gleitende Markierung hinter dem gewählten Eintrag einer Liste mit gleich
@@ -158,7 +157,7 @@ export function Tabbar() {
   return (
     <nav
       aria-label="Hauptnavigation"
-      className="fixed inset-x-0 bottom-0 z-30 flex justify-center gap-0.5 border-t border-line bg-bg/85 px-2 pt-2 pb-[calc(env(safe-area-inset-bottom)+0.5rem)] backdrop-blur-md min-[1100px]:hidden"
+      className="tableiste"
     >
       {ziele.map((z) => (
         <Link
@@ -166,10 +165,10 @@ export function Tabbar() {
           to={z.to}
           aria-label={z.label}
           aria-current={z.aktiv ? 'page' : undefined}
-          className={`relative flex min-h-11 max-w-[124px] flex-1 flex-col items-center justify-center gap-0.5 text-[0.66rem] font-medium ${z.aktiv ? 'text-accent' : 'text-muted'}`}
+          className="tableiste-ziel"
         >
-          {z.aktiv && <motion.span layoutId="tab-pille" className={pille} transition={gleiten} />}
-          <z.Icon className="relative size-[21px]" />
+          {z.aktiv && <motion.span layoutId="tab-linse" className="tableiste-linse" transition={gleiten} />}
+          <z.Icon className={`relative size-[21px] ${z.aktiv ? 'text-accent' : ''}`} />
           <span className="relative">{z.kurz}</span>
         </Link>
       ))}

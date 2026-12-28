@@ -37,7 +37,7 @@ function AufgabeNeu() {
 
 function Inhalt({ children }: { children: ReactNode }) {
   const inLernrunde = useLocation().pathname.endsWith('/lernen')
-  return <main className={`min-w-0 flex-1 min-[1100px]:pb-0 ${inLernrunde ? '' : 'pb-20'}`}>{children}</main>
+  return <main className={`min-w-0 flex-1 min-[1100px]:pb-0 ${inLernrunde ? '' : 'pb-[calc(env(safe-area-inset-bottom)+5.75rem)]'}`}>{children}</main>
 }
 
 function NachObenBeiSeitenwechsel() {
