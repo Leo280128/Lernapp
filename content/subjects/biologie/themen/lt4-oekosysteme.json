@@ -37,6 +37,119 @@
       "Anregungen: ein Ökosystem exemplarisch betrachten"
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Stoffkreislauf/Nahrungsnetz"
+    },
+    {
+      "art": "text",
+      "text": "Kumulation aus Ökosystemen der Welt bildet die Biosphäre"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Chemische Elemente nur begrenzt vorhanden → Stoffkreislauf ergibt sich",
+        "Netzwerk aus Produzenten und Konsumenten ergibt das Nahrungsnetz"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Nahrungskette als Energieumwandlungskette"
+    },
+    {
+      "art": "text",
+      "text": "Verschiedene Stufen: Trophiestufen"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Trophiestufe",
+        "Beispiele",
+        "Noch nutzbarer Energieanteil"
+      ],
+      "zeilen": [
+        [
+          "Primärproduzenten (autotroph)",
+          "Bakterien, Phytoplankton, Algen, Pflanzen",
+          "100 % → 10 %"
+        ],
+        [
+          "Primärkonsumenten (heterotroph)",
+          "Zooplankton (z. B. Krill), Herbivoren",
+          "1 %"
+        ],
+        [
+          "Sekundärkonsumenten",
+          "Carnivoren, Omnivoren",
+          "0,1 %"
+        ],
+        [
+          "Tertiärkonsumenten",
+          "Carnivoren, Omnivoren",
+          "0,01 %"
+        ],
+        [
+          "Destruenten",
+          "Bakterien, Pilze, Bodenorganismen",
+          ""
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Energiefluss"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "In Biozönose häufig mind. 3 Trophiestufen. Von einer zur nächsten ca. 90 % Energieverlust, da nicht alle Teile eines Organismus verwertet werden können und ein Teil der Energie durch Wärmeenergie (von Lebewesen) nicht mehr verwertet/umgewandelt werden kann. → Energieentwertung",
+        "Energiepyramiden: Veranschaulichung der Abnahme der nutzbaren Energie bei der Übertragung auf die nächst höhere Trophiestufe",
+        "Biomassepyramiden: Pyramide der Masse der einzelnen Trophiestufen; gleicht in terrestrischen Ökosystemen der Energiepyramide"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Stickstoffkreislauf"
+    },
+    {
+      "art": "text",
+      "text": "Erfüllt wichtige Funktionen in jedem Organismus (Aminosäure, Nukleinsäuren)"
+    },
+    {
+      "art": "text",
+      "text": "→ Kann von Pflanzen aber nicht in elementarer Form aufgenommen werden"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Stickstofffixierung durch Bodenbakterien (→ Knöllchenbakterien, symbiotisch) oder Feuer/Vulkanausbruch",
+        "– Ammonium entsteht (NH₄⁺)",
+        "– – Nitrifikation: In Bakterien, aerob: Ammonium wird zu Nitrit (NO₂⁻) umgewandelt, Nitrit → Nitrat (NO₃⁻) → von Pflanzen aufnehmbar",
+        "– – Stickstoffassimilation: Aufbau energiereicher Verbindungen aus anorganischem Stickstoff in organische Verbindungen",
+        "– – Destruenten setzen Ammonium frei",
+        "– – Denitrifikation: Bakterien spalten Sauerstoff von Nitrit/Nitrat ab (unter anaeroben Bedingungen) und setzen molekularen Stickstoff in die Atmosphäre frei"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Kohlenstoffkreislauf"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Bildung von Kalkstein durch Sedimentation von kohlenstoffhaltigem, organischem Material",
+        "Erosion durch Verwitterung, Übertragung von C in die Atmosphäre.",
+        "Teile des erodierten Kohlenstoffs gelangen ins Meer",
+        "Fotosynthese fixiert Kohlenstoff zu organischen Molekülen",
+        "Organische Moleküle werden von Pflanzen, Tieren und Bakterien im Prozess der Zellatmung verstoffwechselt",
+        "Fixierter Kohlenstoff bleibt dem Kreislauf in Form von Holz für viele Jahre lang entzogen; Pflanze wirkt als Kohlenstoffsenke; auch durch maritime Lebewesen möglich",
+        "Fossile Energieträger (z. B. Kohle) werden verbrannt, dem Kreislauf wieder zugeführt",
+        "Ozeane nehmen Kohlenstoff durch Diffusion auf; geben gleichzeitig Kohlenstoff ab",
+        "Teile des im Wasser gelösten Kohlenstoffes verbleiben langfristig im Gestein → Sedimentation"
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt4-oekosysteme-k01",

@@ -32,6 +32,173 @@
       "Im Lehrplan der Einführungsphase zugeordnet, aber wie alle Pflichtbausteine abiturrelevant."
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Lipide"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "hydrophob/lipophil; Esterbindung",
+        "Phospholipid: Glycerin mit zwei Fettsäuren und einer Phosphatgruppe (mit weiterem polaren Rest, z. B. Cholin)",
+        "polare Phosphorsäuregruppe (hydrophiler Kopf) + unpolare Kohlenwasserstoffketten (hydrophobe Schwänze) → amphiphil",
+        "– → Kopf: Dipol-Dipol-Wechselwirkungen und H-Brücken mit Wasser; Schwänze: Van-der-Waals-Kräfte untereinander (hydrophobe Wechselwirkungen)",
+        "– → in Wasser lagern sich Phospholipide spontan zu Doppelschichten zusammen"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Zellmembran"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Flüssig-Mosaik-Modell (Fluid-Mosaik-Modell, Singer und Nicolson 1972)",
+        "– Proteine eingelagert: integrale Proteine (durchspannen die Membran) und periphere Proteine (aufgelagert)",
+        "– veränderlich; beweglich: Lipide und Proteine diffundieren seitlich in der Membran (laterale Diffusion)",
+        "– → Einschränkung: es gibt auch unbewegliche/stabile Bereiche (Lipid Rafts, am Cytoskelett verankerte Proteine)",
+        "Phospholipid-Doppelschicht",
+        "Cholesterin (in tierischen Membranen) stabilisiert die Membran und reguliert ihre Fluidität",
+        "Glykokalyx: Kohlenhydratketten von Glykoproteinen und Glykolipiden auf der Außenseite",
+        "Funktionen:",
+        "– selektive Permeabilität",
+        "– Kompartimentierung",
+        "– Haftung des Cytoskeletts",
+        "– Erkennung (Glykoproteine, z. B. Blutgruppen, Immunsystem)",
+        "– Rezeptoraktivität",
+        "Aktuelle Membranmodelle: Membranen sind asymmetrisch gebaut, deutlich dichter mit Proteinen besetzt als im ursprünglichen Modell und in Bereiche (Domänen, Lipid Rafts) gegliedert; jedes Membranmodell bildet nur Teilaspekte ab (Modellkritik)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Kommunikation zwischen Zellen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Signalstoffe (z. B. Hormone, Neurotransmitter) binden an spezifische Rezeptorproteine der Membran (Schlüssel-Schloss-Prinzip)",
+        "– → Konformationsänderung des Rezeptors → Signal wird ins Zellinnere weitergeleitet (Signaltransduktion, z. B. über second messenger) → Reaktion der Zelle",
+        "Zellerkennung über die Glykokalyx (z. B. Immunsystem: eigen oder fremd)",
+        "direkte Zellverbindungen: Gap Junctions (Tierzellen), Plasmodesmen (Pflanzenzellen)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Membranfluss"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "RER: Ribosomen synthetisieren Proteine; RER bildet Transportvesikel → Golgi-Apparat: Modifizierung (z. B. Glykosylierung), Sortierung, Freisetzung"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/golgi.png",
+      "text": "Golgi-Apparat mit cis-Seite (Membranfusion ankommender Transportvesikel) und Trans-Seite (Abschnürung von Sekretionsvesikeln); Lysosom: intrazelluläres Vesikel mit Verdauungsenzymen; an der Zellmembran Phagocytose (Endocytose)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Exocytose: Sekretionsvesikel verschmelzen mit der Zellmembran, ihr Inhalt wird nach außen abgegeben, die Vesikelmembran wird Teil der Zellmembran",
+        "Endocytose: Einstülpung der Zellmembran und Abschnürung eines Vesikels nach innen",
+        "– Phagocytose: Aufnahme fester Partikel",
+        "– Pinocytose: Aufnahme von Flüssigkeit",
+        "– rezeptorvermittelte Endocytose: gezielte Aufnahme nach Bindung an Rezeptoren",
+        "→ Membranfluss: ständiger Austausch von Membranmaterial zwischen ER, Golgi-Apparat, Vesikeln und Zellmembran"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Diffusion und Osmose"
+    },
+    {
+      "art": "h3",
+      "text": "Diffusion"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Brownsche Molekularbewegung → Verteilung von Teilchen durch zufällige, ungerichtete Eigenbewegung",
+        "– → verstärkt durch Wärme, geringes Teilchengewicht",
+        "→ Nettoteilchenstrom vom Ort höherer zum Ort geringerer Konzentration (entlang des Konzentrationsgefälles) bis zum Konzentrationsausgleich (dynamisches Gleichgewicht)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Osmose"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Diffusion von Wasser durch eine selektiv permeable Membran",
+        "Wasser diffundiert zur höheren Konzentration von gelösten Stoffen",
+        "hypoton: weniger gelöste Teilchen; hyperton: mehr gelöste Teilchen; isoton: gleiche Konzentration, kein Nettowasserstrom",
+        "Wasser passiert die Membran vor allem durch Aquaporine (Wasserkanäle)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Stofftransport durch Biomembranen"
+    },
+    {
+      "art": "h3",
+      "text": "Passiver Transport (ohne Energieaufwand, entlang des Konzentrationsgefälles)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "einfache Diffusion: kleine, unpolare Moleküle (z. B. O₂, CO₂) diffundieren direkt durch die Lipiddoppelschicht",
+        "erleichterte Diffusion: Diffusion durch spezifische Membranproteine",
+        "– → Kanalproteine: Poren (Tunnel), z. B. Ionenkanäle, Aquaporine",
+        "– → Carrier: Transport durch Formveränderung (Konformationsänderung)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Aktiver Transport (Energieaufwand, gegen das Konzentrationsgefälle)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "primär aktiver Transport: ATP/Licht stellt direkt Energie bereit; Carrier transportiert durch Formveränderung",
+        "– → z. B. Na⁺/K⁺-Pumpe: pro ATP 3 Na⁺ aus der Zelle, 2 K⁺ in die Zelle",
+        "Cotransport (sekundär aktiver Transport): Transport zweier Stoffe gekoppelt über ein Carrierprotein",
+        "– → Symport: gleiche Richtung",
+        "– → Antiport: entgegengesetzte Richtung",
+        "– → einer der beiden Stoffe fließt entlang seines Konzentrationsgefälles, der andere wird dadurch entgegen seinem Gefälle transportiert; der treibende Gradient wurde zuvor durch primär aktiven Transport aufgebaut (z. B. Na⁺-Glucose-Symport im Darm)",
+        "Endo- und Exocytose: siehe Membranfluss"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Plasmolyse und Deplasmolyse"
+    },
+    {
+      "art": "h3",
+      "text": "Plasmolyse (Pflanzenzelle in hypertoner Lösung)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Wasser diffundiert aus der Vakuole heraus, Turgor sinkt",
+        "→ der Protoplast löst sich von der Zellwand ab",
+        "Tierische Zellen (z. B. rote Blutzellen) schrumpfen in hypertoner Lösung und bekommen eine Stechapfelform"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Deplasmolyse (in hypotoner Lösung)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Diffusion von Wasser in die Zelle; Volumen nimmt zu, Turgor steigt",
+        "Blutzellen können platzen (Hämolyse), Pflanzenzellen nicht, da die Zellwand dem Turgor standhält"
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt1-biomembranen-k01",

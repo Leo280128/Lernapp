@@ -37,6 +37,27 @@
       "Anregungen: evolutionäre Spieltheorie, z. B. Falke-Taube-Modell"
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Sexuelle Selektion"
+    },
+    {
+      "art": "text",
+      "text": "Merkmale, die innerartlich zu Unterschieden in der sexuellen Fitness führen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Intrasexuelle Selektion: wirkt auf Merkmale, die Individuen innerhalb des eigenen Geschlechts einsetzen, um eine höhere reproduktive Fitness zu erlangen → z. B. Hirschgeweih, Gewinner des Kampfes bekommt Weibchen",
+        "Intersexuelle Selektion: wirkt auf Merkmale, die Individuen in der Partnersuche einsetzen, um eine höhere reproduktive Fitness zu erlangen",
+        "– Beispiel Guppys: Weibchen bevorzugen bunte Männchen, Fressfeinde entdecken bunte Männchen leichter. In Gewässern mit vielen Fressfeinden sind Männchen daher unscheinbarer gefärbt: Sexuelle und natürliche Selektion wirken gegeneinander.",
+        "– Grund für die Präferenz: Signale für Stärke/Gesundheit",
+        "Sexualdimorphismus: Männchen und Weibchen haben unterschiedliche Gestalt",
+        "Weibchen stecken mehr in die Fortpflanzung → Weibchen wählen sich Männchen aus"
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt3-verhalten-k01",

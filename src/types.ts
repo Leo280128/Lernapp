@@ -83,9 +83,11 @@ export interface Lehrplan {
 /** Ein Baustein eines Lernzettels, in der Reihenfolge des Originals. */
 export type LernzettelBlock =
   | { art: 'h2' | 'h3' | 'text'; text: string }
+  /** Ein Punkt mit „– “ davor ist ein Unterpunkt, „– – “ noch eine Ebene tiefer; „1. “ am Anfang nummeriert. */
   | { art: 'liste'; punkte: string[] }
   | { art: 'tabelle'; kopf: string[]; zeilen: string[][] }
-  | { art: 'bild'; bild: string }
+  /** Mit "text" steht eine Bildunterschrift darunter. */
+  | { art: 'bild'; bild: string; text?: string }
 
 export interface Thema {
   id: string

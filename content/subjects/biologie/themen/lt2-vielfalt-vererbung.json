@@ -33,6 +33,299 @@
       "Anregungen: Bedeutung der Meiose für die Evolution, Präimplantationsdiagnostik"
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Gonosomen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Y-Gonosom: enthält nur wenige Gene, darunter das SRY-Gen; es löst die Entwicklung der Gonadenanlage zum Hoden aus, die weitere Ausbildung der männlichen Geschlechtsorgane wird hormonell gesteuert (Testosteron)",
+        "X-Gonosom: deutlich mehr Gene für Proteine",
+        "– → Männer (XY) haben für X-chromosomale Gene nur ein Allel (hemizygot)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Meiose (meiotische Zellteilung)"
+    },
+    {
+      "art": "text",
+      "text": "Die meiotische Zellteilung dient der Produktion von Fortpflanzungszellen (Keimzellen). Der Prozess geht von einer diploiden Zelle aus, die den doppelten Chromosomensatz besitzt. Die Zelle teilt sich in zwei aufeinanderfolgenden Reifeteilungen, und jede der vier neuen Zellen erhält nur noch den einfachen (halben) Chromosomensatz (so bei der Spermienbildung; bei der Eizellbildung entstehen eine Eizelle und Polkörperchen)."
+    },
+    {
+      "art": "h2",
+      "text": "Interphase"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "streng genommen noch keine Meiose (keine Zellteilung)",
+        "Zeit zwischen zwei Zellteilungen, Vorbereitung der Teilung",
+        "Verdopplung der DNA (Replikation): aus 1-C-C werden 2-C-C"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "haploid: einfacher Chromosomensatz (n) → von jedem Chromosom ist nur eins vorhanden"
+    },
+    {
+      "art": "text",
+      "text": "diploid: doppelter Chromosomensatz (2n) → von jedem Chromosom ist ein homologes Paar vorhanden"
+    },
+    {
+      "art": "text",
+      "text": "Die Chromosomen können in beiden Fällen als 1-C-C (1-Chromatid-Chromosom) oder 2-C-C (2-Chromatid-Chromosom) vorliegen."
+    },
+    {
+      "art": "h2",
+      "text": "1. Reifeteilung (Reduktionsteilung)"
+    },
+    {
+      "art": "h3",
+      "text": "Prophase 1"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Kernhülle und Kernkörperchen lösen sich auf",
+        "Ausbildung des Spindelfaserapparates an den Zellpolen",
+        "DNA kondensiert (Transportform)",
+        "Paarung der homologen Chromosomen (Synapsis) zu Bivalenten (Tetraden aus vier Chromatiden)",
+        "Crossing-over: Stückaustausch zwischen Nicht-Schwesterchromatiden homologer Chromosomen; Chiasmen sind die sichtbaren Überkreuzungsstellen → intrachromosomale Rekombination"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Metaphase 1"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "homologe Chromosomenpaare ordnen sich zufällig in der Äquatorialebene an",
+        "– → interchromosomale Rekombination: zufällige Verteilung mütterlicher und väterlicher Chromosomen, beim Menschen 2²³ (ca. 8,4 Millionen) Kombinationen pro Gamete",
+        "Spindelfaserapparat ist vollständig ausgebildet",
+        "Ansetzen der Spindelfasern an den Kinetochoren der Chromosomen (beide Kinetochore eines Homologen zeigen zum selben Pol)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Anaphase 1"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Spindelfasern verkürzen sich → die homologen Chromosomen jedes Paares werden getrennt und jeweils zu den entgegengesetzten Zellpolen gezogen",
+        "die Chromosomen bleiben dabei 2-C-C"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Telophase 1"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Ausbildung neuer Kernhüllen und mittig einer Zellmembran",
+        "Teilung der Zelle in zwei Tochterzellen (Cytokinese)",
+        "Zurückbildung des Spindelfaserapparats und Entspiralisierung/Dekondensation der DNA (Arbeitsform)",
+        "danach keine erneute DNA-Replikation"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "2. Reifeteilung (Äquationsteilung)"
+    },
+    {
+      "art": "h3",
+      "text": "Prophase 2"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "erneute Kondensation der 2-Chromatid-Chromosomen",
+        "Kernhülle und Kernkörperchen lösen sich auf",
+        "Ausbildung des Spindelfaserapparates an den Zellpolen"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Metaphase 2"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Aufreihung der Chromosomen entlang der Äquatorialebene, wobei das Centromer immer am Zelläquator liegt",
+        "die Spindelfasern heften sich von beiden Seiten an die Kinetochore der Schwesterchromatiden"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Anaphase 2"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Spindelfasern verkürzen sich → die Schwesterchromatiden werden getrennt, die 1-C-C (Tochterchromosomen) werden jeweils zu den entgegengesetzten Zellpolen gezogen",
+        "jeder Pol erhält so einen Chromatidensatz"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Telophase 2"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Ausbildung neuer Kernhüllen und mittig einer Zellmembran",
+        "Teilung der Zelle in zwei Tochterzellen (Cytokinese)",
+        "Zurückbildung des Spindelfaserapparats und Entspiralisierung/Dekondensation der DNA (Arbeitsform)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Fortpflanzung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Ungeschlechtliche oder vegetative Fortpflanzung",
+        "– genetisch identisch (beruht auf Mitose, Nachkommen sind Klone)",
+        "– → Ausläufer, Brutzwiebeln, Brutknospen",
+        "Geschlechtliche oder generative Fortpflanzung",
+        "– Meiose: diploid → haploid",
+        "– Befruchtung: haploide Geschlechtszellen (Gameten) verschmelzen zur diploiden Zygote",
+        "– Bedeutung: genetische Variabilität durch inter- und intrachromosomale Rekombination und zufällige Befruchtung"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Vererbung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Monogener Erbgang: ein Gen bestimmt ein Merkmal",
+        "Diploider Chromosomensatz",
+        "– → die beiden homologen Chromosomen eines Chromosomenpaares können unterschiedliche Informationen enthalten → Allele/Genvarianten (am selben Genort)",
+        "Individuum trägt zwei gleiche Allele: homozygot",
+        "Individuum trägt zwei verschiedene Allele: heterozygot"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Dominant-rezessiver Erbgang"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/erbgang.png",
+      "text": "dominantes Allel für Rot (Großbuchstabe), rezessives Allel für Blau (Kleinbuchstabe); die Blüte ist rot"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "dominant: setzt sich im heterozygoten Zustand im Phänotyp durch; rezessiv: wird nur im homozygoten Zustand sichtbar"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Intermediärer Erbgang (Mischform)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "kein Allel dominant → beide gleichermaßen am Phänotyp beteiligt (unvollständige Dominanz)",
+        "rote Blume + weiße Blume → rosa Blume; F₂: Phänotypen 1 : 2 : 1"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Kodominanter Erbgang"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Beide Allele werden im heterozygoten Zustand vollständig nebeneinander ausgeprägt (z. B. Blutgruppe AB)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Mendelsche Regeln"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Regel (Uniformitätsregel); Ausgangspunkt: homozygote Elternpflanzen (P-Generation), haploide Gameten",
+        "– Kreuzt man zwei reinerbige Individuen, die sich in einem Merkmal unterscheiden, sind alle Nachkommen der F₁ gleich (uniform)",
+        "Blütenfarbe:"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/kreuzung.png",
+      "text": "Kreuzungsschema Blütenfarbe; in der Skizze steht r für das rezessive Allel (richtig: g)"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "",
+        "grüne Blüte",
+        "rosa Blüte"
+      ],
+      "zeilen": [
+        [
+          "Genotyp",
+          "GG",
+          "gg"
+        ],
+        [
+          "",
+          "dominant",
+          "rezessiv"
+        ],
+        [
+          "Gameten",
+          "G",
+          "g"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Genotyp von F₁: Gg, Gg, Gg, Gg (alle grün)",
+        "2. Regel (Spaltungsregel): Phänotyp von F₂"
+      ]
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Gameten F₁",
+        "G",
+        "g"
+      ],
+      "zeilen": [
+        [
+          "G",
+          "GG",
+          "Gg"
+        ],
+        [
+          "g",
+          "Gg",
+          "gg"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "→ 3 Genotypen im Verhältnis 1 : 2 : 1",
+        "in F₂: 2 Phänotypen: Grün, Rosa (3 : 1)"
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt2-vielfalt-vererbung-k01",

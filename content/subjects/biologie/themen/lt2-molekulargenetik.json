@@ -38,6 +38,378 @@
       "Basiskonzepte: Struktur und Funktion (Komplementarität, Kompartimentierung); Steuerung und Regelung (Regulation auf molekularer Ebene)"
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Bau der DNA"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Bausteine: siehe Leitthema 1, Biochemie und Enzyme (Nukleinsäuren)",
+        "Bau: Doppelhelix mit einem Zucker-Phosphat-Rückgrat aus abwechselnd Desoxyribose und Phosphatrest",
+        "– → Phosphodiesterbindung zwischen dem 3'-C-Atom einer Desoxyribose und dem 5'-C- Atom der nächsten; die Base ist am 1'-C-Atom gebunden"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/dna.png",
+      "text": "DNA-Ausschnitt mit vier Basenpaaren; markiert: Phosphodiesterbindung und Wasserstoffbrücken zwischen den komplementären Basen eines Basenpaares"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Wasserstoffbrücken verbinden die komplementären Basen eines Basenpaares: A und T über zwei, G und C über drei",
+        "Helixstruktur: eine Windung ca. alle 10 Basenpaare",
+        "Histone (positiv geladen) binden an die DNA (negativ geladen durch die Phosphatreste)",
+        "– → DNA ist um Histon-Oktamere gewickelt (Nukleosomen, Perlschnurstruktur); weitere Spiralisierung führt zur Kondensation",
+        "DNA + Protein = Chromatin",
+        "→ komplementäre Basenpaarung (A mit T, G mit C, jeweils Purin mit Pyrimidin), die Stränge sind antiparallel (ein Strang verläuft 5'→3', der Gegenstrang 3'→5')"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Bau und Funktion der RNA"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "einzelsträngig, Zucker Ribose, Base Uracil statt Thymin",
+        "mRNA (messenger RNA): Kopie eines Gens, überträgt die Information vom Zellkern zu den Ribosomen",
+        "tRNA (transfer RNA): kleeblattförmig gefaltet, trägt am 3'-Ende eine bestimmte Aminosäure und besitzt ein Anticodon",
+        "rRNA (ribosomale RNA): Hauptbestandteil der Ribosomen, katalysiert die Bildung der Peptidbindung",
+        "regulatorische RNAs (z. B. siRNA, miRNA): Genregulation, siehe RNA-Interferenz"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Modelle der Replikation"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Semikonservativ",
+        "Konservativ",
+        "Dispersiv"
+      ],
+      "zeilen": [
+        [
+          "Beide Elternstränge dienen jeweils als Matrize; jede Tochter-Doppelhelix besteht aus einem alten und einem neuen Strang",
+          "Die Eltern-Doppelhelix bleibt vollständig erhalten, daneben entsteht eine komplett neue Doppelhelix",
+          "Original und Kopie wechseln sich in beiden Strängen abschnittsweise ab"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Nachweis: Meselson-Stahl-Experiment (1958)",
+        "– E. coli wachsen in ¹⁵N-Medium (schwere DNA), dann in ¹⁴N-Medium; DNA wird durch Dichtegradientenzentrifugation getrennt",
+        "– nach einer Generation nur eine Bande mittlerer Dichte → widerlegt das konservative Modell",
+        "– nach zwei Generationen eine mittlere und eine leichte Bande → widerlegt das dispersive Modell",
+        "– → die Replikation ist semikonservativ"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Replikation der DNA"
+    },
+    {
+      "art": "text",
+      "text": "Ziel: Identische Verdopplung der DNA, um identisches genetisches Material in den Tochterzellen zu erhalten"
+    },
+    {
+      "art": "text",
+      "text": "Abfolge:"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Initiatorproteine binden am Replikationsursprung (ori, AT-reiche Sequenz) an der Doppelhelix",
+        "→ öffnet Doppelhelix; es entsteht ein Replikationsauge, die Replikation verläuft in beide Richtungen (bei Eukaryoten an vielen Ursprüngen gleichzeitig)",
+        "2. Helicasen binden an die zwei neu entstandenen Replikationsgabeln",
+        "→ Helicasen entwinden die Doppelhelix und trennen unter ATP-Verbrauch die Wasserstoffbrücken",
+        "Topoisomerasen entspannen die Überspiralisierung vor der Replikationsgabel (Schneiden und Wiederverknüpfen der DNA)",
+        "Einzelstrang-bindende Proteine stabilisieren die Einzelstränge",
+        "3. Primase synthetisiert einen RNA-Primer komplementär zum Matrizenstrang",
+        "→ nötig, da die DNA-Polymerase ein freies 3'-OH-Ende braucht; am Leitstrang einmal, am Folgestrang vor jedem Okazaki-Fragment",
+        "4. DNA-Polymerase setzt am Primer an, liest den Matrizenstrang von 3' nach 5' und verlängert den Primer (schreibt) von 5' nach 3'",
+        "→ Desoxyribonukleosidtriphosphate lagern sich komplementär an; die Energie liefert die Abspaltung von Pyrophosphat",
+        "→ Leitstrang wird kontinuierlich in Richtung der Replikationsgabel synthetisiert; Korrekturlesefunktion der Polymerase",
+        "5. DNA-Polymerase kann den Folgestrang nicht kontinuierlich synthetisieren, da sie nur von 5' nach 3' schreiben kann",
+        "→ die Synthese am Folgestrang verläuft entgegen der Bewegungsrichtung der Replikationsgabel",
+        "→ Polymerase kann nicht kontinuierlich schreiben",
+        "→ DNA-Fragmente (Okazaki-Fragmente) entstehen, jedes mit eigenem RNA-Primer",
+        "DNA-Polymerase arbeitet bis zum Primer des vorherigen Okazaki-Fragments",
+        "6. RNA-Primer werden von einer DNA-Polymerase entfernt und durch DNA ersetzt; anschließend verknüpft die Ligase die Fragmente durch eine Phosphodiesterbindung",
+        "Ergebnis: zwei identische DNA-Doppelhelices aus je einem Eltern- und einem Tochterstrang"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Genetischer Code"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Triplett-Code: drei aufeinanderfolgende Basen (Codon) codieren für eine Aminosäure",
+        "universell (bei fast allen Lebewesen gleich), eindeutig (ein Codon steht für genau eine Aminosäure), degeneriert (mehrere Codons für dieselbe Aminosäure), kommafrei und nicht überlappend",
+        "64 Codons: 61 für Aminosäuren, 3 Stoppcodons (UAA, UAG, UGA); Startcodon AUG (Methionin)",
+        "Code-Sonne wird von innen (5') nach außen (3') gelesen"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Transkription"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "ein Basentriplett ≙ bestimmte Aminosäure (genetischer Code, siehe oben)",
+        "Basentriplett auf dem codogenen Strang der DNA: Codogen",
+        "Basentriplett auf der mRNA: Codon",
+        "Basentriplett auf der tRNA: Anticodon"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/transkription.png",
+      "text": "Transkription: codogener Strang, RNA-Polymerase, RNA-Transkript, Codestrang"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. RNA-Polymerase bindet an den Promotor (Prokaryoten über den Sigma-Faktor, Eukaryoten über allgemeine Transkriptionsfaktoren) (Initiation)",
+        "2. Die RNA-Polymerase entwindet die DNA lokal und löst die H-Brücken (Transkriptionsblase)",
+        "3. RNA-Polymerase liest den codogenen Strang von 3' nach 5' ab, synthetisiert die RNA von 5' nach 3' (Elongation)",
+        "→ Ribonukleotide lagern sich komplementär an (A-U, T-A, G-C, C-G), die Polymerase verknüpft sie durch Phosphodiesterbindungen",
+        "4. Hinter der Polymerase bildet sich die Doppelhelix zurück",
+        "5. Polymerase erreicht eine Stopp-Sequenz (Terminator), Polymerase und RNA lösen sich von der DNA (Termination)",
+        "Produkt bei Eukaryoten: prä-mRNA"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Translation"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/ribosom.png",
+      "text": "Ribosom auf der mRNA mit A-, P- und E-Stelle; Wanderungsrichtung 5' → 3'"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "A-Stelle (Aminoacyl-Stelle): Eintritt der beladenen tRNA; P-Stelle (Peptidyl-Stelle): tRNA mit der wachsenden Polypeptidkette; E-Stelle (Exit-Stelle): Austritt der entladenen tRNA",
+        "Vorbereitung: Aminoacyl-tRNA-Synthetasen beladen jede tRNA unter ATP-Verbrauch mit der passenden Aminosäure",
+        "– 1. Initiation: die kleine Untereinheit bindet an die mRNA und sucht das Startcodon (AUG); die Initiator-tRNA mit Methionin paart in der P-Stelle; dann lagert sich die große Untereinheit an",
+        "– 2. In der A-Stelle paart das Anticodon der beladenen tRNA komplementär mit dem Codon der mRNA",
+        "– 3. Die Polypeptidkette wird von der tRNA in der P-Stelle auf die Aminosäure in der A-Stelle übertragen: Peptidbindung, katalysiert von der rRNA der großen Untereinheit (Peptidyltransferase)",
+        "– 4. Translokation: das Ribosom rückt um ein Codon in 5'→3'-Richtung weiter; die entladene tRNA verlässt das Ribosom über die E-Stelle",
+        "– 5. Stoppcodon (UAA, UAG, UGA; keine passende tRNA, ein Release-Faktor bindet) führt zur Termination",
+        "– → Polypeptidkette in Primärstruktur, Faltung erfolgt danach"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Vergleich der Proteinbiosynthese bei Pro- und Eukaryoten"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Merkmal",
+        "Prokaryoten",
+        "Eukaryoten"
+      ],
+      "zeilen": [
+        [
+          "Ort",
+          "alles im Cytoplasma",
+          "Transkription im Zellkern, Translation im Cytoplasma (bzw. am RER)"
+        ],
+        [
+          "Kopplung",
+          "Transkription und Translation laufen gleichzeitig ab",
+          "räumlich und zeitlich getrennt"
+        ],
+        [
+          "Gene",
+          "ohne Introns, mehrere Gene auf einer mRNA (polycistronisch)",
+          "mit Introns, meist ein Gen pro mRNA"
+        ],
+        [
+          "Prozessierung",
+          "keine",
+          "Capping, Spleißen, Poly-A-Schwanz"
+        ],
+        [
+          "RNA-Polymerase",
+          "eine, erkennt den Promotor über den Sigma-Faktor",
+          "mehrere; RNA-Polymerase II (mRNA) braucht allgemeine Transkriptionsfaktoren"
+        ],
+        [
+          "Ribosomen",
+          "70S",
+          "80S"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "mRNA-Prozessierung (nur Eukaryoten!)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Gene enthalten nicht codierende Abschnitte (Introns) zwischen den codierenden Abschnitten (Exons)",
+        "prä-mRNA wird transkribiert, verweilt vorerst im Zellkern",
+        "Am 5'-Ende wird schon während der Transkription eine Kappe (Cap) aus 7-Methylguanosin angehängt",
+        "– → verhindert Abbau, erleichtert Anheften an das Ribosom",
+        "Introns werden herausgeschnitten und die Exons miteinander verknüpft (durch Spleißosomen aus RNA und Proteinen) → Spleißen",
+        "– → alternatives Spleißen: durch unterschiedliche Kombination der Exons entstehen aus einem Gen verschiedene Proteine",
+        "Am 3'-Ende: Poly-A-Schwanz (ca. 100 bis 250 Adenin-Nukleotide, ohne Matrize) angehängt",
+        "– → verhindert enzymatischen Abbau, erleichtert den Export",
+        "– → mRNA hat höhere Lebensdauer",
+        "Die reife mRNA wird durch die Kernporen ins Cytoplasma exportiert"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Reparaturmechanismen der DNA"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Äußere Einflüsse, z. B. UV-Strahlung → DNA-Schäden → Mutation (nur, wenn der Schaden nicht repariert und weitergegeben wird)"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/thymin-dimer.png",
+      "text": "benachbarte Thyminbasen werden durch UV-Licht kovalent zum Thymin-Dimer verbunden (verformt die Doppelhelix, blockiert Replikation und Transkription)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Fotoreaktivierung: DNA-Fotolyasen; lichtaktivierte Enzyme, die Thymin-Dimere trennen (fehlen beim Menschen)",
+        "2. Postreplikationsreparatur (Mismatch-Reparatur): Reparatur von Fehlpaarungen aus der Replikation im neu synthetisierten Strang; dazu Korrekturlesefunktion der DNA-Polymerase",
+        "3. Exzisionsreparatur:",
+        "– 1. Endonuklease erkennt den Schaden und schneidet den Strang ein (Inzision)",
+        "– 2. Schaden wird herausgeschnitten",
+        "– 3. DNA-Polymerase füllt die Lücke, der Gegenstrang dient als Matrize",
+        "– 4. Ligase schließt die Lücke durch eine Phosphodiesterbindung"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Altern"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Radikaltheorie: Zellatmung → freie Radikale (reaktive Sauerstoffspezies) → Schädigung der mtDNA (und von Proteinen und Membranlipiden) → ATP-Mangel",
+        "– → geschädigte Atmungskettenproteine bilden noch mehr Radikale (Teufelskreis)",
+        "Telomere: Endabschnitte der Chromosomen",
+        "– → vielfache Wiederholung einer Basensequenz (beim Menschen TTAGGG), der letzte Abschnitt wird NICHT MITREPLIZIERT (nach Entfernen des letzten Primers fehlt ein freies 3'-OH-Ende)",
+        "– → Telomere verkürzen sich bei jeder Teilung; begrenzte Teilungszahl",
+        "– → Telomerase kann verlängern (aktiv in Keimbahn-, Stamm- und Krebszellen)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Genregulation bei Prokaryoten: Operonmodell"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "→ Genregulation, Steuerung der Genexpression",
+        "Bei Prokaryoten: Operon = Funktionseinheit aus Promotor, Operator und gemeinsam regulierten Strukturgenen",
+        "Promotor: Ansatzstelle für die RNA-Polymerase",
+        "Operator: Bindestelle des Repressors"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/operon.png",
+      "text": "Operon: Regulatorgen, Promotor, Operator, Strukturgene; Repressor bindet am Operator"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Regulatorgen: liegt außerhalb des Operons (eigener Promotor), codiert für den Repressor (allosterisches Protein, ständig gebildet)",
+        "Bei Bindung des Repressors am Operator kann die RNA-Polymerase nicht passieren",
+        "Strukturgene: abzulesende Gene",
+        "Substratinduktion (lac-Operon): Substrat (Lactose bzw. Allolactose) bindet allosterisch an den aktiven Repressor → Konformationsänderung",
+        "– → Bindung an den Operator nicht mehr möglich",
+        "– – → Transkription der Gene für den Lactoseabbau (β-Galactosidase, Permease, Transacetylase)",
+        "– → ist die Lactose verbraucht, wird der Repressor wieder aktiv",
+        "Endproduktrepression (trp-Operon): der Repressor ist zunächst inaktiv; das Endprodukt (z. B. Tryptophan) bindet als Corepressor an den Repressor und aktiviert ihn; erst dann bindet der Repressor an den Operator"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Genregulation in Eukaryoten"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "→ Steuerung der Entwicklung der Zellen (differenzielle Genexpression ermöglicht Zelldifferenzierung)",
+        "Genregulation findet auf mehreren Ebenen statt: Chromatin, Transkription, RNA-Prozessierung, mRNA-Abbau, Translation, Proteinabbau",
+        "– 1. Modifikationen des Epigenoms",
+        "– DNA-Methylierung: Methylgruppen an Cytosin (v. a. in Promotorbereichen) → Gene werden abgeschaltet",
+        "– Histonmodifikation: Acetylierung lockert das Chromatin (Transkription möglich); Deacetylierung und bestimmte Histonmethylierungen verdichten es → dichtere Chromatinstruktur → DNA unzugänglich",
+        "– Epigenetische Muster können bei Zellteilungen weitergegeben werden, ohne die Basensequenz zu verändern",
+        "– 2. Spezifische Transkriptionsfaktoren",
+        "– Proteine, die die Transkription bestimmter Gene hemmen oder aktivieren können",
+        "– – → Enhancer → Regionen auf der DNA, an denen Aktivatorproteine binden können",
+        "– – → Silencer → Regionen auf der DNA, an denen Repressorproteine binden können",
+        "– – → können weit vom Promotor entfernt liegen und gelangen durch Schleifenbildung der DNA in seine Nähe",
+        "– – – → Wechselwirkungen mit der RNA-Polymerase: entweder positive oder negative Regulation",
+        "– Mediator: überträgt das Signal von Repressor/Aktivator an die RNA-Polymerase",
+        "TATA-Box: Teil des Promotors, Bindestelle für allgemeine Transkriptionsfaktoren",
+        "– → erst wenn alle sechs (bei RNA-Polymerase II) gebunden haben (Präinitiationskomplex), kann die Transkription starten",
+        "RNA-Polymerase II kann nicht eigenständig binden",
+        "– → Bindung erst bei Anlagerung von Transkriptionsfaktoren möglich"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Genregulation: RNA-Interferenz"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Doppelsträngige RNA (gelangt meist von außen in den Organismus, z. B. durch die Infektion mit einem RNA-Virus) wird durch eine Endonuklease (Dicer) in kürzere siRNAs geschnitten.",
+        "2. Die kürzeren siRNAs werden über einen komplexen Prozess, an dem mehrere Enzyme beteiligt sind, auf den Enzymkomplex RISC überführt.",
+        "3. Das Ago2-Protein als Kernkomponente von RISC entspiralisiert die doppelsträngige siRNA zu Einzelsträngen (3.1); die Endonuklease-Aktivität des Enzyms bewirkt den Abbau des „passenger Strangs“, der für die RNA-Interferenz nicht weiter relevant ist (3.2).",
+        "4. Der Leitstrang enthält die passenden, komplementären Basen des abzubauenden mRNA-Strangs (dieser wurde bereits transkribiert und prozessiert).",
+        "5. Der Enzymkomplex RISC bindet über den RNA-Leitstrang (nicht zu verwechseln mit dem Leitstrang der Replikation) an der komplementären RNA-Sequenz und Ago2 zerschneidet die Ziel-mRNA; die Fragmente werden abgebaut.",
+        "6. In Pflanzen (und Fadenwürmern) werden Fragmente der mRNA durch eine RNA-abhängige RNA-Polymerase zu dsRNA polymerisiert und in andere Zellen transportiert, dort wird der Prozess fortgeführt (beim Menschen nicht).",
+        "→ Folge: das Gen wird nach der Transkription stillgelegt (posttranskriptionales Gene Silencing)",
+        "microRNAs (miRNA) werden vom eigenen Genom codiert und regulieren so auch körpereigene Gene (oft Hemmung der Translation)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Genmutationen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Punktmutation (betrifft ein einzelnes Basenpaar)",
+        "– Substitution: Austausch eines Basenpaares",
+        "– – → Änderung des Leserasters nicht vorhanden",
+        "– – → Missense: das veränderte Codon codiert für eine andere Aminosäure (z. B. Sichelzellanämie)",
+        "– – Nonsense: es entsteht ein Stoppcodon",
+        "– – – → vorzeitiger Abbruch der Translation (verkürztes Polypeptid)",
+        "– – → Stumme Mutation: trotz Substitution gleiche Aminosäuresequenz (wegen der Degeneriertheit des Codes)",
+        "Deletion = Löschen eines/mehrerer Basenpaare",
+        "Insertion = Einfügung eines/mehrerer Basenpaare",
+        "– → bei Deletion oder Insertion (nicht durch drei teilbare Anzahl) wird das Leseraster verschoben, Rasterschub entsteht",
+        "Mutagene Faktoren: physikalische/chemische Faktoren, die die Erbinformation verändern (z. B. UV- und Röntgenstrahlung, Basenanaloga, Inhaltsstoffe des Tabakrauchs); zusätzlich spontane Mutationen, z. B. Replikationsfehler"
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt2-molekulargenetik-k01",

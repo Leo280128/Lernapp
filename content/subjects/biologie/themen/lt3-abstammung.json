@@ -37,6 +37,326 @@
       "Anregungen: Archäo- und Paläogenetik, warum eine Einteilung der Menschen in Rassen wissenschaftlich nicht haltbar ist"
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Systematisierung"
+    },
+    {
+      "art": "text",
+      "text": "Binäre Nomenklatur; hierarchisches System, entwickelt von Carl von Linné"
+    },
+    {
+      "art": "text",
+      "text": "Reich → Stamm → Klasse → Ordnung → Familie → Gattung → Art"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Beispiel Wildkatze: Animalia → Chordata → Mammalia → Carnivora → Felidae → Felis → Felis silvestris",
+        "Je höher die Ebene, desto weniger gemeinsame Merkmale (Säugetiere haben weniger gemeinsam als Primaten, aber mehr als Wirbeltiere)."
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Artbegriffe"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Morphologisch: Einteilung von Lebewesen anhand ihres Erscheinungsbildes → morphologische Ähnlichkeit bedeutet nicht nahe Verwandtschaft",
+        "– Schwäche: Ähnlich aussehende, aber nicht nah verwandte Tiere könnten zu einer Art gezählt werden. Umgekehrt könnten stark unterschiedlich aussehende Tiere einer Art (z. B. Männchen/Weibchen) als zwei Arten gelten. Beispiel: Löwin und Tigerin ohne Fell sehen fast gleich aus.",
+        "Biologisch: Alle Individuen, die fruchtbare Nachkommen bilden können, gehören zu einer Art.",
+        "Populationsgenetischer Artbegriff: Eine Art ist eine „Gruppe von Populationen, deren Genpool von dem anderer getrennt ist“.",
+        "Natürliches System: Verwandtschaftliche Beziehung wird anhand des Vergleichs von DNA-Sequenzen festgestellt."
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Phylogenetischer Stammbaum"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/evo-stammbaum.png",
+      "text": "Phylogenetischer Stammbaum der Wirbeltiere"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Begriff",
+        "Definition"
+      ],
+      "zeilen": [
+        [
+          "Apomorphe Merkmale / Apomorphien",
+          "Homologe, abgeleitete Merkmale, die im Vergleich zu den Vorfahren neu aufgetreten sind. Alle direkten Nachfahren der Stammart besitzen sie, kein Tier außerhalb der Gruppe."
+        ],
+        [
+          "Monophyletische Gruppe",
+          "Geschlossene Abstammungsgemeinschaft: eine Stammart und alle ihre Nachfahren. Nachweisbar nur über gemeinsame Apomorphien."
+        ],
+        [
+          "Ursprüngliche / plesiomorphe Merkmale",
+          "Merkmale, die stammesgeschichtlich weiter zurückliegen und schon bei den Vorfahren vorhanden waren. Sie sind nicht zum Nachweis monophyletischer Gruppen geeignet."
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Regeln zum Lesen von Stammbäumen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Eine Verzweigung hat immer genau zwei Äste. Je weiter oben eine Aufspaltung, desto kürzer liegt sie zurück. Jeder Ast ist eine monophyletische Gruppe. Die heute lebenden Arten stehen oben.",
+        "Ein Stammbaum wird über neu aufgetretene (apomorphe) Merkmale rekonstruiert.",
+        "Ob ein Merkmal apomorph oder plesiomorph ist, hängt von der betrachteten Gruppe ab: Das amniotische Ei ist apomorph für die Amniota, aber plesiomorph innerhalb der Säugetiere.",
+        "Die Reptilien sind keine monophyletische Gruppe, weil die Vögel (Nachfahren derselben Stammart) nicht dazugezählt werden."
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Belege für die Evolution"
+    },
+    {
+      "art": "text",
+      "text": "Konvergenz: Tritt ein ähnliches Merkmal bei entfernt verwandten Arten auf (z. B. Flügel bei Insekten, Vögeln, Säugetieren ...), ohne dass es auf denselben gemeinsamen Ursprung zurückgeht, dann ist es unabhängig entstanden und somit analog (konvergente Entwicklung)."
+    },
+    {
+      "art": "text",
+      "text": "Divergenz: Auseinanderentwicklung homologer Organe durch veränderte Lebensweise, gen. Variabilität, Selektion und z. B. räumliche Trennung von Populationen"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Begriff",
+        "Definition"
+      ],
+      "zeilen": [
+        [
+          "Homologie (Abstammungsähnlichkeit)",
+          "Ähnlichkeit von Organen, die auf der Abstammung von gemeinsamen Vorfahren beruht – gleicher Grundbauplan, auch wenn die Funktion verschieden sein kann."
+        ],
+        [
+          "Analogie (Anpassungsähnlichkeit)",
+          "Äußerlich ähnliche Organe mit unterschiedlichem Bauplan, die stammesgeschichtlich unabhängig voneinander entstanden sind; sie weisen auf ähnliche Umweltbedingungen und Lebensweisen hin."
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Homologien"
+    },
+    {
+      "art": "text",
+      "text": "Homologes Merkmal: Ähnlichkeit von Organen, die auf der Abstammung von gemeinsamen Vorfahren beruht"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Kriterium",
+        "Aussage",
+        "Beispiel"
+      ],
+      "zeilen": [
+        [
+          "1. Lage",
+          "Organe nehmen die gleiche Lage in einem vergleichbaren Gefügesystem ein (Verschmelzungen und Reduktionen möglich).",
+          "Vordergliedmaßen der Säugetiere; Mund – Speiseröhre – Magen – Darm – After"
+        ],
+        [
+          "2. Kontinuität",
+          "Unterschiedlich gebaute Organe sind durch Zwischenformen verbunden (z. B. nur in der Embryonalentwicklung sichtbar).",
+          "Halsschlagader der Säugetiere ↔ Kiemenbogenarterien der Fische"
+        ],
+        [
+          "3. Spezifische Qualität",
+          "Äußerlich verschiedene Organe haben übereinstimmende Teilstrukturen oder Baumerkmale.",
+          "Dentin der Zähne und Haifischschuppen"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Erfüllung eines Merkmals genügt"
+    },
+    {
+      "art": "h3",
+      "text": "Plesiomorph = ursprünglich"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Das Merkmal war beim gemeinsamen Vorfahren einer Gruppe vorhanden",
+        "Nicht neu entstanden",
+        "Beispiel: Wirbelsäule bei Säugetieren, alle Wirbeltiere haben sie",
+        "Taugt nicht zum Abgrenzen engerer Verwandtschaft: Dass Mensch und Fisch eine Wirbelsäule haben, macht sie nicht besonders nah verwandt"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Apomorph = abgeleitet"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Das Merkmal ist in einer Stammlinie neu entstanden, als evolutive Neuheit",
+        "Es kommt nur beim Vorfahren dieser Gruppe und all seinen Nachkommen vor",
+        "Beispiel: Haare und Milchdrüsen bei Säugetieren",
+        "Nur gemeinsame apomorphe Merkmale (Synapomorphien) belegen eine Abstammungsgemeinschaft. Mit ihnen bildet man monophyletische Gruppen."
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Universalhomologie"
+    },
+    {
+      "art": "text",
+      "text": "Ähnlichkeit des gen. Codes (Doppelhelix, vier Basen), Proteinstrukturen, Lipiddoppelschichten belegen als Universalhomologie die Verwandtschaft von allen heute lebenden Arten."
+    },
+    {
+      "art": "text",
+      "text": "→ Auch über Sequenzen von Proteinen (z. B. Cytochrom c, in der Atmungskette von allen Eukaryoten vorhanden) vermutbar; Sequenz hat sich im Laufe der Evolution (durch Mutation) zwischen Arten verändert: Schimpanse und Mensch gleich, Mensch und Rhesusaffe eine Aminosäure Unterschied (funktionelle Abschnitte sind konserviert (gleich geblieben))"
+    },
+    {
+      "art": "h2",
+      "text": "Molekularbiologische Methoden"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Begriff",
+        "Definition"
+      ],
+      "zeilen": [
+        [
+          "Serum-Präzipitin-Test",
+          "Immunologischer Bluttest (Anfang 20. Jh.) zum Vergleich von Serumproteinen verschiedener Arten; je mehr Präzipitat, desto näher verwandt."
+        ],
+        [
+          "Präzipitat / Präzipitation",
+          "Niederschlag aus Antigen-Antikörper-Komplexen / der Vorgang der Verklumpung."
+        ],
+        [
+          "DNA-Hybridisierung",
+          "Verfahren (bis ca. 1980): Einzelstränge der DNA zweier Arten werden gemischt und bilden beim Abkühlen Hybrid-Doppelstränge; deren Schmelztemperatur zeigt die Übereinstimmung der Basensequenzen."
+        ],
+        [
+          "Schmelzpunkt",
+          "Temperatur (ca. 95 °C), bei der die Wasserstoffbrücken zwischen den DNA-Strängen aufbrechen. Vergleichswert ist T₅₀ (50 % der DNA einzelsträngig)."
+        ],
+        [
+          "Molekulare Vergleiche",
+          "Vergleich von Aminosäure- und DNA-Sequenzen; sehr objektiv. Annahme: Je entfernter verwandt, desto größer die Sequenzunterschiede."
+        ],
+        [
+          "Cytochrom c",
+          "Enzym der Atmungskette, das bei allen aerob lebenden Organismen vorkommt; daher ideal für Vergleiche auch sehr entfernt verwandter Arten (Pflanzen, Hefen, Säugetiere)."
+        ],
+        [
+          "Aminosäuresequenzvergleich",
+          "Vergleich der Aminosäurereihenfolge eines Proteins, um Verwandtschaft zu klären – auch dort, wo keine morphologischen Ähnlichkeiten mehr feststellbar sind."
+        ],
+        [
+          "DNA-Sequenzierung",
+          "Ermitteln der Basensequenz von DNA-Abschnitten; noch präziser als der Aminosäurevergleich."
+        ],
+        [
+          "Next Generation Sequencing (NGS)",
+          "Moderne Technik, mit der bis zu mehreren Millionen Sequenzen gleichzeitig gelesen werden können – auch bei sehr alter, stark fragmentierter DNA."
+        ],
+        [
+          "Sanger-Sequenzierung",
+          "Kettenabbruch-Methode (Frederick Sanger, 1975) zur Bestimmung der Basensequenz mithilfe von Stopp-Nucleotiden (ddNTPs)."
+        ],
+        [
+          "ddNTP (Stopp-Nucleotid)",
+          "Abgewandeltes Nucleotid ohne OH-Gruppe am 3'-C-Atom; nach seinem Einbau kann die Polymerase nicht weiter verlängern → Kettenabbruch."
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Serum-Präzipitin-Test: Ablauf"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Blutserum der Testart (z. B. Nektarvogel) gewinnen.",
+        "2. Serum einem entfernt verwandten Tier (Kaninchen) injizieren; dessen Immunsystem bildet Antikörper gegen die fremden Proteine.",
+        "3. Nach einigen Tagen antikörperreiches Serum aus dem Kaninchen gewinnen (Anti-Nektarvogel-Serum).",
+        "4. Mit Seren anderer Arten mischen: Je ähnlicher deren Proteine, desto mehr Präzipitat. Eigene Art = 100 %."
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Nachteil: nur grober Hinweis; für nahe Verwandtschaft zu ungenau, daher heute nicht mehr genutzt."
+    },
+    {
+      "art": "h3",
+      "text": "DNA-Hybridisierung: Ablauf"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. DNA beider Arten auf ca. 95 °C erhitzen → Einzelstränge.",
+        "2. Einzelstränge mischen.",
+        "3. Abkühlen → Hybrid-Doppelstränge bilden sich.",
+        "4. Langsam erhitzen und Schmelztemperatur messen: Viele komplementäre Basenpaare = viele Wasserstoffbrücken = hohe Schmelztemperatur = nahe Verwandtschaft."
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Sanger-Sequenzierung: Ablauf"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Reaktionsansatz: DNA-Probe, hitzestabile Polymerase, Puffer, dNTPs und ein Primer (nur ein Strang wird kopiert).",
+        "2. Aufteilen auf vier Ansätze, jeder mit einer Sorte ddNTP (ddATP, ddCTP, ddGTP, ddTTP).",
+        "3. Synthese in ca. 30 Zyklen wie bei der PCR; zufälliger Einbau der ddNTPs erzeugt unterschiedlich lange Fragmente, die im selben Ansatz immer mit demselben Nucleotid enden.",
+        "4. Gelelektrophorese: Kurze Fragmente wandern weiter. Sichtbar durch radioaktive Markierung (Autoradiographie).",
+        "5. Ablesen vom kürzesten Fragment (am weitesten gewandert) aufwärts. Die Sequenz ist komplementär zur DNA-Probe."
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Moderne Sequenzierautomaten nutzen statt Radioaktivität vier verschiedene Fluoreszenzfarbstoffe in einem Reaktionsgefäß. Ein Laser regt die Banden in einer Gel-Kapillare an, ein Detektor erstellt daraus ein Kurvendiagramm."
+    },
+    {
+      "art": "h2",
+      "text": "Paläontologie"
+    },
+    {
+      "art": "text",
+      "text": "= Heranziehung von Fossilien zur Erforschung evolutionsbiologischer Entwicklungen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Fossilien fast nur in Sedimentgestein; Knochen werden mit Mineralien aus Sedimenten ausgetauscht → Versteinerung",
+        "Vergleich mit rezenten (= heutigen) Arten → Rekonstruktion von fossilen Skeletten",
+        "Heranziehen der Gesteinsschicht zur (relativen) Bestimmung des Alters eines Fossils: Stratigraphie",
+        "In Knochen vorkommende Kohlenstoffisotope haben Halbwertszeit (ca. 5700 Jahre bei C14). Anhand der verbleibenden Menge des Isotops kann man Alter bestimmen"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Biogeographie"
+    },
+    {
+      "art": "h3",
+      "text": "Kontinentaldrift (Plattentektonik)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Die Kontinente bildeten früher den Superkontinent Pangaea und sind dann auseinandergedriftet.",
+        "Dadurch wurden Populationen getrennt und haben sich unabhängig weiterentwickelt. → Arten mit gleichem Ursprung kommen in weit entfernten Gebieten vor",
+        "Aber auch: endemische Arten (ortsspezifisch) durch Bildung von Inseln/Geographische Isolation"
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt3-abstammung-k01",

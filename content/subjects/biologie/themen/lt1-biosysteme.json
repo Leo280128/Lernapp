@@ -39,6 +39,381 @@
       "Im Lehrplan der Einführungsphase zugeordnet, aber wie alle Pflichtbausteine abiturrelevant."
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Kennzeichen des Lebendigen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Lebewesen zeigen: zellulären Aufbau, Stoff- und Energiewechsel, Wachstum und Entwicklung, Fortpflanzung und Vererbung, Reizbarkeit und Reaktion auf die Umwelt, Bewegung, Regulation (Homöostase)",
+        "Biologische Systemebenen: Molekül → Organell → Zelle → Gewebe → Organ → Organsystem → Organismus → Population → Ökosystem → Biosphäre",
+        "– → jede Ebene hat Eigenschaften, die sich nicht allein aus ihren Teilen ergeben (Emergenz)",
+        "Systematische Großgruppen (Domänen): Bakterien, Archaeen (beide prokaryotisch), Eukaryoten (Tiere, Pflanzen, Pilze, Protisten)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Prokaryoten und Eukaryoten"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Prokaryoten",
+        "Eukaryoten"
+      ],
+      "zeilen": [
+        [
+          "Zellmembran; Zellwand (bei Bakterien aus Murein)",
+          "Zellmembran (Zellwand: bei Pflanzen aus Cellulose, bei Pilzen aus Chitin, bei Tieren keine)"
+        ],
+        [
+          "kein Zellkern: DNA liegt frei im Cytoplasma (Nucleoid)",
+          "Zellkern"
+        ],
+        [
+          "keine membranumhüllten Organellen (außer Ribosomen, 70S)",
+          "Zellorganellen; Ribosomen 80S"
+        ],
+        [
+          "DNA als ringförmiges Bakterienchromosom, zusätzlich oft Plasmide",
+          "DNA linear, mit Histonen verpackt, in Chromosomen"
+        ],
+        [
+          "Größe ca. 1 bis 10 µm",
+          "Größe ca. 10 bis 100 µm"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Eukaryoten → Kompartimentierung (unterschiedliche Reaktionsräume innerhalb der Zelle, durch Biomembranen voneinander getrennt)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Zellorganellen und ihre Funktionen"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Bestandteil",
+        "Bau",
+        "Funktion"
+      ],
+      "zeilen": [
+        [
+          "Zellkern",
+          "Kernhülle (Doppelmembran mit Kernporen), Chromatin, Nucleolus",
+          "Speicherung der Erbinformation, Steuerung der Zelle; Nucleolus bildet ribosomale Untereinheiten"
+        ],
+        [
+          "Mitochondrium",
+          "Doppelmembran, innere Membran gefaltet (Cristae), Matrix, eigene DNA",
+          "Zellatmung, ATP-Bildung"
+        ],
+        [
+          "Chloroplast (nur Pflanzen und Algen)",
+          "Doppelmembran, Thylakoide (gestapelt: Grana), Stroma, eigene DNA",
+          "Fotosynthese"
+        ],
+        [
+          "Raues ER (RER)",
+          "Membransystem mit Ribosomen",
+          "Synthese von Membran- und Exportproteinen"
+        ],
+        [
+          "Glattes ER (SER)",
+          "Membransystem ohne Ribosomen",
+          "Lipidsynthese, Entgiftung, Ca²⁺-Speicher"
+        ],
+        [
+          "Golgi-Apparat",
+          "Stapel flacher Membransäckchen (Dictyosomen)",
+          "Modifizierung, Sortierung und Verpackung von Proteinen in Vesikel"
+        ],
+        [
+          "Lysosom",
+          "Vesikel mit Verdauungsenzymen",
+          "intrazelluläre Verdauung"
+        ],
+        [
+          "Vakuole",
+          "von Membran (Tonoplast) umgebener Raum",
+          "bei Pflanzen: Speicher, Turgor"
+        ],
+        [
+          "Ribosomen",
+          "große und kleine Untereinheit aus rRNA und Proteinen",
+          "Proteinbiosynthese (Translation)"
+        ],
+        [
+          "Cytoskelett",
+          "Mikrotubuli, Aktinfilamente, Intermediärfilamente",
+          "Form, Stabilität, Bewegung, Transport, Spindelapparat"
+        ],
+        [
+          "Zellwand",
+          "Cellulose (Pflanzen), Chitin (Pilze)",
+          "Stabilität, Schutz, Widerstand gegen Turgor"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Lichtmikroskop: Auflösung ca. 0,2 µm; sichtbar sind z. B. Zellwand, Zellkern, Vakuole, Chloroplasten",
+        "Elektronenmikroskop: Auflösung bis unter 1 nm; zeigt den Feinbau (Membranen, ER, Ribosomen, Cristae)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Vergleich von Tier-, Pflanzen- und Pilzzelle"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Merkmal",
+        "Tierzelle",
+        "Pflanzenzelle",
+        "Pilzzelle"
+      ],
+      "zeilen": [
+        [
+          "Zellwand",
+          "keine",
+          "Cellulose",
+          "Chitin"
+        ],
+        [
+          "Plastiden (Chloroplasten)",
+          "nein",
+          "ja",
+          "nein"
+        ],
+        [
+          "Vakuole",
+          "höchstens kleine Vakuolen",
+          "große Zentralvakuole",
+          "Vakuolen vorhanden"
+        ],
+        [
+          "Speicherstoff",
+          "Glykogen",
+          "Stärke",
+          "Glykogen"
+        ],
+        [
+          "Centriolen",
+          "ja",
+          "bei höheren Pflanzen nein",
+          "teilweise"
+        ],
+        [
+          "Ernährung",
+          "heterotroph",
+          "autotroph",
+          "heterotroph"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Zellwachstum und Zelldifferenzierung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Wachstum eines Organismus durch Zellteilung (Mitose) und Zellwachstum (bei Pflanzen v. a. Zellstreckung durch Wasseraufnahme in die Vakuole)",
+        "Zelldifferenzierung: Zellen spezialisieren sich für bestimmte Aufgaben, obwohl alle Körperzellen dieselbe DNA enthalten",
+        "– → Ursache: differenzielle Genexpression (je nach Zelltyp werden unterschiedliche Gene abgelesen)",
+        "– → gleich differenzierte Zellen bilden Gewebe",
+        "Stammzellen sind noch nicht differenziert und können sich teilen und zu verschiedenen Zelltypen entwickeln"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Endosymbiontentheorie"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "vor 3,5 Mrd. Jahren: nur Prokaryoten, vor 1,7 Mrd. Jahren erstmals Eukaryoten",
+        "– → Endosymbiontentheorie; zunehmende Kompartimentierung der Zelle",
+        "Eine anaerobe Ur-Eukaryotenzelle nahm Prokaryoten durch Phagocytose (Endocytose) auf → diese wurden nicht verdaut → Endosymbiose (Symbiose innerhalb einer Zelle) → Verlagerung vieler Gene in den Zellkern, Verlust der Eigenständigkeit",
+        "aerobe Bakterien (α-Proteobakterien) → Mitochondrien",
+        "fotosynthetisch aktive Cyanobakterien → Chloroplasten (nur bei Pflanzen und Algen, später aufgenommen)",
+        "Belege:",
+        "– Doppelmembran (innere Membran entspricht der Bakterienmembran, äußere stammt von der Wirtszelle aus der Phagocytose)",
+        "– eigene ringförmige DNA ohne Histone",
+        "– eigene 70S-Ribosomen wie bei Bakterien",
+        "– Vermehrung durch Teilung, keine Neubildung durch die Zelle",
+        "– Größe ähnlich wie Bakterien",
+        "– DNA-Sequenzen ähneln denen heutiger Bakterien"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Zellkern"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Kernhülle: Doppelmembran mit Kernporen (Austausch zwischen Kern und Cytoplasma)",
+        "Nucleolus (Kernkörperchen): Bildung der ribosomalen Untereinheiten"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Chromosomen"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/chromosom.png",
+      "text": "2-Chromatid-Chromosom aus zwei Schwesterchromatiden, die am Centromer verbunden sind"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Die Chromosomenzahl ist artspezifisch",
+        "– → Mensch: 2n = 46 (Körperzellen), n = 23 (Gameten)",
+        "Homologe Chromosomen liegen im Karyogramm paarweise vor (gleiche Länge, Centromerlage, Bandenmuster und Genorte), außer den Geschlechtschromosomen/Gonosomen von Männern: größeres X- und kleineres Y-Chromosom",
+        "– 1 Paar Gonosomen, 22 Autosomen-Paare",
+        "Bestandteile: DNA und Proteine, vor allem Histone",
+        "Kondensiert in der Mitose (ab der Prophase, maximal in der Metaphase): Transportform, sonst dekondensiert als Chromatin (Arbeitsform, ermöglicht Transkription und Replikation)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Menschen: zwei Sätze von 23 Chromosomen. Ein Satz von der Mutter, einer vom Vater. In G₁ (und G₀) liegen die Chromosomen als 1-C-C (1-Chromatid-Chromosom) vor. In der S-Phase wird die DNA repliziert; die beiden identischen Chromatiden bleiben am Centromer verbunden. Schwesterchromatiden sind entstanden. Die Chromosomen liegen als 2-C-C (2-Chromatid-Chromosom) vor."
+    },
+    {
+      "art": "h2",
+      "text": "Zellzyklus"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/zellzyklus.png",
+      "text": "Zellzyklus: Interphase (G₁, S, G₂) und Teilungsphase (Prophase, Metaphase, Anaphase, Telophase, Cytokinese); Austritt in G₀"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Die Teilungsphase (M-Phase = Mitose + Cytokinese) ist im Kreisdiagramm vergrößert; real dauert sie nur ca. 1 h von ca. 24 h",
+        "G₁-Phase:",
+        "– folgt der Zellteilung",
+        "– – → Synthese von Proteinen/Organellen",
+        "– Zelle wächst auf die Größe der Mutterzelle heran",
+        "S-Phase:",
+        "– DNA wird repliziert (aus 1-C-C werden 2-C-C)",
+        "G₂-Phase:",
+        "– Wachstum",
+        "– Vorbereitung auf die Zellteilung (Synthese von Proteinen für die Mitose, z. B. Tubulin; Überprüfung der replizierten DNA)",
+        "G₀-Phase:",
+        "– Austritt aus dem Zellzyklus: keine Teilung, aber volle Stoffwechselaktivität",
+        "– Zelle verweilt, teilt sich nicht weiter",
+        "– permanent (z. B. Nervenzellen) oder temporär (z. B. Leberzellen)",
+        "– – → durch Differenzierung wird eine spezifische Aufgabe übernommen",
+        "Kontrollpunkte (G₁/S, G₂/M, Spindelkontrollpunkt) prüfen, ob die Zelle in die nächste Phase übergehen darf",
+        "Karyogramm: nach Größe, Centromerlage und Bandenmuster geordnete Darstellung der Metaphase-Chromosomen",
+        "Haploid (n): einfacher Chromosomensatz in Gameten (Eizellen, Spermien)",
+        "Diploid (2n): doppelter Chromosomensatz in Körperzellen (Somazellen)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Mitose"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Ergebnis: zwei genetisch identische Tochterzellen mit demselben Chromosomensatz wie die Mutterzelle (2n, 1-C-C)",
+        "Zellzyklus = Interphase (G₁, S, G₂) + M-Phase (Mitose = Kernteilung, anschließend Cytokinese = Zellteilung)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Ablauf"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/mitose.png",
+      "text": "Interphase → Prophase → Metaphase → Anaphase → Telophase → Interphase"
+    },
+    {
+      "art": "h3",
+      "text": "Interphase"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "DNA liegt als Chromatin (Proteine (Histone) + DNA) vor (dekondensiert)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Prophase"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Chromosomen kondensieren und werden als 2-Chromatid-Chromosomen sichtbar",
+        "Kernhülle zerfällt, Nucleolus löst sich auf",
+        "Centrosomen wandern zu den Polen, Spindelfasern (Mikrotubuli) entstehen"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Metaphase"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Chromosomen (maximal kondensiert) ordnen sich in der Äquatorialebene (Metaphaseplatte) an",
+        "Chromosomen sind verbunden mit Spindelfasern (über die Kinetochore am Centromer); die beiden Schwesterchromatiden sind mit entgegengesetzten Polen verbunden"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Anaphase"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Zwei-Chromatid-Chromosomen werden am Centromer getrennt → 1-Chromatid-Chromosomen (Tochterchromosomen)",
+        "Die identischen Chromatiden werden durch Verkürzung der Spindelfasern zu den entgegengesetzten Polen gezogen; jeder Pol erhält einen vollständigen Chromosomensatz"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Telophase"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Entstehung einer neuen Kernhülle und des Nucleolus",
+        "Chromosomen dekondensieren",
+        "Spindelapparat wird abgebaut"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Cytokinese"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Aufteilung von Cytoplasma und Organellen auf die Tochterzellen",
+        "Tierzellen: Durchschnürung (Teilungsfurche); Pflanzenzellen: Bildung einer Zellplatte (neue Zellwand)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Interphase"
+    }
+  ],
   "karten": [
     {
       "id": "lt1-biosysteme-k01",

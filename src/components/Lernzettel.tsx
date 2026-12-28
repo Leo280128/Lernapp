@@ -16,6 +16,23 @@ function Zeile({ children }: { children: string }) {
   )
 }
 
+/** Listenpunkt: „– “ rückt ein, „1. “ ersetzt den Punkt durch die Nummer. */
+function Punkt({ children }: { children: string }) {
+  const ebene = children.match(/^(?:– )*/)![0].length / 2
+  const text = children.slice(ebene * 2)
+  const nummer = text.match(/^(\d+\.)\s+/)
+  const inhalt = nummer ? text.slice(nummer[0].length) : text
+  return (
+    <li
+      style={ebene ? { marginLeft: `${ebene * 1.25}rem`, listStyleType: nummer ? undefined : 'circle' } : undefined}
+      className={`${nummer ? 'relative list-none' : ''} ${inhalt.startsWith('→') ? 'text-muted' : ''}`}
+    >
+      {nummer && <span className="absolute right-full mr-1.5 text-muted tabular-nums">{nummer[1]}</span>}
+      <Zeile>{inhalt}</Zeile>
+    </li>
+  )
+}
+
 /** Lernzettel zum Lesen. */
 export function LernzettelAnsicht({ bloecke }: { bloecke: LernzettelBlock[] }) {
   return (
@@ -44,9 +61,7 @@ export function LernzettelAnsicht({ bloecke }: { bloecke: LernzettelBlock[] }) {
             return (
               <ul key={i} className="mt-2 list-disc space-y-1 pl-5 marker:text-muted">
                 {b.punkte.map((p, j) => (
-                  <li key={j}>
-                    <Zeile>{p}</Zeile>
-                  </li>
+                  <Punkt key={j}>{p}</Punkt>
                 ))}
               </ul>
             )
@@ -78,7 +93,19 @@ export function LernzettelAnsicht({ bloecke }: { bloecke: LernzettelBlock[] }) {
               </div>
             )
           case 'bild':
-            return <Bild key={i} pfad={b.bild} />
+            if (!b.text) return <Bild key={i} pfad={b.bild} />
+            return (
+              <figure key={i} className="my-5">
+                {/* Heller Grund, damit die Skizzen auch im Dark Mode lesbar sind. */}
+                <img
+                  src={`${import.meta.env.BASE_URL}assets/${b.bild}`}
+                  alt={b.text}
+                  loading="lazy"
+                  className="mx-auto max-h-[26rem] max-w-full rounded-xl bg-white object-contain p-2"
+                />
+                <figcaption className="mt-2 text-center text-xs text-muted">{b.text}</figcaption>
+              </figure>
+            )
         }
       })}
     </article>

@@ -109,7 +109,7 @@ export default function ThemaSeite() {
         unter={
           <>
             {thema.bereich}
-            {!lernzettel && <> · {thema.baustein === 'pflicht' ? 'Pflichtbaustein' : <BausteinMarke className="align-[0.1em]" />}</>}
+            {(!lernzettel || thema.lehrplan) && <> · {thema.baustein === 'pflicht' ? 'Pflichtbaustein' : <BausteinMarke className="align-[0.1em]" />}</>}
           </>
         }
       />

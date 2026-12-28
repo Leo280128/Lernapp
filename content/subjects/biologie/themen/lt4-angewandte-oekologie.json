@@ -32,6 +32,23 @@
       "Anregungen: eigenes Konsumverhalten, Trinkwasser vs. Bewässerung, Kultur- vs. Naturlandschaft"
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Treibhausgase und Klimaerwärmung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Keeling-Kurve: CO₂-Messung auf dem Mauna Loa seit 1958. Der Wert stieg von 320 auf 400 ppm, und der Anstieg wird immer schneller.",
+        "Jahreszyklus: Im Winter überwiegt die Zellatmung, CO₂ steigt bis April. Im Sommer überwiegt die Fotosynthese, CO₂ sinkt bis Oktober.",
+        "Ursachen: fossile Brennstoffe und Brandrodung (dadurch geht auch die CO₂-Senke verloren)",
+        "Treibhauseffekt: CO₂ absorbiert die Infrarotstrahlung des Bodens und strahlt sie teilweise zurück. Natürlich ergibt das +15 °C statt −18 °C. Mehr CO₂ führt zum anthropogenen Treibhauseffekt.",
+        "Andere Gase: Methan wirkt 25-mal stärker als CO₂ (Wiederkäuer, Reisfelder), Lachgas 300-mal stärker (Düngung).",
+        "Hockeyschläger-Diagramm: 1000 Jahre lang war die Temperatur konstant, im 20. Jahrhundert steigt sie steil an."
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt4-angewandte-oekologie-k01",

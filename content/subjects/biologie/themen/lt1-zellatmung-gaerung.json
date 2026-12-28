@@ -42,6 +42,307 @@
       "Anregungen: Endprodukthemmung, Sport und Ernährung, Lebensmittelherstellung"
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Energiebereitstellung und Energienutzung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Stoffwechsel:",
+        "– anabol: Aufbau körpereigener Stoffe, endergonisch (z. B. Proteinbiosynthese, Fotosynthese)",
+        "– katabol: Abbau von Stoffen, exergonisch (z. B. Zellatmung, Gärung)",
+        "– → beide sind über ATP miteinander gekoppelt",
+        "ATP/ADP-System: ATP (Adenosintriphosphat) = Adenin + Ribose + drei Phosphatgruppen",
+        "– ATP + H₂O → ADP + P, ΔG ≈ -30 kJ/mol (exergonisch)",
+        "– ATP ist der universelle, kurzfristige Energieüberträger der Zelle und wird ständig in der Zellatmung regeneriert",
+        "Kopplung exergonischer und endergonischer Reaktionen: eine endergonische Reaktion läuft ab, wenn sie mit einer stärker exergonischen Reaktion (meist ATP-Hydrolyse, z. B. durch Phosphorylierung des Substrats) gekoppelt wird",
+        "Energieumwandlung und -entwertung: chemische Energie der Glucose wird nur teilweise (ca. 40 %) in ATP gespeichert, der Rest wird als Wärme frei und ist für die Zelle nicht mehr nutzbar (Entwertung)",
+        "Redoxreaktionen: Oxidation = Elektronenabgabe, Reduktion = Elektronenaufnahme; in der Zellatmung wird Glucose zu CO₂ oxidiert und O₂ zu H₂O reduziert"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Reduktionsäquivalent NADH + H⁺"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "ermöglicht den Energietransfer zwischen verschiedenen Stoffen",
+        "→ NAD⁺ (oxidierte Form) ist ein Protonen- und Elektronenträger",
+        "Reduktion von NAD⁺: NAD⁺ + 2 H⁺ + 2 e⁻ → NADH + H⁺",
+        "weiteres Reduktionsäquivalent: FAD + 2 H⁺ + 2 e⁻ → FADH₂"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Feinbau des Mitochondriums"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Doppelmembran:",
+        "– äußere Membran: glatt, für kleine Moleküle durchlässig",
+        "– innere Membran: stark gefaltet (Cristae, Oberflächenvergrößerung), Sitz der Atmungskette und der ATP-Synthase",
+        "Intermembranraum zwischen den Membranen (hier wird der Protonengradient aufgebaut)",
+        "Matrix: Enzyme der oxidativen Decarboxylierung und des Citratzyklus, eigene ringförmige DNA, 70S-Ribosomen"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Ablauf und Orte der Zellatmung im Überblick"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Teilschritt",
+        "Ort",
+        "Ausgangsstoff → Produkte (pro Glucose)"
+      ],
+      "zeilen": [
+        [
+          "Glykolyse",
+          "Cytoplasma",
+          "Glucose → 2 Pyruvat; netto 2 ATP, 2 NADH + H⁺"
+        ],
+        [
+          "Oxidative Decarboxylierung",
+          "Mitochondrienmatrix",
+          "2 Pyruvat → 2 Acetyl-CoA; 2 CO₂, 2 NADH + H⁺"
+        ],
+        [
+          "Citratzyklus",
+          "Mitochondrienmatrix",
+          "2 Acetyl-CoA → 4 CO₂; 2 ATP (GTP), 6 NADH + H⁺, 2 FADH₂"
+        ],
+        [
+          "Atmungskette",
+          "innere Mitochondrienmembran",
+          "10 NADH + H⁺, 2 FADH₂, 6 O₂ → H₂O; ca. 34 ATP"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Gesamtgleichung der Zellatmung: C₆H₁₂O₆ + 6 O₂ + 6 H₂O → 6 CO₂ + 12 H₂O, ΔG ≈ -2870 kJ/mol"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "1. Glykolyse (O₂-unabhängig, im Cytoplasma)"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Schritt",
+        "Reaktion",
+        "Erklärung"
+      ],
+      "zeilen": [
+        [
+          "1",
+          "C₆H₁₂O₆ + ATP → C₆H₁₂O₆-P (Glucose-6-Phosphat); Enzym: Hexokinase",
+          "Unter Aufwendung von ATP wird Glucose zu Glucose-6-Phosphat → es wird phosphoryliert."
+        ],
+        [
+          "2",
+          "Glucose-6-Phosphat → Fructose-6-Phosphat; Enzym: Glucose-6-Phosphat-Isomerase",
+          "Glucose-6-Phosphat wird zu Fructose-6-Phosphat isomerisiert."
+        ],
+        [
+          "3",
+          "Fructose-6-Phosphat + ATP → C₆H₁₂O₆-2P (Fructose-1,6-bisphosphat); Enzym: Phosphofructokinase",
+          "Ein weiteres ATP-Molekül wird verwendet, um das Fructose-6-Phosphat ein weiteres Mal zu phosphorylieren."
+        ],
+        [
+          "4",
+          "C₆H₁₂O₆-2P → 2 C₃H₅O₃⁻-P (G3P); Enzym: Aldolase",
+          "Das C6-Molekül wird enzymatisch katalysiert in zwei C3-Moleküle (G3P) gespalten."
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Energieaufwendungsphase, ATP wird verbraucht (2 ATP)"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Schritt",
+        "Reaktion",
+        "Erklärung"
+      ],
+      "zeilen": [
+        [
+          "5",
+          "2 G3P → 2 C₃H₂O₃⁻-P (PEP); Enzym: G3P-Dehydrogenase; 2 NAD⁺ + 4 H⁺ + 4 e⁻ → 2 NADH + 2 H⁺; 2 ADP + 2 P → 2 ATP",
+          "G3P → PEP (vereinfacht; Zwischenstufen 1,3-Bisphosphoglycerat, 3- und 2-Phosphoglycerat). G3P wird oxidiert, diese Reaktion ist stark exergonisch. Dabei werden 2 NAD⁺ reduziert und 2 ADP zu ATP phosphoryliert (Substratkettenphosphorylierung)."
+        ],
+        [
+          "6",
+          "2 PEP → 2 C₃H₃O₃⁻ (Pyruvat); 2 ADP + 2 P → 2 ATP",
+          "In einer weiteren exergonischen Reaktion wird PEP zu Pyruvat. 2 ADP werden zu ATP phosphoryliert."
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Energiefreisetzungsphase, ADP → ATP (4 ATP), NAD⁺ wird zu NADH + H⁺ reduziert"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Bilanz: C₆H₁₂O₆ + 2 ADP + 2 P + 2 NAD⁺ → 2 Pyruvat + 2 ATP + 2 NADH + 2 H⁺ (netto 2 ATP: 4 gebildet, 2 verbraucht)",
+        "Stoffwechselregulation auf Enzymebene: die Phosphofructokinase ist das Schlüsselenzym der Glykolyse; sie wird allosterisch durch ATP (und Citrat) gehemmt und durch ADP bzw. AMP aktiviert → bei hohem ATP-Bedarf läuft die Glykolyse schneller"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "2. Gärung"
+    },
+    {
+      "art": "h3",
+      "text": "Alkoholische Gärung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "2 Pyruvat → 2 CO₂ + 2 Acetaldehyd (CHO-CH₃); Enzym: Pyruvatdecarboxylase",
+        "2 Acetaldehyd + 2 NADH + 2 H⁺ → 2 Ethanol + 2 NAD⁺; Enzym: Alkoholdehydrogenase (Reduktion des Acetaldehyds; Regeneration von NAD⁺)",
+        "– 1. CO₂ wird von jedem Pyruvatmolekül abgespalten.",
+        "– 2. 2 Acetaldehydmoleküle entstehen.",
+        "– 3. 2 NADH + 2 H⁺ geben ihre Wasserstoffatome an die Acetaldehydmoleküle ab, welche dann zu Ethanol werden.",
+        "Gesamtgleichung: C₆H₁₂O₆ + 2 ADP + 2 P → 2 Ethanol + 2 CO₂ + 2 ATP"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Milchsäuregärung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "2 Pyruvat + 2 NADH + 2 H⁺ → 2 Lactat + 2 NAD⁺; Enzym: Lactatdehydrogenase (Pyruvat wird reduziert, NADH oxidiert; Regeneration von NAD⁺)",
+        "Strukturformel Lactat: COO⁻ / H-C-OH / CH₃",
+        "2 Pyruvatmoleküle reagieren mit Wasserstoff von den Reduktionsäquivalenten zu Lactat, katalysiert durch Lactatdehydrogenase",
+        "Gesamtgleichung: C₆H₁₂O₆ + 2 ADP + 2 P → 2 Lactat + 2 ATP"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Bedeutung der Gärung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Ort: Cytoplasma; ohne O₂ (anaerob)",
+        "Sinn: NAD⁺ wird regeneriert, damit die Glykolyse ohne Sauerstoff weiterlaufen kann",
+        "Energieausbeute nur 2 ATP pro Glucose (Endprodukte Ethanol bzw. Lactat sind noch energiereich)",
+        "Beispiele: Hefe (alkoholische Gärung), Muskelzellen bei O₂-Mangel und Milchsäurebakterien (Milchsäuregärung)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "3. Aerobe Zellatmung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Glykolyse (siehe oben)",
+        "2. Oxidative Decarboxylierung",
+        "3. Citratzyklus",
+        "4. Atmungskette",
+        "→ im Mitochondrium (Matrix bzw. innere Mitochondrienmembran)",
+        "→ nur bei Anwesenheit von Sauerstoff (O₂ als Endakzeptor der Elektronen)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Oxidative Decarboxylierung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Verbindung zwischen Glykolyse und Citratzyklus",
+        "Vorangestellt: Pyruvat → (aktiver Transport) → Mitochondrienmatrix",
+        "NAD⁺ + Pyruvat (C3) + Coenzym A → Acetyl-CoA (C2) + CO₂ + NADH + H⁺; katalysiert durch den Pyruvatdehydrogenase-Komplex",
+        "Pyruvat wird decarboxyliert (CO₂-Abspaltung) und oxidiert (NAD⁺ wird reduziert); der Acetylrest wird an Coenzym A gebunden",
+        "pro Glucose läuft die Reaktion zweimal ab"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Citratzyklus"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/citratzyklus.png",
+      "text": "Citratzyklus (C-Atome als Kreise): Oxalacetat (C4) + Acetyl-CoA (C2) → Citrat (C6) → Isocitrat → α-Ketoglutarat (C5) → Succinyl-CoA (C4) → Succinat → Fumarat → Malat → Oxalacetat"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Acetyl-CoA (C2) + Oxalacetat (C4) → Citrat (C6) → Isocitrat",
+        "Isocitrat → α-Ketoglutarat (C5) + CO₂; NADH + H⁺",
+        "α-Ketoglutarat → Succinyl-CoA (C4) + CO₂; NADH + H⁺",
+        "Succinyl-CoA → Succinat; GDP + P → GTP (≙ ATP)",
+        "Succinat → Fumarat; FADH₂",
+        "Fumarat → Malat (+ H₂O)",
+        "Malat → Oxalacetat; NADH + H⁺",
+        "→ Oxalacetat wird regeneriert (Kreisprozess)",
+        "Bilanz pro Glucose (2 Durchläufe): 4 CO₂, 6 NADH + H⁺, 2 FADH₂, 2 GTP"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "4. Atmungskette"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Ort: innere Mitochondrienmembran; Protonen werden aus der Matrix in den Intermembranraum gepumpt",
+        "Die Atmungskette besteht aus 4 Proteinkomplexen, einem Ubichinonmolekül und einem Cytochrom-c-Molekül (dazu die ATP-Synthase)"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/atmungskette.png",
+      "text": "Atmungskette: Komplex I (1), Komplex II (2), Ubichinon (3), Komplex III (4), Cytochrom c (5), Komplex IV (6), Wasserbildung 2 e⁻ + 2 H⁺ + ½ O₂ → H₂O (7), ATP-Synthase/Chemiosmose (8)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. NADH + H⁺ wird an Komplex I oxidiert (gibt 2 e⁻ ab), Energie wird freigesetzt → H⁺ (Protonen) werden in den Intermembranraum transportiert",
+        "2. FADH₂ gibt 2 Elektronen an Komplex II ab, kein H⁺-Transport",
+        "3. Komplex I und Komplex II geben e⁻ an Ubichinon ab",
+        "4. Ubichinon gibt e⁻ an Komplex III ab, H⁺-Transport",
+        "5. Komplex III gibt e⁻ an Cytochrom c ab",
+        "6. Cytochrom c gibt e⁻ an Komplex IV ab, H⁺-Transport",
+        "7. Elektronen reagieren an Komplex IV mit H⁺ und O₂ zu Wasser ⟹ Endoxidation (O₂ ist Endakzeptor)",
+        "8. ATP-Synthese/Chemiosmose (Mitchell)",
+        "→ elektrochemischer Protonengradient zwischen Intermembranraum und Matrix wurde aufgebaut",
+        "→ Protonen diffundieren zurück durch das Tunnelprotein ATP-Synthase (Rotation des Enzyms)",
+        "→ Chemiosmose",
+        "→ Energie wird genutzt, um ADP zu phosphorylieren → ATP (oxidative Phosphorylierung)",
+        "→ 34 ATP",
+        "Energetisches Modell der Atmungskette: die Elektronen fließen von Redoxsystemen mit negativem Redoxpotenzial (NADH, ca. -0,32 V) zu solchen mit positiverem Redoxpotenzial (O₂, ca. +0,82 V); die Energie wird dabei schrittweise in kleinen Portionen frei (Kaskade) und kann so zum Pumpen von Protonen genutzt werden, statt wie bei einer Knallgasreaktion auf einmal als Wärme frei zu werden"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Stoff- und Energiebilanz"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Bilanz der aeroben Zellatmung: 2 (Glykolyse) + 2 (Citratzyklus) + 34 (Atmungskette) = 38 ATP",
+        "– → 38 ATP ist der theoretische Höchstwert; tatsächlich entstehen etwa 30 bis 32 ATP, da Protonen auch ungenutzt zurückfließen und Transporte Energie kosten",
+        "Vergleich: Gärung liefert nur 2 ATP pro Glucose"
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt1-zellatmung-gaerung-k01",

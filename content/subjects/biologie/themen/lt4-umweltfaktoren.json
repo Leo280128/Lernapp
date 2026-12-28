@@ -40,6 +40,463 @@
       "Anregungen: Borkenkäfer, Nutzen ökologischer Potenzen in Land- und Waldwirtschaft"
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Umweltfaktoren"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Abiotisch: unbelebt",
+        "Biotisch: belebt",
+        "– → variieren in ihrer Intensität",
+        "Graphische Darstellung von Intensität eines Umweltfaktors und Bedarf eines Organismus (ohne interspezifische Konkurrenz): Physiologische Potenz",
+        "Gleich mit intraspezifischer Konkurrenz; nur Optimum verringert"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/oe-toleranzkurve.png",
+      "text": "Toleranzkurve: Minimum, Pessimum, Präferendum mit Optimum, Maximum; Ökologische Potenz"
+    },
+    {
+      "art": "h2",
+      "text": "Toleranz- und Präferenzbereich"
+    },
+    {
+      "art": "text",
+      "text": "Faktoren zur Bestimmung: Wachstumsrate; Fortpflanzungserfolg; Vitalität"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Stenök: enge Toleranzkurve",
+        "Euryök: weite Toleranzkurve"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Physiologische Potenz"
+    },
+    {
+      "art": "text",
+      "text": "Reaktionsbreite eines abiotischen Umweltfaktors, die an einem Standort (theoretisch) herrschen darf, damit eine Art langfristig existieren (überleben + sich fortpflanzen) kann"
+    },
+    {
+      "art": "h3",
+      "text": "Ökologische Potenz"
+    },
+    {
+      "art": "text",
+      "text": "Reaktionsbreite eines abiotischen Umweltfaktors unter Einbezug von Konkurrenzbedingungen (zeigt damit das tatsächliche Verbreitungsgebiet hinsichtlich des jeweiligen Umweltfaktors)"
+    },
+    {
+      "art": "text",
+      "text": "Ist eine Art konkurrenzstark, so liegt ihre ökologische Potenz nahe ihrer physiologischen Potenz. Ist sie konkurrenzschwach, weicht die ökologische Potenz stark von ihrer physiologischen Potenz ab."
+    },
+    {
+      "art": "text",
+      "text": "Pessimumbereiche: Lebewesen kann überleben, sich aber nicht mehr fortpflanzen."
+    },
+    {
+      "art": "h3",
+      "text": "Minimumgesetz"
+    },
+    {
+      "art": "text",
+      "text": "Eine Pflanze benötigt verschiedene Ressourcen, um zu überleben und sich fortzupflanzen. Die Ressource, die am wenigsten vorhanden ist, wird als limitierender Faktor beschrieben und entscheidet über das Wachstum."
+    },
+    {
+      "art": "text",
+      "text": "→ Die Pflanze kann nur so schnell wachsen, wie es ihr die knappste Ressource erlaubt."
+    },
+    {
+      "art": "h2",
+      "text": "Abiotischer Faktor Temperatur"
+    },
+    {
+      "art": "h3",
+      "text": "Gleichwarme (homoiotherme) Tiere"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Bergmannsche Regel: je kälter die Temperatur, desto größer die Tiere",
+        "– Volumen (Wärmeproduktion) steigt kubisch, Oberfläche (Wärmeverlust) steigt quadratisch → je größer, desto weniger Wärmeverlust im Verhältnis zum Volumen",
+        "Allensche Regel: je kälter, desto kleiner sind Körperanhänge",
+        "Stoffwechselabwärme gleicht Kälte aus; teilweise Wärmebildung durch z. B. Zittern; Schweiß bei Hitze → Verdunstungskälte",
+        "Weitgehend unabhängig von RGT-Regel, dafür aber viel Energieaufwand"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Wechselwarme (poikilotherme) Tiere"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Beeinflussung der Temperatur durch Verhalten; zu warm: Hitzestarre, Denaturierung, zu kalt: eingeschränkte Enzymaktivität; Eiskristalle, Zerstörung Zellen; abhängig von RGT-Regel"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Abiotischer Faktor Wasser"
+    },
+    {
+      "art": "text",
+      "text": "Wasser überlebenswichtig für jeden Organismus"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Wasserverlust (in Trockenregionen) ist zu minimieren. Methoden von Tieren:",
+        "– Verhaltensweise; Transpiration; Harnkonzentration; Trockener Kot",
+        "Pflanzen: poikilohydre regulieren Wasserhaushalt nicht, homoiohydre schon",
+        "Xerophyten: Trockenpflanzen; Mesophyten: wandlungsfähige Pflanzen; Hygrophyten: Feuchtpflanzen; Hydrophyten: Wasserpflanzen"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Anpassung von Pflanzen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Eingesenkte Spaltöffnung, Haarzellen → weniger Luftfluss",
+        "Dicke Cuticula, dicke Epidermis → Verdunstungsschutz"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Weitere Anpassungsmöglichkeiten"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Öffnung von Spaltöffnungen nur bei Abend/Nacht/früher Morgen oder bei geringer Sonneneinstrahlung",
+        "– Xeromorphe Blätter mehr Spaltöffnungen → mehr CO₂ in kürzerer Zeit",
+        "– Großes Schwammgewebe zur Speicherung von Wasser (bei Sukkulenten)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Stressreaktion aufgrund von Stressoren"
+    },
+    {
+      "art": "text",
+      "text": "Stressor = Stressfaktor (biotisch oder abiotisch)"
+    },
+    {
+      "art": "text",
+      "text": "Von Pflanzen nur durch Anpassung und Stressreaktion (nicht durch Fortbewegung) vermeidbar."
+    },
+    {
+      "art": "text",
+      "text": "Stressor erkannt → Signaltransduktion → Enzymatische Beeinflussung des Organismus (z. B. Schließung der Spaltöffnung bei Wassermangel)"
+    },
+    {
+      "art": "h2",
+      "text": "Abiotischer Faktor Licht"
+    },
+    {
+      "art": "text",
+      "text": "Zentrale Funktion: Photosynthese; Steuerung von Prozessen, z. B. Fortpflanzung, Wachstum, Samenkeimung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "In Wald ist Licht begrenzte Ressource wegen Stockwerkaufbau des Waldes",
+        "Arten haben Anpassungen vorgenommen, um an Licht zu gelangen, z. B.:",
+        "– Höhenwachstum; Frühes Blühen (wenn Bäume noch nicht belaubt sind), Auskommen mit wenig Licht (Schattenpflanzen), Dicke Cuticula (um auf steinigen Flächen überleben zu können)",
+        "Tageslänge bei der Blütezeit bestimmt, ob Kurztagpflanze, Langtagpflanze oder Tagneutrale Pflanze."
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Wechselwirkungen in einer Biozönose"
+    },
+    {
+      "art": "text",
+      "text": "Biozönose = Gemeinschaft von Lebewesen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Intraspezifische Wechselwirkungen: z. B. Konkurrenz um begrenzte Ressource (Raum, Geschlechtspartner, Nahrung)",
+        "Interspezifische Wechselwirkungen: → bestimmen die ökologische Nische",
+        "– Konkurrenz um begrenzte Lebensgrundlagen, für beide nachteilig. Beispiel: Nahrungsbeziehung/Räuber-Beute-Beziehung",
+        "– Interspezifische Symbiose/Mutualismus: Wechselwirkung zwischen zwei artfremden Individuen, bei der beide Seiten profitieren",
+        "– – Genauer: fakultativer Mutualismus: nicht voneinander abhängig; obligatorischer Mutualismus: zeitlebens voneinander abhängig",
+        "– Parasitismus: Ein Organismus lebt in oder auf einem artfremden Wirt, um zu dessen Nachteil Nahrung von ihm zu beziehen (durch Nahrungsbeziehung und Schädigung) → erfolgreiches Modell: 40 % aller Arten sind Parasiten.",
+        "– – Endo und Ekto möglich"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Konkurrenz"
+    },
+    {
+      "art": "text",
+      "text": "Entsteht dann, wenn mehrere Individuen eine begrenzte Ressource nutzen."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Intraspezifisch: innerhalb einer Art",
+        "Interspezifisch: zw. zwei Arten",
+        "Konkurrenz um die gleichen begrenzten Ressourcen kostet jede Partei Energie → Arten und Individuen einer Art in verschiedenen Entwicklungsstadien vermeiden Konkurrenz um z. B. Nahrung oder Paarungspartner.",
+        "Tiere wirken direkt auf ihre Konkurrenten (Angriff/Störung)",
+        "Pflanzen konkurrieren um die Faktoren Wasser, Licht und Mineralien"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Koexistenz"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Fähigkeit von Arten, erfolgreich im gleichen Lebensraum zu leben",
+        "Nur möglich, wenn Arten nicht exakt gleiche Umweltansprüche (bezüglich abiotischer und biotischer Faktoren, z. B. Nahrung) haben",
+        "Möglich durch Ökologische Nischen: Gesamtheit aller Wechselwirkungen einer Art mit seiner Umwelt. Ökologische Nische kann durch interspezifische Konkurrenz vom physiologischen Optimum abweichen",
+        "– 2 Arten können nicht langfristig im gleichen Lebensraum koexistieren, wenn sie die gleiche ökologische Nische besetzen → Konkurrenzausschlussprinzip"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Ökologische Sonderung"
+    },
+    {
+      "art": "text",
+      "text": "Konkurrierende Arten mit ähnlichen Ansprüchen nutzen ihre Ressourcen im Lauf der Evolution immer unterschiedlicher. Sie trennen sich nach Nahrung, Ort oder Zeit und vermeiden so Konkurrenz. → So bilden sich Nischen; Einnischung"
+    },
+    {
+      "art": "h2",
+      "text": "Populationswachstum"
+    },
+    {
+      "art": "text",
+      "text": "Population = Gruppe artgleicher Individuen, die gleiches Gebiet besiedeln"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Exponentielles Wachstum: Multiplikation um Faktor X in bestimmtem Zeitabschnitt → Durch limitierende Ressourcen nicht möglich: Emigration und Tod nehmen zu, wenn am wenigsten vorhandene Ressource erschöpft ist.",
+        "Logistisches Wachstum: Verringerung der Ressource → Verlangsamung des Wachstums → Stagnation der Bevölkerungsgröße"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/oe-wachstum.png",
+      "text": "Rot: exponentielles Wachstum; schwarz: sigmoide Wachstumskurve (logistisch) bis zur Kapazität K"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Tragfähigkeit/Kapazität: größte Bevölkerungszahl, die Lebensraum versorgen kann",
+        "Populationsdichte: Anzahl von Individuen pro Fläche",
+        "– Beeinflusst durch dichteabhängige Faktoren (selber von Dichte der Population abhängig) und dichteunabhängige Faktoren"
+      ]
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Dichteabhängige Faktoren",
+        "Dichteunabhängige Faktoren"
+      ],
+      "zeilen": [
+        [
+          "Nahrungsmenge, Lebensraumgröße → Geburtenrate",
+          "günstige/ungünstige Temperaturen"
+        ],
+        [
+          "Populationsdichten der Fressfeinde → Sterberate",
+          "günstige/ungünstige Wasserversorgung"
+        ],
+        [
+          "Populationsdichten von Parasiten und Krankheitserregern → Sterberate",
+          ""
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Populationsdynamik"
+    },
+    {
+      "art": "text",
+      "text": "Beschreibt den ständigen Wechsel der Populationsgröße."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Populationsgleichgewicht: Die Populationsdichte ist weitgehend konstant.",
+        "Fluktuation: Die Populationsdichte fluktuiert unregelmäßig.",
+        "Oszillation: Regelmäßige zyklische Schwankungen der Populationsdichte."
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Kann auch ohne Mitwirkungen anderer Arten (nur durch abiotische Faktoren) entstehen."
+    },
+    {
+      "art": "h2",
+      "text": "Lebenszyklusstrategien: K- und r-Strategen"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "",
+        "K-Strategie (K-Strategen)",
+        "r-Strategie (r-Strategen)"
+      ],
+      "zeilen": [
+        [
+          "Definition",
+          "Arten, deren Lebenszyklusstrategie eine Existenz an oder nahe der Umweltkapazität (K) ermöglicht",
+          "Arten, deren Lebenszyklusstrategie eine hohe Populationswachstumsrate (r) ermöglicht"
+        ],
+        [
+          "Populationsdynamik",
+          "Populationsgröße kann nahe der Umweltkapazität (K) liegen; deutlich langsamerer Anstieg der Population",
+          "Populationsgröße zeitlich schwankend; abwechselnde Phasen von exponentiellem Wachstum (r) und periodisch/saisonaler Schrumpfung"
+        ],
+        [
+          "Überlebenswahrscheinlichkeit",
+          "hohe Überlebenswahrscheinlichkeit bei den Nachkommen (Typ-I- oder Typ-II-Überlebenskurve)",
+          "dichteunabhängige, höhere Sterberate (Typ-III-Überlebenskurve)"
+        ],
+        [
+          "Lebensspanne",
+          "eher lang",
+          "eher kurz"
+        ],
+        [
+          "Fortpflanzung",
+          "mehrmalige Fortpflanzung, geringe Pro-Kopf-Wachstumsrate (Qualität > Quantität; wenige Nachkommen werden weit entwickelt entlassen); intensive und lange Brutpflege",
+          "investieren in eine schnelle Fortpflanzung und hohe Pro-Kopf-Wachstumsrate (Quantität > Qualität; entlassen viele, wenig entwickelte Nachkommen); geringe Brutpflege"
+        ],
+        [
+          "Habitat",
+          "konstante Umweltbedingungen, dafür Konkurrenz um qualitativ hochwertige Ressourcen",
+          "tolerieren variable Umweltbedingungen durch Nutzung vielfältiger Ressourcen"
+        ],
+        [
+          "Beispielarten",
+          "Pferde, Menschen, Vögel, Eisbären, (…)",
+          "Ratten, Fliegen, Frösche, (…)"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Beide Strategien sind extrema → meist irgendwo dazwischen",
+        "– Abhängig von Erbgut und Umweltfaktoren; diese können sich ändern → Lebenszyklusstrategie kann sich ändern",
+        "– – Populationen gleicher Art teils verschiedene Lebenszyklusstrategien"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Zeigerorganismen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Indikatororganismen für bestimmte Umweltverhältnisse",
+        "Sehr enger Toleranzbereich → sehr stenök. Wenn Art vorkommt, kann man rel. genaue Rückschlüsse auf best. Umweltfaktoren ziehen.",
+        "– Beispiel Bachforelle: benötigt saubereres und kühles Fließgewässer → wenn vorkommt, dann sauber und kühl"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Räuber-Beute-Beziehungen"
+    },
+    {
+      "art": "text",
+      "text": "Funktionen:"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Übertragung von energiereichen chemischen Verbindungen → Nahrungsaufnahme",
+        "2. Regulation von Populationsgrößen, Einflussnahme auf Populationsentwicklung",
+        "Populationsdichte von Räuber hängt direkt von Populationsdichte von Beute ab (→ meist jedoch komplexeres System)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Populationsdynamik (Ergänzung)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Räuber-Beute-Beziehung wirkt wie eine negative Rückkopplung",
+        "Beutedichte hoch → Beuteerwerb leichter → Räuberpopulation wächst",
+        "Mehr Räuber → Beutepopulation nimmt ab",
+        "Beute knapp → stärkere intraspezifische Konkurrenz der Räuber",
+        "Räuberwachstum wird gebremst, Räuberpopulation sinkt",
+        "Beutepopulation erholt sich",
+        "Fressfeinde meist auf ihre Beute spezialisiert → Koevolution"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Koevolutives Wettrüsten"
+    },
+    {
+      "art": "text",
+      "text": "Selektionsdruck auf Beute höher → hoher Anpassungsdruck → Anpassungsdruck wirkt auch auf Räuber → Anpassung → Beute reagiert erneut"
+    },
+    {
+      "art": "h2",
+      "text": "Lotka-Volterra-Modell"
+    },
+    {
+      "art": "text",
+      "text": "→ Modell zur Beschreibung eines kausalen Zusammenhangs zwischen Populationsschwankungen von einer Räuberpopulation, welche sich von einer oder wenigen Arten ernährt, und ihrer Beutepopulation."
+    },
+    {
+      "art": "text",
+      "text": "Regel eins: Die Populationsdichten von Räuber und Beute schwanken (bei konstanten Umweltbedingungen) periodisch und zeitlich voneinander versetzt, wobei das Populationsmaximum der Beuteart dem der Räuberart vorangeht."
+    },
+    {
+      "art": "text",
+      "text": "Regel zwei: Die Populationsdichten bleiben über einen längeren Zeitraum betrachtet im Durchschnitt konstant."
+    },
+    {
+      "art": "text",
+      "text": "Regel drei: Bei einer gleich starken Verminderung erholt sich die Beutepopulation schneller."
+    },
+    {
+      "art": "h3",
+      "text": "Modellkritik"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Das Modell kennt nur einen Räuber und eine Beute. Real gibt es mehrere Räuber und Beutearten.",
+        "Nahrung, Klima und Krankheiten fehlen im Modell.",
+        "Die Luchs-Hase-Daten sind Fellzahlen und keine echten Zählungen.",
+        "Hasen schwanken auch ohne Luchse, vor allem wegen der Nahrung.",
+        "Fazit: Das Prinzip stimmt, aber der Räuber ist nicht die alleinige Ursache."
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Multifaktorielle Vernetzung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Organismen werden immer von vielen Umweltfaktoren gleichzeitig beeinflusst",
+        "Abiotische Faktoren (Temperatur, Licht, Wasser, pH, O₂) und biotische Faktoren (Konkurrenz, Räuber, Parasiten, Nahrung) beeinflussen sich gegenseitig",
+        "Änderung eines Faktors wirkt über mehrere Wege auf viele andere (Kettenreaktion)",
+        "Beispiel See: Temperatur ↑ → O₂-Löslichkeit ↓, Stoffwechsel der Fische ↑, Zersetzung ↑ → O₂-Mangel → Fischsterben"
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt4-umweltfaktoren-k01",

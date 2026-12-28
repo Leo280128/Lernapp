@@ -34,6 +34,252 @@
       "Im Lehrplan der Einführungsphase zugeordnet, aber wie alle Pflichtbausteine abiturrelevant."
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Bindungen und Wasser"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "A–B: unpolare Elektronenpaarbindung; A–B: polare Elektronenpaarbindung (Partialladungen); A⁺ B⁻: Ionenbindung",
+        "Wasser: Dipol, H-Brücken, Dichteanomalie → Eis hat eine geringere Dichte als flüssiges Wasser (Dichtemaximum bei 4 °C)",
+        "Bedeutung von Wasser:",
+        "– Lösungsmittel für polare Stoffe und Ionen (Hydrathülle)",
+        "– Transportmittel (z. B. Blut, Xylem)",
+        "– Reaktionspartner (Hydrolyse, Kondensation, Fotosynthese)",
+        "– hohe Wärmekapazität (Temperaturpuffer)",
+        "Polare Stoffe sind hydrophil, unpolare hydrophob/lipophil: Ähnliches löst sich in Ähnlichem"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Proteine"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Aminosäure: Aminogruppe, zentrales C-Atom (mit H und Rest), Carboxylgruppe",
+        "(20) Aminosäuren; Peptidbindungen; kovalente Bindung",
+        "Kondensationsreaktion: Wasserabspaltung, kovalente Peptidbindung zwischen Aminosäuren",
+        "Primärstruktur: Aminosäuresequenz (Reihenfolge der Aminosäuren)",
+        "Sekundärstruktur: α-Helix/β-Faltblatt durch Wasserstoffbrücken zwischen den Peptidbindungen",
+        "Tertiärstruktur: räumliche Faltung einer Polypeptidkette (3D-Struktur) durch Wechselwirkungen zwischen den Resten: Van-der-Waals-Kräfte, hydrophobe Wechselwirkungen, H-Brücken, ionische Wechselwirkungen, Disulfidbrücken (kovalent)",
+        "Quartärstruktur: Komplex aus mehreren Polypeptidketten (z. B. Hämoglobin)",
+        "– → die Raumstruktur ergibt sich aus der Aminosäuresequenz",
+        "Renaturierung teilweise möglich",
+        "Bei Temperatur: Atome geraten in Schwingung. Zu viel: Denaturierung: Änderung der räumlichen Struktur mit vollkommenem Funktionsverlust (H-Brücken, Van-der-Waals-Kräfte, ionische Bindungen gehen kaputt; die Primärstruktur bleibt erhalten)",
+        "Auch extreme pH-Werte, Schwermetalle und Lösungsmittel verändern die räumliche Struktur",
+        "Funktionen von Proteinen: Enzyme, Struktur (Kollagen, Keratin), Transport (Hämoglobin, Carrier), Rezeptoren, Hormone (Insulin), Abwehr (Antikörper), Bewegung (Aktin, Myosin)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Kohlenhydrate"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Hydrate des Kohlenstoffs, allgemein Cₙ(H₂O)ₘ; glykosidische Bindung (entsteht durch Kondensation)",
+        "Monosaccharid (z. B. Glucose, Fructose) / Disaccharid (z. B. Saccharose, Maltose, Lactose) / Polysaccharid (Stärke, Glykogen, Cellulose)",
+        "hauptsächlich Ringform (Hexosen, Pentosen)",
+        "Stärke (pflanzlicher Speicherstoff): Amylose (unverzweigt, α-1,4) / Amylopektin (verzweigt, zusätzlich α-1,6)",
+        "Glykogen (tierischer Speicherstoff): stark verzweigt",
+        "α-Glucose: OH am C1 nach unten; β-Glucose: OH am C1 nach oben",
+        "α-1,4-glykosidische Verknüpfung: lange, gewundene Kette (Helix); Glykogen, Amylose",
+        "Cellulose: β-1,4-glykosidisch verknüpft; jedes zweite Glucosemolekül ist um 180° gedreht → gestreckte, unverzweigte Ketten; parallele Ketten sind durch H-Brücken zu Mikrofibrillen verbunden → hohe Zugfestigkeit der Zellwand"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Lipide und Fette"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Ester (Säure + Alkohol → Ester + Wasser); Fette (Triglyceride) sind Ester aus Glycerin und drei Fettsäuren"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/veresterung.png",
+      "text": "Glycerin wird durch Kondensationsreaktion mit Fettsäure 1, 2 und 3 verestert, je Bindung wird H₂O abgespalten"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "unpolar → lebensnotwendig, um fettlösliche Vitamine (A, D, E, K) zu lösen",
+        "Ohne C=C-Doppelbindung: gesättigte Fettsäure",
+        "– → Hauptbestandteil tierischer Fette",
+        "Mit einer/mehreren C=C-Doppelbindungen: ungesättigt",
+        "– → Knick in der Kohlenwasserstoffkette, Fettsäuren nicht mehr parallel anordenbar",
+        "– → weniger Van-der-Waals-Wechselwirkungen → niedrigerer Schmelzpunkt",
+        "– → flüssig bei Raumtemperatur (Öle)",
+        "Bedeutung: Energiespeicher, Wärmeisolation, Schutz, Membranbaustein (Phospholipide)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Nukleinsäuren"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/nukleotid.png",
+      "text": "Nukleotid aus Phosphatrest, Pentose (bei DNA Desoxyribose) und Base"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Nukleotid: Phosphatrest + Pentose (bei DNA Desoxyribose) + Base",
+        "Basen: zwei abgeleitet aus Pyrimidin, zwei aus Purin",
+        "– Pyrimidinbasen: Cytosin und Thymin",
+        "– Purinbasen: Guanin und Adenin",
+        "In DNA: Verknüpfung der Nukleotide zu einem Polynukleotid → Phosphodiesterbindungen zwischen dem 3'-C-Atom eines Zuckers und dem 5'-C-Atom des nächsten",
+        "Bei RNA: Ribose; Uracil statt Thymin"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Enzyme"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Biokatalysatoren: senken die Aktivierungsenergie von Reaktionen, ohne dabei verändert zu werden",
+        "Merkmale von Katalysatoren: beschleunigen die Einstellung des Gleichgewichts, verändern aber weder Gleichgewichtslage noch Energiebilanz (ΔG); gehen unverändert aus der Reaktion hervor; wirken schon in geringen Mengen",
+        "Bau: Enzyme sind meist globuläre Proteine; das aktive Zentrum ist ein kleiner Bereich der Tertiärstruktur, an dem das Substrat bindet und umgesetzt wird",
+        "Substrat bindet am aktiven Zentrum → Enzym-Substrat-Komplex → Produkte + unverändertes Enzym (E + S ⇌ ES → E + P)",
+        "Im ESK: Streckung/Zerrung der Bindungen im Substrat → instabil"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/enzym-substrat.png",
+      "text": "Enzym mit Substrat im Enzym-Substrat-Komplex (ESK) → Enzym und Produkte; Enzym bleibt unverändert"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "weniger Aktivierungsenergie für die Reaktion von Substrat → Produkt nötig ⇒ Grund: optimale Orientierung des Substrats"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Cofaktoren"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Prosthetische Gruppe: FEST durch kovalente Bindung an das Enzym",
+        "Coenzym: reversible Bindung an das Enzym (Cosubstrat, z. B. NAD⁺, ATP)"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/coenzym.png",
+      "text": "Enzym mit Substrat und Coenzym → Enzym + verändertes Coenzym + Produkt"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "→ Übertragermoleküle; nehmen Atome/Elektronen/funktionelle Gruppen auf oder geben sie ab",
+        "Danach: das Coenzym muss regeneriert werden"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Prosthetische Gruppen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Nicht-Protein-Bestandteile eines Enzyms, kovalente Bindung (z. B. FAD, Häm)",
+        "Apoenzym (Proteinanteil) + prosthetische Gruppe = Holoenzym (funktionsfähiges Enzym)"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/holoenzym.png",
+      "text": "Apoenzym + prosthetische Gruppe → Holoenzym im Enzym-Substrat-Komplex"
+    },
+    {
+      "art": "h2",
+      "text": "Substratspezifität und Wirkungsspezifität"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Bildung des ESK: intermolekulare Wechselwirkungen zwischen Enzym und Substrat",
+        "Jedes Enzym setzt nur ein bestimmtes Substrat um (Substratspezifität)",
+        "Schlüssel-Schloss-Prinzip: aktives Zentrum und Substrat passen räumlich und chemisch zueinander wie Schlüssel und Schloss",
+        "Induced-fit-Modell: die Bindung des Substrats führt zu einer geringfügigen Veränderung der Enzymstruktur (induzierte Passform), jedoch temporär, nicht mehr bei Bindungsverlust"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/induced-fit.png",
+      "text": "Induced fit: das aktive Zentrum passt sich bei der Bindung dem Substrat an"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Wirkungsspezifität: das Enzym katalysiert von mehreren möglichen Reaktionen eines Substrats nur eine bestimmte Reaktion (→ immer die gleichen Produkte)",
+        "Gruppenspezifität: Enzym setzt verschiedene strukturähnliche Substrate um, z. B. Fructose, Glucose"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Milieuspezifität: Abhängigkeit von Temperatur und pH-Wert"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "RGT-Regel: eine Temperaturerhöhung um 10 °C steigert die Reaktionsgeschwindigkeit auf das 2- bis 3-Fache",
+        "Bei Enzymen (Optimumkurve): Anstieg nach der RGT-Regel, Temperaturoptimum, darüber starker Abfall durch Denaturierung",
+        "– → enzymspezifisch (z. B. menschliche Enzyme meist um 37 °C)"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/temperatur.png",
+      "text": "Enzymaktivität in Abhängigkeit von der Temperatur (Optimumkurve)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "pH-Optimum: entspricht dem pH-Wert des Milieus (z. B. Pepsin im Magen um pH 2, Trypsin im Dünndarm um pH 8)",
+        "– → H⁺- bzw. OH⁻-Ionen verändern die Ladungen der Aminosäurereste, dadurch ionische Wechselwirkungen und H-Brücken und so die räumliche Struktur des Enzyms"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Abhängigkeit von Substrat- und Enzymkonzentration"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "bei niedriger Substratkonzentration steigt v nahezu proportional zu c(S); bei hoher c(S) sind alle aktiven Zentren besetzt (Sättigung)",
+        "– → v nähert sich vmax, begrenzt durch die Geschwindigkeit der enzymatisch katalysierten Reaktion (Wechselzahl); bei weiterer Steigerung von c(Substrat) keine nennenswerte Steigerung der Umsetzungsrate",
+        "KM (Michaelis-Konstante): Substratkonzentration, bei der v = ½ vmax ist; Maß für die Affinität des Enzyms zum Substrat (kleiner KM = hohe Affinität)",
+        "Enzymkonzentration: bei Substratüberschuss ist v proportional zur Enzymkonzentration (doppelte Enzymmenge → doppelte vmax)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Hemmung und Aktivierung von Enzymen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "kompetitive Hemmung: Inhibitor mit substratähnlicher Struktur konkurriert mit dem Substrat um das aktive Zentrum. Effekte nehmen bei zunehmender Substratkonzentration ab. Bei sehr hoher c(Substrat): annähernd gleiche vmax (KM steigt)",
+        "allosterische Hemmung: Bindung eines Inhibitors am allosterischen Zentrum; Änderung der Raumstruktur des aktiven Zentrums; Substratbindung nicht oder nur schlechter möglich",
+        "nichtkompetitive Hemmung: Inhibitor bindet außerhalb des aktiven Zentrums, unabhängig von der Substratkonzentration; vmax sinkt, KM bleibt gleich; nicht durch Substratüberschuss aufhebbar",
+        "Schwermetallionen (z. B. Pb²⁺, Hg²⁺) können reversibel oder irreversibel an die Enzyme binden (v. a. an SH-Gruppen), wodurch kein Substrat mehr umgesetzt werden kann",
+        "allosterische Aktivierung: ein Aktivator bindet am allosterischen Zentrum und stabilisiert die aktive Form des Enzyms",
+        "Endprodukthemmung (negative Rückkopplung): das Endprodukt einer Reaktionskette hemmt allosterisch das erste Enzym dieser Kette → Regulation des Stoffwechsels auf Enzymebene"
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt1-biochemie-enzyme-k01",

@@ -33,6 +33,443 @@
       "Anregungen: Antibiotikaresistenzen"
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Evolutionsmechanismen"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Mutation",
+        "Rekombination",
+        "(Modifikation)"
+      ],
+      "zeilen": [
+        [
+          "Mutation → Veränderte Genvariante → Vielfältigerer Genpool in einer Population",
+          "Zufällige Verteilung der homologen Chromosomen auf die Geschlechtszellen / Crossing-over → Jede Zelle enthält einzigartige Kombination von Genvarianten",
+          "Veränderungen im Phänotyp, hervorgerufen durch eine Veränderung der Umweltbedingungen"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Genetische Variabilität; neue Genotypen und Phänotypen können hervorgebracht werden"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Nimmt durch sexuelle Fortpflanzung zu, da vorteilhaftere Genkombinationen entstehen → Evolutionspotential wird erhöht",
+        "Asexuelle Fortpflanzung: Rekombination fällt weg, weniger Evolutionspotential"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Grundbegriffe"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Begriff",
+        "Definition"
+      ],
+      "zeilen": [
+        [
+          "Population",
+          "Gruppe artgleicher Individuen, die zeitgleich in einem bestimmten Gebiet leben und sich untereinander fortpflanzen können. Evolution findet auf Ebene der Population statt, nicht beim einzelnen Individuum."
+        ],
+        [
+          "Reproduktive Fitness",
+          "Fortpflanzungserfolg eines Individuums, also sein Beitrag an Nachkommen zur nächsten Generation."
+        ],
+        [
+          "Allele (Genvarianten)",
+          "Verschiedene Varianten eines Gens."
+        ],
+        [
+          "Genpool",
+          "Gesamtheit aller Genvarianten (Allele) in einer Population."
+        ],
+        [
+          "Genfrequenz",
+          "Häufigkeit einer Genvariante in einer Population."
+        ],
+        [
+          "Genetische Variabilität",
+          "Erblich bedingte Unterschiede zwischen Individuen einer Art (z. B. Färbung des Asiatischen Marienkäfers). Ursachen: Rekombination und Mutation."
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Modifikation"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Umschlagende Modifikation: z. B. Chinesische Primel: rot bei 25 °C, weiß über 35 °C",
+        "Fließende Modifikationen: Stufenlose Abwandlungen eines Merkmals innerhalb eines gewissen Bereichs (z. B. Licht- und Schattenblätter der Rotbuche)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Selektion"
+    },
+    {
+      "art": "text",
+      "text": "Umweltfaktoren (abiotisch und biotisch) wirken durch Variabilität unterschiedlich auf Individuen → beeinflusst reproduktive Fitness (→ Fortpflanzungserfolg) → Umweltfaktoren werden Selektionsfaktoren genannt"
+    },
+    {
+      "art": "text",
+      "text": "Gesamtheit der Allele innerhalb einer Population: Genpool"
+    },
+    {
+      "art": "text",
+      "text": "Umweltfaktoren wirken als Selektionsdruck, welcher das Überleben und die Fortpflanzungswahrsch. beeinflusst."
+    },
+    {
+      "art": "h3",
+      "text": "Ablauf"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Genetische Variabilität",
+        "2. Umweltfaktoren → Selektionsdruck",
+        "3. Unterscheidung in Fitness",
+        "4. Unterscheidung in Überlebens- und Fortpflanzungswahrsch.",
+        "5. Förderliche Gene häufiger weitergegeben"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Selektionstypen"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/evo-selektionstypen.png",
+      "text": "Merkmalsverteilung vor und nach der Selektion"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Selektionstyp",
+        "Wann?",
+        "Folge",
+        "Beispiel"
+      ],
+      "zeilen": [
+        [
+          "Stabilisierend",
+          "Umweltfaktoren bleiben lange nahezu gleich.",
+          "Mittlere Ausprägungen werden bevorzugt, Extreme verschwinden; die Verteilung wird schmaler.",
+          "Geburtsgewicht beim Menschen: Mittelschwere Neugeborene überleben am häufigsten."
+        ],
+        [
+          "Gerichtet (transformierend)",
+          "Selektionsfaktoren ändern sich oder kommen neu hinzu.",
+          "Eine Richtung wird bevorzugt; der Mittelwert verschiebt sich, das früher häufige Merkmal wird seltener.",
+          "Birkenspanner: Auf rußgeschwärzten Stämmen sind dunkle Falter besser getarnt und werden häufiger."
+        ],
+        [
+          "Aufspaltend (disruptiv)",
+          "Der Selektionsdruck richtet sich gegen die mittlere Ausprägung.",
+          "Zwei Extreme nehmen zu; aus einer Population können zwei Teilpopulationen werden.",
+          "Purpurastrilde: Harte und weiche Samen begünstigen breite bzw. schmale Schnäbel, mittlere sind im Nachteil."
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Gendrift"
+    },
+    {
+      "art": "text",
+      "text": "Verlust von genetischer Variabilität innerhalb Population"
+    },
+    {
+      "art": "h3",
+      "text": "Flaschenhalseffekt"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Aussterben (z. B. durch Naturkatastrophen), nur wenige Individuen überleben",
+        "Verkleinerung des Genpools, Verlust Variabilität"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Gründereffekt"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Neugründung, räumliche Trennung (geographische Isolation)",
+        "Umweltfaktoren unterscheiden sich → divergente Entwicklung"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Isolationsmechanismen"
+    },
+    {
+      "art": "text",
+      "text": "Hindernisse, die eine erfolgreiche Fortpflanzung von Individuen zweier artgleicher oder artfremder Populationen verhindern → Verhinderung des Genflusses"
+    },
+    {
+      "art": "text",
+      "text": "→ Mechanismen zur reproduktiven Isolation"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Präzygotisch: vor Befruchtung",
+        "Postzygotisch: nach Befruchtung"
+      ]
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Mechanismus",
+        "Erklärung",
+        "Typ"
+      ],
+      "zeilen": [
+        [
+          "1. Geografisch",
+          "Gebirge oder Landmassen trennen die Lebewesen räumlich.",
+          "präzygotisch"
+        ],
+        [
+          "2. Zeitlich",
+          "Paarungsbereitschaft oder Geschlechtsreife zu verschiedenen Zeiten.",
+          "präzygotisch"
+        ],
+        [
+          "3. Ökologisch",
+          "Verschiedene ökologische Nischen (z. B. Maiszünsler-Varianten auf Mais, Hopfen, Beifuß).",
+          "präzygotisch"
+        ],
+        [
+          "4. Verhaltensbedingt",
+          "Genetisch bedingt unterschiedliches Paarungsverhalten (Rufe, Balzgesänge).",
+          "präzygotisch"
+        ],
+        [
+          "5. Mechanisch",
+          "Unterschiedlich gebaute Fortpflanzungsorgane (z. B. Blütenbau bei Akelei-Arten).",
+          "präzygotisch"
+        ],
+        [
+          "6. Gametisch",
+          "Nach der Paarung bildet sich keine Zygote.",
+          "präzygotisch"
+        ],
+        [
+          "7. Embryonalentwicklung",
+          "Wird wegen veränderter Chromosomenzahl verhindert.",
+          "postzygotisch"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Artbildung"
+    },
+    {
+      "art": "h3",
+      "text": "Allopatrisch: Artbildung durch räumliche Trennung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Gemeinsame Population, Genfluss findet statt",
+        "2. Separation (räumliche Trennung)",
+        "3. Unterschiedliche Umweltfaktoren → unterschiedliche Selektion von Genvarianten, Gendrift → divergente Entwicklung",
+        "4. Fällt geographische Isolation weg, wird kein Genfluss mehr stattfinden, die Teilpopulationen wurden zu Arten, sie sind reproduktiv isoliert"
+      ]
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/evo-allopatrisch.png",
+      "text": "Allopatrische Artbildung in 4 Stufen"
+    },
+    {
+      "art": "h3",
+      "text": "Sympatrisch: Artbildung im selben Verbreitungsgebiet ohne räumliche Trennung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "spontan: durch Mutation, z. B. fehlerhafter Chromosomensatz (Polyploidie)",
+        "– Geflecktes Knabenkraut: Es entstand eine tetraploide „Maculata“. Kreuzt sie sich mit der diploiden „Fuchsii“, entstehen triploide Nachkommen, deren Meiose nicht funktioniert → sofortige reproduktive Isolation.",
+        "langsam: starker Selektionsdruck → z. B. bei Partnerwahl → Rekombination, Mutation, Selektion → Veränderung im Genpool",
+        "– Fruchtfliegen paaren sich bevorzugt mit Partnern, die auf derselben Fruchtart aufgewachsen sind → Teilpopulationen entwickeln sich auseinander."
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ reproduktive Isolation, neue Art"
+    },
+    {
+      "art": "text",
+      "text": "Sympatrische und allopatrische Artbildung können zusammenwirken."
+    },
+    {
+      "art": "h2",
+      "text": "Adaptive Radiation"
+    },
+    {
+      "art": "text",
+      "text": "Auffächerung einer Art in mehrere Arten"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "vielfältige ökologische Nischen vorhanden",
+        "Grund: Art besiedelt neues Gebiet, findet viele noch nicht besetzte ökologische Nischen vor",
+        "kann sowohl symp. als auch allop. erfolgen → begünstigt durch Separation"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Beispiel Darwinfinken"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "14 Arten auf den Galapagosinseln stammen von einer Ursprungspopulation vom südamerikanischen Festland ab. Sie unterscheiden sich in Größe, Ernährung, Gesang und vor allem Schnabelform (harte Samen → dicker Schnabel, Insekten → spitzer Schnabel).",
+        "Bedingungen auf den Inseln: keine Beutegreifer, großes Nahrungsangebot, keine Konkurrenz durch andere Vogelarten.",
+        "Die Inseln liegen gerade so weit auseinander, dass Populationen meist isoliert waren (allopatrische Artbildung), gelegentliche Neubesiedlungen aber möglich blieben.",
+        "Ablauf: Einwanderung → Isolation auf verschiedenen Inseln → Angepasstheit an verschiedene Nischen → Rückwanderung, nun reproduktiv isoliert → mehrere Arten nebeneinander."
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Koevolution"
+    },
+    {
+      "art": "text",
+      "text": "Artverschiedene Organismen stehen über lange Zeiträume intensiv in Wechselbeziehungen und beeinflussen sich durch wechselseitige Anpassungen in ihrer Evolution gegenseitig"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Zwischen Räuber und Beute koevolutives Wettrüsten: Selektionsdruck auf Beute höher, da wenn erbeutet Tod → hoher Anpassungsdruck → Selektion → Anpassungsdruck wirkt auch auf Räuber → Anpassung → Beute reagiert erneut",
+        "– Kohl setzt beim Fraß giftige Senföle frei; Raupen der Kohlmotte haben ein Enzym, das das Gift unschädlich macht → Selektionsdruck auf bessere Abwehr beim Kohl.",
+        "Blüten und Bestäuber (Vorteil für beide): Das Taubenschwänzchen erreicht mit seinem langen Rüssel Nektar ohne Konkurrenz. Pflanzen mit längeren Blüten werden besser bestäubt → Blüten und Rüssel werden gemeinsam länger. Risiko: starke gegenseitige Abhängigkeit.",
+        "Mimikry: täuschende Nachahmung von Signalen. Beispiel Frösche in Ecuador: Die ungiftige A. zaparo ahmt die mäßig giftige E. bilinguis nach. Grund: Küken, die die sehr giftige Art kennen, meiden alle drei Arten; Küken, die nur die mäßig giftige kennen, meiden die sehr giftige nicht. Das mäßig giftige Vorbild schützt also in mehr Fällen."
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Evolutionstheorien"
+    },
+    {
+      "art": "h3",
+      "text": "Lamarck und Darwin im Vergleich"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "",
+        "Lamarck",
+        "Darwin"
+      ],
+      "zeilen": [
+        [
+          "Gemeinsamkeit",
+          "Arten sind veränderlich und passen sich an",
+          "Arten sind veränderlich und passen sich an"
+        ],
+        [
+          "Ursache der Veränderung",
+          "Innerer Drang zur Vervollkommnung; Gebrauch/Nichtgebrauch von Organen",
+          "Zufällige erbliche Variabilität + natürliche Selektion"
+        ],
+        [
+          "Ebene",
+          "Das Individuum verändert sich",
+          "Die Population verändert sich über Generationen"
+        ],
+        [
+          "Vererbung",
+          "Erworbene Eigenschaften werden vererbt",
+          "Nur bereits vorhandene erbliche Merkmale werden weitergegeben"
+        ],
+        [
+          "Abstammung",
+          "Keine gemeinsame Abstammung; Linien entwickeln sich unabhängig",
+          "Gemeinsame Abstammung der Arten"
+        ],
+        [
+          "Giraffenhals",
+          "Giraffen strecken sich nach Blättern, der längere Hals wird vererbt",
+          "Giraffen mit zufällig längerem Hals erreichen mehr Nahrung, überleben und vermehren sich häufiger"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Darwin"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Populationen erzeugen mehr Nachkommen als zum Erhalt der Populationsgröße nötig.",
+        "2. Trotzdem bleibt die Populationsgröße etwa konstant.",
+        "3. Ressourcen (Nahrung, Nistplätze, Mineralsalze) sind begrenzt.",
+        "– Schlussfolgerung I → Die Individuen konkurrieren um die Ressourcen.",
+        "4. Individuen unterscheiden sich in ihren Merkmalen.",
+        "5. Diese Unterschiede sind größtenteils erblich.",
+        "– Schlussfolgerung II → Besser angepasste Individuen überleben eher und pflanzen sich häufiger fort (natürliche Selektion).",
+        "– Schlussfolgerung III → Im Laufe vieler Generationen entstehen Angepasstheiten."
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Variation in Phänotyp wird nicht erklärt"
+    },
+    {
+      "art": "h3",
+      "text": "Finale Begründungen"
+    },
+    {
+      "art": "text",
+      "text": "Vorstellung, die Anpassung erfolge durch eine höhere Instanz oder absichtlich auf ein Ziel hin („Die Giraffen wollten die Blätter erreichen und verlängerten ihren Hals“). Wissenschaftlich nicht haltbar und ein typischer Fehler in Klausuren: Evolution hat kein Ziel."
+    },
+    {
+      "art": "h3",
+      "text": "Synthetische Evolutionstheorie (Darwin + Genetik)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Darwin kannte die Ursache der Variabilität nicht, die Genetik liefert sie.",
+        "Evolutionseinheit ist die Population. Evolution = Veränderung der Genfrequenz (= Allelhäufigkeit) im Genpool über Generationen hinweg."
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Evolutionsfaktoren"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Mutation: zufällig, ungerichtet, neue Allele",
+        "Rekombination: neue Allelkombinationen (Meiose, Crossing-over, zufällige Befruchtung)",
+        "Selektion: einziger gerichteter Faktor, Fitness = Fortpflanzungserfolg",
+        "Gendrift: Zufallsänderung der Allelhäufigkeit, v. a. in kleinen Populationen (Flaschenhals, Gründereffekt)",
+        "Genfluss: Allelaustausch zwischen Populationen"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Evolution beruht auf der Veränderung der Genfrequenzen."
+    }
+  ],
   "karten": [
     {
       "id": "lt3-biodiversitaet-k01",

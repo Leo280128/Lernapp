@@ -41,6 +41,357 @@
       "Anregungen: Bilanzrechnungen, ATP-Bildung in Mitochondrien und Chloroplasten vergleichen, Assimilation vs. Dissimilation"
     ]
   },
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Blattstruktur (Bifaziales Blatt)"
+    },
+    {
+      "art": "text",
+      "text": "Das Blatt ist das Hauptorgan der Photosynthese und regelt die Wasserabgabe durch Transpiration."
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Bestandteil",
+        "Aufgabe"
+      ],
+      "zeilen": [
+        [
+          "Wachsige Cuticula",
+          "Verdunstungsschutz"
+        ],
+        [
+          "Obere Epidermis",
+          "schließt Blatt ab, lichtdurchlässig und chloroplastenfrei"
+        ],
+        [
+          "Palisadenparenchym",
+          "reich an Chloroplasten, Photosynthese"
+        ],
+        [
+          "Schwammparenchym",
+          "luftgefüllte Zellzwischenräume → Gasaustausch"
+        ],
+        [
+          "Stomata",
+          "Regulation von Gasaustausch und Transpiration"
+        ],
+        [
+          "Leitbündel",
+          "Blattader"
+        ],
+        [
+          "Sklerenchymscheide",
+          "umschließt die Blattader"
+        ],
+        [
+          "Xylem",
+          "Transport von Wasser, röhrenförmige Zellen"
+        ],
+        [
+          "Phloem",
+          "kleinere Zellen, Transport von organischen Verbindungen"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Stofftransport im Blatt"
+    },
+    {
+      "art": "text",
+      "text": "Transpiration an Stomata → Wasser verdunstet aus Schwammparenchym → Saugspannung zieht Wasser aus Xylem → Saugspannung zieht Wasser in Xylem → Wassermoleküle bilden von Wurzel bis Stomata eine kohärente Wassersäule → Wasser gelangt durch Osmose in Xylem der Wurzelzellen"
+    },
+    {
+      "art": "h2",
+      "text": "Bau der Chloroplasten"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Endosymbiontentheorie → Doppelmembran",
+        "Thylakoid: entstehen aus Einstülpungen der inneren Membran → Chlorophyll enthalten",
+        "Mehrere Thylakoide bilden Grana",
+        "Stroma: ähnelt Cytosol",
+        "Zusatz: Fetttröpfchen, die Fette und Proteine enthalten"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Chemiosmotisches Modell"
+    },
+    {
+      "art": "text",
+      "text": "Chemiosmose bezeichnet den Elektronenfluss, den Aufbau eines Protonengradienten und die ATP-Synthese"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/oe-lichtreaktion.png",
+      "text": "Lichtreaktion an der Thylakoidmembran"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Licht trifft auf Fotosystem II",
+        "2. Lichtenergie wird absorbiert, Chlorophyll wird angeregt → gibt 2 Elektronen an Enzymkomplex I ab (Aufwendung)",
+        "3. H₂O reduziert Fotosystem II (enzymatisch katalysiert) durch freigesetzte Energie, da 2 Elektronen im Fotosystem II „fehlen“",
+        "4. Enzymkomplexe I–III werden reduziert → Energie wird freigesetzt → Transport von Protonen entgegen des KG in die Thylakoiden (Enzymkomplex II)",
+        "5. Fotosystem I wird durch Licht angeregt und reduziert (Aufwendung; → Enzymkomplex III liefert e⁻ nach)",
+        "6. Enzymkomplexe IV und V werden reduziert, Energie wird freigesetzt → NADP⁺ wird zu NADPH + H⁺ reduziert (NADP⁺ + 2 H⁺ + 2 e⁻ → NADPH + H⁺; Protonengradient wird verstärkt)",
+        "7. Protonen fließen entlang des KG durch ATP-Synthase, ATP wird synthetisiert"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Lichtsammelkomplex"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Fotosysteme I und II sind Komplexe aus versch. Proteinen und Pigmenten:",
+        "– Chlorophyll und weitere Hilfspigmente",
+        "– Pigmente absorbieren Lichtenergie; Leitung von e⁻ auf P680/P700 (Reaktionszentrum) → von dort werden 2 e⁻ auf Enzymkomplex I emittiert"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Chlorophyll"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Hauptsächlich Chlorophyll a und b; insgesamt jedoch über 100 Fotopigmente, welche verschiedene Wellenlängen absorbieren, grüner Bereich wird reflektiert"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Herkunft des Sauerstoffs (Fotolyse)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Der O₂ stammt aus dem Wasser.",
+        "Das Fotosystem II gibt nach Lichtanregung Elektronen ab, dient als Elektronenakzeptor (nimmt neue Elektronen aus dem Wasser auf)",
+        "Fotolyse: 2 H₂O → 4 H⁺ + 4 e⁻ + O₂",
+        "Die e⁻ gehen in die Elektronentransportkette (bis zu NADPH), die H⁺ in den Protonengradienten, und O₂ ist ein Nebenprodukt."
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Calvin-Zyklus"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/oe-calvin.png",
+      "text": "Calvin-Zyklus: Fixierung, Reduktion, Regeneration"
+    },
+    {
+      "art": "h3",
+      "text": "Fixierung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Ribulose-1,5-Bisphosphat ist im Zyklus vorhanden",
+        "2. 6 x CO₂ wird durch Rubisco enzymatisch an 6 x Ribulose-1,5-Bisphosphat fixiert",
+        "3. Die C6-Moleküle zerfallen sofort zu 12 Phosphoglycerinsäure (C3)-Molekülen"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Reduktion"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "4. Unter Aufwendung von 12 ATP wird Phosphoglycerinsäure (PGA) zu 12 x 1,3-Bisphosphoglycerinsäure (→ ADP kehrt zurück in die Thylakoiden)",
+        "5. 12 x 1,3-Bisphosphoglycerinsäure wird unter Elektronenabgabe durch NADPH + H⁺ zu 12 G3P reduziert (→ NADP⁺ kehrt zurück in die Thylakoiden)",
+        "6. 2 G3P wird zu Glucose"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Regeneration"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "7. 10 G3P werden unter Aufwendung von 6 ATP zu 6 Ribulose-1,5-Bisphosphat phosphoryliert (→ ADP kehrt zurück in die Thylakoiden)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Bilanz"
+    },
+    {
+      "art": "text",
+      "text": "6 CO₂ + 18 ATP + 12 (NADPH + H⁺) → C₆H₁₂O₆ + 18 ADP + 18 P + 12 NADP⁺ + 6 H₂O"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Rein: 6 CO₂, 18 ATP (12 bei der Reduktion, 6 bei der Regeneration), 12 NADPH + H⁺",
+        "Raus: 1 Glucose (aus 2 G3P). ADP, P und NADP⁺ gehen zurück in die Thylakoide",
+        "Kohlenstoff: 6 Ribulose-1,5-Bisphosphat (30 C) + 6 CO₂ (6 C) = 12 G3P (36 C). Davon gehen 10 G3P (30 C) zurück zu 6 RuBP, 2 G3P werden zu Glucose."
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Gesamtgleichung der Fotosynthese"
+    },
+    {
+      "art": "text",
+      "text": "6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 O₂ + 6 H₂O"
+    },
+    {
+      "art": "h2",
+      "text": "Begrenzende Faktoren"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Licht: Kurve: linearer Anstieg, bis CO₂ der limitierende Faktor ist",
+        "Temperatur: Optimumkurve, Enzyme abhängig von Temperatur",
+        "Kohlenstoffdioxid: ca. 0,04 % der Atmosphäre; Stomata haben begrenzte Aufnahmerate",
+        "Lichtkompensationspunkt: Fotosyntheserate entspricht der Zellatmungsrate → genau so viel Glucose wird verbraucht wie hergestellt"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Sonnenblatt vs. Schattenblatt"
+    },
+    {
+      "art": "text",
+      "text": "Anpassungen an die Position im Organismus"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Sonnenblatt: Verdickte Epidermis; ausgeprägtes (dickes) Palisadenparenchym; Blatt dicker; Höhere Chloroplastendichte",
+        "Schattenblatt: Chloroplasten größer; niedrige Spaltöffnungsdichte; geringere Fotosyntheseleistung"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Fotorespiration"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Das Enzym Rubisco kann statt CO₂ auch O₂ binden.",
+        "Hitze und geschlossene Stomata: CO₂-Konzentration im Blatt sinkt, und der O₂-Anteil steigt.",
+        "Kein Zucker entsteht, Fotosyntheseleistung sinkt."
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "C3-/C4-/CAM-Pflanzen"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "",
+        "C3-Pflanzen",
+        "C4-Pflanzen",
+        "CAM-Pflanzen"
+      ],
+      "zeilen": [
+        [
+          "Beispiele",
+          "Rosen, Weizen, Reis",
+          "Mais, Zuckerrohr",
+          "Kakteen, Bromeliengewächse"
+        ],
+        [
+          "Optimale Temperatur",
+          "15–25 °C",
+          "30–45 °C",
+          "ca. 35 °C"
+        ],
+        [
+          "Läuft der Calvin-Zyklus ab?",
+          "ja",
+          "ja",
+          "ja"
+        ],
+        [
+          "Primärer CO₂-Akzeptor",
+          "RuBP",
+          "PEP",
+          "PEP"
+        ],
+        [
+          "CO₂-fixierendes Enzym",
+          "Rubisco",
+          "PEP-Carboxylase",
+          "PEP-Carboxylase"
+        ],
+        [
+          "Erstes Produkt der CO₂-Fixierung",
+          "3PG (C3-Körper)",
+          "Oxalacetat (C4-Körper)",
+          "Oxalacetat (C4-Körper)"
+        ],
+        [
+          "Photosynthetisch aktive Zellen im Blatt",
+          "Mesophyllzellen",
+          "Mesophyll- und Bündelscheidenzellen",
+          "Mesophyllzellen mit großen Vakuolen"
+        ],
+        [
+          "Photorespiration (Oxygenaseaktivität)",
+          "stark",
+          "minimal",
+          "minimal"
+        ],
+        [
+          "Sonstige Besonderheiten",
+          "–",
+          "Räumliche Trennung zw. CO₂-Fixierung und Calvin-Zyklus",
+          "Zeitliche Trennung zw. CO₂-Fixierung und Calvin-Zyklus"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "C3-Pflanzen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "keine besondere Spezialisierung, da hauptsächlich in gemäßigter Klimazone",
+        "Problem: Stomata sind für Gasaustausch und Transpiration gleichzeitig zuständig → bei Hitze: Verdunstung ist sehr hoch → Stomata werden geschlossen → Sauerstoff reichert sich in Pflanze an, CO₂ kann nicht aufgenommen werden",
+        "– Resultat: Rubisco heftet Sauerstoff an Ribulose-1,5-Bisphosphat → Photosyntheseleistung sinkt drastisch"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "C4-Pflanzen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "In subtropischen/tropischen Klimazonen",
+        "Erstes Produkt der CO₂-Vorfixierung: Oxalacetat, C4-Körper",
+        "Trotz teilweise geschlossener Stomata sinkt die Fotosyntheseleistung nicht ab, da CO₂ vorfixiert wird (Bindung an PEP, Transport als Malat)",
+        "Katalysierendes Enzym: PEP-Carboxylase, fixiert auch bei niedrigen Konzentrationen und hoher Temperatur",
+        "Räumliche Trennung: Vorfixierung in den Mesophyllzellen, Calvin-Zyklus in den Bündelscheidenzellen (Kranzanatomie)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "CAM-Pflanzen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Auch C4 als Anfangsprodukt, zeitliche Trennung von Fixierung und Calvin-Zyklus",
+        "Nachts: Spaltöffnungen geöffnet, PEP-Carboxylase fixiert, Umwandlung in Malat",
+        "Tagsüber: CO₂ wird von Malat abgespalten, tritt in Calvin-Zyklus ein"
+      ]
+    }
+  ],
   "karten": [
     {
       "id": "lt4-fotosynthese-k01",
