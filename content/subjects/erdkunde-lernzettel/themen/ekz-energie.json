@@ -49,14 +49,6 @@
       "text": "Ukrainekrieg (2022): Lieferstopps → Preise steigen, Abhängigkeit wird sichtbar"
     },
     {
-      "art": "text",
-      "text": "→ Dänemark: kurzfristig mehr Nordsee-Öl und -Gas, mehr Erneuerbare"
-    },
-    {
-      "art": "text",
-      "text": "→ Frankreich: Kernkraft und grüner Wasserstoff"
-    },
-    {
       "art": "h2",
       "text": "Erneuerbare Energien"
     },
@@ -77,9 +69,9 @@
       "punkte": [
         "Wasser: Laufwasser-, Speicher- und Pumpspeicherkraftwerk, dazu Wellen und Gezeiten",
         "Wind: onshore und offshore",
-        "Sonne: Fotovoltaik (Strom), Solarthermie (Wärme), Parabolrinnen und Solarturm (Dampf → Strom)",
+        "Sonne: Fotovoltaik (Strom), Solarthermie (Wärme)",
         "Biogas: Vergärung von Biomasse",
-        "Geothermie: Erdwärme aus Grundwasser oder heißem Gestein (Hot Dry Rock)"
+        "Geothermie: Erdwärme aus Grundwasser oder heißem Gestein"
       ]
     },
     {
@@ -91,7 +83,7 @@
       "punkte": [
         "Transport: Wind im Norden, Industrie im Süden → Trassen, Verluste",
         "Akzeptanz: Protest gegen Trassen, Erdkabel sind teurer",
-        "Speicherung: nachts und bei Windstille fehlt Strom",
+        "Ungleiche Verfügbarkeit: nachts und bei Windstille fehlt Strom",
         "Wirkungsgrad: Windkraft ca. 45 %, Solarzellen deutlich niedriger"
       ]
     },
@@ -172,7 +164,7 @@
     {
       "id": "ekz-energie-04",
       "frage": "Wie wirkten Corona und Ukrainekrieg auf die Energiewirtschaft?",
-      "antwort": "Corona (2020): Nachfrage bricht ein, v.a. bei Erdöl (Verkehr, Luftfahrt)\nUkrainekrieg (2022): Lieferstopps → Preise steigen, Abhängigkeit wird sichtbar\n→ Dänemark: kurzfristig mehr Nordsee-Öl und -Gas, mehr Erneuerbare\n→ Frankreich: Kernkraft und grüner Wasserstoff",
+      "antwort": "Corona (2020): Nachfrage bricht ein, v.a. bei Erdöl (Verkehr, Luftfahrt)\nUkrainekrieg (2022): Lieferstopps → Preise steigen, Abhängigkeit wird sichtbar",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -192,7 +184,7 @@
     {
       "id": "ekz-energie-06",
       "frage": "Nenne die Formen erneuerbarer Energien.",
-      "antwort": "• Wasser: Laufwasser-, Speicher- und Pumpspeicherkraftwerk, dazu Wellen und Gezeiten\n• Wind: onshore und offshore\n• Sonne: Fotovoltaik (Strom), Solarthermie (Wärme), Parabolrinnen und Solarturm (Dampf → Strom)\n• Biogas: Vergärung von Biomasse\n• Geothermie: Erdwärme aus Grundwasser oder heißem Gestein (Hot Dry Rock)",
+      "antwort": "• Wasser: Laufwasser-, Speicher- und Pumpspeicherkraftwerk, dazu Wellen und Gezeiten\n• Wind: onshore und offshore\n• Sonne: Fotovoltaik (Strom), Solarthermie (Wärme)\n• Biogas: Vergärung von Biomasse\n• Geothermie: Erdwärme aus Grundwasser oder heißem Gestein",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
@@ -202,7 +194,7 @@
     {
       "id": "ekz-energie-07",
       "frage": "Welche Hindernisse gibt es beim Ausbau erneuerbarer Energien?",
-      "antwort": "• Transport: Wind im Norden, Industrie im Süden → Trassen, Verluste\n• Akzeptanz: Protest gegen Trassen, Erdkabel sind teurer\n• Speicherung: nachts und bei Windstille fehlt Strom\n• Wirkungsgrad: Windkraft ca. 45 %, Solarzellen deutlich niedriger\n→ Lösungen: Pumpspeicherkraftwerke, Wasserstoff, Smart Grids",
+      "antwort": "• Transport: Wind im Norden, Industrie im Süden → Trassen, Verluste\n• Akzeptanz: Protest gegen Trassen, Erdkabel sind teurer\n• Ungleiche Verfügbarkeit: nachts und bei Windstille fehlt Strom\n• Wirkungsgrad: Windkraft ca. 45 %, Solarzellen deutlich niedriger\n→ Lösungen: Pumpspeicherkraftwerke, Wasserstoff, Smart Grids",
       "quelle": "EK Abi Ressourcen (Lernzettel)",
       "tags": [
         "Ressourcen",
