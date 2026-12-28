@@ -177,6 +177,18 @@ export default function Uebersicht() {
           </section>
         </Magnet>
 
+        {anzahlKarten > 0 && (
+          <section className="mt-4 flex items-center justify-between gap-4 rounded-2xl border border-line bg-surface p-5 sm:p-6">
+            <div className="min-w-0">
+              <h2 className="text-xl font-semibold tracking-tight">Kopf müde?</h2>
+              <p className="mt-0.5 text-sm text-muted">Kurze Mini-Spiele zum Tippen und Wischen statt Karteikarten</p>
+            </div>
+            <Link to={`/${fach.id}/spielen`} className={`${knopfSekundaer} min-w-22 shrink-0 sm:min-w-28`}>
+              Spielen
+            </Link>
+          </section>
+        )}
+
         {checklisteVon(fach.id) && (
           <section className="mt-4 flex items-center justify-between gap-4 rounded-2xl border border-line bg-surface p-5 sm:p-6">
             <div className="min-w-0">

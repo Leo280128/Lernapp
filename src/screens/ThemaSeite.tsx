@@ -158,6 +158,11 @@ export default function ThemaSeite() {
                     Nur Schwache ({schwacheKarten})
                   </Link>
                 )}
+                {thema.karten.length >= 4 && (
+                  <Link to={`/${fach.id}/spielen?thema=${thema.id}`} className={knopfSekundaer}>
+                    Spielen
+                  </Link>
+                )}
                 <KarteNeu fach={fach.id} thema={thema.id} />
               </div>
             </>

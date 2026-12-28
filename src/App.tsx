@@ -14,6 +14,7 @@ import Einstellungen from './screens/Einstellungen'
 import KartenLernen from './screens/KartenLernen'
 import Schwachstellen from './screens/Schwachstellen'
 import { SetDetail, SetsListe } from './screens/Sets'
+import Spielen from './screens/Spielen'
 import Statistik from './screens/Statistik'
 import Suche from './screens/Suche'
 import ThemaSeite from './screens/ThemaSeite'
@@ -36,7 +37,7 @@ function AufgabeNeu() {
 }
 
 function Inhalt({ children }: { children: ReactNode }) {
-  const inLernrunde = useLocation().pathname.endsWith('/lernen')
+  const inLernrunde = /\/(lernen|spielen)$/.test(useLocation().pathname)
   return <main className={`min-w-0 flex-1 min-[1100px]:pb-0 ${inLernrunde ? '' : 'pb-[calc(env(safe-area-inset-bottom)+5.75rem)]'}`}>{children}</main>
 }
 
@@ -70,6 +71,7 @@ export default function App() {
               <Route path="/einstellungen" element={<Einstellungen />} />
               <Route path="/:fach" element={<Uebersicht />} />
               <Route path="/:fach/lernen" element={<LernenNeu />} />
+              <Route path="/:fach/spielen" element={<Spielen />} />
               <Route path="/:fach/schwachstellen" element={<Schwachstellen />} />
               <Route path="/:fach/versuche" element={<Versuche />} />
               <Route path="/:fach/statistik" element={<Statistik />} />
