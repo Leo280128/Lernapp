@@ -363,16 +363,18 @@ function Blasen({ s, onFertig }: Props<'blasen'>) {
           </motion.span>
         )}
       </p>
-      <div className={`mx-auto mt-3 grid ${viele ? 'max-w-md grid-cols-3 gap-2 sm:gap-4' : 'max-w-96 grid-cols-2 gap-3 sm:gap-5'}`}>
+      <div className={`mx-auto mt-3 grid ${viele ? 'max-w-md grid-cols-3 gap-x-2 gap-y-4 sm:gap-4' : 'max-w-96 grid-cols-2 gap-3 sm:gap-5'}`}>
         {s.optionen.map((o, i) => {
           const raus = falsch.includes(o)
           const geplatzt = gefunden.includes(o)
+          // Je Spalte versetzt, sonst stoßen Blasen untereinander zusammen.
+          const versetzt = i % (viele ? 3 : 2) === 1
           return (
             <motion.div
               key={o}
-              animate={{ y: [0, i % 2 ? 9 : -9, 0] }}
+              animate={{ y: [0, (versetzt ? 1 : -1) * (viele ? 5 : 9), 0] }}
               transition={{ duration: 3.4 + i * 0.5, repeat: Infinity, ease: 'easeInOut' }}
-              className={`relative ${i % 2 ? 'top-3' : ''}`}
+              className={`relative ${versetzt ? 'top-3' : ''}`}
             >
               {geplatzt && <Funken viele />}
               <motion.button
