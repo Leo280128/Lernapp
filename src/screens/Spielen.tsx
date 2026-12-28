@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { Fragment, useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion, useMotionValue, useTransform } from 'framer-motion'
 import { Check, Flame, X } from 'lucide-react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
@@ -174,6 +174,7 @@ function Spielrunde({ fach }: { fach: Fach }) {
         >
           {eintrag.nochmal && <p className="mb-2 text-xs font-medium text-accent">Noch einmal</p>}
           {s.art === 'luecke' && <Luecke s={s} onFertig={fertig} />}
+          {s.art === 'bauen' && <Bauen s={s} onFertig={fertig} />}
           {s.art === 'blasen' && <Blasen s={s} onFertig={fertig} />}
           {s.art === 'stimmt' && <Stimmt s={s} onFertig={fertig} />}
           {s.art === 'paare' && <Paare s={s} onFertig={fertig} />}
@@ -212,55 +213,67 @@ const WACKELN = { x: [0, -9, 8, -5, 3, 0] }
 const knopfFeld =
   'cursor-pointer select-none rounded-2xl border border-line bg-[var(--surface-2)] px-4 py-3 text-left text-[0.95rem] leading-snug font-medium break-words hyphens-auto transition-colors hover:border-accent disabled:cursor-default'
 
-/** Auswählen, bis das Richtige dabei ist. Falsches fällt weg. */
-function useWahl(richtig: string, onFertig: (fehler: boolean) => void) {
-  const [falsch, setFalsch] = useState<string[]>([])
-  const [da, setDa] = useState(false)
-  const waehle = (o: string) => {
-    if (da || falsch.includes(o)) return
-    if (o !== richtig) return setFalsch((f) => [...f, o])
-    setDa(true)
-    onFertig(falsch.length > 0)
-  }
-  return { falsch, da, waehle }
-}
-
 function Luecke({ s, onFertig }: Props<'luecke'>) {
-  const { falsch, da, waehle } = useWahl(s.richtig, onFertig)
+  /** So viele Lücken sind gefüllt. */
+  const [n, setN] = useState(0)
+  const [falsch, setFalsch] = useState<string[]>([])
+  const [fehler, setFehler] = useState(false)
+  const da = n === s.richtig.length
+
+  const waehle = (o: string) => {
+    if (o !== s.richtig[n]) {
+      setFehler(true)
+      return setFalsch((f) => [...f, o])
+    }
+    // Für die nächste Lücke zählt alles wieder neu.
+    setFalsch([])
+    setN(n + 1)
+    if (n + 1 === s.richtig.length) onFertig(fehler)
+  }
+
   return (
     <>
-      <Anleitung>Was fehlt?</Anleitung>
+      <Anleitung>{s.richtig.length > 1 ? 'Was fehlt? Fülle die Lücken der Reihe nach.' : 'Was fehlt?'}</Anleitung>
       <p className="mt-3 text-sm whitespace-pre-line text-muted">{s.frage}</p>
       <p className="mt-2 text-xl leading-relaxed font-medium sm:text-2xl sm:leading-relaxed">
-        {s.vor}
-        {da ? (
-          <motion.span
-            initial={{ y: 26, scale: 0.8, opacity: 0 }}
-            animate={{ y: 0, scale: 1, opacity: 1 }}
-            transition={{ type: 'spring', stiffness: 380, damping: 20 }}
-            className="relative inline-block max-w-full rounded-lg bg-[color-mix(in_srgb,var(--good)_20%,transparent)] px-1.5 break-words text-s3"
-          >
-            {s.richtig}
-            <Funken />
-          </motion.span>
-        ) : (
-          <span className="inline-block w-24 border-b-2 border-dashed border-accent align-baseline" aria-label="Lücke">
-            &nbsp;
-          </span>
-        )}
-        {s.nach}
+        {s.texte.map((text, i) => (
+          <Fragment key={i}>
+            {text}
+            {i < n ? (
+              <motion.span
+                initial={{ y: 26, scale: 0.8, opacity: 0 }}
+                animate={{ y: 0, scale: 1, opacity: 1 }}
+                transition={{ type: 'spring', stiffness: 380, damping: 20 }}
+                className="relative inline-block max-w-full rounded-lg bg-[color-mix(in_srgb,var(--good)_20%,transparent)] px-1.5 break-words text-s3"
+              >
+                {s.richtig[i]}
+                <Funken />
+              </motion.span>
+            ) : (
+              i < s.richtig.length && (
+                <span
+                  className={`inline-block w-24 border-b-2 border-dashed align-baseline ${i === n ? 'border-accent' : 'border-line-strong'}`}
+                  aria-label="Lücke"
+                >
+                  &nbsp;
+                </span>
+              )
+            )}
+          </Fragment>
+        ))}
       </p>
       <div className="mt-7 grid gap-2.5 sm:grid-cols-2">
         {s.optionen.map((o) => {
           const raus = falsch.includes(o)
+          const benutzt = s.richtig.indexOf(o) >= 0 && s.richtig.indexOf(o) < n
           return (
             <motion.button
               key={o}
               type="button"
               onClick={() => waehle(o)}
-              disabled={raus || da}
+              disabled={raus || benutzt || da}
               whileTap={{ scale: 0.95 }}
-              animate={raus ? { ...WACKELN, opacity: 0.35 } : { x: 0, opacity: da ? (o === s.richtig ? 0 : 0.35) : 1 }}
+              animate={raus ? { ...WACKELN, opacity: 0.35 } : { x: 0, opacity: benutzt ? 0 : da ? 0.35 : 1 }}
               className={`${knopfFeld} ${raus ? 'text-s1 line-through' : ''}`}
             >
               {o}
@@ -272,23 +285,88 @@ function Luecke({ s, onFertig }: Props<'luecke'>) {
   )
 }
 
-function Blasen({ s, onFertig }: Props<'blasen'>) {
-  const { falsch, da, waehle } = useWahl(s.richtig, onFertig)
+function Bauen({ s, onFertig }: Props<'bauen'>) {
+  const [benutzt, setBenutzt] = useState<number[]>([])
+  const [falsch, setFalsch] = useState<number | null>(null)
+  const [fehler, setFehler] = useState(false)
+  const n = benutzt.length
+  const da = n === s.teile.length
+
+  const tippe = (i: number) => {
+    if (s.optionen[i].trim() !== s.teile[n].trim()) {
+      setFehler(true)
+      return setFalsch(i)
+    }
+    setFalsch(null)
+    setBenutzt([...benutzt, i])
+    if (n + 1 === s.teile.length) onFertig(fehler)
+  }
+
   return (
     <>
-      <Anleitung>{s.titel} Lass die richtige Blase platzen.</Anleitung>
+      <Anleitung>{s.titel} Setze die Teile zusammen, nicht alle gehören dazu.</Anleitung>
       <p className="mt-3 text-lg leading-relaxed font-medium whitespace-pre-line sm:text-xl">{s.hinweis}</p>
-      <p className="mt-2 h-7 text-lg font-semibold text-s3">
-        {da && (
-          <motion.span initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} className="block truncate">
-            {s.richtig}
+      <div
+        className={`relative mt-6 flex min-h-16 items-center justify-center rounded-2xl border-2 px-4 py-3 text-center text-2xl font-semibold tracking-tight break-words whitespace-pre-wrap transition-colors ${
+          da ? 'border-s3 text-s3' : 'border-dashed border-line-strong'
+        }`}
+      >
+        <span className="min-w-0 break-words">
+          {s.teile.slice(0, n).join('')}
+          {!da && <span className="text-muted">…</span>}
+        </span>
+        {da && <Funken viele />}
+      </div>
+      <div className="mt-6 flex flex-wrap justify-center gap-2.5">
+        {s.optionen.map((o, i) => {
+          const weg = benutzt.includes(i)
+          return (
+            <motion.button
+              key={i}
+              type="button"
+              onClick={() => tippe(i)}
+              disabled={weg || da}
+              whileTap={{ scale: 0.92 }}
+              animate={falsch === i ? { ...WACKELN, opacity: 1 } : { x: 0, opacity: weg ? 0 : da ? 0.35 : 1 }}
+              className={`${knopfFeld} min-w-14 text-center text-lg ${falsch === i ? 'border-s1' : ''}`}
+            >
+              {o.trim()}
+            </motion.button>
+          )
+        })}
+      </div>
+    </>
+  )
+}
+
+function Blasen({ s, onFertig }: Props<'blasen'>) {
+  const [falsch, setFalsch] = useState<string[]>([])
+  const [gefunden, setGefunden] = useState<string[]>([])
+  const da = gefunden.length === s.richtig.length
+  const viele = s.optionen.length > 4
+
+  const waehle = (o: string) => {
+    if (da || falsch.includes(o) || gefunden.includes(o)) return
+    if (!s.richtig.includes(o)) return setFalsch([...falsch, o])
+    setGefunden([...gefunden, o])
+    if (gefunden.length + 1 === s.richtig.length) onFertig(falsch.length > 0)
+  }
+
+  return (
+    <>
+      <Anleitung>{s.titel} {s.richtig.length > 1 ? 'Lass alle passenden Blasen platzen.' : 'Lass die richtige Blase platzen.'}</Anleitung>
+      <p className="mt-3 text-lg leading-relaxed font-medium whitespace-pre-line sm:text-xl">{s.hinweis}</p>
+      <p className="mt-2 min-h-7 text-lg font-semibold text-s3">
+        {gefunden.length > 0 && (
+          <motion.span key={gefunden.length} initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} className="block">
+            {gefunden.join(' · ')}
           </motion.span>
         )}
       </p>
-      <div className="mx-auto mt-3 grid max-w-96 grid-cols-2 gap-3 sm:gap-5">
+      <div className={`mx-auto mt-3 grid ${viele ? 'max-w-md grid-cols-3 gap-2 sm:gap-4' : 'max-w-96 grid-cols-2 gap-3 sm:gap-5'}`}>
         {s.optionen.map((o, i) => {
           const raus = falsch.includes(o)
-          const geplatzt = da && o === s.richtig
+          const geplatzt = gefunden.includes(o)
           return (
             <motion.div
               key={o}
@@ -300,7 +378,7 @@ function Blasen({ s, onFertig }: Props<'blasen'>) {
               <motion.button
                 type="button"
                 onClick={() => waehle(o)}
-                disabled={raus || da}
+                disabled={raus || geplatzt || da}
                 initial={{ scale: 0 }}
                 animate={
                   geplatzt
@@ -311,7 +389,7 @@ function Blasen({ s, onFertig }: Props<'blasen'>) {
                 }
                 transition={geplatzt ? { duration: 0.22 } : raus ? { duration: 0.4 } : { type: 'spring', stiffness: 260, damping: 17, delay: da ? 0 : i * 0.06 }}
                 whileTap={{ scale: 0.9 }}
-                className={`blase ${o.length > 30 ? 'text-[0.78rem]' : o.length > 17 ? 'text-[0.85rem]' : 'text-base'} ${raus ? 'text-s1' : ''}`}
+                className={`blase ${viele ? 'p-1.5! text-[0.72rem] sm:text-[0.82rem]' : o.length > 30 ? 'text-[0.78rem]' : o.length > 17 ? 'text-[0.85rem]' : 'text-base'} ${raus ? 'text-s1' : ''}`}
               >
                 {o}
               </motion.button>

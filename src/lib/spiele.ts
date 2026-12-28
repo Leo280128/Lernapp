@@ -4,8 +4,9 @@ import type { Karte, Stufe } from '../types'
  *  neue und selbst angelegte Karten sind also automatisch dabei. */
 
 export type Spiel =
-  | { art: 'luecke'; karten: Karte[]; frage: string; vor: string; nach: string; optionen: string[]; richtig: string }
-  | { art: 'blasen'; karten: Karte[]; titel: string; hinweis: string; optionen: string[]; richtig: string }
+  | { art: 'luecke'; karten: Karte[]; frage: string; /** Text um die Lücken herum, einer mehr als `richtig`. */ texte: string[]; richtig: string[]; optionen: string[] }
+  | { art: 'bauen'; karten: Karte[]; titel: string; hinweis: string; wort: string; teile: string[]; optionen: string[] }
+  | { art: 'blasen'; karten: Karte[]; titel: string; hinweis: string; optionen: string[]; richtig: string[] }
   | { art: 'stimmt'; karten: Karte[]; begriff: string; aussage: string; wahr: boolean; richtig: string }
   | { art: 'paare'; karten: Karte[]; paare: { a: string; b: string }[] }
   | { art: 'folge'; karten: Karte[]; frage: string; schritte: string[] }
@@ -137,6 +138,24 @@ function woerter(k: Karte): Wort[] {
 const themaVon = (k: Karte) => k.id.replace(/-[^-]*$/, '')
 const endung = (w: string) => w.slice(-2)
 
+/** Inhaltliche Nähe zweier Karten über gemeinsame Wortstämme, 0 bis 1. */
+const stammSatz = new WeakMap<Karte, Set<string>>()
+function staemme(k: Karte): Set<string> {
+  let s = stammSatz.get(k)
+  if (!s) {
+    s = new Set((`${k.frage} ${k.antwort}`.toLowerCase().match(/\p{L}{5,}/gu) ?? []).map((w) => w.slice(0, 6)))
+    stammSatz.set(k, s)
+  }
+  return s
+}
+function naehe(a: Karte, b: Karte): number {
+  const x = staemme(a)
+  const y = staemme(b)
+  let n = 0
+  for (const w of x) if (y.has(w)) n++
+  return n / Math.sqrt(x.size * y.size || 1)
+}
+
 /** Falsche Wörter, die grammatisch möglichst auch in die Lücke passen. */
 function falscheWoerter(w: Wort, alle: Wort[], n: number): string[] {
   const text = `${w.karte.frage} ${w.karte.antwort}`.toLowerCase()
@@ -146,7 +165,8 @@ function falscheWoerter(w: Wort, alle: Wort[], n: number): string[] {
     .map((x) => ({
       wort: x.wort,
       punkte:
-        (themaVon(x.karte) === themaVon(w.karte) ? 2 : 0) +
+        (themaVon(x.karte) === themaVon(w.karte) ? 3 : 0) +
+        naehe(x.karte, w.karte) * 8 +
         (x.davor === w.davor ? 4 : 0) +
         (endung(x.wort) === endung(w.wort) ? 3 : x.wort.at(-1) === w.wort.at(-1) ? 1 : 0) -
         Math.abs(x.wort.length - w.wort.length) / 6,
@@ -171,14 +191,57 @@ function schritteVon(k: Karte): string[] | null {
     schritte = kette.replace(/^[^→:]{3,45}:\s+/, '').split('→')
   }
   schritte = schritte.map((s) => s.trim().replace(/[.,;]$/, ''))
-  if (schritte.length > 5) {
-    const ab = Math.floor(Math.random() * (schritte.length - 4))
-    schritte = schritte.slice(ab, ab + 5)
+  if (schritte.length > 6) {
+    const ab = Math.floor(Math.random() * (schritte.length - 5))
+    schritte = schritte.slice(ab, ab + 6)
   }
   // Zahlenreihen sind keine Abläufe.
   if (schritte.filter((s) => /\d (Mio|Mrd)/.test(s)).length > 1) return null
   const gut = schritte.every((s) => s.length > 1 && s.length <= 110 && klammernOk(s) && !s.includes(': '))
   return gut && new Set(schritte).size === schritte.length ? schritte : null
+}
+
+// ---- Mehrere Stilmittel finden ------------------------------------------------
+
+/** Redeausschnitt, in dem mehrere Stilmittel stecken. */
+function stilmittelSuche(k: Karte, fach: Vorrat): Spiel | null {
+  const richtig = k.antwort
+    .split('\n')[0]
+    .replace(/\s*\([^)]*\)/g, '')
+    .split(/[;,]/)
+    .map((x) => x.trim())
+    .filter(Boolean)
+  const hinweis = k.frage.split(/\n\n(?=Which stylistic)/)[0]
+  if (richtig.length < 1 || richtig.length > 4 || richtig.some((x) => x.length > 30) || hinweis.length > 320) return null
+  // Verwandte Mittel fallen weg, sie könnten im Ausschnitt ebenfalls stecken.
+  const gruppen = new Set(richtig.map(stilGruppe))
+  const namen = [...new Set(fach.begriffe.filter((x) => x.gruppe.startsWith('stil')).map((x) => x.wort.replace(/\s*\(.*/, '')))]
+  const falsch = mische(namen.filter((x) => !gruppen.has(stilGruppe(x)))).slice(0, 6 - richtig.length)
+  if (richtig.length + falsch.length < 4 || falsch.length < 1) return null
+  const titel = richtig.length > 1 ? `Hier stecken ${richtig.length} Stilmittel drin.` : 'Welches Stilmittel ist das?'
+  return { art: 'blasen', karten: [k], titel, hinweis, richtig, optionen: mische([...richtig, ...falsch]) }
+}
+
+// ---- Begriff bauen ------------------------------------------------------------
+
+const SILBE = /[^aeiouäöüy]*[aeiouäöüy]+(?:[^aeiouäöüy]*$|[^aeiouäöüy](?=[^aeiouäöüy]))?/gi
+
+/** Begriff grob in Silben teilen, höchstens sieben Stücke; Wortgrenzen bleiben erhalten. */
+function zerlege(begriff: string): string[] {
+  const teile = begriff.split(/(?<=[ -])/).flatMap((w) => {
+    const silben = w.match(SILBE) ?? []
+    return silben.join('') === w ? silben : [w]
+  })
+  // Kürzeste Nachbarn verschmelzen, einzelne Buchstaben immer.
+  for (;;) {
+    let best = -1
+    for (let i = 0; i < teile.length - 1; i++) {
+      if (/[ -]$/.test(teile[i])) continue
+      if (best < 0 || teile[i].length + teile[i + 1].length < teile[best].length + teile[best + 1].length) best = i
+    }
+    if (best < 0 || (teile.length <= 7 && !teile.some((t, i) => t.length < 2 && (i === best || i === best + 1)))) return teile
+    teile.splice(best, 2, teile[best] + teile[best + 1])
+  }
 }
 
 // ---- Runde -------------------------------------------------------------------
@@ -210,10 +273,17 @@ export function baueSpiel(art: Art, k: Karte, v: Vorrat, fach: Vorrat): Spiel | 
     if (!b) return []
     const wahl: Begriff[] = []
     const sprache = !!b.karte.umgekehrt
-    // Erst aus demselben Thema: Das ist weniger offensichtlich falsch.
-    const gemischt = mische(v.begriffe)
-    const nah = gemischt.filter((x) => themaVon(x.karte) === themaVon(k))
-    for (const x of [...nah, ...gemischt, ...mische(fach.begriffe)]) {
+    // Inhaltlich Ähnliches zuerst, mit etwas Zufall: So muss man wirklich unterscheiden.
+    // Bei Vokabeln könnte Ähnliches auch stimmen, dort zählt nur das Thema.
+    const sortiert = (liste: Begriff[]) =>
+      liste
+        .map((x) => ({
+          x,
+          p: (themaVon(x.karte) === themaVon(k) ? 0.25 : 0) + (sprache ? 0 : naehe(x.karte, k)) + Math.random() * 0.15,
+        }))
+        .sort((x, y) => y.p - x.p)
+        .map((e) => e.x)
+    for (const x of [...sortiert(v.begriffe), ...sortiert(fach.begriffe)]) {
       if (wahl.length === n) break
       if (!!x.karte.umgekehrt !== sprache || x.gruppe === b.gruppe || stamm(x.wort) === stamm(b.wort)) continue
       if (x.hinweis === b.hinweis || wahl.some((y) => y.gruppe === x.gruppe || stamm(y.wort) === stamm(x.wort))) continue
@@ -230,30 +300,61 @@ export function baueSpiel(art: Art, k: Karte, v: Vorrat, fach: Vorrat): Spiel | 
   }
 
   if (art === 'luecke') {
-    const eigene = v.woerter.filter((w) => w.karte.id === k.id)
-    const w = mische(eigene).sort((x, y) => Math.min(14, y.wort.length) - Math.min(14, x.wort.length))[0]
+    const eigene = mische(v.woerter.filter((w) => w.karte.id === k.id)).sort(
+      (x, y) => Math.min(14, y.wort.length) - Math.min(14, x.wort.length),
+    )
+    const w = eigene[0]
     if (!w) return null
-    let falsch = falscheWoerter(w, v.woerter, 3)
-    if (falsch.length < 3) falsch = falscheWoerter(w, fach.woerter, 3)
-    if (falsch.length < 3) return null
-    const ort = w.satz.search(new RegExp(`(?<![\\p{L}\\p{N}-])${escape(w.wort)}(?![\\p{L}\\p{N}-])`, 'u'))
-    return {
-      art,
-      karten: [k],
-      frage: k.frage,
-      vor: w.satz.slice(0, ort),
-      nach: w.satz.slice(ort + w.wort.length),
-      richtig: w.wort,
-      optionen: mische([w.wort, ...falsch]),
+    // In Aufzählungen wären zwei Wörter vertauschbar, dort bleibt es bei einer Lücke.
+    const aufzaehlung = (w.satz.match(/,/g)?.length ?? 0) > 1
+    const zweites = aufzaehlung ? undefined : eigene.find((x) => x.satz === w.satz && x.davor !== w.davor && stamm(x.wort) !== stamm(w.wort))
+    const ortVon = (wort: string) => w.satz.search(new RegExp(`(?<![\\p{L}\\p{N}-])${escape(wort)}(?![\\p{L}\\p{N}-])`, 'u'))
+    // Zwei Lücken nur, wenn dazwischen und drum herum genug Satz zum Erschließen bleibt.
+    const vertauschbar = zweites && / (und|oder|sowie|bzw\.) /.test(w.satz.slice(...[ortVon(w.wort), ortVon(zweites.wort)].sort((x, y) => x - y)))
+    const abstand = zweites && !vertauschbar ? Math.abs(ortVon(w.wort) - ortVon(zweites.wort)) : 0
+    const luecken = (zweites && w.satz.length >= 60 && abstand >= 25 ? [w, zweites] : [w]).sort((x, y) => ortVon(x.wort) - ortVon(y.wort))
+    const n = luecken.length === 2 ? 3 : 4
+    const sammle = (pool: Wort[]) => {
+      const je = luecken.map((l) => falscheWoerter(l, pool, n))
+      const aus: string[] = []
+      for (let i = 0; i < n; i++)
+        for (const liste of je) if (liste[i] && !aus.some((x) => stamm(x) === stamm(liste[i]))) aus.push(liste[i])
+      return aus.slice(0, n)
     }
+    let falsch = sammle(v.woerter)
+    if (falsch.length < n) falsch = sammle(fach.woerter)
+    if (falsch.length < n) return null
+    const texte: string[] = []
+    let ab = 0
+    for (const l of luecken) {
+      const ort = ortVon(l.wort)
+      texte.push(w.satz.slice(ab, ort))
+      ab = ort + l.wort.length
+    }
+    texte.push(w.satz.slice(ab))
+    const richtig = luecken.map((l) => l.wort)
+    return { art, karten: [k], frage: k.frage, texte, richtig, optionen: mische([...richtig, ...falsch]) }
   }
 
+  if (art === 'blasen' && /Which stylistic device\(s\)\?/.test(k.frage)) return stilmittelSuche(k, fach)
+
   if (!b) return null
+  const titel = k.umgekehrt ? 'Wie heißt das auf Englisch?' : k.frage.includes('Which stylistic device') ? 'Welches Stilmittel ist das?' : 'Welcher Begriff ist gemeint?'
+  if (art === 'bauen') {
+    // Hier steht der Begriff nirgends: Er muss einem selbst einfallen.
+    const wort = b.wort.replace(/\s*\(.*?\)/g, '').trim()
+    if (wort.length < 6 || wort.length > 26 || !/^[\p{L} -]+$/u.test(wort)) return null
+    const teile = zerlege(wort)
+    const fremd = mische(andere(2).flatMap((x) => zerlege(x.wort.replace(/\s*\(.*?\)/g, '').trim())))
+      .filter((t) => /^[\p{L} -]+$/u.test(t) && !teile.some((x) => x.trim().toLowerCase() === t.trim().toLowerCase()))
+      .slice(0, 2)
+    if (teile.length < 3 || fremd.length === 0) return null
+    return { art, karten: [k], titel, hinweis: b.hinweis, wort, teile, optionen: mische([...teile, ...fremd]) }
+  }
   if (art === 'blasen') {
     const falsch = andere(3)
     if (falsch.length < 3) return null
-    const titel = k.umgekehrt ? 'Wie heißt das auf Englisch?' : k.frage.includes('Which stylistic device') ? 'Welches Stilmittel ist das?' : 'Welcher Begriff ist gemeint?'
-    return { art, karten: [k], titel, hinweis: b.hinweis, richtig: b.wort, optionen: mische([b.wort, ...falsch.map((x) => x.wort)]) }
+    return { art, karten: [k], titel, hinweis: b.hinweis, richtig: [b.wort], optionen: mische([b.wort, ...falsch.map((x) => x.wort)]) }
   }
 
   if (art === 'stimmt') {
@@ -264,9 +365,9 @@ export function baueSpiel(art: Art, k: Karte, v: Vorrat, fach: Vorrat): Spiel | 
     return { art, karten: [k], begriff: gezeigt.wort, aussage: b.hinweis, wahr, richtig: b.wort }
   }
 
-  const kurz = (x: Begriff) => x.hinweis.length <= 85
+  const kurz = (x: Begriff) => x.hinweis.length <= 100
   if (!kurz(b)) return null
-  const partner = [b, ...andere(8).filter(kurz)].slice(0, 4)
+  const partner = [b, ...andere(10).filter(kurz)].slice(0, 5)
   const genug = partner.length >= 3 ? partner : [b, ...andere(3).filter(kurz)]
   if (genug.length < 3) return null
   return { art: 'paare', karten: genug.map((x) => x.karte), paare: genug.map((x) => ({ a: x.wort, b: x.hinweis })) }
@@ -280,7 +381,7 @@ export function baueRunde(v: Vorrat, fach: Vorrat, stufe: (id: string) => Stufe,
   const benutzt = new Set<string>()
   const runde: Spiel[] = []
   // Reihum durch alle Arten, damit sich nichts zweimal hintereinander wiederholt.
-  let arten = mische<Art>(['luecke', 'blasen', 'stimmt', 'paare', 'folge'])
+  let arten = mische<Art>(['luecke', 'bauen', 'blasen', 'stimmt', 'paare', 'folge'])
   let i = 0
   while (runde.length < anzahl && arten.length > 0) {
     const art = arten[i % arten.length]
