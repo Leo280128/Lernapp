@@ -13,13 +13,17 @@ import {
   type Variants,
 } from 'framer-motion'
 
+/** Grundton, dazu zwei Farben, die oben rechts und unten links weich hineinlaufen. */
+const weich = (grund: string, a: string, b: string) =>
+  `radial-gradient(circle at 88% 0%, ${a}, transparent 58%), radial-gradient(circle at 4% 100%, ${b}, transparent 58%), ${grund}`
+
 const KARTEN_THEMEN = {
-  slate: { verlauf: 'from-slate-600 via-slate-700 to-slate-900', glow: 'rgba(100,116,139,0.55)' },
-  blue: { verlauf: 'from-blue-600 via-blue-700 to-indigo-900', glow: 'rgba(59,130,246,0.55)' },
-  teal: { verlauf: 'from-cyan-600 via-teal-700 to-teal-900', glow: 'rgba(20,184,166,0.5)' },
-  violet: { verlauf: 'from-violet-600 via-purple-700 to-purple-900', glow: 'rgba(139,92,246,0.55)' },
-  amber: { verlauf: 'from-amber-600 via-orange-700 to-orange-900', glow: 'rgba(245,158,11,0.5)' },
-  rose: { verlauf: 'from-rose-600 via-rose-700 to-rose-900', glow: 'rgba(244,63,94,0.5)' },
+  slate: { verlauf: weich('#1b2740', '#4f8fe8', '#2b8a8f'), glow: 'rgba(79,143,232,0.5)' },
+  blue: { verlauf: weich('#1a2a66', '#4d8dff', '#6a4fd8'), glow: 'rgba(59,130,246,0.55)' },
+  teal: { verlauf: weich('#0d3b40', '#22a99a', '#2f7fc4'), glow: 'rgba(20,184,166,0.5)' },
+  violet: { verlauf: weich('#33206b', '#9a5cf0', '#4a6be0'), glow: 'rgba(139,92,246,0.55)' },
+  amber: { verlauf: weich('#5c2410', '#e08a24', '#c0453a'), glow: 'rgba(245,158,11,0.5)' },
+  rose: { verlauf: weich('#5a1732', '#ee5a78', '#9a48b8'), glow: 'rgba(244,63,94,0.5)' },
 } as const
 
 export type KartenThema = keyof typeof KARTEN_THEMEN
@@ -94,13 +98,14 @@ export function Karte3D({ titel, to, thema = 'slate', oben, beschreibung, unten,
         className={`absolute inset-0 overflow-hidden rounded-2xl transition-[filter,opacity] duration-300 ${gedimmt ? 'opacity-60 saturate-[.3]' : ''}`}
       >
         <motion.div
-          className={`absolute inset-0 bg-gradient-to-br ${verlauf}`}
+          className="absolute inset-0"
+          style={{ background: verlauf }}
           initial={false}
           animate={{ scale: hover ? 1.03 : 1 }}
           transition={{ duration: 0.4 }}
         />
         {/* Abdunklung unten für lesbare Schrift */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/10 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-black/10 to-transparent" />
         <motion.div
           className="absolute -inset-full"
           style={{ background: reflex }}
@@ -108,14 +113,13 @@ export function Karte3D({ titel, to, thema = 'slate', oben, beschreibung, unten,
           animate={{ opacity: hover ? 1 : 0 }}
           transition={{ duration: 0.3 }}
         />
-        <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-white/15 via-transparent to-white/5" />
       </div>
 
       {/* Inhalt. Kein translateZ: das schob Text und Häkchen je nach Spalte zum Rand. */}
       <div
         className={`relative flex h-full min-h-44 flex-col justify-between gap-5 p-5 text-white transition-opacity duration-300 ${gedimmt ? 'opacity-70' : ''}`}
       >
-        <div className="-mt-1 flex h-8 items-center gap-2 pr-10 text-[11px] font-medium tracking-wide text-white/75">{oben}</div>
+        <div className="-mt-1 flex h-8 items-center gap-3 pr-10 text-[11px] font-medium tracking-wide text-white/75">{oben}</div>
         <div>
           <h3 className="text-[1.0625rem] leading-snug font-semibold tracking-tight text-balance drop-shadow-sm">
             {titel}

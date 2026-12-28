@@ -92,7 +92,7 @@ export default function Uebersicht() {
           gedimmt={!an}
           oben={
             <>
-              <span className="tabular-nums">{nummer.get(t.id)}</span>
+              <span className="-ml-0.5 text-[3.25rem] leading-none font-semibold tracking-[-0.06em] text-white/25">{nummer.get(t.id)}</span>
               {t.baustein === 'wahlpflicht' && (
                 <span className="rounded-full bg-white/15 px-2 py-0.5 text-[10px] tracking-wider uppercase">
                   Wahlpflicht
