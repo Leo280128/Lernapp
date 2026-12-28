@@ -114,7 +114,7 @@ export default function ThemaSeite() {
         }
       />
 
-      <div role="tablist" className="mb-6 flex gap-1 rounded-xl bg-s0/40 p-1">
+      <div role="tablist" className="mb-6 flex gap-1 overflow-x-auto rounded-xl bg-s0/40 p-1 [scrollbar-width:none]">
         {tabs.map(([id, label, n]) => (
           <button
             key={id}
@@ -122,7 +122,7 @@ export default function ThemaSeite() {
             type="button"
             aria-selected={tab === id}
             onClick={() => setSp(id === standard ? {} : { tab: id }, { replace: true })}
-            className={`h-9 min-w-0 truncate rounded-lg px-1 font-medium transition ${tabs.length > 4 ? 'flex-auto text-[13px] min-[420px]:text-sm' : 'flex-1 text-sm'} ${
+            className={`h-9 rounded-lg font-medium transition ${tabs.length > 4 ? 'shrink-0 grow px-1.5 text-[13px] sm:text-sm' : 'min-w-0 flex-1 truncate px-1 text-sm'} ${
               tab === id ? 'bg-surface shadow-[0_0_0_1px_var(--c-line)]' : 'text-muted hover:text-ink'
             }`}
           >
