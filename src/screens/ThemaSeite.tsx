@@ -122,7 +122,7 @@ export default function ThemaSeite() {
             type="button"
             aria-selected={tab === id}
             onClick={() => setSp(id === standard ? {} : { tab: id }, { replace: true })}
-            className={`h-9 min-w-0 flex-1 truncate rounded-lg px-1 text-sm font-medium transition ${
+            className={`h-9 min-w-0 truncate rounded-lg px-1 font-medium transition ${tabs.length > 4 ? 'flex-auto text-[13px] min-[420px]:text-sm' : 'flex-1 text-sm'} ${
               tab === id ? 'bg-surface shadow-[0_0_0_1px_var(--c-line)]' : 'text-muted hover:text-ink'
             }`}
           >
