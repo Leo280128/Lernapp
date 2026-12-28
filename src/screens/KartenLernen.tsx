@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { motion, MotionConfig } from 'framer-motion'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
@@ -256,7 +256,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
         </div>
       </MotionConfig>
 
-      <div className="sticky bottom-0 bg-linear-to-t from-bg/90 to-transparent pt-4 pb-[calc(env(safe-area-inset-bottom)+1.25rem)]">
+      <Fussleiste>
         <div className="mb-3 flex items-center justify-between text-sm">
           <button
             type="button"
@@ -290,7 +290,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
             Antwort zeigen
           </button>
         )}
-      </div>
+      </Fussleiste>
     </Rahmen>
   )
 }
@@ -312,6 +312,33 @@ function TagesStand() {
       Heute insgesamt {heute} von {ziel}
       {heute >= ziel ? ' – Tagesziel geschafft!' : ''}
     </p>
+  )
+}
+
+/** Knöpfe am unteren Rand. Einen Verlauf bekommen sie nur, solange eine lange
+ *  Karte darunter weiterläuft; sonst stünde er als Kasten neben dem Knopf. */
+function Fussleiste({ children }: { children: ReactNode }) {
+  const ende = useRef<HTMLDivElement>(null)
+  const [verdeckt, setVerdeckt] = useState(false)
+  useEffect(() => {
+    const el = ende.current
+    if (!el) return
+    const beobachter = new IntersectionObserver(([e]) => setVerdeckt(!e.isIntersecting), { rootMargin: '0px 0px 4px 0px' })
+    beobachter.observe(el)
+    return () => beobachter.disconnect()
+  }, [])
+  return (
+    <>
+      <div className="sticky bottom-0 pt-4 pb-[calc(env(safe-area-inset-bottom)+1.25rem)]">
+        <div
+          aria-hidden="true"
+          className={`pointer-events-none absolute inset-0 bg-linear-to-t from-bg/90 to-transparent transition-opacity ${verdeckt ? '' : 'opacity-0'}`}
+        />
+        <div className="relative">{children}</div>
+      </div>
+      {/* Seitenende: im Bild, wenn unter den Knöpfen nichts mehr kommt. */}
+      <div ref={ende} aria-hidden="true" className="-mt-px h-px" />
+    </>
   )
 }
 
