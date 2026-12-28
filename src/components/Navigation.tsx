@@ -67,7 +67,7 @@ export function Seitenleiste() {
       <div className="flex items-center gap-2.5 p-2">
         <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="size-[38px] shrink-0 rounded-[11px]" />
         <div className="min-w-0">
-          <p className="truncate text-[0.9rem] font-semibold tracking-[-0.012em]">Abi Lernapp</p>
+          <p className="truncate text-[0.9rem] font-semibold tracking-[-0.012em]">Qualify</p>
           <p className="text-[0.74rem] text-muted">{tage > 0 ? `${tage} ${tage === 1 ? 'Tag' : 'Tage'} in Folge` : 'Noch keine Serie'}</p>
         </div>
       </div>

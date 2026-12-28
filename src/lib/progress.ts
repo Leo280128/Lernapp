@@ -75,7 +75,7 @@ export function exportieren(): Blob {
 export function importieren(text: string): number {
   const datei = JSON.parse(text) as Partial<ExportDatei>
   if (datei.app !== 'abi-lernapp' || typeof datei.progress !== 'object' || !datei.progress) {
-    throw new Error('Das ist keine Exportdatei der Abi Lernapp.')
+    throw new Error('Das ist keine Exportdatei von Qualify.')
   }
   const neu = { ...progressStore.get() }
   let uebernommen = 0

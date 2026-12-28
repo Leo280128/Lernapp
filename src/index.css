@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* =====================================================================
-   Abi Lernapp — Design-Tokens nach index.css
+   Qualify — Design-Tokens nach index.css
    "Material statt Farbe": Glasflächen mit Lichtkante und Reflex.
    Die alten --c-* Variablen bleiben als Aliase erhalten, damit bestehende
    Klassen (bg-surface, bg-bg, text-ink, border-line, bg-s0…s3 …)

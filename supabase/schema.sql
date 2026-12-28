@@ -1,5 +1,5 @@
 -- =====================================================================
--- Abi Lernapp – Datenbankschema für den Geräte-Sync (Supabase)
+-- Qualify – Datenbankschema für den Geräte-Sync (Supabase)
 --
 -- Einmal im SQL-Editor des Supabase-Projekts ausführen
 -- (Dashboard → SQL Editor → New query → einfügen → Run).

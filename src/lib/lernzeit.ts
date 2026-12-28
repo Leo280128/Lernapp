@@ -226,7 +226,7 @@ export async function sendeAlles(): Promise<void> {
         date: e.datum,
         minutes: e.minuten,
         topic: `Karteikarten · ${e.n} ${e.n === 1 ? 'Bewertung' : 'Bewertungen'}`,
-        note: 'Automatisch aus der Lernapp',
+        note: 'Automatisch aus Qualify',
         focus: null,
         source: 'manual',
         started_at: new Date(e.start).toISOString(),

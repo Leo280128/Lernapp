@@ -17,8 +17,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
-        name: 'Abi Lernapp',
-        short_name: 'Abi',
+        name: 'Qualify',
+        short_name: 'Qualify',
         description: 'Karten und Übungsaufgaben fürs Abitur, nach Themen sortiert.',
         lang: 'de',
         theme_color: '#191919',

@@ -1,4 +1,4 @@
-# Abi Lernapp (Vorlage)
+# Qualify (Vorlage)
 
 Karten und Übungsaufgaben fürs Abitur, nach Themen sortiert, mit Selbsteinschätzung
 (*kann ich nicht* / *mittelmäßig* / *sicher*). Läuft als PWA auf Handy und Laptop, auch offline.
