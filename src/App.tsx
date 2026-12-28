@@ -9,6 +9,7 @@ import { aktualisiereInhalt, faecher } from './lib/content'
 import { useEigene } from './lib/eigene'
 import { letztesFach } from './lib/fachwahl'
 import AufgabeDetail from './screens/AufgabeDetail'
+import Checkliste from './screens/Checkliste'
 import Einstellungen from './screens/Einstellungen'
 import KartenLernen from './screens/KartenLernen'
 import Schwachstellen from './screens/Schwachstellen'
@@ -73,6 +74,7 @@ export default function App() {
               <Route path="/:fach/versuche" element={<Versuche />} />
               <Route path="/:fach/statistik" element={<Statistik />} />
               <Route path="/:fach/suche" element={<Suche />} />
+              <Route path="/:fach/checkliste" element={<Checkliste />} />
               <Route path="/:fach/sets" element={<SetsListe />} />
               <Route path="/:fach/sets/:set" element={<SetDetail />} />
               <Route path="/:fach/:thema" element={<ThemaSeite />} />

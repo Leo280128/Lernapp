@@ -8,6 +8,7 @@ import { FachTitel } from '../components/Navigation'
 import { Karte3D, Karte3DEintrag, Karte3DRaster } from '../components/Karte3D'
 import { Balken, knopfPrimaer, knopfSekundaer, Legende, NichtGefunden, Seite } from '../components/ui'
 import { umschalten, useAuswahl } from '../lib/auswahl'
+import { checklisteVon } from '../lib/checkliste'
 import { alleItems, findeFach, kartenItems } from '../lib/content'
 import { legeThemaAn } from '../lib/eigene'
 import { useProgress, verteilung } from '../lib/progress'
@@ -176,6 +177,18 @@ export default function Uebersicht() {
             )}
           </section>
         </Magnet>
+
+        {checklisteVon(fach.id) && (
+          <section className="mt-4 flex items-center justify-between gap-4 rounded-2xl border border-line bg-surface p-5 sm:p-6">
+            <div className="min-w-0">
+              <h2 className="text-xl font-semibold tracking-tight">Schreib-Checkliste</h2>
+              <p className="mt-0.5 text-sm text-muted">Formulierungen zum Abhaken beim Schreiben</p>
+            </div>
+            <Link to={`/${fach.id}/checkliste`} className={`${knopfSekundaer} min-w-22 shrink-0 sm:min-w-28`}>
+              Öffnen
+            </Link>
+          </section>
+        )}
 
         {fach.themen.some((t) => t.karten.some((k) => k.umgekehrt)) && (
           <div className="mt-4 flex flex-wrap items-center gap-3 text-sm">
