@@ -43,6 +43,217 @@
       "Anregungen: Mikroskopie von Mitosestadien, Kontrollansätze bei Versuchen"
     ]
   },
-  "karten": [],
-  "aufgaben": []
+  "karten": [
+    {
+      "id": "lt1-verfahren-k01",
+      "frage": "Wie stellst du ein Frischpräparat der Zwiebelepidermis her?",
+      "antwort": "1. Einen Tropfen Wasser auf den Objektträger geben.\n2. Ein kleines Stück Epidermis mit der Pinzette abziehen und glatt in den Tropfen legen.\n3. Das Deckglas schräg ansetzen und langsam absenken, damit keine Luftblasen entstehen.\n4. Überschüssiges Wasser mit Filterpapier absaugen.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k02",
+      "frage": "Wie gehst du beim Mikroskopieren vor?",
+      "antwort": "Mit dem kleinsten Objektiv beginnen, mit dem Grobtrieb scharf stellen und eine passende Stelle suchen. Dann stärker vergrößern und nur noch mit dem Feintrieb nachstellen. Kontrast über die Blende regeln.\nGesamtvergrößerung = Okular × Objektiv.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k03",
+      "frage": "Welche Regeln gelten für eine mikroskopische Zeichnung?",
+      "antwort": "Mit Bleistift auf weißem Papier, groß genug, mit klaren, durchgehenden Linien. Nur zeichnen, was wirklich zu sehen ist, und die Größenverhältnisse einhalten. Strukturen mit geraden Linien beschriften. Angeben: Objekt, Präparat bzw. Färbung, Vergrößerung, Name und Datum.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k04",
+      "frage": "Wozu färbt man mikroskopische Präparate? Nenne Beispiele.",
+      "antwort": "Viele Zellbestandteile sind farblos, Färben erhöht den Kontrast.\nMethylenblau: Zellkerne, z. B. in Mundschleimhautzellen.\nKarminessigsäure oder Orcein: Chromosomen.\nIod-Kaliumiodid-Lösung: Stärke wird blauviolett bis schwarz.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k05",
+      "frage": "Wie kann man Mitosestadien mikroskopieren?",
+      "antwort": "Man nimmt Gewebe, das sich viel teilt, z. B. Wurzelspitzen der Küchenzwiebel. Die Chromosomen werden angefärbt (z. B. Karminessigsäure), das Gewebe erwärmt und zu einer dünnen Zellschicht zerquetscht. Die meisten Zellen sind in der Interphase, weil sie am längsten dauert.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k06",
+      "frage": "Welche Plastidentypen gibt es, und welche Funktion haben sie?",
+      "antwort": "Chloroplasten: grün durch Chlorophyll, Fotosynthese.\nChromoplasten: gelb bis rot durch Carotinoide, färben Blüten und Früchte und locken Tiere an.\nLeukoplasten: farblos, Speicherung; als Amyloplasten speichern sie Stärke.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-verfahren-k07",
+      "frage": "An welchen Objekten kann man die Plastidentypen mikroskopieren?",
+      "antwort": "Chloroplasten: Blättchen der Wasserpest oder eines Laubmooses.\nChromoplasten: Fruchtfleisch von roter Paprika oder Tomate.\nAmyloplasten: Kartoffelknolle, mit Iod-Kaliumiodid-Lösung blauviolett bis schwarz gefärbt.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-verfahren-k08",
+      "frage": "Wie hat sich die Modellvorstellung der Biomembran entwickelt?",
+      "antwort": "Um 1900 Overton: Fettlösliche Stoffe dringen leicht ein, die Membran enthält also Lipide.\n1925 Gorter und Grendel: Lipid-Doppelschicht.\n1935 Davson und Danielli: Sandwich-Modell.\n1972 Singer und Nicolson: Flüssig-Mosaik-Modell.\nHeute: dichter mit Proteinen besetzt, mit Domänen (Lipid Rafts).",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-verfahren-k09",
+      "frage": "Wie schlossen Gorter und Grendel 1925 auf eine Lipid-Doppelschicht?",
+      "antwort": "Sie lösten die Lipide aus roten Blutzellen und breiteten sie auf Wasser als einlagigen Film aus. Dessen Fläche war etwa doppelt so groß wie die berechnete Oberfläche der Zellen. Also muss die Membran aus zwei Lipidschichten bestehen.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-verfahren-k10",
+      "frage": "Was besagt das Sandwich-Modell, und was sprach dagegen?",
+      "antwort": "Davson und Danielli: Die Lipid-Doppelschicht ist außen und innen von einer Proteinschicht bedeckt. Dagegen spricht: Viele Membranproteine haben hydrophobe Bereiche, die in der Lipidschicht liegen müssen. Die Gefrierbruchtechnik zeigte im Elektronenmikroskop Proteine mitten in der Membran.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-verfahren-k11",
+      "frage": "Wie zeigst du Osmose mit Kartoffelstücken?",
+      "antwort": "Gleich große Stücke wiegen, in Salz- oder Zuckerlösungen verschiedener Konzentration legen, nach gleicher Zeit abtupfen und wieder wiegen.\nHypotone Lösung: Masse nimmt zu. Hypertone Lösung: Masse nimmt ab. Bleibt die Masse gleich, ist die Lösung isoton zum Zellinneren.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k12",
+      "frage": "Unabhängige, abhängige und kontrollierte Variable: Was ist was?",
+      "antwort": "Unabhängige Variable: Das veränderst du gezielt, z. B. die Art des Zuckers.\nAbhängige Variable: Das misst du, z. B. die Schaumhöhe.\nKontrollvariablen: Das hältst du konstant, z. B. Temperatur, Volumen und Zeit. Nur so lässt sich der Effekt der einen Größe zuordnen.",
+      "quelle": "IQB-Aufgabe „Energiestoffwechsel bei Hefen“ (2025), ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k13",
+      "frage": "Wozu braucht man einen Kontrollansatz?",
+      "antwort": "Im Kontrollansatz fehlt nur der untersuchte Faktor, z. B. Hefe ohne Zucker oder Substrat ohne Enzym. Der Vergleich zeigt, dass die Beobachtung wirklich an diesem Faktor liegt und nicht an etwas anderem.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k14",
+      "frage": "Wie planst du ein Experiment? Nenne die Schritte.",
+      "antwort": "1. Fragestellung und Hypothese formulieren.\n2. Unabhängige und abhängige Variable festlegen.\n3. Andere Bedingungen konstant halten.\n4. Kontrollansatz und Wiederholungen einplanen.\n5. Durchführen und protokollieren.\n6. Auswerten, Hypothese stützen oder widerlegen, Fehlerquellen nennen.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k15",
+      "frage": "Wie weist du die Aktivität von Katalase nach?",
+      "antwort": "Katalase aus Kartoffel oder Leber spaltet Wasserstoffperoxid: 2 H₂O₂ → 2 H₂O + O₂. Man sieht Gasblasen bzw. Schaum, ein glimmender Holzspan flammt im Sauerstoff auf (Glimmspanprobe). Gekochte Kartoffel zeigt kaum Reaktion, weil die Katalase denaturiert ist.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k16",
+      "frage": "Wie verfolgst du den Stärkeabbau durch Amylase?",
+      "antwort": "Stärkelösung mit Amylase (z. B. aus Speichel) mischen und in gleichen Zeitabständen Proben mit Iod-Kaliumiodid-Lösung versetzen. Anfangs färben sie sich blauviolett, später bleibt die Färbung aus, weil die Stärke abgebaut ist. Der Ansatz ohne Amylase bleibt färbbar.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k17",
+      "frage": "Wie zeigst du die Substratspezifität eines Enzyms?",
+      "antwort": "Dasselbe Enzym mit verschiedenen, ähnlichen Substraten testen. Beispiel Urease: Harnstoff wird zu Ammoniak und CO₂ gespalten, die Lösung wird alkalisch und ein Indikator schlägt um. Beim ähnlich gebauten Thioharnstoff bleibt der Umschlag aus.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k18",
+      "frage": "Wie misst du Enzymaktivität quantitativ?",
+      "antwort": "Man misst, wie viel Produkt pro Zeit entsteht oder wie viel Substrat pro Zeit verschwindet, z. B. das O₂-Volumen bei der Katalase. Entscheidend ist die Anfangsgeschwindigkeit (Steigung am Anfang der Kurve), weil später das Substrat knapp wird.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-verfahren-k19",
+      "frage": "Wie bestimmst du experimentell vmax und KM?",
+      "antwort": "Mehrere Ansätze mit gleicher Enzymmenge, gleicher Temperatur und gleichem pH-Wert, aber steigender Substratkonzentration. Jeweils die Anfangsgeschwindigkeit messen und gegen die Substratkonzentration auftragen. Die Sättigungskurve nähert sich vmax; KM liest man bei ½ vmax ab.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-verfahren-k20",
+      "frage": "Welche Modelle zeigen die Strukturebenen von Proteinen, und wo liegen ihre Grenzen?",
+      "antwort": "Primärstruktur: Perlenkette bzw. Sequenz. Sekundär- und Tertiärstruktur: Bändermodell mit α-Helices und β-Faltblättern. Raumfüllung und Oberfläche: Kalottenmodell.\nGrenzen: Jedes Modell zeigt nur Teilaspekte. Farben sind willkürlich, und die Beweglichkeit des Proteins fehlt.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-verfahren-k21",
+      "frage": "Wie weist du die Produkte der alkoholischen Gärung nach?",
+      "antwort": "CO₂: Gas in Kalkwasser leiten, es trübt sich durch Calciumcarbonat.\nEthanol: am Geruch erkennbar; genauer durch Abdestillieren und Brennprobe oder mit der Iodoformprobe (gelber Niederschlag, aber nicht nur bei Ethanol).",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-k22",
+      "frage": "Wie untersuchst du, wie die Gärung von der Temperatur abhängt? Welches Ergebnis erwartest du?",
+      "antwort": "Gleiche Hefe-Zucker-Ansätze bei verschiedenen Temperaturen halten und das CO₂-Volumen pro Zeit messen.\nErwartung: Optimumkurve. Erst Anstieg nach der RGT-Regel, Maximum meist bei etwa 30–40 °C, darüber Abfall, weil Enzyme denaturieren.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-verfahren-k23",
+      "frage": "Hefe wird mit Glucose, Maltose und Stärke versetzt. Welche Gasentwicklung erwartest du und warum?",
+      "antwort": "Glucose: sofort, sie geht direkt in die Glykolyse.\nMaltose: etwas verzögert, sie muss erst enzymatisch in Glucose gespalten werden.\nStärke: keine, der Hefe fehlt ein Enzym zum Spalten.",
+      "quelle": "IQB-Aufgabe „Energiestoffwechsel bei Hefen“ (2025), ergänzt",
+      "tags": [
+        "LF"
+      ]
+    }
+  ],
+  "aufgaben": [],
+  "versuche": [
+    {
+      "id": "lt1-verfahren-v01",
+      "titel": "Katalase in der Kartoffel",
+      "ziel": "Enzymaktivität sichtbar machen und den Einfluss von Hitze zeigen.",
+      "aufbau": [
+        "Rohe und gekochte Kartoffelstücke, gleich groß",
+        "Verdünnte Wasserstoffperoxid-Lösung (3 %)",
+        "Reagenzgläser, Holzspan, Feuerzeug",
+        "Kontrollansatz: Wasserstoffperoxid ohne Kartoffel",
+        "Schutzbrille und Handschuhe"
+      ],
+      "ablauf": [
+        "In drei Reagenzgläser gleich viel Wasserstoffperoxid-Lösung geben.",
+        "Ein rohes Stück in Glas 1 und ein gekochtes, abgekühltes Stück in Glas 2 geben; Glas 3 bleibt ohne Kartoffel.",
+        "Gasentwicklung vergleichen.",
+        "Einen glimmenden Holzspan in Glas 1 halten."
+      ],
+      "beobachtung": "Mit roher Kartoffel schäumt es stark, der Glimmspan flammt auf. Mit gekochter Kartoffel und im Kontrollansatz passiert kaum etwas.",
+      "ergebnis": "Katalase spaltet Wasserstoffperoxid in Wasser und Sauerstoff. Durch Kochen denaturiert sie und verliert ihre Wirkung.",
+      "quelle": "Lehrplan Biologie Sek II, S. 28 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt1-verfahren-v02",
+      "titel": "Welchen Zucker kann Hefe verwerten?",
+      "ziel": "Untersuchen, wie die Stoffwechselaktivität von Hefe von der Art des Zuckers abhängt.",
+      "aufbau": [
+        "Hefe-Suspension",
+        "Lösungen von Glucose, Maltose und löslicher Stärke (je 10 %)",
+        "Drei Reagenzgläser mit Stopfen, Messzylinder",
+        "Wasserbad (35–40 °C), Stoppuhr"
+      ],
+      "ablauf": [
+        "Je 5 mL Hefe-Suspension mit 10 mL einer Zuckerlösung mischen und schütteln.",
+        "Die Stopfen abnehmen, damit das Gas entweichen kann, und alle Gläser gleichzeitig ins Wasserbad stellen.",
+        "15 Minuten lang alle 5 Minuten die Schaumhöhe notieren."
+      ],
+      "beobachtung": "Glucose: sofort Schaum. Maltose: Schaum beginnt etwas später. Stärke: keine Veränderung.",
+      "ergebnis": "Glucose ist direkt nutzbar, Maltose muss erst gespalten werden, für Stärke fehlt der Hefe das passende Enzym. Unabhängige Variable: Art des Zuckers. Abhängige Variable: Schaumhöhe.",
+      "quelle": "IQB-Aufgabe „Energiestoffwechsel bei Hefen“ (2025), ergänzt"
+    }
+  ]
 }

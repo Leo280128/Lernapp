@@ -288,6 +288,45 @@
       "frage": "Was ist das Ergebnis der Mitose?",
       "antwort": "Zwei genetisch identische Tochterzellen mit demselben Chromosomensatz wie die Mutterzelle (2n, als 1-Chromatid-Chromosomen).",
       "quelle": "Bio-LK-Zusammenfassung, S. 15"
+    },
+    {
+      "id": "lt1-biosysteme-k39",
+      "frage": "Woraus bestehen die Zellwände von Bakterien, Pflanzen und Pilzen, und wozu dienen sie?",
+      "antwort": "Bakterien: Murein. Pflanzen: Cellulose. Pilze: Chitin. Die Zellwand gibt Stabilität und Schutz und hält dem Turgor stand. Tierzellen haben keine Zellwand.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 1–2"
+    },
+    {
+      "id": "lt1-biosysteme-k40",
+      "frage": "Was sind Centriolen, und in welchen Zellen kommen sie vor?",
+      "antwort": "Zylinder aus Mikrotubuli, die paarweise im Centrosom liegen. Vom Centrosom geht in Tierzellen der Spindelapparat aus. Höhere Pflanzen haben keine Centriolen, bei Pilzen kommen sie nur teilweise vor.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 2 (Bau ergänzt)"
+    },
+    {
+      "id": "lt1-biosysteme-k41",
+      "frage": "Nenne die systematischen Kategorien von groß nach klein.",
+      "antwort": "Domäne → Reich → Stamm → Klasse → Ordnung → Familie → Gattung → Art. Beispiel Mensch: Eukaryoten → Tiere → Chordatiere → Säugetiere → Primaten → Menschenaffen → Homo → Homo sapiens.",
+      "quelle": "Lehrplan Biologie Sek II, S. 24 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biosysteme-k42",
+      "frage": "Woran unterscheidet man Bakterien und Archaeen, obwohl beide Prokaryoten sind?",
+      "antwort": "Bakterien haben eine Zellwand aus Murein, Archaeen nicht. Archaeen haben andere Membranlipide und ähneln bei Transkription und Translation eher den Eukaryoten. Deshalb bilden sie eine eigene Domäne.",
+      "quelle": "Lehrplan Biologie Sek II, S. 24 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biosysteme-k43",
+      "frage": "Nach welchen Merkmalen ordnet man Tiere, Pflanzen und Pilze verschiedenen Reichen zu?",
+      "antwort": "Vor allem nach Ernährung, Zellwand und Speicherstoff. Pflanzen: autotroph, Cellulose, Stärke. Pilze: heterotroph (nehmen gelöste Nährstoffe auf), Chitin, Glykogen. Tiere: heterotroph (fressen meist andere Lebewesen), keine Zellwand, Glykogen.",
+      "quelle": "Lehrplan Biologie Sek II, S. 24 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
     }
   ],
   "aufgaben": [

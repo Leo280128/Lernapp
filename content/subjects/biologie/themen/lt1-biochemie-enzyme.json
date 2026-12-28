@@ -170,7 +170,7 @@
     {
       "id": "lt1-biochemie-enzyme-k22",
       "frage": "Was unterscheidet ein Coenzym von einer prosthetischen Gruppe?",
-      "antwort": "Ein Coenzym bindet reversibel und wird verändert (Cosubstrat, z. B. NAD⁺, ATP); es muss danach regeneriert werden. Eine prosthetische Gruppe ist fest kovalent gebunden (z. B. FAD, Häm).",
+      "antwort": "Ein Coenzym bindet reversibel und wird verändert (Cosubstrat, z. B. NAD⁺, ATP); es muss danach regeneriert werden. Eine prosthetische Gruppe ist fest, oft kovalent, gebunden und bleibt dauerhaft am Enzym (z. B. FAD, Häm).",
       "quelle": "Bio-LK-Zusammenfassung, S. 7"
     },
     {
@@ -301,6 +301,33 @@
       "tags": [
         "LF",
         "Basiskonzept"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k39",
+      "frage": "Wann ist eine Bindung polar, wann unpolar?",
+      "antwort": "Entscheidend ist die Elektronegativität. Ziehen beide Atome die Bindungselektronen etwa gleich stark an (C–C, C–H), ist die Bindung unpolar. Bei deutlichem Unterschied (O–H, N–H) entstehen Partialladungen δ⁺ und δ⁻, die Bindung ist polar.",
+      "quelle": "Lehrplan Biologie Sek II, S. 26 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k40",
+      "frage": "Warum ist Wasser ein Dipol, CO₂ aber nicht?",
+      "antwort": "Beide haben polare Bindungen. Wasser ist gewinkelt, daher fallen die Schwerpunkte der Teilladungen nicht zusammen: Dipol. CO₂ ist linear, die Teilladungen gleichen sich aus: insgesamt unpolar.",
+      "quelle": "Lehrplan Biologie Sek II, S. 26 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-biochemie-enzyme-k41",
+      "frage": "Wie bestimmen funktionelle Gruppen, ob ein Biomolekül hydrophil oder hydrophob ist?",
+      "antwort": "Polare oder geladene Gruppen (–OH, –NH₂, –COOH, Phosphat) bilden Wasserstoffbrücken oder werden hydratisiert: hydrophil, z. B. Glucose. Lange Kohlenwasserstoffketten sind unpolar und halten nur über Van-der-Waals-Kräfte zusammen: hydrophob, z. B. Fette.",
+      "quelle": "Lehrplan Biologie Sek II, S. 26 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
       ]
     }
   ],

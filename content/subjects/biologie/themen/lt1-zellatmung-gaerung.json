@@ -210,6 +210,33 @@
       "frage": "Warum liefert Gärung so wenig Energie? Nenne Beispiele für Gärer.",
       "antwort": "Nur 2 ATP pro Glucose, da die Endprodukte Ethanol bzw. Lactat noch energiereich sind. Beispiele: Hefe (alkoholisch), Muskelzellen bei O₂-Mangel und Milchsäurebakterien (Milchsäuregärung).",
       "quelle": "Bio-LK-Zusammenfassung, S. 11"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k27",
+      "frage": "Warum ist die innere Mitochondrienmembran gefaltet?",
+      "antwort": "Die Cristae vergrößern die Oberfläche (Basiskonzept Struktur und Funktion). So passen mehr Atmungsketten-Komplexe und ATP-Synthasen in die Membran, und es kann mehr ATP pro Zeit entstehen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 10"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k28",
+      "frage": "Vergleiche Zellatmung und alkoholische Gärung nach Ort, Stoffbilanz und Energiebilanz.",
+      "antwort": "Zellatmung: Cytoplasma und Mitochondrium; Glucose + 6 O₂ → 6 CO₂ + 6 H₂O (netto); theoretisch 38 ATP, tatsächlich etwa 30–32.\nAlkoholische Gärung: nur Cytoplasma, ohne O₂; Glucose → 2 Ethanol + 2 CO₂; 2 ATP.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 10–13 (als Vergleich ergänzt)"
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k29",
+      "frage": "Was passiert, wenn die innere Mitochondrienmembran für Protonen durchlässig wird?",
+      "antwort": "Die Protonen strömen an der ATP-Synthase vorbei in die Matrix zurück. Der Protonengradient bricht zusammen, die Triebkraft für die ATP-Synthese fehlt und es kommt zu ATP-Mangel. Die Energie wird als Wärme frei.",
+      "quelle": "IQB-Aufgabe „Beeinflussung der Mitochondrien-Funktion“ (2025), ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt1-zellatmung-gaerung-k30",
+      "frage": "Warum stoppt ohne Sauerstoff nicht nur die Atmungskette, sondern auch der Citratzyklus?",
+      "antwort": "Ohne O₂ fehlt der Endakzeptor, die Elektronen stauen sich. NADH + H⁺ und FADH₂ werden nicht mehr oxidiert, also fehlen NAD⁺ und FAD für die oxidative Decarboxylierung und den Citratzyklus. Die Glykolyse läuft nur weiter, wenn eine Gärung NAD⁺ regeneriert.",
+      "quelle": "IQB-Aufgabe „Maniok – eine giftige Nutzpflanze“ (2025), ergänzt"
     }
   ],
   "aufgaben": [
