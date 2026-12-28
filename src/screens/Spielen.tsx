@@ -171,7 +171,8 @@ function Spielrunde({ fach }: { fach: Fach }) {
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: -50 }}
           transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-          className="lese my-auto"
+          // Oben fest statt mittig: Sonst rutscht alles, sobald sich beim Tippen die Höhe ändert.
+          className="lese mt-1 sm:mt-[8vh]"
         >
           {eintrag.nochmal && <p className="mb-2 text-xs font-medium text-accent">Noch einmal</p>}
           {s.art === 'luecke' && <Luecke s={s} onFertig={fertig} />}
@@ -435,12 +436,12 @@ function Paare({ s, onFertig }: Props<'paare'>) {
         disabled={da}
         onClick={() => tippe(seite, i)}
         whileTap={{ scale: 0.95 }}
-        animate={rot ? { ...WACKELN, scale: 1 } : { x: 0, scale: an ? 1.03 : 1, opacity: da ? 0.6 : 1 }}
+        animate={rot ? { ...WACKELN, scale: 1 } : { x: 0, scale: an ? 1.03 : 1 }}
         className={`relative flex-1 cursor-pointer rounded-2xl border-2 px-3 py-3 text-left leading-snug break-words hyphens-auto transition-colors select-none ${
           seite === 'a' ? 'text-[0.92rem] font-semibold' : 'text-[0.82rem]'
         } ${
           da
-            ? 'border-transparent bg-[color-mix(in_srgb,var(--good)_20%,transparent)] text-s3'
+            ? 'border-transparent bg-[color-mix(in_srgb,var(--good)_20%,transparent)]'
             : an
               ? 'border-accent bg-accent-soft'
               : rot
