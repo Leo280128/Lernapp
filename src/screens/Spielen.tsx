@@ -45,9 +45,8 @@ function Spielrunde({ fach }: { fach: Fach }) {
   }
   const [runde, setRunde] = useState(neu)
   const [rundeNr, setRundeNr] = useState(0)
-  const [pos, setPos] = useState(0)
-  /** Ergebnis des laufenden Spiels, sobald es gelöst ist. */
-  const [geloest, setGeloest] = useState<'gut' | 'fehler' | null>(null)
+  /** Laufendes Spiel und sein Ergebnis, sobald es gelöst ist. */
+  const [{ pos, geloest }, setLauf] = useState<{ pos: number; geloest: 'gut' | 'fehler' | null }>({ pos: 0, geloest: null })
   const [folge, setFolge] = useState(0)
   const [offen, setOffen] = useState<Karte[]>([])
 
@@ -57,7 +56,7 @@ function Spielrunde({ fach }: { fach: Fach }) {
 
   const fertig = useCallback(
     (fehler: boolean) => {
-      setGeloest(fehler ? 'fehler' : 'gut')
+      setLauf((l) => ({ ...l, geloest: fehler ? 'fehler' : 'gut' }))
       setFolge((f) => (fehler ? 0 : f + 1))
       if (!fehler || !eintrag || eintrag.nochmal) return
       const s = eintrag.spiel
@@ -68,10 +67,9 @@ function Spielrunde({ fach }: { fach: Fach }) {
     [eintrag],
   )
 
-  const weiter = useCallback(() => {
-    setGeloest(null)
-    setPos((p) => p + 1)
-  }, [])
+  // Nur vom laufenden, gelösten Spiel aus: Das alte Feld ist beim Hinausgleiten
+  // noch antippbar, ein zweiter Tipp würde sonst ein Spiel überspringen.
+  const weiter = useCallback(() => setLauf((l) => (l.pos === pos && l.geloest ? { pos: pos + 1, geloest: null } : l)), [pos])
 
   // Richtig: läuft von selbst weiter. Nach einem Fehler bleibt Zeit zum Lesen.
   useEffect(() => {
@@ -146,7 +144,7 @@ function Spielrunde({ fach }: { fach: Fach }) {
               onClick={() => {
                 setRunde(neu())
                 setRundeNr((n) => n + 1)
-                setPos(0)
+                setLauf({ pos: 0, geloest: null })
                 setFolge(0)
                 setOffen([])
               }}
