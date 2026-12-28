@@ -2,6 +2,7 @@
   "id": "erdkunde-lernzettel",
   "titel": "Erdkunde",
   "reihenfolge": 1.5,
+  "bereichSets": [{ "id": "ressourcen", "titel": "Alle Ressourcen-Karten", "bereich": "Ressourcen" }],
   "themen": [
     "ekz-landwirtschaft",
     "ekz-agrarhandel",

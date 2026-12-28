@@ -17,7 +17,7 @@ import { istRueckwaerts, richtungStore } from '../lib/richtung'
 import { istFaellig, jetzt } from '../lib/wiederholung'
 import { aktuellerStand, bewerten, stufeVon } from '../lib/progress'
 import { lernReihenfolge } from '../lib/queue'
-import { findeSetIn, nimmAusSet, setsStore } from '../lib/sets'
+import { findeSetIn, nimmAusSet, setsStore, standImSet, standKey } from '../lib/sets'
 import { STUFEN } from '../lib/stufen'
 import { itemId, type Fach, type LernItem } from '../types'
 
@@ -31,8 +31,9 @@ function baueStapel(fach: Fach, themaId: string | null, modus: Modus, setId: str
   const stand = aktuellerStand()
   // Ein Set wird immer ganz gelernt, in neuer Reihenfolge, schwere Karten eher vorne.
   if (modus === 'set') {
-    const ids = new Set(findeSetIn(fach, setsStore.get(), setId)?.karten ?? [])
-    return lernReihenfolge(kartenItems(fach.themen).filter((i) => ids.has(itemId(i))), stand)
+    const set = findeSetIn(fach, setsStore.get(), setId)
+    const ids = new Set(set?.karten ?? [])
+    return lernReihenfolge(kartenItems(fach.themen).filter((i) => ids.has(itemId(i))), standImSet(stand, set))
   }
   // Ohne bestimmtes Thema: die auf der Übersicht ausgewählten Themen.
   const themen = themaId ? fach.themen.filter((t) => t.id === themaId) : aktuelleAuswahl(fach)
@@ -81,17 +82,20 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const item = stapel[pos]
   const karte = item?.art === 'karte' ? item.karte : undefined
   const fertig = pos >= stapel.length
+  const set = modus === 'set' ? findeSetIn(fach, setsStore.get(), setId) : undefined
+  // Sets mit eigenem Lernstand bewerten unter einem eigenen Schlüssel.
+  const bewertetAls = karte && standKey(set, karte.id)
 
   const waehle = useCallback(
     (s: 1 | 2 | 3) => {
-      if (!karte) return
-      bewerten(karte.id, s)
+      if (!bewertetAls) return
+      bewerten(bewertetAls, s)
       setErgebnis((e) => ({ ...e, [s]: e[s] + 1 }))
       setOffen(false)
       setGesehen(false)
       setPos((p) => p + 1)
     },
-    [karte],
+    [bewertetAls],
   )
 
   /** Zur vorherigen oder nächsten Karte, ohne zu bewerten. */
@@ -194,8 +198,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
 
   // ---- Karte ----------------------------------------------------------------
 
-  const stufe = stufeVon(aktuellerStand(), karte.id)
-  const set = modus === 'set' ? findeSetIn(fach, setsStore.get(), setId) : undefined
+  const stufe = stufeVon(aktuellerStand(), standKey(set, karte.id))
   const seite = karte.umgekehrt && istRueckwaerts(richtung, karte.id, pos) ? karte.umgekehrt : karte
 
   return (

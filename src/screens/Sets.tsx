@@ -14,12 +14,13 @@ import {
   legeSetAn,
   loescheSet,
   schalteKarteImSet,
+  standKey,
   useSets,
   type SetEintrag,
 } from '../lib/sets'
 import { itemId, type Fach, type LernItem } from '../types'
 
-const zaehleSicher = (s: SetEintrag, p: Progress) => s.karten.filter((k) => stufeVon(p, k) === 3).length
+const zaehleSicher = (s: SetEintrag, p: Progress) => s.karten.filter((k) => stufeVon(p, standKey(s, k)) === 3).length
 
 // ---- Übersicht aller Sets --------------------------------------------------
 
@@ -184,7 +185,7 @@ export function SetDetail() {
             const id = itemId(i)
             return (
               <li key={id} className="flex items-start gap-3 border-b border-line py-3 last:border-0">
-                <Punkt stufe={stufeVon(progress, id)} className="mt-[0.45rem]" />
+                <Punkt stufe={stufeVon(progress, standKey(set, id))} className="mt-[0.45rem]" />
                 <div className="min-w-0 flex-1">
                   <Text>{i.art === 'karte' ? i.karte.frage : ''}</Text>
                   <p className="mt-0.5 text-sm text-muted">

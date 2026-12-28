@@ -1,4 +1,5 @@
 import { eigeneStore, imSetWeg, istWeg, loescheKarte } from './eigene'
+import type { Progress } from './progress'
 import { erstelleStore } from './store'
 import type { Fach } from '../types'
 
@@ -75,6 +76,17 @@ export interface SetEintrag {
   fest: boolean
   /** Bei festen Sets: das Thema, aus dem sie stammen. */
   thema?: string
+  /** Bewertungen im Set zählen nur im Set; der Stand in den Themen bleibt davon getrennt. */
+  eigenerStand?: boolean
+}
+
+/** Unter welchem Schlüssel eine Karte bewertet wird, wenn man sie in diesem Set lernt. */
+export const standKey = (set: SetEintrag | undefined, karte: string) => (set?.eigenerStand ? `${set.id}|${karte}` : karte)
+
+/** Lernstand, wie er in diesem Set gilt, wieder unter den normalen Karten-IDs. */
+export function standImSet(p: Progress, set: SetEintrag | undefined): Progress {
+  if (!set?.eigenerStand) return p
+  return Object.fromEntries(set.karten.flatMap((k) => (p[standKey(set, k)] ? [[k, p[standKey(set, k)]]] : [])))
 }
 
 /** Feste Sets: benannte Sets aus den Themen („sets“), dazu – wenn das Fach
@@ -92,6 +104,16 @@ export function festeSets(fach: Fach): SetEintrag[] {
 const vorhandene = (fach: Fach) => new Set(fach.themen.flatMap((t) => t.karten.map((k) => k.id)))
 
 function festeAufteilung(fach: Fach): SetEintrag[] {
+  const bereiche = (fach.bereichSets ?? []).map((s) => ({
+    id: `fest-bereich-${s.id}`,
+    name: s.titel,
+    karten: fach.themen
+      .filter((t) => t.bereich === s.bereich)
+      .flatMap((t) => t.alleKarten ?? t.karten.map((k) => k.id)),
+    fest: true,
+    thema: s.bereich,
+    eigenerStand: true,
+  }))
   const benannt = fach.themen.flatMap((thema) =>
     (thema.sets ?? []).map((s) => ({
       id: `fest-${thema.id}-${s.id}`,
@@ -102,8 +124,8 @@ function festeAufteilung(fach: Fach): SetEintrag[] {
     })),
   )
   const n = fach.setGroesse
-  if (!n) return benannt
-  return [...benannt, ...fach.themen.flatMap((thema) => {
+  if (!n) return [...bereiche, ...benannt]
+  return [...bereiche, ...benannt, ...fach.themen.flatMap((thema) => {
     const ids = thema.alleKarten ?? thema.karten.map((k) => k.id)
     const groesse = thema.setAnzahl ? Math.ceil(ids.length / thema.setAnzahl) : n
     const stuecke = Math.ceil(ids.length / groesse)

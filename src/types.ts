@@ -117,6 +117,8 @@ export interface FachMeta {
   themen: string[]
   /** Wenn gesetzt: Jedes Thema wird der Reihe nach in feste Sets mit so vielen Karten geteilt. */
   setGroesse?: number
+  /** Feste Sets über alle Themen eines Bereichs, z.B. Ressourcen. Sie haben einen eigenen Lernstand. */
+  bereichSets?: { id: string; titel: string; bereich: string }[]
 }
 
 export interface Fach {
@@ -124,6 +126,7 @@ export interface Fach {
   titel: string
   themen: Thema[]
   setGroesse?: number
+  bereichSets?: FachMeta['bereichSets']
 }
 
 /** Karte oder Aufgabe, wie sie in Listen und Warteschlangen auftaucht. */
