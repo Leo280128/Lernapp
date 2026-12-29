@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { MotionConfig } from 'framer-motion'
 import { Check } from 'lucide-react'
-import HeuteKarte from '../components/HeuteKarte'
+import HeuteKarte, { kachel, kachelTitel } from '../components/HeuteKarte'
 import { Magnet } from '../components/Magnet'
 import { FachTitel } from '../components/Navigation'
 import { Karte3D, Karte3DEintrag, Karte3DRaster } from '../components/Karte3D'
@@ -138,51 +138,50 @@ export default function Uebersicht() {
           <FachTitel id={fach.id} titel={fach.titel} />
         </header>
 
-        <HeuteKarte fach={fach} themen={auswahl} />
-
-        <Magnet zug={5}>
-          <section className="rounded-2xl border border-line bg-surface p-5 sm:p-6">
-            <div className="flex items-center justify-between gap-4">
-              <div className="min-w-0">
-                <h2 className="text-xl font-semibold tracking-tight">Weiterlernen</h2>
-                <p className="mt-0.5 text-sm text-muted">
+        <HeuteKarte fach={fach} themen={auswahl}>
+          <Magnet zug={5} className="*:h-full">
+            <section className={kachel}>
+              <h2 className={kachelTitel}>Weiterlernen</h2>
+              <div className="flex flex-1 flex-col justify-center py-5">
+                <p className="text-xl font-semibold tracking-tight">
                   {auswahl.length === 0
                     ? 'Kein Thema ausgewählt'
-                    : `${alleAbi ? 'Alle Abi-Themen' : `${auswahl.length} ${auswahl.length === 1 ? 'Thema' : 'Themen'}`} gemischt, Lücken zuerst`}
+                    : alleAbi
+                      ? 'Alle Abi-Themen'
+                      : `${auswahl.length} ${auswahl.length === 1 ? 'Thema' : 'Themen'}`}
+                </p>
+                <p className="mt-0.5 text-sm text-muted">
+                  {anzahlKarten > 0
+                    ? 'Gemischt, Lücken zuerst'
+                    : auswahl.length === 0
+                      ? 'Hake unten die Themen an, die du lernen willst.'
+                      : 'In deiner Auswahl gibt es noch keine Karten.'}
                 </p>
                 {anzahlKarten > 0 && (
-                  <p className="flex items-center gap-3 text-sm text-muted tabular-nums">
-                    <RundenStand fach={fach} runde={{}} />
-                    <VonVorn fach={fach} runde={{}} className="py-1.5 underline hover:text-ink" />
-                  </p>
+                  <>
+                    <Balken v={gesamt} className="mt-5 h-2.5" spur="bg-[var(--track)]" />
+                    <Legende v={gesamt} className="mt-3" />
+                    <p className="flex items-center gap-3 text-sm text-muted tabular-nums">
+                      <RundenStand fach={fach} runde={{}} />
+                      <VonVorn fach={fach} runde={{}} className="py-1.5 underline hover:text-ink" />
+                    </p>
+                  </>
                 )}
               </div>
               {anzahlKarten > 0 ? (
-                <Magnet zug={9} className="-m-4 shrink-0 p-4">
-                  <RundenLink fach={fach} runde={{}} weiter={() => 'Weiter'} className={`${knopfPrimaer} min-w-22 sm:min-w-28`}>
+                <Magnet zug={9} className="-m-4 p-4">
+                  <RundenLink fach={fach} runde={{}} weiter={() => 'Weiter'} className={`${knopfPrimaer} w-full`}>
                     Start
                   </RundenLink>
                 </Magnet>
               ) : (
-                <span className={`${knopfPrimaer} pointer-events-none min-w-22 shrink-0 sm:min-w-28 opacity-40`} aria-disabled="true">
+                <span className={`${knopfPrimaer} pointer-events-none w-full opacity-40`} aria-disabled="true">
                   Start
                 </span>
               )}
-            </div>
-            {anzahlKarten > 0 ? (
-              <>
-                <Balken v={gesamt} className="mt-5 h-2.5" spur="bg-[var(--track)]" />
-                <Legende v={gesamt} className="mt-3" />
-              </>
-            ) : (
-              <p className="mt-3 text-sm text-muted">
-                {auswahl.length === 0
-                  ? 'Hake unten die Themen an, die du lernen willst.'
-                  : 'In deiner Auswahl gibt es noch keine Karten.'}
-              </p>
-            )}
-          </section>
-        </Magnet>
+            </section>
+          </Magnet>
+        </HeuteKarte>
 
         {checklisteVon(fach.id) && (
           <section className="mt-4 flex items-center justify-between gap-4 rounded-2xl border border-line bg-surface p-5 sm:p-6">

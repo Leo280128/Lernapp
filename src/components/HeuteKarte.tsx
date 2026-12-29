@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { kartenItems } from '../lib/content'
 import { tageBis, useZiele } from '../lib/einstellungen'
@@ -7,10 +8,14 @@ import { istFaellig, jetzt } from '../lib/wiederholung'
 import { itemId, type Fach, type Thema } from '../types'
 import { Magnet } from './Magnet'
 import { RundenLink } from './RundenStart'
-import { knopfPrimaer } from './ui'
+import { knopfSekundaer } from './ui'
 
-/** Tagesübersicht ganz oben: Ziel, Serie, fällige Wiederholungen, Prüfungs-Countdown. */
-export default function HeuteKarte({ fach, themen }: { fach: Fach; themen: Thema[] }) {
+export const kachel = 'flex h-full flex-col rounded-2xl border border-line bg-surface p-5 sm:p-6'
+export const kachelTitel = 'text-[0.95rem] font-semibold tracking-tight'
+
+/** Übersicht ganz oben, zweispaltig wie im Lern-Tracker: links das Tagesziel, rechts
+ *  `children` (Weiterlernen), darunter über beide Spalten Serie, Fällige und Countdown. */
+export default function HeuteKarte({ fach, themen, children }: { fach: Fach; themen: Thema[]; children: ReactNode }) {
   const log = useLog()
   const progress = useProgress()
   const ziele = useZiele()
@@ -24,20 +29,21 @@ export default function HeuteKarte({ fach, themen }: { fach: Fach; themen: Thema
   const geschafft = heute >= ziele.tagesziel
 
   return (
-    <Magnet zug={5} className="mb-4">
-      <section className="rounded-2xl border border-line bg-surface p-5 sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-5">
-          <div className="flex min-w-0 items-center gap-5">
-            <div className="relative size-[5.5rem] shrink-0" role="img" aria-label={`${heute} von ${ziele.tagesziel} Karten heute`}>
+    <div className="grid gap-4 md:grid-cols-[1.35fr_1fr]">
+      <Magnet zug={5} className="*:h-full">
+        <section className={kachel}>
+          <h2 className={kachelTitel}>Tagesziel</h2>
+          <div className="flex flex-1 flex-col items-center justify-center py-4 text-center">
+            <div className="relative size-40" role="img" aria-label={`${heute} von ${ziele.tagesziel} Karten heute`}>
               <svg viewBox="0 0 36 36" className="size-full -rotate-90">
-                <circle cx="18" cy="18" r="16" fill="none" strokeWidth="3" className="stroke-[var(--track)]" />
+                <circle cx="18" cy="18" r="16.5" fill="none" strokeWidth="2.25" className="stroke-[var(--track)]" />
                 {heute > 0 && (
                   <circle
                     cx="18"
                     cy="18"
-                    r="16"
+                    r="16.5"
                     fill="none"
-                    strokeWidth="3"
+                    strokeWidth="2.25"
                     strokeLinecap="round"
                     pathLength={100}
                     strokeDasharray={`${anteil * 100} 100`}
@@ -45,44 +51,47 @@ export default function HeuteKarte({ fach, themen }: { fach: Fach; themen: Thema
                   />
                 )}
               </svg>
-              <span className="absolute inset-0 grid place-items-center text-2xl font-semibold tracking-tight tabular-nums">{heute}</span>
+              <div className="absolute inset-0 grid place-content-center">
+                <span className="text-4xl font-semibold tracking-tight tabular-nums">{heute}</span>
+                <span className="text-xs text-muted tabular-nums">von {ziele.tagesziel} Karten</span>
+              </div>
             </div>
-            <div className="min-w-0">
-              <h2 className="text-xl font-semibold tracking-tight">{geschafft ? 'Tagesziel geschafft' : 'Heute'}</h2>
-              <p className="mt-0.5 text-sm text-muted">
-                {heute} von {ziele.tagesziel} Karten
-                {geschafft && heute > ziele.tagesziel ? ` · ${heute - ziele.tagesziel} extra` : ''}
-              </p>
-            </div>
+            <p className="mt-3 text-sm text-muted">
+              {geschafft
+                ? heute > ziele.tagesziel
+                  ? `Ziel erreicht, ${heute - ziele.tagesziel} darüber`
+                  : 'Ziel erreicht'
+                : `noch ${ziele.tagesziel - heute}`}
+            </p>
           </div>
           {faellig > 0 && (
-            <Magnet zug={9} className="-m-4 w-[calc(100%+2rem)] p-4 sm:w-auto">
-              <RundenLink fach={fach} runde={{ nur: 'faellig' }} weiter={(k, n) => `Fällige: weiter (${k}/${n})`} className={`${knopfPrimaer} w-full`}>
-                Fällige wiederholen
-              </RundenLink>
-            </Magnet>
+            <RundenLink fach={fach} runde={{ nur: 'faellig' }} weiter={(k, n) => `Fällige: weiter (${k}/${n})`} className={`${knopfSekundaer} w-full`}>
+              Fällige wiederholen
+            </RundenLink>
           )}
-        </div>
+        </section>
+      </Magnet>
 
-        <div className="mt-5 grid grid-cols-3 gap-2 sm:gap-3">
-          <Wert zahl={aktuell} text={aktuell === 1 ? 'Tag in Folge' : 'Tage in Folge'} />
-          <Wert zahl={faellig} text={faellig === 1 ? 'Karte fällig' : 'Karten fällig'} />
-          {tageBisPruefung === null ? (
-            <Wert zahl="–" text="Prüfung festlegen" to="/einstellungen" />
-          ) : tageBisPruefung === 0 ? (
-            <Wert zahl="Heute" text="ist die Prüfung" to={`/${fach.id}/statistik`} />
-          ) : (
-            <Wert zahl={tageBisPruefung} text={`${tageBisPruefung === 1 ? 'Tag' : 'Tage'} bis zur Prüfung`} to={`/${fach.id}/statistik`} />
-          )}
-        </div>
+      {children}
+
+      <section className="grid grid-cols-3 divide-x divide-line rounded-2xl border border-line bg-surface py-4 md:col-span-2">
+        <Wert zahl={aktuell} text={aktuell === 1 ? 'Tag in Folge' : 'Tage in Folge'} />
+        <Wert zahl={faellig} text={faellig === 1 ? 'Karte fällig' : 'Karten fällig'} />
+        {tageBisPruefung === null ? (
+          <Wert zahl="–" text="Prüfung festlegen" to="/einstellungen" />
+        ) : tageBisPruefung === 0 ? (
+          <Wert zahl="Heute" text="ist die Prüfung" to={`/${fach.id}/statistik`} />
+        ) : (
+          <Wert zahl={tageBisPruefung} text={`${tageBisPruefung === 1 ? 'Tag' : 'Tage'} bis zur Prüfung`} to={`/${fach.id}/statistik`} />
+        )}
       </section>
-    </Magnet>
+    </div>
   )
 }
 
-/** Eine Kennzahl als ruhiges Feld: Zahl groß, Bedeutung klein darunter. */
+/** Eine Kennzahl: Zahl groß, Bedeutung klein darunter. */
 function Wert({ zahl, text, to }: { zahl: number | string; text: string; to?: string }) {
-  const klasse = 'block rounded-[1.1rem] bg-[var(--surface-2)] px-3 py-3 sm:px-4'
+  const klasse = 'block px-4 sm:px-6'
   const inhalt = (
     <>
       <span className="block text-xl font-semibold tracking-tight tabular-nums">{zahl}</span>
@@ -90,7 +99,7 @@ function Wert({ zahl, text, to }: { zahl: number | string; text: string; to?: st
     </>
   )
   return to ? (
-    <Link to={to} className={`${klasse} transition hover:bg-[var(--surface-3)]`}>
+    <Link to={to} className={`${klasse} transition hover:opacity-70`}>
       {inhalt}
     </Link>
   ) : (
