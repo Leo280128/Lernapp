@@ -64,6 +64,9 @@
         "Histone (positiv geladen) binden an die DNA (negativ geladen durch die Phosphatreste)",
         "– → DNA ist um Histon-Oktamere gewickelt (Nukleosomen, Perlschnurstruktur); weitere Spiralisierung führt zur Kondensation",
         "DNA + Protein = Chromatin",
+        "– Euchromatin: locker gepackt, DNA zugänglich → Gene können transkribiert werden",
+        "– Heterochromatin: dicht gepackt, DNA kaum zugänglich → Gene meist inaktiv",
+        "– – konstitutiv: dauerhaft verdichtet (z.B. Centromere, Telomere); fakultativ: je nach Zelle verdichtet (z.B. inaktiviertes X-Chromosom)",
         "→ komplementäre Basenpaarung (A mit T, G mit C, jeweils Purin mit Pyrimidin), die Stränge sind antiparallel (ein Strang verläuft 5'→3', der Gegenstrang 3'→5')"
       ]
     },
@@ -358,6 +361,7 @@
         "– 1. Modifikationen des Epigenoms",
         "– DNA-Methylierung: Methylgruppen an Cytosin (v. a. in Promotorbereichen) → Gene werden abgeschaltet",
         "– Histonmodifikation: Acetylierung lockert das Chromatin (Transkription möglich); Deacetylierung und bestimmte Histonmethylierungen verdichten es → dichtere Chromatinstruktur → DNA unzugänglich",
+        "– – → Acetylierung: Heterochromatin wird zu Euchromatin; Deacetylierung: Euchromatin wird zu Heterochromatin",
         "– Epigenetische Muster können bei Zellteilungen weitergegeben werden, ohne die Basensequenz zu verändern",
         "– 2. Spezifische Transkriptionsfaktoren",
         "– Proteine, die die Transkription bestimmter Gene hemmen oder aktivieren können",
@@ -674,6 +678,30 @@
       "tags": [
         "LF"
       ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k48",
+      "frage": "Was ist Euchromatin?",
+      "antwort": "Locker gepacktes (dekondensiertes) Chromatin. Die DNA ist für Transkriptionsfaktoren und RNA-Polymerase gut zugänglich, die Gene können abgelesen werden. Typisch: Histone stark acetyliert, DNA wenig methyliert. Im Lichtmikroskop erscheint es nach Färbung hell.",
+      "quelle": "Ergänzt, nicht aus den eigenen Unterlagen"
+    },
+    {
+      "id": "lt2-molekulargenetik-k49",
+      "frage": "Was ist Heterochromatin?",
+      "antwort": "Dicht gepacktes (kondensiertes) Chromatin, auch in der Interphase. Die DNA ist kaum zugänglich, die Gene werden meist nicht transkribiert. Typisch: Histone wenig acetyliert, DNA oft stark methyliert. Im Lichtmikroskop erscheint es nach Färbung dunkel.",
+      "quelle": "Ergänzt, nicht aus den eigenen Unterlagen"
+    },
+    {
+      "id": "lt2-molekulargenetik-k50",
+      "frage": "Worin unterscheiden sich konstitutives und fakultatives Heterochromatin?",
+      "antwort": "Konstitutiv: in allen Zellen dauerhaft verdichtet, enthält kaum Gene, z.B. an Centromeren und Telomeren.\nFakultativ: nur in bestimmten Zellen oder Entwicklungsphasen verdichtet und kann wieder zu Euchromatin werden, z.B. das inaktivierte X-Chromosom bei Frauen (Barr-Körperchen).",
+      "quelle": "Ergänzt, nicht aus den eigenen Unterlagen"
+    },
+    {
+      "id": "lt2-molekulargenetik-k51",
+      "frage": "Ein Gen liegt im Heterochromatin. Welche Folge hat das, und wie kann es wieder aktiv werden?",
+      "antwort": "Das Gen wird kaum oder gar nicht transkribiert, weil RNA-Polymerase und Transkriptionsfaktoren nicht an die DNA gelangen. Werden die Histone acetyliert, sinkt ihre positive Ladung und sie binden die DNA schwächer. Das Chromatin lockert sich zu Euchromatin, Transkription ist wieder möglich. Die Basensequenz bleibt dabei gleich.",
+      "quelle": "Ergänzt, nicht aus den eigenen Unterlagen"
     },
     {
       "id": "lt2-molekulargenetik-k41",
