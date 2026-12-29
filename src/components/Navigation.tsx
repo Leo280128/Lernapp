@@ -36,7 +36,7 @@ function useNavigationsziele() {
     { to: `/${fach}/suche`, label: 'Suche', kurz: 'Suche', Icon: Search, aktiv: seite === 'suche' },
     { to: `/${fach}/versuche`, label: 'Versuche', kurz: 'Versuche', Icon: FlaskConical, aktiv: seite === 'versuche' },
     { to: `/${fach}/schwachstellen`, label: 'Schwachstellen', kurz: 'Schwächen', Icon: Target, aktiv: seite === 'schwachstellen' },
-    { to: '/einstellungen', label: 'Einstellungen', kurz: 'Optionen', Icon: Settings, aktiv: seite === 'einstellungen' },
+    { to: '/einstellungen', label: 'Einstellungen', kurz: 'Einstellungen', Icon: Settings, aktiv: seite === 'einstellungen' },
   ]
   return { ziele: ziele.filter((z) => mitVersuchen || z.label !== 'Versuche'), imFach, inLernrunde: seite === 'lernen' || seite === 'spielen' }
 }

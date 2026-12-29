@@ -628,17 +628,27 @@
     inset 0 1px 0 var(--edge),
     0 1px 3px rgb(13 20 36 / 0.16);
 }
-/* Am Telefon richtet sich die Breite nach dem Wort. */
+/* In schmalen Fenstern richtet sich die Breite nach dem Wort. */
+@media (max-width: 640px) {
+  .tableiste-ziel {
+    flex: 1 1 auto;
+  }
+}
 @media (max-width: 480px) {
   .tableiste {
     gap: 0;
     padding: 5px;
   }
   .tableiste-ziel {
-    flex: 1 1 auto;
     padding-inline: 2px;
     font-size: 0.58rem;
     letter-spacing: -0.025em;
+  }
+}
+@media (max-width: 350px) {
+  .tableiste-ziel {
+    padding-inline: 1px;
+    font-size: 0.5rem;
   }
 }
 
