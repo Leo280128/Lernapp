@@ -1,0 +1,240 @@
+{
+  "id": "en2-monarchy",
+  "titel": "The monarchy: pros and cons",
+  "bereich": "United Kingdom",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "The monarchy debate"
+    },
+    {
+      "art": "text",
+      "text": "Sources: two articles from autumn 2025. Figures are as stated there."
+    },
+    {
+      "art": "text",
+      "text": "Background: the scandal around Andrew Mountbatten-Windsor (links to Jeffrey Epstein) revived the question whether the monarchy fits the 21st century."
+    },
+    {
+      "art": "h2",
+      "text": "Public opinion"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Importance: 51 % say it is very or quite important to have a monarchy (British Social Attitudes 2024), down from 86 % in 1983",
+        "Abolition: only 15 % want to abolish it entirely",
+        "Generations: 81 % of the 65-year-olds want it to continue; a majority of 18- to 24-year-olds prefer an elected head of state",
+        "Value for money (YouGov 2024): 75 % of the over-65s say yes, only 34 % of the 18- to 24-year-olds"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Pros and cons"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Pro",
+        "Con"
+      ],
+      "zeilen": [
+        [
+          "Popular: still broad, though declining, support",
+          "Cost: paid for by taxpayers"
+        ],
+        [
+          "Soft power: state visits help security, influence and trade",
+          "No place in an equal society: hereditary privilege and class divisions"
+        ],
+        [
+          "National unity: stability, continuity, head of state above party politics",
+          "Undemocratic: the public cannot vote the monarch out"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Money"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Sovereign Grant: £86.3 million in 2024/25 (official households, palaces, travel, engagements)",
+        "Republic (anti-monarchy campaign): real cost £510 million, including security and income from the duchies of Lancaster and Cornwall",
+        "Brand Finance (2017): about £150 million of trade a year; with Crown Estate revenue and tourism a gain of almost £1.8 billion"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Equality, democracy and unity"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Critics: a symbol of unearned privilege; the colonial past is questioned, republican feeling grows in the Caribbean",
+        "Republicans: hereditary public office contradicts democracy → elected head of state",
+        "Supporters: neutrality helps secure peaceful handovers of power and restrain abuse of authority; focus for national identity and voluntary service",
+        "Queen Elizabeth II was a quiet unifying force – her heirs may not be able to repeat this"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "The debate: should Britain abolish the monarchy?"
+    },
+    {
+      "art": "h3",
+      "text": "No – George Owers (editor and writer)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Constitutional monarchies are among the most stable and tolerant countries (e.g. Denmark, Sweden, Norway, the Netherlands, Canada)",
+        "Head of state and head of government are separate → harder for would-be strongmen, no gridlock between branches",
+        "Non-partisan “breathing space” in polarised times; an elected president could be divisive",
+        "The country’s problems come from elected politicians, not from a monarchy without real power"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Yes – Andy Mayer (IEA): no good reason for state funding"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Calls himself a “Burkean republican”: he admires much about the monarchy, and other reforms matter more (bishops and the House of Lords)",
+        "The cost (£80 million to half a billion) is small compared with government departments",
+        "But the family is very wealthy (probably several billion) and can cover its living costs itself",
+        "The state should pay only for public duties, security and public buildings; public duties and private interests should be separated"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "City AM verdict: the monarchy stands"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "The Sovereign Grant comes from the profits of the Crown Estate, which go to the Treasury; the King gets 12 % back",
+        "Tourism, soft power and national pride make it a good deal for the taxpayer",
+        "Scandals happen because people are fallible; presidential systems have them too"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Note: Mayer’s “Yes” is mainly about money and reform, not a passionate call for abolition. Useful for a balanced comment."
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-monarchy-k01",
+      "frage": "Monarchy debate: what revived it in 2025?",
+      "antwort": "The scandal around Andrew Mountbatten-Windsor (links to Jeffrey Epstein) → is the monarchy fit for the 21st century?",
+      "quelle": "The Week, “Pros and cons of having the monarchy” (Oct 2025)"
+    },
+    {
+      "id": "en2-monarchy-k02",
+      "frage": "How has support for the monarchy changed since 1983? (BSA)",
+      "antwort": "Importance of having a monarchy: 86 % (1983) → 51 % (2024). Only 15 % want abolition.",
+      "quelle": "The Week, “Pros and cons of having the monarchy” (Oct 2025)"
+    },
+    {
+      "id": "en2-monarchy-k03",
+      "frage": "Monarchy: how do young and old differ?",
+      "antwort": "81 % of the 65-year-olds want it to continue; a majority of 18–24-year-olds prefer an elected head of state.\nValue for money: 75 % (over 65) vs. 34 % (18–24).",
+      "quelle": "The Week, “Pros and cons of having the monarchy” (Oct 2025)"
+    },
+    {
+      "id": "en2-monarchy-k04",
+      "frage": "Monarchy: what are the three pro arguments in The Week?",
+      "antwort": "Popular with the public, “soft power”, national unity",
+      "quelle": "The Week, “Pros and cons of having the monarchy” (Oct 2025)"
+    },
+    {
+      "id": "en2-monarchy-k05",
+      "frage": "Monarchy: what are the three con arguments in The Week?",
+      "antwort": "Cost to taxpayers, no place in an equal society, undemocratic",
+      "quelle": "The Week, “Pros and cons of having the monarchy” (Oct 2025)"
+    },
+    {
+      "id": "en2-monarchy-k06",
+      "frage": "What is the Sovereign Grant, and how high was it in 2024/25?",
+      "antwort": "Taxpayer funding for the monarch’s households, palaces, travel and engagements: £86.3 million.",
+      "quelle": "The Week, “Pros and cons of having the monarchy” (Oct 2025)"
+    },
+    {
+      "id": "en2-monarchy-k07",
+      "frage": "Monarchy costs: why does Republic name £510 million?",
+      "antwort": "The official figure leaves out security and lost income, e.g. from the duchies of Lancaster and Cornwall.",
+      "quelle": "The Week, “Pros and cons of having the monarchy” (Oct 2025)"
+    },
+    {
+      "id": "en2-monarchy-k08",
+      "frage": "Monarchy and “soft power”: what are the benefits?",
+      "antwort": "State visits and tours help security, influence and trade; a 2017 estimate: almost £1.8 billion gain incl. Crown Estate and tourism.",
+      "quelle": "The Week, “Pros and cons of having the monarchy” (Oct 2025)"
+    },
+    {
+      "id": "en2-monarchy-k09",
+      "frage": "Why do critics say the monarchy has no place in an equal society?",
+      "antwort": "Hereditary power perpetuates class divisions and inequality; it is a symbol of unearned privilege and linked to colonial history.",
+      "quelle": "The Week, “Pros and cons of having the monarchy” (Oct 2025)"
+    },
+    {
+      "id": "en2-monarchy-k10",
+      "frage": "Why do republicans call the monarchy undemocratic?",
+      "antwort": "Hereditary office: the public cannot hold the royals to account at the ballot box → elected head of state.",
+      "quelle": "The Week, “Pros and cons of having the monarchy” (Oct 2025)"
+    },
+    {
+      "id": "en2-monarchy-k11",
+      "frage": "How can the monarchy boost national unity?",
+      "antwort": "Link to the past, above party politics, smooth handovers of power, focus for identity, stability and voluntary service.",
+      "quelle": "The Week, “Pros and cons of having the monarchy” (Oct 2025)"
+    },
+    {
+      "id": "en2-monarchy-k12",
+      "frage": "Owers: why is constitutional monarchy a “shield”?",
+      "antwort": "It protects against instability and tyranny: head of state and head of government are separate, so would-be strongmen cannot identify their politics with the state.",
+      "quelle": "City AM, “The Debate: should Britain abolish the monarchy?” (Nov 2025)"
+    },
+    {
+      "id": "en2-monarchy-k13",
+      "frage": "Owers: why not replace the monarch with a president?",
+      "antwort": "An elected presidency could be highly divisive in a polarised time. The country’s problems come from politicians, not from the powerless monarchy.",
+      "quelle": "City AM, “The Debate: should Britain abolish the monarchy?” (Nov 2025)"
+    },
+    {
+      "id": "en2-monarchy-k14",
+      "frage": "Mayer: what is his argument about funding?",
+      "antwort": "The Windsors are very wealthy and can pay their own living costs. The state should only pay for public duties, security and public buildings.",
+      "quelle": "City AM, “The Debate: should Britain abolish the monarchy?” (Nov 2025)"
+    },
+    {
+      "id": "en2-monarchy-k15",
+      "frage": "Mayer: is abolishing the monarchy his priority?",
+      "antwort": "No. Removing bishops and replacing the Lords with a Senate come first; the cost is small compared with government departments.",
+      "quelle": "City AM, “The Debate: should Britain abolish the monarchy?” (Nov 2025)"
+    },
+    {
+      "id": "en2-monarchy-k16",
+      "frage": "City AM verdict: why is the monarchy a good deal?",
+      "antwort": "Crown Estate profits go to the Treasury and the King gets 12 % back; add tourism, soft power and national pride.",
+      "quelle": "City AM, “The Debate: should Britain abolish the monarchy?” (Nov 2025)"
+    },
+    {
+      "id": "en2-monarchy-k17",
+      "frage": "How does City AM answer the scandal argument?",
+      "antwort": "Scandals are inevitable with fallible people; presidential systems are not flawless either (e.g. Trump impeached twice).",
+      "quelle": "City AM, “The Debate: should Britain abolish the monarchy?” (Nov 2025)"
+    },
+    {
+      "id": "en2-monarchy-k18",
+      "frage": "Comment: should Britain abolish the monarchy? Give one argument per side.",
+      "antwort": "For: hereditary privilege contradicts democracy and equality.\nAgainst: a neutral head of state gives stability and unity.\nThen take a clear position.",
+      "quelle": "The Week, “Pros and cons of having the monarchy” (Oct 2025); City AM, “The Debate: should Britain abolish the monarchy?” (Nov 2025)"
+    }
+  ],
+  "aufgaben": []
+}
