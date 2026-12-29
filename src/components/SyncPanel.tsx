@@ -40,8 +40,7 @@ export default function SyncPanel() {
     <section className="mt-12">
       <h2 className="font-medium">Geräte abgleichen</h2>
       <p className="mt-1 text-sm leading-relaxed text-muted">
-        Melde dich auf iPad, Handy und Computer mit demselben Konto an. Lernstand, Statistik, Notizen und
-        Lesezeichen sind dann überall gleich.
+        Mit demselben Konto angemeldet, ist dein Lernstand auf iPad, Handy und Computer gleich.
       </p>
 
       {!zugang || bearbeiten ? (
@@ -100,14 +99,16 @@ export default function SyncPanel() {
             void login(false)
           }}
         >
-          <label className="block text-sm">
-            E-Mail
-            <input className={feld} type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
-          </label>
-          <label className="block text-sm">
-            Passwort
-            <input className={feld} type="password" autoComplete="current-password" value={passwort} onChange={(e) => setPasswort(e.target.value)} />
-          </label>
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-4">
+            <label className="block text-sm">
+              E-Mail
+              <input className={feld} type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
+            </label>
+            <label className="block text-sm">
+              Passwort
+              <input className={feld} type="password" autoComplete="current-password" value={passwort} onChange={(e) => setPasswort(e.target.value)} />
+            </label>
+          </div>
           {fehler && (
             <p role="alert" className="text-sm text-s1">
               {fehler}
