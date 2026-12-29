@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
-import { motion, MotionConfig } from 'framer-motion'
+import { motion, MotionConfig, useMotionValue, useTransform, type MotionStyle } from 'framer-motion'
 import { RotateCcw } from 'lucide-react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
@@ -73,13 +73,30 @@ function beginne(key: string, fach: Fach, themaId: string | null, modus: Modus, 
   return pos < stapel.length ? { stapel, pos, ergebnis: d.ergebnis } : neu
 }
 
-/** Safari blendet die Rückseite einer gedrehten Karte nicht zuverlässig aus, wenn
- *  Kindelemente eine eigene Ebene haben. Darum wird die verdeckte Seite zur
- *  Halbzeit der Drehung zusätzlich unsichtbar geschaltet. */
-const halbzeit = (sichtbar: boolean) => ({
-  visibility: sichtbar ? ('visible' as const) : ('hidden' as const),
-  transition: 'visibility 0s linear 0.275s',
-})
+/** Karte, die sich um die Hochachse dreht. Welche Seite zu sehen ist, hängt am
+ *  tatsächlichen Winkel: Genau hochkant wird getauscht. So ist in jedem Bild eine
+ *  Seite da, ohne preserve-3d und backface-visibility, die Safari beim Drehen
+ *  unzuverlässig zeichnet. */
+function DrehKarte({ offen, children }: { offen: boolean; children: (vorne: MotionStyle, hinten: MotionStyle) => ReactNode }) {
+  const rotateY = useMotionValue(offen ? 180 : 0)
+  const vorne = useTransform(rotateY, (w) => (w < 90 ? 'visible' : 'hidden'))
+  const hinten = useTransform(rotateY, (w) => (w < 90 ? 'hidden' : 'visible'))
+  return (
+    <motion.div
+      initial={false}
+      animate={{ rotateY: offen ? 180 : 0 }}
+      transition={{ duration: 0.55, ease: [0.4, 0, 0.2, 1] }}
+      className="grid"
+      style={{ rotateY }}
+      // Schnelles Hin- und Herdrehen soll keinen Text markieren (Doppelklick).
+      onMouseDown={(e) => {
+        if (e.detail > 1 && !(e.target as HTMLElement).closest('textarea, input')) e.preventDefault()
+      }}
+    >
+      {children({ gridArea: '1 / 1', visibility: vorne }, { gridArea: '1 / 1', visibility: hinten, scaleX: -1 })}
+    </motion.div>
+  )
+}
 
 export default function KartenLernen() {
   const fach = findeFach(useParams().fach)
@@ -247,16 +264,11 @@ function Lernrunde({ fach }: { fach: Fach }) {
       <MotionConfig reducedMotion="user">
         <div className="flex flex-1 flex-col pb-2" style={{ perspective: '1600px' }}>
           {/* key: neue Karte = neues Element, damit sie nie sichtbar zurückdreht und die nächste Antwort verrät */}
-          <motion.div
-            key={`${pos}-${karte.id}`}
-            initial={false}
-            animate={{ rotateY: offen ? 180 : 0 }}
-            transition={{ duration: 0.55, ease: [0.4, 0, 0.2, 1] }}
-            className="grid"
-            style={{ transformStyle: 'preserve-3d' }}
-          >
+          <DrehKarte key={`${pos}-${karte.id}`} offen={offen}>
+            {(vorne, hinten) => (
+            <>
             {/* Vorderseite */}
-            <div
+            <motion.div
               aria-hidden={offen}
               onClick={() => {
                 if (!offen) {
@@ -267,7 +279,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
               className={`flip-face flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
                 offen ? 'pointer-events-none' : 'cursor-pointer'
               }`}
-              style={{ gridArea: '1 / 1', backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden', ...halbzeit(!offen) }}
+              style={vorne}
             >
               <div className="flex items-center gap-2 text-xs text-muted">
                 {!themaId && <span>{item.thema.titel}</span>}
@@ -280,10 +292,10 @@ function Lernrunde({ fach }: { fach: Fach }) {
               <h1 className="mt-6 text-xl leading-snug font-medium whitespace-pre-line text-balance sm:text-2xl">
                 <Text>{seite.frage}</Text>
               </h1>
-            </div>
+            </motion.div>
 
             {/* Rückseite */}
-            <div
+            <motion.div
               aria-hidden={!offen}
               onClick={(e) => {
                 // Knöpfe, Notizfeld und Links behalten ihre eigene Funktion.
@@ -292,13 +304,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
               className={`flip-face flex min-h-[22rem] flex-col rounded-3xl border border-line bg-surface p-6 shadow-lg shadow-black/10 sm:p-8 ${
                 offen ? (bearbeiten ? '' : 'cursor-pointer') : 'pointer-events-none'
               }`}
-              style={{
-                gridArea: '1 / 1',
-                backfaceVisibility: 'hidden',
-                WebkitBackfaceVisibility: 'hidden',
-                transform: 'rotateY(180deg)',
-                ...halbzeit(offen),
-              }}
+              style={hinten}
             >
               {bearbeiten ? (
                 <KarteBearbeiten
@@ -344,8 +350,10 @@ function Lernrunde({ fach }: { fach: Fach }) {
                 <NotizFeld id={karte.id} />
                 </>
               )}
-            </div>
-          </motion.div>
+            </motion.div>
+            </>
+            )}
+          </DrehKarte>
         </div>
       </MotionConfig>
 

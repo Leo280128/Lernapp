@@ -300,8 +300,8 @@
   }
 }
 
-/* Umdreh-Karten ohne Weichzeichner: WebKit zeigt sonst beim 3D-Flip die
-   Rückseite spiegelverkehrt durch. Deckender Grund statt Milchglas. */
+/* Umdreh-Karten ohne Weichzeichner, der beim Drehen flackert: deckender Grund
+   statt Milchglas. */
 .bg-surface.flip-face {
   overflow: visible;
   backdrop-filter: none;
@@ -315,11 +315,6 @@
 .bg-surface.flip-face > * {
   position: static;
   z-index: auto;
-}
-.flip-face,
-.flip-face * {
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
 }
 
 /* =====================================================================
