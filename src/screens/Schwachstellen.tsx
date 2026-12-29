@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
 import { Text } from '../components/Mathe'
+import { RundenLink, VonVorn } from '../components/RundenStart'
 import { Kopf, knopfPrimaer, NichtGefunden, Punkt, Seite } from '../components/ui'
 import { useAuswahl } from '../lib/auswahl'
 import { alleItems, findeFach } from '../lib/content'
@@ -37,9 +38,12 @@ export default function Schwachstellen() {
       ) : (
         <>
           {schwacheKarten > 0 && (
-            <Link to={`/${fach.id}/lernen?nur=schwach`} className={knopfPrimaer}>
-              {schwacheKarten} schwache Karten lernen
-            </Link>
+            <div className="flex flex-wrap gap-2">
+              <RundenLink fach={fach} runde={{ nur: 'schwach' }} weiter={(k, n) => `Weiter bei Karte ${k} von ${n}`} className={knopfPrimaer}>
+                {schwacheKarten} schwache Karten lernen
+              </RundenLink>
+              <VonVorn fach={fach} runde={{ nur: 'schwach' }} />
+            </div>
           )}
 
           {gruppen

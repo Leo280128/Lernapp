@@ -4,6 +4,7 @@ import { LernzettelAnsicht } from '../components/Lernzettel'
 import { Formel, Text } from '../components/Mathe'
 import { MarkeKnopf, NotizFeld, NotizHinweis } from '../components/Notiz'
 import { VersuchListe, WebLinks } from '../components/Versuch'
+import { RundenLink, VonVorn } from '../components/RundenStart'
 import {
   Balken,
   BausteinMarke,
@@ -98,7 +99,6 @@ export default function ThemaSeite() {
   const vAufgaben = verteilung(progress, thema.aufgaben.map((a) => a.id))
   const schwacheKarten = vKarten[1] + vKarten[2]
   const faelligeKarten = thema.karten.filter((k) => istFaellig(progress[k.id])).length
-  const basis = `/${fach.id}/lernen?thema=${thema.id}`
 
   return (
     <Seite breit>
@@ -145,18 +145,19 @@ export default function ThemaSeite() {
               <Balken v={vKarten} />
               <Legende v={vKarten} className="mt-2.5" />
               <div className="mt-5 flex flex-wrap gap-2">
-                <Link to={basis} className={knopfPrimaer}>
+                <RundenLink fach={fach} runde={{ thema: thema.id }} weiter={(k, n) => `Weiter bei Karte ${k} von ${n}`} className={knopfPrimaer}>
                   Karten lernen
-                </Link>
+                </RundenLink>
+                <VonVorn fach={fach} runde={{ thema: thema.id }} />
                 {faelligeKarten > 0 && (
-                  <Link to={`${basis}&nur=faellig`} className={knopfSekundaer}>
+                  <RundenLink fach={fach} runde={{ thema: thema.id, nur: 'faellig' }} weiter={(k, n) => `Fällig: weiter (${k}/${n})`} className={knopfSekundaer}>
                     Fällig ({faelligeKarten})
-                  </Link>
+                  </RundenLink>
                 )}
                 {schwacheKarten > 0 && (
-                  <Link to={`${basis}&nur=schwach`} className={knopfSekundaer}>
+                  <RundenLink fach={fach} runde={{ thema: thema.id, nur: 'schwach' }} weiter={(k, n) => `Schwache: weiter (${k}/${n})`} className={knopfSekundaer}>
                     Nur Schwache ({schwacheKarten})
-                  </Link>
+                  </RundenLink>
                 )}
                 {thema.karten.length >= 4 && (
                   <Link to={`/${fach.id}/spielen?thema=${thema.id}`} className={knopfSekundaer}>

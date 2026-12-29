@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import type { Session, SupabaseClient } from '@supabase/supabase-js'
+import { durchgangStore, ohneAlte, type Durchgaenge } from './durchgang'
 import { zieleStore, type Lernziele } from './einstellungen'
 import { logStore, type Log } from './log'
 import { eigeneStore, type EigeneStand } from './eigene'
@@ -59,6 +60,7 @@ export interface Stand {
   eigene?: EigeneStand
   sets?: SetsStand
   zeit?: Zeit
+  durchgaenge?: Durchgaenge
   ziele: Lernziele
 }
 
@@ -71,6 +73,7 @@ export function aktuellerStand(): Stand {
     eigene: eigeneStore.get(),
     sets: setsStore.get(),
     zeit: zeitStore.get(),
+    durchgaenge: durchgangStore.get(),
     ziele: zieleStore.get(),
   }
 }
@@ -99,6 +102,7 @@ export function fuehreZusammen(a: Stand, b: Partial<Stand>): Stand {
     },
     sets: { sets: neuere(a.sets?.sets ?? {}, b.sets?.sets ?? {}, (x) => x.t) },
     zeit: neuere(a.zeit ?? {}, b.zeit ?? {}, (ms) => ms),
+    durchgaenge: ohneAlte(neuere(a.durchgaenge ?? {}, b.durchgaenge ?? {}, (x) => x.t)),
     ziele: (b.ziele?.t ?? 0) > a.ziele.t ? { ...a.ziele, ...b.ziele } : a.ziele,
   }
 }
@@ -121,6 +125,7 @@ function uebernehmen(s: Stand) {
   if (s.eigene) eigeneStore.ersetze(s.eigene)
   if (s.sets) setsStore.ersetze(s.sets)
   if (s.zeit) zeitStore.ersetze(s.zeit)
+  if (s.durchgaenge) durchgangStore.ersetze(s.durchgaenge)
   zieleStore.ersetze(s.ziele)
 }
 

@@ -2,6 +2,7 @@ import { useMemo, useState, type FormEvent } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { Check, Search, X } from 'lucide-react'
 import { Text } from '../components/Mathe'
+import { RundenLink, RundenStand, VonVorn } from '../components/RundenStart'
 import { Kopf, knopfPrimaer, knopfSekundaer, NichtGefunden, Punkt, Seite } from '../components/ui'
 import { findeFach, kartenItems } from '../lib/content'
 import { hatMarke, useNotizen } from '../lib/notizen'
@@ -93,14 +94,16 @@ function SetZeile({ fach, set, sicher }: { fach: Fach; set: SetEintrag; sicher: 
       <Link to={`/${fach.id}/sets/${set.id}`} className="group min-w-0 flex-1">
         <span className="block truncate font-medium group-hover:text-accent">{set.name}</span>
         <span className="text-xs text-muted tabular-nums">
-          {n} {n === 1 ? 'Karte' : 'Karten'}
+          <RundenStand fach={fach} runde={{ set: set.id }}>
+            {n} {n === 1 ? 'Karte' : 'Karten'}
+          </RundenStand>
           {n > 0 ? ` · ${sicher} sicher` : ''}
         </span>
       </Link>
       {n > 0 && (
-        <Link to={`/${fach.id}/lernen?set=${set.id}`} className={`${knopfPrimaer} h-9 px-4 text-sm`}>
+        <RundenLink fach={fach} runde={{ set: set.id }} weiter={() => 'Weiter'} className={`${knopfPrimaer} h-9 px-4 text-sm`}>
           Lernen
-        </Link>
+        </RundenLink>
       )}
     </li>
   )
@@ -140,9 +143,12 @@ export function SetDetail() {
 
       <div className="flex flex-wrap gap-2">
         {karten.length > 0 && (
-          <Link to={`/${fach.id}/lernen?set=${set.id}`} className={knopfPrimaer}>
-            Set lernen
-          </Link>
+          <>
+            <RundenLink fach={fach} runde={{ set: set.id }} weiter={(k, n) => `Weiter bei Karte ${k} von ${n}`} className={knopfPrimaer}>
+              Set lernen
+            </RundenLink>
+            <VonVorn fach={fach} runde={{ set: set.id }} />
+          </>
         )}
         {!set.fest && umbenennen === null && (
           <>

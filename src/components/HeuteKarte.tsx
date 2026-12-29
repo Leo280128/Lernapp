@@ -4,12 +4,13 @@ import { tageBis, useZiele } from '../lib/einstellungen'
 import { datumVon, proTag, serie, useLog } from '../lib/log'
 import { useProgress } from '../lib/progress'
 import { istFaellig, jetzt } from '../lib/wiederholung'
-import { itemId, type Thema } from '../types'
+import { itemId, type Fach, type Thema } from '../types'
 import { Magnet } from './Magnet'
+import { RundenLink } from './RundenStart'
 import { knopfPrimaer } from './ui'
 
 /** Tagesübersicht ganz oben: Ziel, Serie, fällige Wiederholungen, Prüfungs-Countdown. */
-export default function HeuteKarte({ fachId, themen }: { fachId: string; themen: Thema[] }) {
+export default function HeuteKarte({ fach, themen }: { fach: Fach; themen: Thema[] }) {
   const log = useLog()
   const progress = useProgress()
   const ziele = useZiele()
@@ -56,9 +57,9 @@ export default function HeuteKarte({ fachId, themen }: { fachId: string; themen:
           </div>
           {faellig > 0 && (
             <Magnet zug={9} className="-m-4 w-[calc(100%+2rem)] p-4 sm:w-auto">
-              <Link to={`/${fachId}/lernen?nur=faellig`} className={`${knopfPrimaer} w-full`}>
+              <RundenLink fach={fach} runde={{ nur: 'faellig' }} weiter={(k, n) => `Fällige: weiter (${k}/${n})`} className={`${knopfPrimaer} w-full`}>
                 Fällige wiederholen
-              </Link>
+              </RundenLink>
             </Magnet>
           )}
         </div>
@@ -69,9 +70,9 @@ export default function HeuteKarte({ fachId, themen }: { fachId: string; themen:
           {tageBisPruefung === null ? (
             <Wert zahl="–" text="Prüfung festlegen" to="/einstellungen" />
           ) : tageBisPruefung === 0 ? (
-            <Wert zahl="Heute" text="ist die Prüfung" to={`/${fachId}/statistik`} />
+            <Wert zahl="Heute" text="ist die Prüfung" to={`/${fach.id}/statistik`} />
           ) : (
-            <Wert zahl={tageBisPruefung} text={`${tageBisPruefung === 1 ? 'Tag' : 'Tage'} bis zur Prüfung`} to={`/${fachId}/statistik`} />
+            <Wert zahl={tageBisPruefung} text={`${tageBisPruefung === 1 ? 'Tag' : 'Tage'} bis zur Prüfung`} to={`/${fach.id}/statistik`} />
           )}
         </div>
       </section>

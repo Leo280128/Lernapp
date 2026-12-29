@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { motion, MotionConfig } from 'framer-motion'
+import { RotateCcw } from 'lucide-react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Formel, Text } from '../components/Mathe'
 import { WebLinks } from '../components/Versuch'
@@ -9,6 +10,7 @@ import { SetKnopf } from '../components/SetWahl'
 import { Bild, knopfPrimaer, knopfSekundaer, NichtGefunden, Punkt, StufenKnoepfe } from '../components/ui'
 import { aktuelleAuswahl } from '../lib/auswahl'
 import { aktualisiereInhalt, findeFach, kartenItems } from '../lib/content'
+import { angefangen, beendeDurchgang, frageVonVorn, merkeDurchgang, rundenKey } from '../lib/durchgang'
 import { aendereKarte, loescheKarte } from '../lib/eigene'
 import { datumVon, proTag, logStore } from '../lib/log'
 import { zieleStore } from '../lib/einstellungen'
@@ -45,6 +47,32 @@ function baueStapel(fach: Fach, themaId: string | null, modus: Modus, setId: str
   return modus === 'alle' ? stapel : stapel.slice(0, RUNDE)
 }
 
+interface Anfang {
+  stapel: LernItem[]
+  pos: number
+  ergebnis: Record<1 | 2 | 3, number>
+}
+const NULL = { 1: 0, 2: 0, 3: 0 }
+
+/** Angefangenen Durchgang fortsetzen, sonst einen neuen beginnen. */
+function beginne(key: string, fach: Fach, themaId: string | null, modus: Modus, setId: string | null): Anfang {
+  const frisch = baueStapel(fach, themaId, modus, setId)
+  const neu = { stapel: frisch, pos: 0, ergebnis: NULL }
+  const d = angefangen(key)
+  if (!d) return neu
+  // Themen und Sets können sich inzwischen geändert haben: Entferntes fällt weg,
+  // Neues kommt hinten dazu. Die übrigen Runden behalten ihre Karten.
+  const ganz = modus === 'alle' || modus === 'set'
+  const da = new Map((ganz ? frisch : kartenItems(fach.themen)).map((i) => [itemId(i), i]))
+  const stapel = d.stapel.flatMap((id) => da.get(id) ?? [])
+  const pos = d.stapel.slice(0, d.pos).filter((id) => da.has(id)).length
+  if (ganz) {
+    const bekannt = new Set(d.stapel)
+    stapel.push(...frisch.filter((i) => !bekannt.has(itemId(i))))
+  }
+  return pos < stapel.length ? { stapel, pos, ergebnis: d.ergebnis } : neu
+}
+
 /** Safari blendet die Rückseite einer gedrehten Karte nicht zuverlässig aus, wenn
  *  Kindelemente eine eigene Ebene haben. Darum wird die verdeckte Seite zur
  *  Halbzeit der Drehung zusätzlich unsichtbar geschaltet. */
@@ -69,15 +97,17 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const zurueck = setId ? `/${fach.id}/sets/${setId}` : themaId ? `/${fach.id}/${themaId}` : `/${fach.id}`
 
   // Reihenfolge wird nur zu Beginn einer Runde festgelegt, nicht nach jeder Bewertung.
-  const [stapel, setStapel] = useState(() => baueStapel(fach, themaId, modus, setId))
-  const [pos, setPos] = useState(0)
+  const [key] = useState(() => rundenKey(fach, { thema: themaId, nur: modus === 'alle' ? null : nur, set: setId }))
+  const [anfang] = useState(() => beginne(key, fach, themaId, modus, setId))
+  const [stapel, setStapel] = useState(anfang.stapel)
+  const [pos, setPos] = useState(anfang.pos)
   // Richtung bei Vokabelkarten gilt für die ganze Runde.
   const [richtung] = useState(() => richtungStore.get())
   const [offen, setOffen] = useState(false)
   // Antwort schon gesehen? Dann ist bewerten auch möglich, wenn die Karte wieder umgedreht wurde.
   const [gesehen, setGesehen] = useState(false)
   const [bearbeiten, setBearbeiten] = useState(false)
-  const [ergebnis, setErgebnis] = useState({ 1: 0, 2: 0, 3: 0 })
+  const [ergebnis, setErgebnis] = useState(anfang.ergebnis)
 
   const item = stapel[pos]
   const karte = item?.art === 'karte' ? item.karte : undefined
@@ -125,8 +155,15 @@ function Lernrunde({ fach }: { fach: Fach }) {
     setPos(0)
     setOffen(false)
     setGesehen(false)
-    setErgebnis({ 1: 0, 2: 0, 3: 0 })
+    setErgebnis(NULL)
   }
+
+  // Nach jedem Schritt merken, damit der Durchgang auch beim Schließen der App erhalten bleibt.
+  useEffect(() => {
+    const begonnen = pos > 0 || ergebnis[1] + ergebnis[2] + ergebnis[3] > 0
+    if (begonnen && pos < stapel.length) merkeDurchgang(key, { stapel: stapel.map(itemId), pos, ergebnis })
+    else beendeDurchgang(key)
+  }, [key, stapel, pos, ergebnis])
 
   useEffect(() => {
     function taste(e: KeyboardEvent) {
@@ -202,7 +239,11 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const seite = karte.umgekehrt && istRueckwaerts(richtung, karte.id, pos) ? karte.umgekehrt : karte
 
   return (
-    <Rahmen zurueck={zurueck} fortschritt={{ pos, gesamt: stapel.length }}>
+    <Rahmen
+      zurueck={zurueck}
+      fortschritt={{ pos, gesamt: stapel.length }}
+      onVonVorn={pos > 0 && !bearbeiten ? () => frageVonVorn() && neueRunde() : undefined}
+    >
       <MotionConfig reducedMotion="user">
         <div className="flex flex-1 flex-col pb-2" style={{ perspective: '1600px' }}>
           {/* key: neue Karte = neues Element, damit sie nie sichtbar zurückdreht und die nächste Antwort verrät */}
@@ -399,10 +440,12 @@ function Fussleiste({ children }: { children: ReactNode }) {
 function Rahmen({
   zurueck,
   fortschritt,
+  onVonVorn,
   children,
 }: {
   zurueck: string
   fortschritt?: { pos: number; gesamt: number }
+  onVonVorn?: () => void
   children: ReactNode
 }) {
   return (
@@ -424,6 +467,17 @@ function Rahmen({
             <span className="text-xs text-muted tabular-nums">
               {fortschritt.pos + 1} / {fortschritt.gesamt}
             </span>
+            {onVonVorn && (
+              <button
+                type="button"
+                onClick={onVonVorn}
+                aria-label="Von vorn beginnen"
+                title="Von vorn beginnen"
+                className="-mx-2 p-2 text-muted hover:text-ink"
+              >
+                <RotateCcw className="size-4" />
+              </button>
+            )}
           </>
         )}
       </div>

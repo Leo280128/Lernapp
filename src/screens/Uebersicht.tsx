@@ -6,6 +6,7 @@ import HeuteKarte from '../components/HeuteKarte'
 import { Magnet } from '../components/Magnet'
 import { FachTitel } from '../components/Navigation'
 import { Karte3D, Karte3DEintrag, Karte3DRaster } from '../components/Karte3D'
+import { RundenLink, RundenStand, VonVorn } from '../components/RundenStart'
 import { Balken, knopfPrimaer, knopfSekundaer, Legende, NichtGefunden, Seite } from '../components/ui'
 import { umschalten, useAuswahl } from '../lib/auswahl'
 import { checklisteVon } from '../lib/checkliste'
@@ -137,7 +138,7 @@ export default function Uebersicht() {
           <FachTitel id={fach.id} titel={fach.titel} />
         </header>
 
-        <HeuteKarte fachId={fach.id} themen={auswahl} />
+        <HeuteKarte fach={fach} themen={auswahl} />
 
         <Magnet zug={5}>
           <section className="rounded-2xl border border-line bg-surface p-5 sm:p-6">
@@ -149,12 +150,18 @@ export default function Uebersicht() {
                     ? 'Kein Thema ausgewählt'
                     : `${alleAbi ? 'Alle Abi-Themen' : `${auswahl.length} ${auswahl.length === 1 ? 'Thema' : 'Themen'}`} gemischt, Lücken zuerst`}
                 </p>
+                {anzahlKarten > 0 && (
+                  <p className="flex items-center gap-3 text-sm text-muted tabular-nums">
+                    <RundenStand fach={fach} runde={{}} />
+                    <VonVorn fach={fach} runde={{}} className="py-1.5 underline hover:text-ink" />
+                  </p>
+                )}
               </div>
               {anzahlKarten > 0 ? (
                 <Magnet zug={9} className="-m-4 shrink-0 p-4">
-                  <Link to={`/${fach.id}/lernen`} className={`${knopfPrimaer} min-w-22 sm:min-w-28`}>
+                  <RundenLink fach={fach} runde={{}} weiter={() => 'Weiter'} className={`${knopfPrimaer} min-w-22 sm:min-w-28`}>
                     Start
-                  </Link>
+                  </RundenLink>
                 </Magnet>
               ) : (
                 <span className={`${knopfPrimaer} pointer-events-none min-w-22 shrink-0 sm:min-w-28 opacity-40`} aria-disabled="true">
