@@ -1,0 +1,54 @@
+{
+  "id": "en2-witness",
+  "titel": "The Witness for the Prosecution",
+  "bereich": "Detective stories",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "The Witness for the Prosecution (Agatha Christie, 1925)"
+    },
+    {
+      "art": "text",
+      "text": "Plot: Leonard Vole is charged with the murder of rich old Emily French, who left him her money. His solicitor Mr Mayherne believes in his innocence. Romaine, supposedly his devoted wife, says she hates him and testifies against him (they are not legally married, her husband is in a madhouse). An old woman sells Mayherne love letters from Romaine to a certain Max, who never existed. They prove that she lied. Vole is acquitted."
+    },
+    {
+      "art": "text",
+      "text": "Twist: Romaine, a former actress, played the old woman herself. A loving wife would not have been believed, so she let herself be exposed as a liar. And she knew that Vole was guilty."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Mayherne's mistakes: trusts his feelings, does not check the old woman, plays down the maid's statement that Vole knew about the will, never asks why Romaine hates Vole, ignores that she is an actress",
+        "Clue: Romaine's habit of clenching her right hand",
+        "Narrator: third person limited to Mayherne → the reader is fooled together with him",
+        "Themes: justice vs. law, manipulation, blind love, prejudice (against a foreign, \"immoral\" woman)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Breaks the rules of the genre: justice does not win."
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-witness-k01",
+      "frage": "The Witness for the Prosecution: what is the twist?",
+      "antwort": "Romaine played the old woman herself and let herself be exposed as a liar – although she knew Vole was guilty.",
+      "quelle": "Lernzettel Englisch Abi, The Witness for the Prosecution"
+    },
+    {
+      "id": "en2-witness-k02",
+      "frage": "What are Mayherne's mistakes?",
+      "antwort": "He trusts his feelings, does not check the old woman, plays down the maid's statement, never asks why Romaine hates Vole, ignores that she is an actress.",
+      "quelle": "Lernzettel Englisch Abi, The Witness for the Prosecution"
+    },
+    {
+      "id": "en2-witness-k03",
+      "frage": "The Witness for the Prosecution: How does the story break the rules of the genre?",
+      "antwort": "Justice does not win: the murderer goes free.",
+      "quelle": "Lernzettel Englisch Abi, The Witness for the Prosecution"
+    }
+  ],
+  "aufgaben": []
+}

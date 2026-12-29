@@ -1,0 +1,101 @@
+{
+  "id": "en2-elephant",
+  "titel": "Shooting an Elephant",
+  "bereich": "Colonial & postcolonial stories",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Shooting an Elephant (George Orwell)"
+    },
+    {
+      "art": "text",
+      "text": "Text type: autobiographical essay / story, 1936. Setting: Moulmein, Lower Burma, 1920s"
+    },
+    {
+      "art": "text",
+      "text": "Narrator: first person, an older and wiser \"I\" looks back at himself as a young police officer → honest, self-critical, ironic"
+    },
+    {
+      "art": "h3",
+      "text": "Plot"
+    },
+    {
+      "art": "bild",
+      "bild": "en-lernzettel/elephant-plot.png",
+      "text": "Plot of “Shooting an Elephant”: from the call to the slow death of the elephant"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Afterwards opinions are divided. Legally he was right because the elephant had killed a man",
+        "He is \"very glad\" that the coolie was killed because it puts him legally in the right (p. 77/23)",
+        "He admits the real reason: \"solely to avoid looking a fool\" (p. 77/26)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "The narrator's dilemma"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Against the Empire: calls imperialism \"an evil thing\" (p. 69/18), sees \"the dirty work of Empire\"",
+        "Against the people: hates the \"evil-spirited little beasts\" (p. 70/10) who mock him, wants to attack a Buddhist priest",
+        "Against his conscience: \"I had no intention of shooting the elephant\" (p. 72/29)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Themes and quotes"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Power is an illusion: armed white man in front of an unarmed crowd, but only \"an absurd puppet\" (p. 74/6). He sees \"the futility of the white man's dominion in the East\" (p. 74/3)",
+        "Reversed roles (class): the natives do have power over the colonizer, they make him shoot",
+        "Tyranny harms the tyrant: \"it is his own freedom that he destroys\" (p. 74/8)",
+        "Role and mask: \"He wears a mask, and his face grows to fit it.\" (p. 74/12)",
+        "Fear of ridicule: life in the East is \"one long struggle not to be laughed at\" (p. 74/20)",
+        "Racism: for some Europeans an elephant is worth more than a coolie (p. 77/22)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Symbol: the elephant can stand for the Empire (powerful, dying slowly) or for the colonized (innocent victim of a power game). (+)"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-elephant-k01",
+      "frage": "Shooting an Elephant: setting and narrator",
+      "antwort": "Moulmein, Lower Burma, 1920s; first person, an older \"I\" looks back at himself as a young police officer.",
+      "quelle": "Lernzettel Englisch Abi, Shooting an Elephant"
+    },
+    {
+      "id": "en2-elephant-k02",
+      "frage": "Why does the narrator really shoot the elephant? Quote.",
+      "antwort": "\"solely to avoid looking a fool\" (p. 77/26)",
+      "quelle": "Lernzettel Englisch Abi, Shooting an Elephant"
+    },
+    {
+      "id": "en2-elephant-k03",
+      "frage": "Shooting an Elephant – The narrator's threefold dilemma",
+      "antwort": "Against the Empire, against the people who mock him, against his own conscience.",
+      "quelle": "Lernzettel Englisch Abi, Shooting an Elephant"
+    },
+    {
+      "id": "en2-elephant-k04",
+      "frage": "Shooting an Elephant – \"He wears a mask, and his face grows to fit it.\" – meaning?",
+      "antwort": "Role and mask: the colonizer has to play the role the crowd expects.",
+      "quelle": "Lernzettel Englisch Abi, Shooting an Elephant"
+    },
+    {
+      "id": "en2-elephant-k05",
+      "frage": "What can the elephant symbolize? (+)",
+      "antwort": "The Empire (powerful, dying slowly) or the colonized (innocent victim).",
+      "quelle": "Lernzettel Englisch Abi, Shooting an Elephant"
+    }
+  ],
+  "aufgaben": []
+}

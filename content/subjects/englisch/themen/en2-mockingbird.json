@@ -1,0 +1,198 @@
+{
+  "id": "en2-mockingbird",
+  "titel": "To Kill a Mockingbird",
+  "bereich": "USA",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "To Kill a Mockingbird"
+    },
+    {
+      "art": "text",
+      "text": "Harper Lee, 1960. Set in Maycomb, Alabama, in the 1930s (Great Depression, segregation). Narrator: Scout Finch looks back on her childhood. (+)"
+    },
+    {
+      "art": "h2",
+      "text": "Plot"
+    },
+    {
+      "art": "text",
+      "text": "Scout, her brother Jem and their friend Dill are fascinated by the mysterious neighbour Boo Radley. (+)"
+    },
+    {
+      "art": "text",
+      "text": "Their father Atticus, a lawyer, defends Tom Robinson, a Black man falsely accused of raping the white Mayella Ewell. (+)"
+    },
+    {
+      "art": "text",
+      "text": "Although his innocence is obvious, the all-white jury finds him guilty. Tom is shot while trying to escape from prison. (+)"
+    },
+    {
+      "art": "text",
+      "text": "Mayella's father Bob Ewell attacks the children in revenge. Boo saves them, Ewell dies. (+)"
+    },
+    {
+      "art": "h2",
+      "text": "Boo Radley: rumour and reality"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "The \"phantom\"",
+        "The real Boo"
+      ],
+      "zeilen": [
+        [
+          "\"malevolent phantom\", peeps into windows",
+          "has been locked up in the house for years"
+        ],
+        [
+          "eats raw squirrels, bloodstained hands, scar",
+          "leaves presents in the tree, carves soap figures"
+        ],
+        [
+          "blamed for every small crime",
+          "puts a blanket around Scout, mends Jem's trousers"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Theme: prejudice turns people into outsiders. The children move from fear and fascination to empathy."
+    },
+    {
+      "art": "text",
+      "text": "Why people spread rumours: ignorance, entertainment, attention, wish to harm, filling gaps in knowledge"
+    },
+    {
+      "art": "h2",
+      "text": "The Black community (ch. 12)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Calpurnia: bridge between the Black and the white world",
+        "Lula: hostile to the white children, class term: \"reverse racism\", distrust of white people",
+        "Reverend Sykes: inclusive, respected, makes the congregation collect money for Tom's family"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "The lynch mob (ch. 15)"
+    },
+    {
+      "art": "text",
+      "text": "Scene: Atticus guards Tom at the jail when a group of men arrives."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Escalation: \"He in there, Mr. Finch?\" → \"Get aside from the door\"",
+        "De-escalation: Scout greets one man personally: \"Hey, Mr. Cunningham\""
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Innocence: her friendliness turns the mob back into individuals who feel shame."
+    },
+    {
+      "art": "h2",
+      "text": "Atticus' final speech"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Introduction: appeals to the jury's sense of justice and says the case is simple → attention",
+        "Main argument: surprise: Tom is not guilty, but someone in the room is. No evidence. The attacker was left-handed, Tom is not. Mayella kissed Tom and accuses him to cover it up. The Ewells were only believed because of prejudice",
+        "Conclusion: people are different, but in court all must be equal → it is the jury's duty to be unbiased"
+      ]
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Device",
+        "Effect"
+      ],
+      "zeilen": [
+        [
+          "simile \"as simple as black and white\"",
+          "guilt is easy to see, and an allusion: it is only a case because of racism"
+        ],
+        [
+          "inversion / repetition \"the truth is this\"",
+          "focus on \"truth\""
+        ],
+        [
+          "sentences starting with \"She\"",
+          "shifts attention from Tom to Mayella's role"
+        ],
+        [
+          "rhetorical questions",
+          "make listeners think for themselves"
+        ],
+        [
+          "antitheses (Einstein vs. a stupid person, Supreme Court vs. Maycomb County court)",
+          "every person in every court must be treated equally"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Themes"
+    },
+    {
+      "art": "text",
+      "text": "Racism and (in)justice, empathy, courage, growing up and loss of innocence, being an outsider, family"
+    },
+    {
+      "art": "text",
+      "text": "Title: mockingbirds only sing and harm nobody, so killing one is a sin → symbol for Tom and Boo. (+)"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-mockingbird-k01",
+      "frage": "To Kill a Mockingbird: author, setting, narrator (+)",
+      "antwort": "Harper Lee, 1960; Maycomb, Alabama, in the 1930s; Scout Finch looks back on her childhood.",
+      "quelle": "Lernzettel Englisch Abi, To Kill a Mockingbird"
+    },
+    {
+      "id": "en2-mockingbird-k02",
+      "frage": "Why is Tom Robinson on trial, and what happens to him? (+)",
+      "antwort": "He is falsely accused of raping Mayella Ewell. The all-white jury finds him guilty; he is shot while trying to escape.",
+      "quelle": "Lernzettel Englisch Abi, To Kill a Mockingbird"
+    },
+    {
+      "id": "en2-mockingbird-k03",
+      "frage": "Boo Radley: rumour vs. reality",
+      "antwort": "Rumour: \"malevolent phantom\", eats raw squirrels, blamed for crimes\nReality: locked up for years, leaves presents, puts a blanket around Scout",
+      "quelle": "Lernzettel Englisch Abi, To Kill a Mockingbird"
+    },
+    {
+      "id": "en2-mockingbird-k04",
+      "frage": "How does Scout stop the lynch mob?",
+      "antwort": "She greets one man personally (\"Hey, Mr. Cunningham\"): the mob turns back into individuals who feel shame.",
+      "quelle": "Lernzettel Englisch Abi, To Kill a Mockingbird"
+    },
+    {
+      "id": "en2-mockingbird-k05",
+      "frage": "Atticus' final speech: main argument",
+      "antwort": "Tom is not guilty, but someone in the room is. No evidence; the attacker was left-handed; Mayella accuses Tom to cover up that she kissed him.",
+      "quelle": "Lernzettel Englisch Abi, To Kill a Mockingbird"
+    },
+    {
+      "id": "en2-mockingbird-k06",
+      "frage": "Calpurnia, Lula, Reverend Sykes",
+      "antwort": "Calpurnia: bridge between the Black and the white world\nLula: hostile to the white children\nReverend Sykes: inclusive, respected",
+      "quelle": "Lernzettel Englisch Abi, To Kill a Mockingbird"
+    },
+    {
+      "id": "en2-mockingbird-k07",
+      "frage": "What does the title \"To Kill a Mockingbird\" mean? (+)",
+      "antwort": "Mockingbirds only sing and harm nobody, so killing one is a sin → symbol for Tom and Boo.",
+      "quelle": "Lernzettel Englisch Abi, To Kill a Mockingbird"
+    }
+  ],
+  "aufgaben": []
+}

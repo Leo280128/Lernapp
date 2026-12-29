@@ -1,0 +1,271 @@
+{
+  "id": "en2-empire",
+  "titel": "Empire and identity",
+  "bereich": "United Kingdom",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "United Kingdom: Empire and identity"
+    },
+    {
+      "art": "text",
+      "text": "Central thread: sea trade and slavery → Empire → independence of the colonies → migration to Britain → questions of identity, unity and Britain's global role today"
+    },
+    {
+      "art": "h2",
+      "text": "The British Empire"
+    },
+    {
+      "art": "h3",
+      "text": "Timeline"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Year",
+        "Event"
+      ],
+      "zeilen": [
+        [
+          "1583",
+          "Elizabeth I authorizes attempts to found colonies in North America: start of the \"First\" Empire. Settlers claim more and more land → in the following centuries most Indigenous Americans are killed, the rest are forced into reservations/displaced"
+        ],
+        [
+          "1600",
+          "East India Company founded: spices, tea. Later controls much of India"
+        ],
+        [
+          "1607",
+          "Jamestown: first North American colony (Virginia Company)"
+        ],
+        [
+          "17th to 19th c.",
+          "Transatlantic slave trade, profits help to fund expansion"
+        ],
+        [
+          "1775 to 1783",
+          "American War of Independence: Britain loses its biggest colony and turns to Asia, Africa and the Pacific (\"Second\" Empire)"
+        ],
+        [
+          "1788",
+          "First convicts arrive in Australia: violence, disease and eviction for Indigenous Australians"
+        ],
+        [
+          "1807",
+          "Parliament abolishes the slave trade, illegal trade continues"
+        ],
+        [
+          "1815 to 1914",
+          "\"Imperial century\": about 26 million km² and 400 million people added"
+        ],
+        [
+          "1858",
+          "After the Indian Mutiny, India comes under direct British rule (the Raj, headed by a viceroy)"
+        ],
+        [
+          "1876",
+          "Queen Victoria becomes Empress of India, the \"jewel in the crown\""
+        ],
+        [
+          "around 1920",
+          "Peak: about 25 % of the world's population, over a quarter of the land"
+        ],
+        [
+          "1947",
+          "India becomes independent and is partitioned, most colonies follow within two decades"
+        ],
+        [
+          "1997",
+          "Hong Kong is returned to China"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Triangular trade"
+    },
+    {
+      "art": "bild",
+      "bild": "en-lernzettel/dreieckshandel.png",
+      "text": "Triangular trade: Britain → West Africa (manufactured goods) → Americas (enslaved people) → Britain (raw materials)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Economic effect: profit at every stage, cheap raw materials for industry, growing ports (London, Liverpool, Bristol, Glasgow)",
+        "Human cost: many enslaved people died of disease and maltreatment on the middle passage"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Reasons for building an empire"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Economic: raw materials for the Industrial Revolution, markets, protection of trade routes",
+        "Political: power and rivalry with France, Spain and Holland",
+        "Ideological: \"moral obligation\" to govern and \"civilize\" others → Kipling's \"white man's burden\""
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Consequences for indigenous peoples"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Loss of land, reservations, violence, disease, slavery",
+        "Colonies were run for the profit of the mother country, local rulers stayed only if they were loyal",
+        "Influence also went the other way: curry, Indian designs, polo, snooker"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Rudyard Kipling: The White Man's Burden"
+    },
+    {
+      "art": "text",
+      "text": "Poem from 1899, addressed to the USA when it took over the Philippines. (+)"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Self-image of the colonizers",
+        "How the colonized are perceived"
+      ],
+      "zeilen": [
+        [
+          "only the best should go, must be patient",
+          "\"half devil and half child\""
+        ],
+        [
+          "unselfish help, a sacrifice (\"exile\", \"harness\")",
+          "ungrateful, do not appreciate what they get"
+        ],
+        [
+          "fight \"famine\" and \"sickness\"",
+          "\"sullen\", wild, childish, ignorant"
+        ],
+        [
+          "God is on their side",
+          "\"captives\" who even love their captivity"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Imperial rule appears as duty and service, not as exploitation. Violence is a necessary evil."
+    },
+    {
+      "art": "text",
+      "text": "Contrast with Orwell: he calls it \"the dirty work of Empire\" and a \"tyranny\" that harms both sides. But he also uses racist language (\"evil-spirited little beasts\")."
+    },
+    {
+      "art": "h2",
+      "text": "Postcolonial literature"
+    },
+    {
+      "art": "text",
+      "text": "Definition: literature that comes from or deals with Britain's former colonies (Caribbean, Africa, India). It responds to colonialism and its past and present effects."
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Themes: independence, migration, identity, otherness, belonging",
+        "Class list: attached to or detached from a culture, (over-)assimilation, heritage, reversed roles, internal conflict, moral obligation, tradition vs. modernity",
+        "Features: legacy of colonialism, the authors' own cultural heritage, cultures that meet, clash or dominate each other",
+        "Key questions: Who has power over whom? Who feels superior? Which expectations do characters face, and do they fulfil them?"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Second-generation immigrants"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Between two cultures: different norms at home and at friends' houses, feeling stuck in the middle",
+        "Looking different → others question whether you belong",
+        "Religion can offer belonging to a large group instead of being a minority",
+        "Parentification: children take over adult roles, e.g. dealing with authorities for their parents → psychological effects"
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-empire-k01",
+      "frage": "When did the \"First\" Empire start?",
+      "antwort": "1583: Elizabeth I authorizes attempts to found colonies in North America.",
+      "quelle": "Lernzettel Englisch Abi, Empire and identity"
+    },
+    {
+      "id": "en2-empire-k02",
+      "frage": "What happened in 1600 and 1607?",
+      "antwort": "1600: East India Company founded\n1607: Jamestown, the first North American colony",
+      "quelle": "Lernzettel Englisch Abi, Empire and identity"
+    },
+    {
+      "id": "en2-empire-k03",
+      "frage": "Why did Britain turn to Asia, Africa and the Pacific after 1783?",
+      "antwort": "It lost its biggest colony in the American War of Independence (1775 to 1783): start of the \"Second\" Empire.",
+      "quelle": "Lernzettel Englisch Abi, Empire and identity"
+    },
+    {
+      "id": "en2-empire-k04",
+      "frage": "What happened in 1807, 1858 and 1876?",
+      "antwort": "1807: Parliament abolishes the slave trade\n1858: India comes under direct British rule (the Raj)\n1876: Queen Victoria becomes Empress of India",
+      "quelle": "Lernzettel Englisch Abi, Empire and identity"
+    },
+    {
+      "id": "en2-empire-k05",
+      "frage": "When was the Empire at its peak, and how big was it?",
+      "antwort": "Around 1920: about 25 % of the world's population, over a quarter of the land.",
+      "quelle": "Lernzettel Englisch Abi, Empire and identity"
+    },
+    {
+      "id": "en2-empire-k06",
+      "frage": "What happened in 1947 and 1997?",
+      "antwort": "1947: India becomes independent and is partitioned\n1997: Hong Kong is returned to China",
+      "quelle": "Lernzettel Englisch Abi, Empire and identity"
+    },
+    {
+      "id": "en2-empire-k07",
+      "frage": "Explain the triangular trade.",
+      "antwort": "Britain → West Africa: manufactured goods (cloth, gunpowder, iron)\nWest Africa → Americas and West Indies: enslaved people (\"middle passage\")\nAmericas → Britain: sugar, cotton, tobacco, raw materials",
+      "quelle": "Lernzettel Englisch Abi, Empire and identity"
+    },
+    {
+      "id": "en2-empire-k08",
+      "frage": "Three kinds of reasons for building the Empire",
+      "antwort": "Economic: raw materials, markets, protection of trade routes\nPolitical: power and rivalry with France, Spain and Holland\nIdeological: \"moral obligation\" to govern and \"civilize\" others",
+      "quelle": "Lernzettel Englisch Abi, Empire and identity"
+    },
+    {
+      "id": "en2-empire-k09",
+      "frage": "Kipling, \"The White Man's Burden\": how does imperial rule appear?",
+      "antwort": "As duty and service, not as exploitation. The colonized are seen as \"half devil and half child\", ungrateful and ignorant.",
+      "quelle": "Lernzettel Englisch Abi, Empire and identity"
+    },
+    {
+      "id": "en2-empire-k10",
+      "frage": "Define postcolonial literature.",
+      "antwort": "Literature that comes from or deals with Britain's former colonies. It responds to colonialism and its past and present effects.",
+      "quelle": "Lernzettel Englisch Abi, Empire and identity"
+    },
+    {
+      "id": "en2-empire-k11",
+      "frage": "Which key questions help with postcolonial texts?",
+      "antwort": "Who has power over whom? Who feels superior? Which expectations do characters face, and do they fulfil them?",
+      "quelle": "Lernzettel Englisch Abi, Empire and identity"
+    },
+    {
+      "id": "en2-empire-k12",
+      "frage": "What is parentification?",
+      "antwort": "Children take over adult roles, e.g. dealing with authorities for their parents → psychological effects.",
+      "quelle": "Lernzettel Englisch Abi, Empire and identity"
+    }
+  ],
+  "aufgaben": []
+}

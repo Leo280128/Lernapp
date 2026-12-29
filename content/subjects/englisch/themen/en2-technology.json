@@ -1,0 +1,106 @@
+{
+  "id": "en2-technology",
+  "titel": "Technological progress",
+  "bereich": "Society, Science & Media",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Supplement: Technological progress"
+    },
+    {
+      "art": "text",
+      "text": "SUPPLEMENT (+): This page is not from your course folder."
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Field",
+        "Opportunities (utopia)",
+        "Risks (dystopia)"
+      ],
+      "zeilen": [
+        [
+          "Artificial intelligence",
+          "better diagnoses, help with learning, less routine work",
+          "job losses, deepfakes, bias, less independent thinking"
+        ],
+        [
+          "Social media",
+          "contact, quick information, a voice for minorities",
+          "addiction, disinformation, cyberbullying"
+        ],
+        [
+          "Surveillance technology",
+          "security, finding criminals",
+          "loss of privacy, abuse by states"
+        ],
+        [
+          "Genetic engineering",
+          "cures for diseases, better crops",
+          "\"designer babies\", unequal access, unknown effects"
+        ],
+        [
+          "Robots, self-driving cars",
+          "safety, support in care",
+          "responsibility for accidents, loneliness"
+        ],
+        [
+          "Green technology",
+          "fights climate change",
+          "costs, need for rare raw materials"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Current examples"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "EU AI Act: practices such as social scoring have been banned since February 2025. Rules for high-risk systems were postponed to December 2027",
+        "Social media age limit: Australia has banned accounts for under-16s since December 2025. The UK plans the same from 26 May 2027",
+        "First results from Australia: three months after the start, about 8 in 10 under-16s still used the platforms → bans are hard to enforce"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Arguments you can always use"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Technology itself is neutral, its use decides → need for laws and education",
+        "Who profits, who pays the price?",
+        "Convenience vs. freedom, security vs. privacy",
+        "Progress is faster than laws and ethics"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Link: 1984 warns of technology as a tool of power. The Speckled Band and A Scandal in Bohemia show detection without any technology."
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-technology-k01",
+      "frage": "Opportunities and risks of artificial intelligence (+)",
+      "antwort": "Opportunities: better diagnoses, help with learning\nRisks: job losses, deepfakes, bias, less independent thinking",
+      "quelle": "Lernzettel Englisch Abi, Technological progress"
+    },
+    {
+      "id": "en2-technology-k02",
+      "frage": "Social media age limit: what is the current state? (+)",
+      "antwort": "Australia has banned accounts for under-16s since December 2025; the UK plans the same from 26 May 2027.\n\nAs of 29 December 2026.",
+      "quelle": "Lernzettel Englisch Abi, Technological progress"
+    },
+    {
+      "id": "en2-technology-k03",
+      "frage": "Arguments you can always use on technology (+)",
+      "antwort": "Technology is neutral, its use decides; who profits, who pays?; convenience vs. freedom; progress is faster than laws.",
+      "quelle": "Lernzettel Englisch Abi, Technological progress"
+    }
+  ],
+  "aufgaben": []
+}

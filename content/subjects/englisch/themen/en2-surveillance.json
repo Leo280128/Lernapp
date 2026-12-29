@@ -1,0 +1,122 @@
+{
+  "id": "en2-surveillance",
+  "titel": "Surveillance today",
+  "bereich": "Society, Science & Media",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Surveillance today"
+    },
+    {
+      "art": "h3",
+      "text": "Glenn Greenwald: Why privacy matters (TED talk 2014)"
+    },
+    {
+      "art": "text",
+      "text": "The worksheet in your folder is empty, so the answers come from the transcript."
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Aspect",
+        "Key idea"
+      ],
+      "zeilen": [
+        [
+          "\"Nothing to hide\"",
+          "Wrong idea that only bad people need privacy. Nobody accepts his offer to send him all their passwords (+)"
+        ],
+        [
+          "Human need",
+          "We all need a place without the judgment of others (+)"
+        ],
+        [
+          "Changed behaviour",
+          "People who feel watched act more conformist (+)"
+        ],
+        [
+          "Panopticon (Bentham)",
+          "Prison tower: inmates never know if they are being watched, so they always obey (+)"
+        ],
+        [
+          "Prison in the mind",
+          "Foucault: control works without open force. 1984: people could be watched at any moment (+)"
+        ],
+        [
+          "Conformity vs. dissent",
+          "Creativity and protest need privacy (+)"
+        ],
+        [
+          "\"Bad behaviour\"",
+          "Those in power define it, often as everything that challenges them (+)"
+        ],
+        [
+          "Democracy",
+          "A free society is measured by how it treats dissidents, not obedient citizens (+)"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Big data"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Private companies track the movements of millions of people, with little regulation",
+        "We agree \"app by app\" and carry \"spies\" in our pockets. Orwell's Big Brother becomes many \"Tiny Brothers\"",
+        "Dangers: stalking, blackmail, foreign powers, manipulation in election campaigns. Linking anonymous data to names is \"child's play\"",
+        "Language of the class text: metaphors (\"spies\", \"data sponges\"), allusion (\"Tiny Brothers\"), large numbers, negative words (\"invasion\")"
+      ]
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "1984",
+        "Today"
+      ],
+      "zeilen": [
+        [
+          "the state watches",
+          "mostly companies watch, states can get access"
+        ],
+        [
+          "force and fear",
+          "convenience and voluntary consent"
+        ],
+        [
+          "one official truth",
+          "many versions, fake news, filter bubbles"
+        ]
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-surveillance-k01",
+      "frage": "Greenwald: what is wrong with \"nothing to hide\"? (+)",
+      "antwort": "The idea that only bad people need privacy is wrong: nobody accepts his offer to send him all their passwords.",
+      "quelle": "Lernzettel Englisch Abi, Surveillance today"
+    },
+    {
+      "id": "en2-surveillance-k02",
+      "frage": "What is the Panopticon? (+)",
+      "antwort": "Bentham's prison tower: inmates never know if they are watched, so they always obey.",
+      "quelle": "Lernzettel Englisch Abi, Surveillance today"
+    },
+    {
+      "id": "en2-surveillance-k03",
+      "frage": "Big Brother vs. \"Tiny Brothers\"",
+      "antwort": "Today it is mostly private companies that track us; we agree \"app by app\".",
+      "quelle": "Lernzettel Englisch Abi, Surveillance today"
+    },
+    {
+      "id": "en2-surveillance-k04",
+      "frage": "1984 vs. today: three differences",
+      "antwort": "state watches ↔ mostly companies\nforce and fear ↔ convenience and consent\none official truth ↔ fake news and filter bubbles",
+      "quelle": "Lernzettel Englisch Abi, Surveillance today"
+    }
+  ],
+  "aufgaben": []
+}

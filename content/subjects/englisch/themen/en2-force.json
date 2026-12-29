@@ -1,0 +1,116 @@
+{
+  "id": "en2-force",
+  "titel": "The Force of Circumstance",
+  "bereich": "Colonial & postcolonial stories",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Colonial and postcolonial stories"
+    },
+    {
+      "art": "text",
+      "text": "Colonial: Force of Circumstance, Shooting an Elephant. Postcolonial: the other three"
+    },
+    {
+      "art": "h2",
+      "text": "The Force of Circumstance (W. Somerset Maugham)"
+    },
+    {
+      "art": "text",
+      "text": "First published in the 1920s, when the Empire was at its peak. (+)"
+    },
+    {
+      "art": "text",
+      "text": "Setting: lonely outstation in Sembulu, a tropical colony (Malay village = kampong, river, jungle)"
+    },
+    {
+      "art": "text",
+      "text": "Narrator: third person, mostly limited to Doris, later also Guy (e.g. p. 57, 65 and 66)"
+    },
+    {
+      "art": "h3",
+      "text": "Plot"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Doris has followed her husband Guy to the colony after a quick holiday romance. She is happy there",
+        "A Malay woman with a child keeps appearing. Guy plays it down",
+        "After a scene at the bungalow he confesses: he lived with her for ten years and has three children with her (p. 51 to 56)",
+        "Doris stays calm, but makes Guy sleep in his dressing-room, locks her door and asks for six months (p. 56 to 59)",
+        "She cannot overcome her disgust and goes home for good (p. 61 to 64)",
+        "Guy puts on a native jacket and sarong again, as before his marriage. His elder son comes to the door (p. 65)",
+        "Ending: the mother has sent the boy to ask if Guy wants anything. Guy gives up and lets her move back in the same night, with tears on his face (p. 66)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Characters"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Guy: 29, \"ugly, little fat man\" (p. 39/22) with charm, jolly, boyish. Born into colonial service, loves the country. Lonely, a coward about the truth, no feeling for his children",
+        "Doris: only child, secretary to an MP, kind and lively. Fair (defends the Malay woman against the servants), but physically disgusted",
+        "The Malay woman: no name and hardly a voice. About 15 when she was brought to Guy, paid off before his marriage. Blackmails Guy, who pays her a lot of money (p. 55)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Themes and quotes"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Force of circumstance: loneliness, custom: \"Five men out of six do it.\" (p. 55/15)",
+        "Exploitation: he only wanted \"to have somebody about the bungalow\" (p. 54), \"I wasn't in love with her\" (p. 54/12). Then he was determined to marry a white woman (p. 55)",
+        "\"Half-caste\" children: Guy calls them a common thing and says the fathers provide for them, but hides that two of the boys are his (p. 42 to 43)",
+        "Racism: Guy could have loved the child more if it had been white (p. 56). Doris: \"It's a physical thing\" (p. 62/12)",
+        "Resignation, circular structure: \"He surrendered.\" (p. 66/8) Guy returns to his old life out of loneliness, not love. \"Tonight.\" (p. 66/14): Doris is replaced at once",
+        "Secrecy destroys trust: she had no chance to decide for herself"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Are they racist? Guy treats the woman as an object. Doris feels sorry for her, but the \"thin black arms\" fill her with nausea."
+    },
+    {
+      "art": "text",
+      "text": "Message: colonialism damages everybody: the native woman, the children, Doris and Guy."
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-force-k01",
+      "frage": "The Force of Circumstance: what does Guy confess?",
+      "antwort": "He lived with a Malay woman for ten years and has three children with her.",
+      "quelle": "Lernzettel Englisch Abi, The Force of Circumstance"
+    },
+    {
+      "id": "en2-force-k02",
+      "frage": "The Force of Circumstance: How does the story end?",
+      "antwort": "Doris goes home for good; Guy gives up and lets the Malay woman move back in the same night.",
+      "quelle": "Lernzettel Englisch Abi, The Force of Circumstance"
+    },
+    {
+      "id": "en2-force-k03",
+      "frage": "How is the Malay woman presented?",
+      "antwort": "No name and hardly a voice; about 15 when brought to Guy, paid off before his marriage.",
+      "quelle": "Lernzettel Englisch Abi, The Force of Circumstance"
+    },
+    {
+      "id": "en2-force-k04",
+      "frage": "The Force of Circumstance – \"He surrendered.\" – what does it show?",
+      "antwort": "Resignation and circular structure: Guy returns to his old life out of loneliness, not love.",
+      "quelle": "Lernzettel Englisch Abi, The Force of Circumstance"
+    },
+    {
+      "id": "en2-force-k05",
+      "frage": "The Force of Circumstance: What is the message of the story?",
+      "antwort": "Colonialism damages everybody: the native woman, the children, Doris and Guy.",
+      "quelle": "Lernzettel Englisch Abi, The Force of Circumstance"
+    }
+  ],
+  "aufgaben": []
+}

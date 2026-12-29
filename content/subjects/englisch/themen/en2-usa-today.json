@@ -1,0 +1,150 @@
+{
+  "id": "en2-usa-today",
+  "titel": "Current issues",
+  "bereich": "USA",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Supplement: Current issues in the USA"
+    },
+    {
+      "art": "text",
+      "text": "SUPPLEMENT (+): Not from your course folder, except for the first table. As of 29 December 2026. Check the news before the exam."
+    },
+    {
+      "art": "h3",
+      "text": "Linking Civil Rights and today (from your folder)"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Topic today",
+        "Connection",
+        "Guiding question"
+      ],
+      "zeilen": [
+        [
+          "Extremism",
+          "resistance to oppression",
+          "What does the movement teach us about defending democracy?"
+        ],
+        [
+          "Hollywood",
+          "stereotypes, activism through film",
+          "How has the portrayal of race changed?"
+        ],
+        [
+          "Sports and protest",
+          "Black Power salute 1968, Colin Kaepernick",
+          "How do athletes use their platform?"
+        ],
+        [
+          "Abortion rights",
+          "women's rights as human rights",
+          "How are they part of wider struggles?"
+        ],
+        [
+          "Immigration",
+          "inclusion vs. exclusion",
+          "Which parallels exist to the 1960s?"
+        ],
+        [
+          "Rap",
+          "protest songs",
+          "How has music been a weapon for justice?"
+        ],
+        [
+          "Drug crisis",
+          "race and class in drug policy",
+          "How do drug laws reflect inequality?"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Immigration and identity"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Enforcement: ICE reports a record of more than 483,000 deportations in 2026 (to mid-December)",
+        "Supporters: law and order, border control. Critics: families torn apart, fear, violence during operations",
+        "Birthright citizenship: in Trump v. Barbara (30 June 2026) the Supreme Court rejected the President's order. Children born in the US are citizens, even if their parents are there illegally or temporarily",
+        "\"Dreamers\": people brought to the US illegally as children. About 500,000 are protected by DACA, whose future is still being fought over in court"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Race and equality"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Black Lives Matter: since 2013, worldwide protests after the killing of George Floyd (2020)",
+        "Affirmative action: Supreme Court ended race-based university admissions in 2023",
+        "Voting rights: Louisiana v. Callais (29 April 2026) narrowed the Voting Rights Act of 1965"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Debate: Is equality best reached by ignoring race or by correcting historical disadvantages?"
+    },
+    {
+      "art": "h3",
+      "text": "Political division"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Democrats vs. Republicans, urban vs. rural, different media worlds (filter bubbles)",
+        "Midterms, November 2026: by the AP's count of 29 December, Democrats won 260 and Republicans 175 seats in the new House. In the new Senate it is 56 (including 2 others who caucus with them) to 44. The numbers may have changed since"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Other issues"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Drug crisis: many addictions began with prescription painkillers, later the synthetic opioid fentanyl",
+        "Gun laws: Second Amendment and self-defence vs. mass shootings",
+        "Abortion: Dobbs (2022) ended the nationwide right, states decide"
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-usa-today-k01",
+      "frage": "Birthright citizenship: what did the Supreme Court decide in 2026? (+)",
+      "antwort": "Trump v. Barbara (30 June 2026): it rejected the President's order. Children born in the US are citizens.\n\nAs of 29 December 2026.",
+      "quelle": "Lernzettel Englisch Abi, Current issues"
+    },
+    {
+      "id": "en2-usa-today-k02",
+      "frage": "Who are the \"Dreamers\"? (+)",
+      "antwort": "People brought to the US illegally as children. About 500,000 are protected by DACA, whose future is still fought over in court.\n\nAs of 29 December 2026.",
+      "quelle": "Lernzettel Englisch Abi, Current issues"
+    },
+    {
+      "id": "en2-usa-today-k03",
+      "frage": "Race and equality: which court decisions of 2023 and 2026 matter? (+)",
+      "antwort": "2023: end of race-based university admissions (affirmative action)\n2026: Louisiana v. Callais narrowed the Voting Rights Act",
+      "quelle": "Lernzettel Englisch Abi, Current issues"
+    },
+    {
+      "id": "en2-usa-today-k04",
+      "frage": "What was the result of the midterms in November 2026? (+)",
+      "antwort": "House: Democrats 260, Republicans 175\nSenate: 56 to 44 (including 2 others who caucus with the Democrats)\n\nAP count of 29 December 2026, may have changed.",
+      "quelle": "Lernzettel Englisch Abi, Current issues"
+    },
+    {
+      "id": "en2-usa-today-k05",
+      "frage": "What did Dobbs (2022) change? (+)",
+      "antwort": "It ended the nationwide right to abortion; the states decide.",
+      "quelle": "Lernzettel Englisch Abi, Current issues"
+    }
+  ],
+  "aufgaben": []
+}

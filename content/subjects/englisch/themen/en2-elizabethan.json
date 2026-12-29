@@ -1,0 +1,127 @@
+{
+  "id": "en2-elizabethan",
+  "titel": "The Elizabethan Age",
+  "bereich": "United Kingdom",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Supplement: The Elizabethan Age"
+    },
+    {
+      "art": "text",
+      "text": "SUPPLEMENT (+): This page is not from your course folder. There you only have the entry for 1583."
+    },
+    {
+      "art": "text",
+      "text": "Period: reign of Elizabeth I, 1558 to 1603. Often called a \"Golden Age\"."
+    },
+    {
+      "art": "h3",
+      "text": "Politics and religion"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Starting point: country torn between Catholics and Protestants after Henry VIII, Edward VI and Mary I",
+        "Religious Settlement (1559): Protestant Church of England restored, Elizabeth is Supreme Governor → compromise, but Catholics still faced pressure",
+        "Virgin Queen: never married → kept her independence and turned her image into propaganda (\"Gloriana\")",
+        "Spanish Armada (1588): defeat of the Spanish fleet, helped by storms → national pride, naval confidence"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Exploration and the roots of the Empire"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Sea captains like Francis Drake explored, traded and raided Spanish ships",
+        "Attempted colony at Roanoke (1580s) failed, East India Company founded in 1600"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Link: first steps towards the British Empire, colonialism and the slave trade"
+    },
+    {
+      "art": "h3",
+      "text": "Culture"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Theatre: first permanent playhouse in London 1576, later the Globe (1599). Rich and poor watched the same plays",
+        "William Shakespeare (1564 to 1616): power, ambition, love, identity",
+        "Female roles were played by boys → link to gender issues"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Society"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Strict hierarchy (Chain of Being), monarch on top. A woman on the throne was an exception in a patriarchal society",
+        "Population growth, poverty and vagrancy → Poor Laws (1601)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Was it really a Golden Age?"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Yes",
+        "No"
+      ],
+      "zeilen": [
+        [
+          "stability after religious chaos",
+          "persecution of Catholics, plots and executions"
+        ],
+        [
+          "flourishing theatre and literature",
+          "poverty and bad harvests in the 1590s"
+        ],
+        [
+          "national pride, exploration",
+          "beginnings of slave trading and colonialism"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Use in the exam: Elizabeth I as a starting point for national identity, Empire, monarchy today, women in power"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-elizabethan-k01",
+      "frage": "When did Elizabeth I reign, and what is the period often called? (+)",
+      "antwort": "1558 to 1603, often called a \"Golden Age\".",
+      "quelle": "Lernzettel Englisch Abi, The Elizabethan Age"
+    },
+    {
+      "id": "en2-elizabethan-k02",
+      "frage": "What was the Religious Settlement of 1559? (+)",
+      "antwort": "The Protestant Church of England was restored with Elizabeth as Supreme Governor – a compromise, but Catholics still faced pressure.",
+      "quelle": "Lernzettel Englisch Abi, The Elizabethan Age"
+    },
+    {
+      "id": "en2-elizabethan-k03",
+      "frage": "Why does the Spanish Armada (1588) matter? (+)",
+      "antwort": "Defeat of the Spanish fleet, helped by storms → national pride, naval confidence.",
+      "quelle": "Lernzettel Englisch Abi, The Elizabethan Age"
+    },
+    {
+      "id": "en2-elizabethan-k04",
+      "frage": "The Elizabethan Age – Was it really a Golden Age? (+)",
+      "antwort": "Yes: stability, flourishing theatre and literature, national pride, exploration\nNo: persecution of Catholics, poverty and bad harvests, beginnings of slave trading and colonialism",
+      "quelle": "Lernzettel Englisch Abi, The Elizabethan Age"
+    }
+  ],
+  "aufgaben": []
+}

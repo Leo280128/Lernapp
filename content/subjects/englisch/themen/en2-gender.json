@@ -1,0 +1,143 @@
+{
+  "id": "en2-gender",
+  "titel": "Gender issues",
+  "bereich": "Society, Science & Media",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Supplement: Gender issues"
+    },
+    {
+      "art": "text",
+      "text": "SUPPLEMENT (+): Facts and debates are not from your course folder. The table with your course texts is based on it."
+    },
+    {
+      "art": "text",
+      "text": "Key terms: gender roles (expected behaviour), gender identity, equality vs. equity, glass ceiling, feminism, patriarchy"
+    },
+    {
+      "art": "h3",
+      "text": "Milestones"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Topic",
+        "UK",
+        "USA"
+      ],
+      "zeilen": [
+        [
+          "Votes for women",
+          "1918 (partly), 1928 (equal)",
+          "1920 (19th Amendment)"
+        ],
+        [
+          "Equal pay laws",
+          "1970",
+          "1963"
+        ],
+        [
+          "Same-sex marriage",
+          "2014 (Northern Ireland 2020)",
+          "2015"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Where inequality remains"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Pay gap UK: 6.8 % for full-time employees, 12.3 % for all employees (April 2026)",
+        "Pay gap USA: women working full time earned 83.9 cents for each dollar earned by men (2025)",
+        "Reasons discussed: part-time work, childcare, choice of jobs, discrimination, few women at the top",
+        "Violence and sexism: #MeToo (since 2017) made abuse of power visible"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Current debates"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Abortion (USA): right to decide about one's own body vs. protection of unborn life",
+        "Trans rights: in 2025 the UK Supreme Court ruled that \"woman\" in the Equality Act means biological sex. Some see protection of women's spaces, others fear exclusion of trans people",
+        "Quotas and diversity programmes: fair correction or unfair advantage?",
+        "Role of men: paternity leave, new role models, \"manosphere\" influencers online"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Your course texts and gender"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Text",
+        "How gender matters"
+      ],
+      "zeilen": [
+        [
+          "Good Advice",
+          "Miss Rehana quietly escapes an arranged marriage, the men only see her beauty"
+        ],
+        [
+          "The Force of Circumstance",
+          "Malay woman is bought and paid off, Doris decides to leave and is replaced at once"
+        ],
+        [
+          "A Scandal in Bohemia",
+          "Irene Adler outwits Holmes, who used to mock clever women"
+        ],
+        [
+          "Witness for the Prosecution",
+          "Romaine uses the prejudice against women to fool the court"
+        ],
+        [
+          "To Kill a Mockingbird",
+          "Mayella is a victim of her father, but uses the power of a white woman. Scout rejects being \"ladylike\""
+        ],
+        [
+          "1984",
+          "Party controls sexuality and marriage, Julia rebels through love"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Argument for a comment: legal equality exists, but real equality also needs changed attitudes, shared care work and safety."
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-gender-k01",
+      "frage": "When did women get the vote in the UK and the USA? (+)",
+      "antwort": "UK: 1918 (partly), 1928 (equal)\nUSA: 1920 (19th Amendment)",
+      "quelle": "Lernzettel Englisch Abi, Gender issues"
+    },
+    {
+      "id": "en2-gender-k02",
+      "frage": "How big is the gender pay gap? (+)",
+      "antwort": "UK: 6.8 % (full-time), 12.3 % (all employees), April 2026\nUSA: women working full time earned 83.9 cents per dollar (2025)",
+      "quelle": "Lernzettel Englisch Abi, Gender issues"
+    },
+    {
+      "id": "en2-gender-k03",
+      "frage": "How does gender matter in \"Good Advice\" and \"A Scandal in Bohemia\"?",
+      "antwort": "Good Advice: Miss Rehana quietly escapes an arranged marriage\nScandal: Irene Adler outwits Holmes",
+      "quelle": "Lernzettel Englisch Abi, Gender issues"
+    },
+    {
+      "id": "en2-gender-k04",
+      "frage": "Argument for a comment on gender equality (+)",
+      "antwort": "Legal equality exists, but real equality also needs changed attitudes, shared care work and safety.",
+      "quelle": "Lernzettel Englisch Abi, Gender issues"
+    }
+  ],
+  "aufgaben": []
+}

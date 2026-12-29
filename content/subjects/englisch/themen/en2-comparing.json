@@ -1,0 +1,298 @@
+{
+  "id": "en2-comparing",
+  "titel": "Comparing the stories",
+  "bereich": "Comparing",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Comparing the stories"
+    },
+    {
+      "art": "h2",
+      "text": "Overview: colonial and postcolonial stories"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Aspect",
+        "Force of Circumstance",
+        "Shooting an Elephant",
+        "A Horse and Two Goats",
+        "Good Advice",
+        "Loose Change"
+      ],
+      "zeilen": [
+        [
+          "Place",
+          "British colony, Malay village",
+          "Burma under British rule",
+          "South Indian village after independence",
+          "British Consulate, Pakistan",
+          "London"
+        ],
+        [
+          "Perspective",
+          "3rd person, mostly Doris, colonizer's side",
+          "1st person, colonizer who doubts",
+          "3rd person, both sides",
+          "3rd person limited, Muhammad Ali",
+          "1st person, Black British woman (+)"
+        ],
+        [
+          "Who has power?",
+          "white man over native woman, but she threatens his marriage",
+          "officer in theory, the crowd in practice",
+          "rich American, but Muni profits",
+          "officials, but Miss Rehana decides",
+          "settled Londoner over refugee (+)"
+        ],
+        [
+          "Conflict",
+          "secret family vs. marriage",
+          "conscience vs. role",
+          "two languages and value systems",
+          "tradition and bureaucracy vs. freedom",
+          "moral duty vs. own comfort (+)"
+        ],
+        [
+          "Stereotypes",
+          "natives as inferior, \"everybody does it\"",
+          "\"natives\" as beasts, sahib as strong man",
+          "police officer, exotic India",
+          "helpless woman, Britain as paradise",
+          "dirty, demanding refugee (+)"
+        ],
+        [
+          "Identity",
+          "Guy between two worlds",
+          "man behind a mask",
+          "each stays in his own world",
+          "woman defines herself",
+          "British, forgets her roots (+)"
+        ],
+        [
+          "Role of women",
+          "bought, silent / leaves",
+          "hardly any role",
+          "hardly any role",
+          "strong, independent",
+          "two women, no solidarity (+)"
+        ],
+        [
+          "Tone",
+          "tragic",
+          "critical, bitter",
+          "comic, ironic",
+          "light, ironic",
+          "uneasy, self-justifying (+)"
+        ],
+        [
+          "Ending",
+          "Doris leaves, Guy gives up and takes the Malay woman back",
+          "guilt and self-knowledge",
+          "both happy, nobody understands",
+          "surprise, self-determination",
+          "she walks away (+)"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Overview: detective stories"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Aspect",
+        "Purloined Letter",
+        "Speckled Band",
+        "Scandal in Bohemia",
+        "Witness for the Prosecution"
+      ],
+      "zeilen": [
+        [
+          "Investigator",
+          "Dupin, amateur genius",
+          "Holmes, professional",
+          "Holmes",
+          "solicitor Mayherne, no detective"
+        ],
+        [
+          "Narrator",
+          "nameless friend",
+          "Dr Watson",
+          "Dr Watson",
+          "3rd person limited"
+        ],
+        [
+          "Method",
+          "think like the criminal",
+          "observe clues, deduce",
+          "disguise, trick (+)",
+          "trusts evidence and feeling"
+        ],
+        [
+          "Opponent",
+          "clever Minister",
+          "violent stepfather",
+          "Irene Adler, an equal (+)",
+          "Romaine, an actress"
+        ],
+        [
+          "Is justice done?",
+          "yes, letter returned (+)",
+          "yes, killed by his own snake",
+          "King is safe, but Holmes is beaten (+)",
+          "no, murderer goes free"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Ready-made comparisons"
+    },
+    {
+      "art": "h3",
+      "text": "Shooting an Elephant and The Force of Circumstance"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Similar: lonely white men in the colonies, act as \"everybody\" expects, excuse themselves with circumstances. Both give in at the end: one shoots, one \"surrendered\" (p. 66/8)",
+        "Different: Orwell's narrator sees through the system and criticizes himself. Guy feels some guilt, but excuses himself: everybody did it and it was over before he met Doris (p. 57)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Shooting an Elephant and The White Man's Burden"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Similar: the colonizer pays a price, natives are described negatively",
+        "Different: Kipling: a noble sacrifice. Orwell: tyranny, a mask, hollow power"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "A Horse and Two Goats and Good Advice"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Similar: encounter with the West, irony, the seemingly weaker person gets what he or she wants",
+        "Different: Muni succeeds through a misunderstanding (class: he outsmarts the American), Miss Rehana by decision"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Good Advice and The Force of Circumstance"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Similar: men decide about women's lives, relationships as an arrangement",
+        "Different: the Malay woman is passed on by her family, Miss Rehana frees herself"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Good Advice and Loose Change"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Similar: migration to Britain, a chance meeting of two strangers, an offer of help"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Different: Muhammad Ali, a cheat, becomes generous. The narrator, a decent citizen, becomes heartless. (+)"
+    },
+    {
+      "art": "h3",
+      "text": "A Horse and Two Goats and Loose Change"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Similar: two strangers, two cultures, money or coins connect them"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Different: comic language barrier vs. emotional barrier although they can talk. (+)"
+    },
+    {
+      "art": "h3",
+      "text": "Shooting an Elephant and 1984 (both Orwell)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Similar: oppression, individual vs. system, pressure of being watched",
+        "Different: the officer is part of the ruling power, Winston its victim"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Stories and To Kill a Mockingbird: prejudice decides how people are seen (Tom, the Malay woman, Laylor), pressure of a crowd (lynch mob, Burmese crowd)"
+    },
+    {
+      "art": "h2",
+      "text": "How to write a comparison"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Introduction: name both texts, authors and the common topic, give a first thesis",
+        "Main part: go through aspects, not text by text: situation → characters → power → perspective and language → ending. For each aspect: text A, text B, similar or different, meaning",
+        "Conclusion: most important similarity and difference, then say what this shows about the topic"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Phrases: similarly, likewise, both ... and ..., in contrast to, unlike, whereas, while A ..., B ..., compared with"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-comparing-k01",
+      "frage": "Shooting an Elephant vs. The Force of Circumstance",
+      "antwort": "Similar: lonely white men who act as \"everybody\" expects and give in\nDifferent: Orwell's narrator criticizes the system and himself, Guy excuses himself",
+      "quelle": "Lernzettel Englisch Abi, Comparing the stories"
+    },
+    {
+      "id": "en2-comparing-k02",
+      "frage": "Shooting an Elephant vs. The White Man's Burden",
+      "antwort": "Similar: the colonizer pays a price\nDifferent: Kipling: noble sacrifice; Orwell: tyranny, a mask, hollow power",
+      "quelle": "Lernzettel Englisch Abi, Comparing the stories"
+    },
+    {
+      "id": "en2-comparing-k03",
+      "frage": "A Horse and Two Goats vs. Good Advice",
+      "antwort": "Similar: the seemingly weaker person gets what he or she wants\nDifferent: Muni by misunderstanding, Miss Rehana by decision",
+      "quelle": "Lernzettel Englisch Abi, Comparing the stories"
+    },
+    {
+      "id": "en2-comparing-k04",
+      "frage": "Good Advice vs. Loose Change",
+      "antwort": "Similar: migration to Britain, two strangers, an offer of help\nDifferent (+): the cheat becomes generous, the decent citizen heartless",
+      "quelle": "Lernzettel Englisch Abi, Comparing the stories"
+    },
+    {
+      "id": "en2-comparing-k05",
+      "frage": "Shooting an Elephant vs. 1984",
+      "antwort": "Similar: oppression, individual vs. system, pressure of being watched\nDifferent: the officer is part of the ruling power, Winston its victim",
+      "quelle": "Lernzettel Englisch Abi, Comparing the stories"
+    },
+    {
+      "id": "en2-comparing-k06",
+      "frage": "Is justice done in the four detective stories?",
+      "antwort": "Purloined Letter: yes (+)\nSpeckled Band: yes\nScandal in Bohemia: King safe, Holmes beaten (+)\nWitness: no",
+      "quelle": "Lernzettel Englisch Abi, Comparing the stories"
+    }
+  ],
+  "aufgaben": []
+}

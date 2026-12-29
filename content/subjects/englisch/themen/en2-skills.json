@@ -1,0 +1,293 @@
+{
+  "id": "en2-skills",
+  "titel": "Skills",
+  "bereich": "Prüfung & Skills",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Skills"
+    },
+    {
+      "art": "h2",
+      "text": "Paragraphs: P-E-E"
+    },
+    {
+      "art": "text",
+      "text": "Point (your claim) → Evidence (quote or reference with line) → Explanation (effect, how it supports your claim)"
+    },
+    {
+      "art": "text",
+      "text": "Example (class): King uses the metaphor \"to cash a check\" to demand equal rights. A check is a promise of money. The promise of 1776 was made to all Americans, but not kept for Black people."
+    },
+    {
+      "art": "h2",
+      "text": "Comment and discussion"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Comment on (one-sided)",
+        "Discuss (two-sided)"
+      ],
+      "zeilen": [
+        [
+          "thesis in the introduction",
+          "both views in the introduction"
+        ],
+        [
+          "arguments from weakest to strongest",
+          "against: strongest to weakest, then for: weakest to strongest (hourglass)"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Introduction: rephrase the topic, lead to your thesis. Main part: new paragraph for each idea, linking words, P-E-E"
+    },
+    {
+      "art": "h3",
+      "text": "Conclusion"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Return to your initial statement and sum up your position. No new arguments, no repeated details",
+        "For analyses: how do the devices work together, and what does the author achieve?",
+        "Phrases: Taking everything into account ... / Weighing the pros and cons, I come to the conclusion that ... / From all this it follows that ... / It remains to be seen whether ..."
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Characterization"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Introduction: name, age, origin, social status, job",
+        "Direct: what the narrator or others say. Indirect: STEAL = Speech, Thoughts, Effect on others, Actions, Looks",
+        "Conclusion: connect your findings, role of the character. Round characters develop, flat ones do not"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Narrative perspective and atmosphere"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Narrator",
+        "Features",
+        "Course example"
+      ],
+      "zeilen": [
+        [
+          "first person",
+          "character in the story, knows only his or her own view",
+          "Shooting an Elephant, Loose Change"
+        ],
+        [
+          "third person limited",
+          "outside voice, follows one character",
+          "Good Advice, Witness"
+        ],
+        [
+          "third person omniscient",
+          "knows everything about everyone",
+          "A Horse and Two Goats"
+        ],
+        [
+          "third person objective",
+          "like a camera",
+          "rare, e.g. pure dialogue scenes (+)"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Atmosphere: overall feeling, created by descriptive language, setting, imagery and objects. Useful adjectives: gloomy, desolate, hostile, eerie, threatening"
+    },
+    {
+      "art": "h2",
+      "text": "Stylistic devices"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Device",
+        "What it is",
+        "Typical effect"
+      ],
+      "zeilen": [
+        [
+          "metaphor / simile",
+          "comparison without / with \"like\" or \"as\"",
+          "vivid, makes ideas concrete (+)"
+        ],
+        [
+          "personification",
+          "human features for things",
+          "closeness, drama (+)"
+        ],
+        [
+          "symbol",
+          "concrete object for an idea",
+          "deeper meaning (+)"
+        ],
+        [
+          "alliteration",
+          "same first sounds",
+          "easy to remember (+)"
+        ],
+        [
+          "anaphora / parallelism",
+          "same beginning / same structure",
+          "rhythm, emphasis (+)"
+        ],
+        [
+          "antithesis",
+          "contrasting ideas",
+          "sharpens differences (+)"
+        ],
+        [
+          "chiasm",
+          "crossed order (a-b, b-a)",
+          "memorable (+)"
+        ],
+        [
+          "tricolon, climax",
+          "three parts, rising order",
+          "intensity (+)"
+        ],
+        [
+          "enumeration",
+          "list",
+          "abundance, weight (+)"
+        ],
+        [
+          "rhetorical question",
+          "no answer expected",
+          "involves the audience (+)"
+        ],
+        [
+          "irony",
+          "opposite of what is meant",
+          "criticism, humour (+)"
+        ],
+        [
+          "euphemism / understatement",
+          "mild words / playing down",
+          "hides or stresses a problem (+)"
+        ],
+        [
+          "hyperbole",
+          "exaggeration",
+          "emotion, attention (+)"
+        ],
+        [
+          "paradox / oxymoron",
+          "seeming contradiction",
+          "makes readers think (+)"
+        ],
+        [
+          "allusion",
+          "reference to something known",
+          "activates knowledge (+)"
+        ],
+        [
+          "parataxis / hypotaxis",
+          "short main clauses / many subclauses",
+          "speed, clarity / complexity (+)"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Linking words"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Function",
+        "Words"
+      ],
+      "zeilen": [
+        [
+          "adding",
+          "moreover, furthermore, in addition, besides"
+        ],
+        [
+          "contrasting",
+          "however, nevertheless, in contrast to, on the other hand"
+        ],
+        [
+          "conceding",
+          "admittedly, it is true that ... but, despite"
+        ],
+        [
+          "giving examples",
+          "for instance, this is illustrated by, a striking example is"
+        ],
+        [
+          "concluding",
+          "consequently, therefore, as a result"
+        ],
+        [
+          "stressing",
+          "above all, in particular, most importantly"
+        ]
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-skills-k01",
+      "frage": "P-E-E: what does it stand for?",
+      "antwort": "Point (your claim) → Evidence (quote or reference with line) → Explanation (effect, how it supports your claim)",
+      "quelle": "Lernzettel Englisch Abi, Skills"
+    },
+    {
+      "id": "en2-skills-k02",
+      "frage": "Comment vs. discussion: how do you order the arguments?",
+      "antwort": "Comment (one-sided): thesis in the introduction, arguments from weakest to strongest\nDiscussion (two-sided): both views in the introduction; against: strongest to weakest, then for: weakest to strongest (hourglass)",
+      "quelle": "Lernzettel Englisch Abi, Skills"
+    },
+    {
+      "id": "en2-skills-k03",
+      "frage": "What belongs in a conclusion – and what does not?",
+      "antwort": "Return to your initial statement and sum up your position.\nNo new arguments, no repeated details.",
+      "quelle": "Lernzettel Englisch Abi, Skills"
+    },
+    {
+      "id": "en2-skills-k04",
+      "frage": "Characterization: what does STEAL stand for?",
+      "antwort": "Indirect characterization: Speech, Thoughts, Effect on others, Actions, Looks",
+      "quelle": "Lernzettel Englisch Abi, Skills"
+    },
+    {
+      "id": "en2-skills-k05",
+      "frage": "What is the difference between a round and a flat character?",
+      "antwort": "Round characters develop, flat ones do not.",
+      "quelle": "Lernzettel Englisch Abi, Skills"
+    },
+    {
+      "id": "en2-skills-k06",
+      "frage": "Third person limited vs. third person omniscient",
+      "antwort": "limited: outside voice, follows one character\nomniscient: knows everything about everyone",
+      "quelle": "Lernzettel Englisch Abi, Skills"
+    },
+    {
+      "id": "en2-skills-k07",
+      "frage": "What creates atmosphere? Name useful adjectives.",
+      "antwort": "Descriptive language, setting, imagery and objects.\ngloomy, desolate, hostile, eerie, threatening",
+      "quelle": "Lernzettel Englisch Abi, Skills"
+    },
+    {
+      "id": "en2-skills-k08",
+      "frage": "How do you structure the main part of a comparison?",
+      "antwort": "Go through aspects, not text by text: situation → characters → power → perspective and language → ending.\nFor each aspect: text A, text B, similar or different, meaning.",
+      "quelle": "Lernzettel Englisch Abi, Skills"
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,192 @@
+{
+  "id": "en2-exam",
+  "titel": "Exam basics",
+  "bereich": "Prüfung & Skills",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "text",
+      "text": "(+) = Ergänzung, nicht aus dem Kursordner. Stand der aktuellen Angaben: 29. Dezember 2026. Noch nicht enthalten: My Son the Fanatic und The Companion."
+    },
+    {
+      "art": "h2",
+      "text": "Exam basics"
+    },
+    {
+      "art": "h2",
+      "text": "What the exam covers"
+    },
+    {
+      "art": "text",
+      "text": "Central task 2027: based on a non-literary text (article, speech, comment). The stories and novels are your examples and background knowledge."
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Topic area",
+        "What it includes",
+        "Your best course material"
+      ],
+      "zeilen": [
+        [
+          "1 The individual and society",
+          "identity, ambitions and obstacles, conformity vs. individualism, diversity, gender",
+          "1984, Good Advice, Loose Change, To Kill a Mockingbird"
+        ],
+        [
+          "2 USA: tradition and change",
+          "ideals and realities: freedom, equality, pursuit of happiness, current issues",
+          "Declaration of Independence, frontier, MLK, Hughes, Gorman, Mockingbird"
+        ],
+        [
+          "3 UK: tradition and change",
+          "Elizabethan Age, British Empire, postcolonial Britain, current issues",
+          "Empire timeline, Kipling, Orwell, Maugham, monarchy, divides"
+        ],
+        [
+          "8 Science and technology",
+          "progress and its impact, utopia vs. dystopia",
+          "1984, privacy talk, big data, social media"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Text analysis (task 2): aspects you may be asked about"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Structure: line of argument, structural elements",
+        "Use of language: choice of words, lexical fields, register, tone, stylistic devices, syntactic patterns",
+        "Communicative strategies: forms of address, statistics, references, quotations, examples, perspective (balanced or one-sided)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Operators"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Operator",
+        "What you have to do"
+      ],
+      "zeilen": [
+        [
+          "outline, summarize, sum up",
+          "concise account of the main points, no opinion"
+        ],
+        [
+          "point out",
+          "present the main aspects briefly"
+        ],
+        [
+          "describe",
+          "detailed account of what somebody or something is like"
+        ],
+        [
+          "explain",
+          "make clear how or why, with reference to text and context"
+        ],
+        [
+          "analyze, examine",
+          "describe and explain in detail with evidence, link content to language and form"
+        ],
+        [
+          "compare",
+          "similarities and differences with evidence"
+        ],
+        [
+          "comment (on)",
+          "well-founded opinion with evidence, counterarguments possible"
+        ],
+        [
+          "discuss",
+          "arguments for both sides, then a well-founded opinion"
+        ],
+        [
+          "assess, evaluate",
+          "judge to what extent something is true or effective"
+        ],
+        [
+          "write + text type",
+          "text with the typical features of that type, plus a second operator"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Sources for the additions (+)"
+    },
+    {
+      "art": "text",
+      "text": "General knowledge without a link (e.g. plot of 1984 and To Kill a Mockingbird, historical dates) was added from background knowledge. Check it against your books if in doubt."
+    },
+    {
+      "art": "text",
+      "text": "Loose Change: British Council, teachingenglish.org.uk (full text), biography: opentextbc.ca. Detective stories: Project Gutenberg, no. 1661 and 2148."
+    },
+    {
+      "art": "text",
+      "text": "Privacy talk: transcript at ethereum.org/videos/why-privacy-matters. Elizabethan Age: hrp.org.uk, historyhit.com, worldhistory.org"
+    },
+    {
+      "art": "text",
+      "text": "UK: gov.uk (Prime Minister), Office for National Statistics (net migration, gender pay gap 2026), aljazeera.com, 8 and 9 December 2026 (social media ban)"
+    },
+    {
+      "art": "text",
+      "text": "USA: congress.gov (Trump v. Barbara, Louisiana v. Callais), Associated Press (midterms, as of 29 December 2026), spectrumlocalnews.com, 18 December 2026 (deportations), recordfacts.org (DACA), US Census Bureau via forbes.com (pay gap 2025)"
+    },
+    {
+      "art": "text",
+      "text": "EU AI Act: Regulation (EU) 2026/1744, via actuia.com"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-exam-k01",
+      "frage": "What is the central task in the 2027 exam based on?",
+      "antwort": "A non-literary text (article, speech, comment). The stories and novels are your examples and background knowledge.",
+      "quelle": "Lernzettel Englisch Abi, Exam basics"
+    },
+    {
+      "id": "en2-exam-k02",
+      "frage": "Which four topic areas does the exam cover?",
+      "antwort": "1 The individual and society\n2 USA: tradition and change\n3 UK: tradition and change\n8 Science and technology",
+      "quelle": "Lernzettel Englisch Abi, Exam basics"
+    },
+    {
+      "id": "en2-exam-k03",
+      "frage": "Text analysis (task 2): which three groups of aspects may you be asked about?",
+      "antwort": "Structure: line of argument, structural elements\nUse of language: choice of words, lexical fields, register, tone, stylistic devices, syntactic patterns\nCommunicative strategies: forms of address, statistics, references, quotations, examples, perspective",
+      "quelle": "Lernzettel Englisch Abi, Exam basics"
+    },
+    {
+      "id": "en2-exam-k04",
+      "frage": "Operator: outline / summarize – what do you have to do?",
+      "antwort": "Give a concise account of the main points, no opinion.",
+      "quelle": "Lernzettel Englisch Abi, Exam basics"
+    },
+    {
+      "id": "en2-exam-k05",
+      "frage": "Operator: analyze / examine – what do you have to do?",
+      "antwort": "Describe and explain in detail with evidence, link content to language and form.",
+      "quelle": "Lernzettel Englisch Abi, Exam basics"
+    },
+    {
+      "id": "en2-exam-k06",
+      "frage": "Operators: comment (on) vs. discuss",
+      "antwort": "comment: well-founded opinion with evidence, counterarguments possible\ndiscuss: arguments for both sides, then a well-founded opinion",
+      "quelle": "Lernzettel Englisch Abi, Exam basics"
+    },
+    {
+      "id": "en2-exam-k07",
+      "frage": "Operator: assess / evaluate – what do you have to do?",
+      "antwort": "Judge to what extent something is true or effective.",
+      "quelle": "Lernzettel Englisch Abi, Exam basics"
+    }
+  ],
+  "aufgaben": []
+}

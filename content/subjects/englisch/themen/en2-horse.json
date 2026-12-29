@@ -1,0 +1,132 @@
+{
+  "id": "en2-horse",
+  "titel": "A Horse and Two Goats",
+  "bereich": "Colonial & postcolonial stories",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "A Horse and Two Goats (R. K. Narayan)"
+    },
+    {
+      "art": "text",
+      "text": "Published: 1965. Setting: Kiritam, a tiny village in South India, by an old clay statue of a horse with a warrior"
+    },
+    {
+      "art": "text",
+      "text": "Author: Indian writer in English, humorous, everyday life instead of politics. He cared more about the \"spiritual poverty\" of Westerners than the material poverty of Easterners (p. 108)"
+    },
+    {
+      "art": "text",
+      "text": "Narrator: third person, knows the thoughts of both → only the reader understands both sides → comedy (dramatic irony)"
+    },
+    {
+      "art": "h3",
+      "text": "Plot"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Muni, a poor old man, watches his two goats beside the statue. An American stops his car",
+        "The American speaks only English, Muni only Tamil. Both talk without understanding each other",
+        "The American wants to buy the horse. Muni explains its religious meaning, then thinks he is being offered money for his goats",
+        "He takes 120 rupees and leaves happily. The American waits for help with loading the statue (p. 115)"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Misunderstandings"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Sign",
+        "How it is understood"
+      ],
+      "zeilen": [
+        [
+          "American's khaki clothes",
+          "Muni: he is a police officer (p. 110)"
+        ],
+        [
+          "his interest in the statue",
+          "Muni: he wants to know its history"
+        ],
+        [
+          "bank notes",
+          "Muni: he wants change, later: he is buying the goats"
+        ],
+        [
+          "Muni sits close to the statue",
+          "American: he owns it"
+        ],
+        [
+          "Muni keeps talking",
+          "American: he is bargaining"
+        ],
+        [
+          "he strokes the goats",
+          "meant as politeness, Muni: he wants to buy them"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "What the horse means"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "To Muni",
+        "To the American"
+      ],
+      "zeilen": [
+        [
+          "avatar of a god, will save the good at the end of the world, makes the village sacred",
+          "a nice souvenir that fits into his station wagon"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Characters and themes"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Muni: poor, talkative, religious, knows little of the outside world. Dreams of a small shop → gets what he wants",
+        "The American: friendly, polite, but ignorant. Believes that everything has a price and stays in his own cultural frame (compliments Muni's teeth)",
+        "Themes: failed communication, materialism vs. spirituality, rich vs. poor, neo-colonial attitude"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Quote: \"the mutual mystification was complete\" (p. 113/17)"
+    },
+    {
+      "art": "text",
+      "text": "Reasons for failed communication: different languages, codes and body language, but above all no real interest in the other's world"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-horse-k01",
+      "frage": "A Horse and Two Goats: what is the basic misunderstanding?",
+      "antwort": "The American wants to buy the statue; Muni thinks he is paid for his goats. Neither speaks the other's language.",
+      "quelle": "Lernzettel Englisch Abi, A Horse and Two Goats"
+    },
+    {
+      "id": "en2-horse-k02",
+      "frage": "What does the horse mean to Muni and to the American?",
+      "antwort": "Muni: avatar of a god who makes the village sacred\nAmerican: a nice souvenir for his station wagon",
+      "quelle": "Lernzettel Englisch Abi, A Horse and Two Goats"
+    },
+    {
+      "id": "en2-horse-k03",
+      "frage": "A Horse and Two Goats: Why does the communication fail?",
+      "antwort": "Different languages, codes and body language, but above all no real interest in the other's world.",
+      "quelle": "Lernzettel Englisch Abi, A Horse and Two Goats"
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,440 @@
+{
+  "id": "en2-vocabulary",
+  "titel": "Key vocabulary",
+  "bereich": "Prüfung & Skills",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Key vocabulary"
+    },
+    {
+      "art": "text",
+      "text": "devolution: transfer of powers to regional governments (Dezentralisierung)"
+    },
+    {
+      "art": "text",
+      "text": "sovereignty: a state's power to rule itself (Souveränität)"
+    },
+    {
+      "art": "text",
+      "text": "legacy: what remains from the past (Erbe, Vermächtnis)"
+    },
+    {
+      "art": "text",
+      "text": "unrest: protests, disorder (Unruhen)"
+    },
+    {
+      "art": "text",
+      "text": "to assimilate: to adapt to a new culture (sich integrieren, eingliedern)"
+    },
+    {
+      "art": "text",
+      "text": "labour shortage: not enough workers (Arbeitskräftemangel)"
+    },
+    {
+      "art": "text",
+      "text": "welfare state: state that supports people in need (Sozialstaat)"
+    },
+    {
+      "art": "text",
+      "text": "constituency: area that elects one MP (Wahlkreis)"
+    },
+    {
+      "art": "text",
+      "text": "notion: idea (Vorstellung)"
+    },
+    {
+      "art": "text",
+      "text": "to perceive: to see or notice in a certain way (wahrnehmen)"
+    },
+    {
+      "art": "text",
+      "text": "to take for granted: to see as normal (als selbstverständlich betrachten)"
+    },
+    {
+      "art": "text",
+      "text": "cohesion: sticking together as a society (Zusammenhalt)"
+    },
+    {
+      "art": "text",
+      "text": "marginalized: pushed to the edge of society (an den Rand gedrängt)"
+    },
+    {
+      "art": "text",
+      "text": "oppressive: cruel, without freedom (unterdrückerisch)"
+    },
+    {
+      "art": "text",
+      "text": "arbitrary: without reason or rule (willkürlich)"
+    },
+    {
+      "art": "text",
+      "text": "obedient: doing what you are told (gehorsam)"
+    },
+    {
+      "art": "text",
+      "text": "biased: one-sided (voreingenommen)"
+    },
+    {
+      "art": "text",
+      "text": "to debunk: to show that something is false (entlarven)"
+    },
+    {
+      "art": "text",
+      "text": "to hold sb to account: to make sb take responsibility (zur Rechenschaft ziehen)"
+    },
+    {
+      "art": "text",
+      "text": "misleading: giving a wrong idea (irreführend)"
+    },
+    {
+      "art": "text",
+      "text": "derogatory: insulting, disrespectful (abfällig)"
+    },
+    {
+      "art": "text",
+      "text": "defiant: openly refusing to obey (trotzig)"
+    },
+    {
+      "art": "text",
+      "text": "perjury: lying in court (Meineid)"
+    },
+    {
+      "art": "text",
+      "text": "testimony: statement of a witness (Zeugenaussage)"
+    },
+    {
+      "art": "text",
+      "text": "culprit: person who did it (Täter)"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-vocabulary-k01",
+      "frage": "devolution",
+      "antwort": "Dezentralisierung\n\ntransfer of powers to regional governments",
+      "umgekehrt": {
+        "frage": "Dezentralisierung\n\n(transfer of powers to regional governments)",
+        "antwort": "devolution"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k02",
+      "frage": "sovereignty",
+      "antwort": "Souveränität\n\na state's power to rule itself",
+      "umgekehrt": {
+        "frage": "Souveränität\n\n(a state's power to rule itself)",
+        "antwort": "sovereignty"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k03",
+      "frage": "legacy",
+      "antwort": "Erbe, Vermächtnis\n\nwhat remains from the past",
+      "umgekehrt": {
+        "frage": "Erbe, Vermächtnis\n\n(what remains from the past)",
+        "antwort": "legacy"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k04",
+      "frage": "unrest",
+      "antwort": "Unruhen\n\nprotests, disorder",
+      "umgekehrt": {
+        "frage": "Unruhen\n\n(protests, disorder)",
+        "antwort": "unrest"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k05",
+      "frage": "to assimilate",
+      "antwort": "sich integrieren, eingliedern\n\nto adapt to a new culture",
+      "umgekehrt": {
+        "frage": "sich integrieren, eingliedern\n\n(to adapt to a new culture)",
+        "antwort": "to assimilate"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k06",
+      "frage": "labour shortage",
+      "antwort": "Arbeitskräftemangel\n\nnot enough workers",
+      "umgekehrt": {
+        "frage": "Arbeitskräftemangel\n\n(not enough workers)",
+        "antwort": "labour shortage"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k07",
+      "frage": "welfare state",
+      "antwort": "Sozialstaat\n\nstate that supports people in need",
+      "umgekehrt": {
+        "frage": "Sozialstaat\n\n(state that supports people in need)",
+        "antwort": "welfare state"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k08",
+      "frage": "constituency",
+      "antwort": "Wahlkreis\n\narea that elects one MP",
+      "umgekehrt": {
+        "frage": "Wahlkreis\n\n(area that elects one MP)",
+        "antwort": "constituency"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k09",
+      "frage": "notion",
+      "antwort": "Vorstellung\n\nidea",
+      "umgekehrt": {
+        "frage": "Vorstellung\n\n(idea)",
+        "antwort": "notion"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k10",
+      "frage": "to perceive",
+      "antwort": "wahrnehmen\n\nto see or notice in a certain way",
+      "umgekehrt": {
+        "frage": "wahrnehmen\n\n(to see or notice in a certain way)",
+        "antwort": "to perceive"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k11",
+      "frage": "to take for granted",
+      "antwort": "als selbstverständlich betrachten\n\nto see as normal",
+      "umgekehrt": {
+        "frage": "als selbstverständlich betrachten\n\n(to see as normal)",
+        "antwort": "to take for granted"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k12",
+      "frage": "cohesion",
+      "antwort": "Zusammenhalt\n\nsticking together as a society",
+      "umgekehrt": {
+        "frage": "Zusammenhalt\n\n(sticking together as a society)",
+        "antwort": "cohesion"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k13",
+      "frage": "marginalized",
+      "antwort": "an den Rand gedrängt\n\npushed to the edge of society",
+      "umgekehrt": {
+        "frage": "an den Rand gedrängt\n\n(pushed to the edge of society)",
+        "antwort": "marginalized"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k14",
+      "frage": "oppressive",
+      "antwort": "unterdrückerisch\n\ncruel, without freedom",
+      "umgekehrt": {
+        "frage": "unterdrückerisch\n\n(cruel, without freedom)",
+        "antwort": "oppressive"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k15",
+      "frage": "arbitrary",
+      "antwort": "willkürlich\n\nwithout reason or rule",
+      "umgekehrt": {
+        "frage": "willkürlich\n\n(without reason or rule)",
+        "antwort": "arbitrary"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k16",
+      "frage": "obedient",
+      "antwort": "gehorsam\n\ndoing what you are told",
+      "umgekehrt": {
+        "frage": "gehorsam\n\n(doing what you are told)",
+        "antwort": "obedient"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k17",
+      "frage": "biased",
+      "antwort": "voreingenommen\n\none-sided",
+      "umgekehrt": {
+        "frage": "voreingenommen\n\n(one-sided)",
+        "antwort": "biased"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k18",
+      "frage": "to debunk",
+      "antwort": "entlarven\n\nto show that something is false",
+      "umgekehrt": {
+        "frage": "entlarven\n\n(to show that something is false)",
+        "antwort": "to debunk"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k19",
+      "frage": "to hold sb to account",
+      "antwort": "zur Rechenschaft ziehen\n\nto make sb take responsibility",
+      "umgekehrt": {
+        "frage": "zur Rechenschaft ziehen\n\n(to make sb take responsibility)",
+        "antwort": "to hold sb to account"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k20",
+      "frage": "misleading",
+      "antwort": "irreführend\n\ngiving a wrong idea",
+      "umgekehrt": {
+        "frage": "irreführend\n\n(giving a wrong idea)",
+        "antwort": "misleading"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k21",
+      "frage": "derogatory",
+      "antwort": "abfällig\n\ninsulting, disrespectful",
+      "umgekehrt": {
+        "frage": "abfällig\n\n(insulting, disrespectful)",
+        "antwort": "derogatory"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k22",
+      "frage": "defiant",
+      "antwort": "trotzig\n\nopenly refusing to obey",
+      "umgekehrt": {
+        "frage": "trotzig\n\n(openly refusing to obey)",
+        "antwort": "defiant"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k23",
+      "frage": "perjury",
+      "antwort": "Meineid\n\nlying in court",
+      "umgekehrt": {
+        "frage": "Meineid\n\n(lying in court)",
+        "antwort": "perjury"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k24",
+      "frage": "testimony",
+      "antwort": "Zeugenaussage\n\nstatement of a witness",
+      "umgekehrt": {
+        "frage": "Zeugenaussage\n\n(statement of a witness)",
+        "antwort": "testimony"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    },
+    {
+      "id": "en2-vocabulary-k25",
+      "frage": "culprit",
+      "antwort": "Täter\n\nperson who did it",
+      "umgekehrt": {
+        "frage": "Täter\n\n(person who did it)",
+        "antwort": "culprit"
+      },
+      "quelle": "Lernzettel Englisch Abi, Key vocabulary",
+      "tags": [
+        "Vocabulary"
+      ]
+    }
+  ],
+  "aufgaben": []
+}

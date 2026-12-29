@@ -1,0 +1,49 @@
+{
+  "id": "en2-scandal",
+  "titel": "A Scandal in Bohemia",
+  "bereich": "Detective stories",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "A Scandal in Bohemia (Arthur Conan Doyle)"
+    },
+    {
+      "art": "text",
+      "text": "1891. Text read online (Project Gutenberg). (+)"
+    },
+    {
+      "art": "text",
+      "text": "Plot: The King of Bohemia wants a photo back that shows him with the opera singer Irene Adler, because he is going to marry a princess. Holmes enters her house disguised as a clergyman. A false fire alarm makes her show the hiding place. But she sees through him, follows him in men's clothes and leaves England with her husband Godfrey Norton. She keeps the photo only for protection. (+)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Holmes' reward: he chooses her photograph → respect. For him she is always \"the woman\""
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Irony: the King regrets that she is not on his \"level\". Holmes agrees, but means that she is far above him. (+)"
+    },
+    {
+      "art": "text",
+      "text": "Themes: intelligence vs. prejudice against women, class, disguise, limits of the great detective (+)"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-scandal-k01",
+      "frage": "How does Irene Adler beat Holmes? (+)",
+      "antwort": "She sees through his disguise and leaves England with the photo and her husband.",
+      "quelle": "Lernzettel Englisch Abi, A Scandal in Bohemia"
+    },
+    {
+      "id": "en2-scandal-k02",
+      "frage": "Why does the King's remark about her \"level\" sound ironic? (+)",
+      "antwort": "Holmes agrees, but means that she is far above the King.",
+      "quelle": "Lernzettel Englisch Abi, A Scandal in Bohemia"
+    }
+  ],
+  "aufgaben": []
+}

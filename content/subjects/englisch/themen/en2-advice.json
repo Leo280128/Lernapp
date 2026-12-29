@@ -1,0 +1,88 @@
+{
+  "id": "en2-advice",
+  "titel": "Good Advice Is Rarer Than Rubies",
+  "bereich": "Colonial & postcolonial stories",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Good Advice Is Rarer Than Rubies (Salman Rushdie)"
+    },
+    {
+      "art": "text",
+      "text": "Published: in East, West (1994). Setting: British Consulate in Pakistan on a \"last Tuesday\", when women apply for permits"
+    },
+    {
+      "art": "text",
+      "text": "Author: born in Bombay in 1947, Muslim family, educated in Pakistan and England → lives between cultures"
+    },
+    {
+      "art": "text",
+      "text": "Narrator: third person limited to Muhammad Ali → we share his wrong assumptions until the final surprise"
+    },
+    {
+      "art": "h3",
+      "text": "Plot"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Miss Rehana arrives by bus. The \"advice expert\" Muhammad Ali, who normally cheats such women, is charmed by her beauty",
+        "He gives her free advice about the officials' humiliating questions and offers her a genuine British passport into which her name and photo would be put illegally (p. 207)",
+        "She refuses because it would be a crime, and goes in alone",
+        "She comes out smiling. He thinks she has got the permit, but she failed: \"I got all their questions wrong\" (p. 210)",
+        "Her engagement was arranged when she was nine and Mustafa Dar thirty. Now she can return to her job as an ayah (nanny) in Lahore"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Characters"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Miss Rehana: independent (comes alone), honest, witty, nervous about the interview but controlled. \"Abuses\" the officials' suspicions to get exactly what she wants. Seems to have failed on purpose and so takes control of her life",
+        "Muhammad Ali: old, poor, lonely fraud with a kind side. Sees women as helpless and Britain as the place to be. Assumes she got the permit because of her looks"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Themes and quotes"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Stereotypes reversed: the \"helpless\" woman is in control, the clever advisor understands nothing",
+        "Colonial power today: officials (still called \"sahibs\") decide about people's lives and suspect everybody of lying",
+        "Tradition vs. self-determination: arranged marriage, own job",
+        "Migration: Britain is not everybody's dream",
+        "Irony: she thanks him for his advice (p. 209), but seems to use his warnings to fail. \"I truly do not think you should be sad.\" (p. 210/25)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Her last smile is \"the happiest thing he had ever seen\" (p. 210/28)."
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-advice-k01",
+      "frage": "Good Advice: what does Muhammad Ali offer Miss Rehana?",
+      "antwort": "A genuine British passport with her name and photo put in illegally. She refuses.",
+      "quelle": "Lernzettel Englisch Abi, Good Advice Is Rarer Than Rubies"
+    },
+    {
+      "id": "en2-advice-k02",
+      "frage": "Good Advice – What is the final twist?",
+      "antwort": "She failed the interview, probably on purpose (\"I got all their questions wrong\"), and can return to her job in Lahore.",
+      "quelle": "Lernzettel Englisch Abi, Good Advice Is Rarer Than Rubies"
+    },
+    {
+      "id": "en2-advice-k03",
+      "frage": "Good Advice: Which stereotypes are reversed?",
+      "antwort": "The \"helpless\" woman is in control, the clever advisor understands nothing.",
+      "quelle": "Lernzettel Englisch Abi, Good Advice Is Rarer Than Rubies"
+    }
+  ],
+  "aufgaben": []
+}

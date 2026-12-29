@@ -1,0 +1,76 @@
+{
+  "id": "en2-letter",
+  "titel": "The Purloined Letter",
+  "bereich": "Detective stories",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "The Purloined Letter (Edgar Allan Poe)"
+    },
+    {
+      "art": "text",
+      "text": "1844, Paris. The first famous detective in literature is C. Auguste Dupin. (+)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Crime: a compromising letter is stolen from the royal apartments → blackmail"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Plot: Minister D. took the letter of a royal lady before her eyes. The police search his home for months without success. Dupin finds it in full view in a card-rack, swaps it for a copy and collects the reward. (+)"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Prefect G.",
+        "Dupin"
+      ],
+      "zeilen": [
+        [
+          "searches everywhere, standard procedures",
+          "thinks like the criminal, considers simple solutions"
+        ],
+        [
+          "systematic, hard-working, but inflexible",
+          "flexible, psychological: the crumpled letter does not fit the Minister's tidy habits"
+        ],
+        [
+          "underestimates the Minister as a \"fool\"",
+          "feels superior, makes fun of the Prefect"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Narrator: nameless friend, first person, limited knowledge → asks the reader's questions, lets the detective shine (mediator between Dupin and the reader)"
+    },
+    {
+      "art": "text",
+      "text": "Theme: the best hiding place is the most obvious one. \"Perhaps the mystery is a little too plain.\""
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-letter-k01",
+      "frage": "Where is the purloined letter? (+)",
+      "antwort": "In full view in a card-rack in Minister D.'s rooms.",
+      "quelle": "Lernzettel Englisch Abi, The Purloined Letter"
+    },
+    {
+      "id": "en2-letter-k02",
+      "frage": "Prefect G. vs. Dupin",
+      "antwort": "G.: standard procedures, systematic but inflexible\nDupin: thinks like the criminal, flexible, psychological",
+      "quelle": "Lernzettel Englisch Abi, The Purloined Letter"
+    },
+    {
+      "id": "en2-letter-k03",
+      "frage": "What is the theme of \"The Purloined Letter\"?",
+      "antwort": "The best hiding place is the most obvious one.",
+      "quelle": "Lernzettel Englisch Abi, The Purloined Letter"
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,146 @@
+{
+  "id": "en2-media",
+  "titel": "The media",
+  "bereich": "Society, Science & Media",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "The media"
+    },
+    {
+      "art": "h2",
+      "text": "Traditional and digital media"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Traditional (newspaper, TV, radio)",
+        "Digital and social media"
+      ],
+      "zeilen": [
+        [
+          "journalists check facts, clear responsibility",
+          "everybody can publish, immediate"
+        ],
+        [
+          "smaller reach, slower",
+          "huge reach, algorithms choose content"
+        ],
+        [
+          "under attack, risk of losing credibility",
+          "can spread fake news and propaganda"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Malcolm X: the media are powerful because they \"control the minds of the masses\" → we need a critical attitude and different sources",
+        "Zuckerberg: the question is what people want to tell about themselves → ask why somebody posts something (information, attention, showing off)",
+        "\"We are what we share\" (Leadbeater): we create online personalities and put a spin on ourselves",
+        "Variety of sources: better access, many-sided picture, something for every age group, but every source must still be checked"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Key terms"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Misinformation: wrong information. Disinformation: false information spread on purpose",
+        "Filter bubble: algorithms show you only what supports your beliefs. Echo chamber: you meet only opinions like your own",
+        "Confirmation bias: you believe what fits your views",
+        "Fact: can be proven. Opinion: can be backed up, but not proven"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Tabloid and broadsheet"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Tabloid",
+        "Broadsheet"
+      ],
+      "zeilen": [
+        [
+          "informal language, slang, nicknames",
+          "formal language, technical terms"
+        ],
+        [
+          "sensational, emotive",
+          "neutral, factual"
+        ],
+        [
+          "puns, alliteration",
+          "complex sentences"
+        ],
+        [
+          "gossip, scandal",
+          "in-depth analysis, background"
+        ],
+        [
+          "short, snappy sentences, more pictures",
+          "more text than pictures"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Types of articles"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "News report: facts, the W questions, inverted pyramid (most important first)",
+        "News story: longer, with background. Feature: in-depth, narrative, \"story behind the story\"",
+        "Editorial: opinion of the newspaper. Column / op-ed: opinion of one journalist or guest",
+        "Letter to the editor: reader's reaction. Review: opinion on a book, film etc."
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "How to spot fake news"
+    },
+    {
+      "art": "text",
+      "text": "Check source, author, date and supporting sources → read beyond the headline → is it a joke? → check your own biases → ask a fact-checking site"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-media-k01",
+      "frage": "Misinformation vs. disinformation",
+      "antwort": "Misinformation: wrong information\nDisinformation: false information spread on purpose",
+      "quelle": "Lernzettel Englisch Abi, The media"
+    },
+    {
+      "id": "en2-media-k02",
+      "frage": "Filter bubble vs. echo chamber",
+      "antwort": "Filter bubble: algorithms show only what supports your beliefs\nEcho chamber: you meet only opinions like your own",
+      "quelle": "Lernzettel Englisch Abi, The media"
+    },
+    {
+      "id": "en2-media-k03",
+      "frage": "Tabloid vs. broadsheet",
+      "antwort": "Tabloid: informal, sensational, puns, short sentences, pictures\nBroadsheet: formal, neutral, complex sentences, in-depth analysis",
+      "quelle": "Lernzettel Englisch Abi, The media"
+    },
+    {
+      "id": "en2-media-k04",
+      "frage": "Editorial vs. column",
+      "antwort": "Editorial: opinion of the newspaper\nColumn / op-ed: opinion of one journalist or guest",
+      "quelle": "Lernzettel Englisch Abi, The media"
+    },
+    {
+      "id": "en2-media-k05",
+      "frage": "How do you spot fake news?",
+      "antwort": "Check source, author, date → read beyond the headline → is it a joke? → check your biases → ask a fact-checking site",
+      "quelle": "Lernzettel Englisch Abi, The media"
+    }
+  ],
+  "aufgaben": []
+}

@@ -1,0 +1,126 @@
+{
+  "id": "en2-change",
+  "titel": "Loose Change",
+  "bereich": "Colonial & postcolonial stories",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Loose Change (Andrea Levy)"
+    },
+    {
+      "art": "text",
+      "text": "The plot was read in the full text online (British Council), not in your folder. Black points are from class."
+    },
+    {
+      "art": "text",
+      "text": "Author: 1956 to 2019, born in London to Jamaican parents. Setting: National Portrait Gallery and its café, London, cold day. (+)"
+    },
+    {
+      "art": "text",
+      "text": "Narrator: first person, a Londoner of Caribbean descent, single mother. She justifies herself → we have to judge her. (+)"
+    },
+    {
+      "art": "h3",
+      "text": "Plot"
+    },
+    {
+      "art": "text",
+      "text": "The narrator needs coins for a tampon machine. Only a young stranger, Laylor, helps her with her small change. (+)"
+    },
+    {
+      "art": "text",
+      "text": "She feels obliged and buys her a tea. Laylor comes from Uzbekistan. Her parents, journalists, were arrested, she fled with her brother. (+)"
+    },
+    {
+      "art": "text",
+      "text": "They have been in England for three days and sleep outside in a square. (+)"
+    },
+    {
+      "art": "text",
+      "text": "The narrator remembers that her own grandmother was once saved by a stranger who offered a warm bed. She imagines taking them home. (+)"
+    },
+    {
+      "art": "text",
+      "text": "When Laylor cries, she goes to fetch serviettes, but walks out of the building and leaves her behind. (+)"
+    },
+    {
+      "art": "h3",
+      "text": "Does it come as a surprise that she does not help?"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Surprising",
+        "Not surprising"
+      ],
+      "zeilen": [
+        [
+          "Laylor helped her first (+)",
+          "thinks her own life is \"hard enough\""
+        ],
+        [
+          "her grandmother's story, she has a spare room (+)",
+          "looks down on Laylor's appearance (disrespectful language)"
+        ],
+        [
+          "she plans the help in detail (+)",
+          "says several times that she does not like dealing with strangers"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Characters and themes"
+    },
+    {
+      "art": "text",
+      "text": "Laylor: about 18, open, likes art, neglected appearance, generous although she has nothing. (+)"
+    },
+    {
+      "art": "text",
+      "text": "Narrator: reserved, feels fully British, has forgotten her family's experience of migration. (+)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Themes: moral obligation, internal conflict, prejudice, belonging, assimilation"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Irony: the granddaughter of an immigrant shuts the door on a refugee. (+)"
+    },
+    {
+      "art": "text",
+      "text": "Title: small coins = a small act of kindness, and people who are treated as worthless. (+)"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-change-k01",
+      "frage": "Loose Change: who are the two main characters? (+)",
+      "antwort": "A Londoner of Caribbean descent (first person) and Laylor, about 18, a refugee from Uzbekistan.",
+      "quelle": "Lernzettel Englisch Abi, Loose Change"
+    },
+    {
+      "id": "en2-change-k02",
+      "frage": "Loose Change: What does the narrator do in the end? (+)",
+      "antwort": "She goes to fetch serviettes, but walks out and leaves Laylor behind.",
+      "quelle": "Lernzettel Englisch Abi, Loose Change"
+    },
+    {
+      "id": "en2-change-k03",
+      "frage": "Loose Change: What is ironic about her behaviour? (+)",
+      "antwort": "The granddaughter of an immigrant shuts the door on a refugee.",
+      "quelle": "Lernzettel Englisch Abi, Loose Change"
+    },
+    {
+      "id": "en2-change-k04",
+      "frage": "Loose Change: What does the title mean? (+)",
+      "antwort": "Small coins = a small act of kindness, and people who are treated as worthless.",
+      "quelle": "Lernzettel Englisch Abi, Loose Change"
+    }
+  ],
+  "aufgaben": []
+}

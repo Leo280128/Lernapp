@@ -1,0 +1,78 @@
+{
+  "id": "en2-utopia",
+  "titel": "Utopia and dystopia",
+  "bereich": "Society, Science & Media",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Utopia and dystopia"
+    },
+    {
+      "art": "h2",
+      "text": "Terms"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Utopia",
+        "Dystopia"
+      ],
+      "zeilen": [
+        [
+          "Greek \"ou\" (no) / \"eu\" (good) + \"topos\" (place)",
+          "Greek \"dys\" (bad) + \"topos\""
+        ],
+        [
+          "imaginary ideal society",
+          "worst-case society, often in the near future"
+        ],
+        [
+          "criticizes the present by showing something better",
+          "warns by showing what could happen if problems are ignored"
+        ],
+        [
+          "Thomas More: Utopia (1516), Bellamy: Looking Backward (1887), Butler: Erewhon (1872)",
+          "Huxley: Brave New World (1932), Orwell: Nineteen Eighty-Four (1949), Collins: The Hunger Games (2008)"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Typical dystopian themes: politics, economy, identity, privacy, personal freedom, health, science and technology"
+    },
+    {
+      "art": "text",
+      "text": "Speculative fiction: umbrella term for science fiction, cyberpunk, (post-)apocalyptic fiction, utopian and dystopian fiction, cli-fi"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Science fiction: often distant future, focus on advanced science",
+        "Dystopia: near future, focus on changes in society",
+        "Cli-fi: climate change fiction, collapse of societies (e.g. Lanchester: The Wall)"
+      ]
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-utopia-k01",
+      "frage": "Utopia vs. dystopia",
+      "antwort": "Utopia: imaginary ideal society, criticizes the present by showing something better\nDystopia: worst-case society, warns what could happen",
+      "quelle": "Lernzettel Englisch Abi, Utopia and dystopia"
+    },
+    {
+      "id": "en2-utopia-k02",
+      "frage": "Name one utopia and one dystopia with their authors.",
+      "antwort": "Utopia: Thomas More, Utopia (1516)\nDystopia: Orwell, Nineteen Eighty-Four (1949)",
+      "quelle": "Lernzettel Englisch Abi, Utopia and dystopia"
+    },
+    {
+      "id": "en2-utopia-k03",
+      "frage": "Science fiction vs. dystopia",
+      "antwort": "Science fiction: often distant future, advanced science\nDystopia: near future, changes in society",
+      "quelle": "Lernzettel Englisch Abi, Utopia and dystopia"
+    }
+  ],
+  "aufgaben": []
+}

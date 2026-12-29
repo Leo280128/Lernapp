@@ -1,0 +1,45 @@
+{
+  "id": "en2-detective",
+  "titel": "Detective stories: basics",
+  "bereich": "Detective stories",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Detective stories"
+    },
+    {
+      "art": "text",
+      "text": "Elements of a detective story: crime with a motive, unusual detective, sidekick, suspense, clues, red herrings (false leads), surprising but logical solution, triumph of justice"
+    },
+    {
+      "art": "text",
+      "text": "Plot structure: exposition → inciting incident → rising action → climax → falling action → resolution"
+    },
+    {
+      "art": "text",
+      "text": "How suspense is created: lack of information, character portrayal, atmosphere, structure of the story"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-detective-k01",
+      "frage": "Elements of a detective story",
+      "antwort": "crime with a motive, unusual detective, sidekick, suspense, clues, red herrings, surprising but logical solution, triumph of justice",
+      "quelle": "Lernzettel Englisch Abi, Detective stories: basics"
+    },
+    {
+      "id": "en2-detective-k02",
+      "frage": "Plot structure in six steps",
+      "antwort": "exposition → inciting incident → rising action → climax → falling action → resolution",
+      "quelle": "Lernzettel Englisch Abi, Detective stories: basics"
+    },
+    {
+      "id": "en2-detective-k03",
+      "frage": "What is a red herring?",
+      "antwort": "A false lead.",
+      "quelle": "Lernzettel Englisch Abi, Detective stories: basics"
+    }
+  ],
+  "aufgaben": []
+}

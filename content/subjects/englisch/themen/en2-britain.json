@@ -1,0 +1,192 @@
+{
+  "id": "en2-britain",
+  "titel": "Britain today",
+  "bereich": "United Kingdom",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "United Kingdom: Britain today"
+    },
+    {
+      "art": "h2",
+      "text": "The political system"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "The UK: England, Scotland, Wales, Northern Ireland. Great Britain: without Northern Ireland. British Isles: including the Republic of Ireland",
+        "Constitutional monarchy: the monarch is head of state, real power lies with elected representatives. There is no single written constitution",
+        "Parliament: House of Commons (elected MPs, first-past-the-post, one per constituency) and House of Lords (peers)",
+        "Devolution: transfer of powers from the national government to regional governments",
+        "Key ministers: Chancellor of the Exchequer (finance), Home Secretary (interior), Foreign Secretary, Defence Secretary, Lord Chancellor (justice)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "At present: King Charles III (since 2022), Prime Minister Andy Burnham (Labour, since July 2026). (+)"
+    },
+    {
+      "art": "h2",
+      "text": "The monarchy"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Arguments in favour (class)",
+        "Arguments against"
+      ],
+      "zeilen": [
+        [
+          "good value for money",
+          "hereditary privilege contradicts equality (+)"
+        ],
+        [
+          "lifelong commitment to public service",
+          "cost to the taxpayer while others struggle (+)"
+        ],
+        [
+          "non-partisan, uncontroversial head of state",
+          "not elected, cannot be voted out (+)"
+        ],
+        [
+          "visits matter to ordinary people and institutions",
+          "symbol of class and Empire (+)"
+        ],
+        [
+          "stability across political changes",
+          "republics can be stable too (+)"
+        ],
+        [
+          "soft power, international prestige",
+          "scandals can damage the image (+)"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "A modern monarch needs: perseverance, openness to many faiths, support for social cohesion, willingness to acknowledge change"
+    },
+    {
+      "art": "h2",
+      "text": "A (dis)united kingdom"
+    },
+    {
+      "art": "h3",
+      "text": "North-South divide"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Exists in: government spending, life expectancy, cost of living, productivity",
+        "Does not simply exist in: employment (big cities vs. the rest) and salaries (London vs. the rest)"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ The divide is also metropolitan areas vs. the rest. The class cartoon shows London on a golden seesaw, weighing down \"the rest\"."
+    },
+    {
+      "art": "h3",
+      "text": "Other divisions"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Regional identities: nationalist tendencies, e.g. in Scotland, pride in the Welsh language",
+        "Social inequality: some groups feel overlooked and marginalized",
+        "Brexit: split the country over sovereignty, immigration and Europe"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Key data: Scottish referendum 2014: 55 % against independence. Brexit referendum 2016: 52 % Leave. The UK left the EU on 31 January 2020. (+)"
+    },
+    {
+      "art": "h2",
+      "text": "Immigration and the Commonwealth"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Commonwealth: more than 50 states, mostly former colonies, which keep links with the UK and each other",
+        "Why people came: ties to the Empire, labour shortage after the war"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Symbol: the ship Empire Windrush (1948) brought workers from the Caribbean. Andrea Levy's parents came the same year. (+)"
+    },
+    {
+      "art": "text",
+      "text": "Now: net migration fell to 77,000 in the year to June 2026, from a peak of 944,000 in the year to March 2023 (ONS). (+)"
+    },
+    {
+      "art": "text",
+      "text": "Britain's global role: former world power → what is its place today, especially in relation to Europe?"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-britain-k01",
+      "frage": "UK vs. Great Britain vs. British Isles",
+      "antwort": "UK: England, Scotland, Wales, Northern Ireland\nGreat Britain: without Northern Ireland\nBritish Isles: including the Republic of Ireland",
+      "quelle": "Lernzettel Englisch Abi, Britain today"
+    },
+    {
+      "id": "en2-britain-k02",
+      "frage": "What does \"constitutional monarchy\" mean in the UK?",
+      "antwort": "The monarch is head of state, real power lies with elected representatives. There is no single written constitution.",
+      "quelle": "Lernzettel Englisch Abi, Britain today"
+    },
+    {
+      "id": "en2-britain-k03",
+      "frage": "What are the two houses of Parliament?",
+      "antwort": "House of Commons: elected MPs (first-past-the-post)\nHouse of Lords: peers",
+      "quelle": "Lernzettel Englisch Abi, Britain today"
+    },
+    {
+      "id": "en2-britain-k04",
+      "frage": "What is devolution?",
+      "antwort": "The transfer of powers from the national government to regional governments.",
+      "quelle": "Lernzettel Englisch Abi, Britain today"
+    },
+    {
+      "id": "en2-britain-k05",
+      "frage": "Who is monarch and who is Prime Minister? (+)",
+      "antwort": "King Charles III (since 2022)\nPrime Minister Andy Burnham (Labour, since July 2026)\n\nAs of 29 December 2026.",
+      "quelle": "Lernzettel Englisch Abi, Britain today"
+    },
+    {
+      "id": "en2-britain-k06",
+      "frage": "Arguments for the monarchy (class)",
+      "antwort": "good value for money, lifelong commitment to public service, non-partisan head of state, visits matter, stability, soft power and prestige",
+      "quelle": "Lernzettel Englisch Abi, Britain today"
+    },
+    {
+      "id": "en2-britain-k07",
+      "frage": "Arguments against the monarchy (+)",
+      "antwort": "hereditary privilege contradicts equality, cost to the taxpayer, not elected, symbol of class and Empire, scandals",
+      "quelle": "Lernzettel Englisch Abi, Britain today"
+    },
+    {
+      "id": "en2-britain-k08",
+      "frage": "Where does the North-South divide exist – and where not simply?",
+      "antwort": "Exists in: government spending, life expectancy, cost of living, productivity\nNot simply in: employment (big cities vs. the rest) and salaries (London vs. the rest)",
+      "quelle": "Lernzettel Englisch Abi, Britain today"
+    },
+    {
+      "id": "en2-britain-k09",
+      "frage": "Key data: Scottish referendum and Brexit (+)",
+      "antwort": "2014: 55 % against Scottish independence\n2016: 52 % Leave\nThe UK left the EU on 31 January 2020.",
+      "quelle": "Lernzettel Englisch Abi, Britain today"
+    },
+    {
+      "id": "en2-britain-k10",
+      "frage": "What is the Windrush symbol? (+)",
+      "antwort": "The ship Empire Windrush (1948) brought workers from the Caribbean.",
+      "quelle": "Lernzettel Englisch Abi, Britain today"
+    }
+  ],
+  "aufgaben": []
+}

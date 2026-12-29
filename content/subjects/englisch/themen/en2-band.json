@@ -1,0 +1,75 @@
+{
+  "id": "en2-band",
+  "titel": "The Speckled Band",
+  "bereich": "Detective stories",
+  "baustein": "pflicht",
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "The Speckled Band (Arthur Conan Doyle)"
+    },
+    {
+      "art": "text",
+      "text": "1892. Text read online (Project Gutenberg). (+)"
+    },
+    {
+      "art": "text",
+      "text": "Plot: Helen Stoner fears for her life. Her twin sister Julia died shortly before her wedding, her last words were about a \"speckled band\". Holmes and Watson wait in the bedroom at night. Holmes hits a snake, which goes back and kills its owner, the stepfather Dr Roylott. (+)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Motive: he would lose money if the daughters married",
+        "Clues: dummy bell rope, ventilator between the rooms, bed fixed to the floor, saucer of milk, safe, whistle, dog leash although there is no dog, fake repair works to move Helen into her sister's room"
+      ]
+    },
+    {
+      "art": "text",
+      "text": "Red herrings: the gypsies, the cheetah and the baboon. Holmes himself is misled at first. (+)"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Holmes",
+        "Dr Roylott"
+      ],
+      "zeilen": [
+        [
+          "calm, polite, precise, superior mind",
+          "violent, strong, killed a servant in India"
+        ],
+        [
+          "wants to solve the case and help",
+          "\"bird of prey\", wants money and control"
+        ]
+      ]
+    },
+    {
+      "art": "text",
+      "text": "→ Both are \"hunters\" with unusual interests → worthy opponents"
+    },
+    {
+      "art": "text",
+      "text": "Suspense: we soon suspect Roylott, but not how he did it. Darkness, silence, \"dreadful vigil\", sounds (whistle, metal, cry)"
+    },
+    {
+      "art": "text",
+      "text": "Watson as narrator: precise observer and friend, not neutral. Describes and interprets Holmes for the reader"
+    }
+  ],
+  "karten": [
+    {
+      "id": "en2-band-k01",
+      "frage": "The Speckled Band: solution and motive (+)",
+      "antwort": "Dr Roylott kills with a snake; Holmes hits it and it kills him. Motive: he would lose money if the daughters married.",
+      "quelle": "Lernzettel Englisch Abi, The Speckled Band"
+    },
+    {
+      "id": "en2-band-k02",
+      "frage": "Name clues in \"The Speckled Band\".",
+      "antwort": "dummy bell rope, ventilator, bed fixed to the floor, saucer of milk, safe, whistle, dog leash without a dog",
+      "quelle": "Lernzettel Englisch Abi, The Speckled Band"
+    }
+  ],
+  "aufgaben": []
+}
