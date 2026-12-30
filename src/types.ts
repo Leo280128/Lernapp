@@ -22,6 +22,8 @@ export interface Karte {
   formel?: string
   /** Pfad unter /assets/, z.B. "beispiel/skizze.svg" */
   bild?: string
+  /** Bild, das schon zur Frage gehört, z.B. ein Stammbaum. */
+  frageBild?: string
   tags?: string[]
   links?: WebLink[]
   /** Woher der Inhalt stammt, z.B. "Skript S. 42". Pflicht zum Nachschlagen. */

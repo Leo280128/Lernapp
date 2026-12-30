@@ -114,6 +114,7 @@ function pruefeKarte(ort, k, themaId) {
   }
   if (k.formel !== undefined) pruefeFormel(`${ort} formel`, k.formel)
   pruefeBild(ort, k.bild)
+  pruefeBild(ort, k.frageBild)
   pruefeLinks(ort, k.links)
   if (k.tags !== undefined && !(Array.isArray(k.tags) && k.tags.every(istText)))
     err(ort, '"tags" muss eine Liste von Texten sein')

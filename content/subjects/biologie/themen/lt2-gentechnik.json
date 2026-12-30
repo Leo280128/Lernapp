@@ -320,6 +320,54 @@
       "frage": "Was geschah 2018 bei den „CRISPR-Babys“, und warum war das so umstritten? (Nur LF)",
       "antwort": "Der Forscher He Jiankui veränderte in China mit CRISPR-Cas9 das CCR5-Gen von Embryonen, um HIV-Resistenz zu erzeugen; Zwillinge wurden geboren. Es war ein Eingriff in die Keimbahn ohne medizinische Notwendigkeit, mit unklaren Off-target-Folgen und ohne ausreichende Aufklärung. Er wurde weltweit verurteilt, He kam ins Gefängnis.",
       "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k45",
+      "frage": "Wie bringt man mit Agrobacterium tumefaciens ein Gen in eine Pflanze?",
+      "antwort": "Aus der T-DNA des Ti-Plasmids werden die Tumorgene entfernt, Ziel- und Markergen eingesetzt. Das Bakterium überträgt die T-DNA in Pflanzenzellen. Ausgewählte Zellen werden zu ganzen Pflanzen regeneriert.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-gentechnik-k46",
+      "frage": "Welche Methoden außer Agrobacterium liefern DNA in Pflanzen- oder Tierzellen?",
+      "antwort": "Genkanone (DNA auf Metallpartikeln), Protoplastentransformation, bei Tieren Mikroinjektion in den Vorkern der befruchteten Eizelle, außerdem virale Vektoren.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-gentechnik-k47",
+      "frage": "Warum braucht ein eingebautes Gen einen passenden Promotor?",
+      "antwort": "Nur an einen Promotor, den die Zielzelle erkennt, bindet ihre RNA-Polymerase. Mit gewebespezifischen Promotoren lässt sich steuern, wo das Gen aktiv ist.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k48",
+      "frage": "Wie können bei Viren neue Genkombinationen entstehen?",
+      "antwort": "Infizieren zwei Virustypen dieselbe Zelle, können sich ihre Erbanlagen mischen; bei Influenza durch Neuverteilung der RNA-Segmente (Reassortment).",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k49",
+      "frage": "Was regelt das Gentechnikgesetz, und wann muss ein GVO-Lebensmittel gekennzeichnet werden?",
+      "antwort": "Das Gesetz regelt gentechnische Arbeiten, Sicherheitsstufen und Freisetzungen zum Schutz von Mensch und Umwelt. In der EU sind GVO-Lebensmittel kennzeichnungspflichtig; zufällige Anteile bis 0,9 % sind ausgenommen.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k50",
+      "frage": "Was spricht für und gegen Patente auf gentechnisch veränderte Nutzpflanzen?",
+      "antwort": "Pro: Entwicklungskosten werden gedeckt, Anreiz für Forschung. Contra: Saatgut muss gekauft werden, Abhängigkeit und Konzentration auf wenige Konzerne, Kritik an Patenten auf Leben.",
+      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k51",
+      "frage": "Was ändert die neue EU-Verordnung zu neuen genomischen Techniken (2026)?",
+      "antwort": "NGT-1-Pflanzen mit wenigen, auch durch Züchtung möglichen Änderungen werden konventionellen weitgehend gleichgestellt (Saatgut bleibt gekennzeichnet). NGT-2 fällt weiter unter das Gentechnikrecht. Anwendbar ab Mitte 2028.",
+      "quelle": "Verordnung (EU) 2026/1388, nach BMLUK (bmluk.gv.at) – nicht in deinen Notizen, ergänzt"
     }
   ],
   "aufgaben": [
@@ -378,6 +426,183 @@
       ],
       "ergebnis": "Nur die lange, in den Chloroplasten geschützte dsRNA löst im Käfer wirksam RNAi aus – deshalb ist dieser Ansatz tödlich für die Larven.",
       "quelle": "GoodNotes: Kursarbeit Gentechnik"
+    }
+  ],
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "Bakteriengenetik"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Ringchromosom frei im Cytoplasma, dazu Plasmide (z. B. mit Resistenzgenen)",
+        "Vermehrung: Zweiteilung → genetisch identische Zellen (E. coli ca. alle 20 min)"
+      ]
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Weg der Rekombination",
+        "Wie?"
+      ],
+      "zeilen": [
+        [
+          "Transformation",
+          "freie DNA wird aufgenommen"
+        ],
+        [
+          "Konjugation",
+          "Plasmid wird über eine Plasmabrücke übertragen"
+        ],
+        [
+          "Transduktion",
+          "Bakteriophage überträgt Bakterien-DNA"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Virengenetik"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Viren haben keinen eigenen Stoffwechsel, sie brauchen eine Wirtszelle",
+        "Lytischer Zyklus: Adsorption → Injektion → Synthese → Zusammenbau → Lyse",
+        "Lysogener Zyklus: Phagen-DNA wird als Prophage ins Chromosom eingebaut und mitvererbt; Stress kann den lytischen Zyklus auslösen",
+        "Retroviren (HIV): reverse Transkriptase schreibt RNA in DNA um, Integrase baut sie ins Wirtsgenom ein",
+        "Rekombination: Befallen zwei Virustypen dieselbe Zelle, können neue Kombinationen entstehen (bei Influenza durch Austausch von RNA-Segmenten)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Werkzeuge der Gentechnik"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Werkzeug",
+        "Aufgabe"
+      ],
+      "zeilen": [
+        [
+          "Restriktionsenzym",
+          "schneidet an bestimmter, meist palindromischer Sequenz (sticky oder blunt ends)"
+        ],
+        [
+          "DNA-Ligase",
+          "verknüpft das Zucker-Phosphat-Rückgrat"
+        ],
+        [
+          "Vektor (Plasmid, Virus)",
+          "bringt Fremd-DNA in die Zelle"
+        ],
+        [
+          "Reverse Transkriptase",
+          "stellt aus mRNA cDNA her (ohne Introns)"
+        ],
+        [
+          "Markergen",
+          "zeigt, welche Zellen die DNA aufgenommen haben"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Herstellung gentechnisch veränderter Bakterien"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "1. Gen gewinnen (cDNA)",
+        "2. Gen und Plasmid mit demselben Enzym schneiden",
+        "3. Ligase verknüpft → rekombinantes Plasmid",
+        "4. Transformation",
+        "5. Selektion (Antibiotikum; Insertionsinaktivierung und Stempeltechnik, oder Blau-Weiß-Selektion)",
+        "6. Vermehrung im Fermenter, Produkt reinigen"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Gentechnisch veränderte Pflanzen und Tiere"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Agrobacterium tumefaciens überträgt natürlicherweise die T-DNA seines Ti-Plasmids in Pflanzenzellen",
+        "1. Tumorgene aus der T-DNA entfernen, Zielgen (mit pflanzlichem Promotor) und Markergen einsetzen",
+        "2. Agrobakterien mit Blattstücken zusammenbringen",
+        "3. Veränderte Zellen auf Selektionsmedium auswählen",
+        "4. Aus dem Kallus mit Phytohormonen ganze Pflanzen regenerieren (Totipotenz)",
+        "Alternativen: Genkanone (DNA auf Goldpartikeln), Protoplastentransformation",
+        "Tiere: DNA in den Vorkern einer befruchteten Eizelle spritzen (Mikroinjektion), Embryo einer Leihmutter einsetzen; oder CRISPR",
+        "Beispiele: Bt-Mais, herbizidresistente Soja, Golden Rice"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Genome Editing"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "CRISPR-Cas9: Leit-RNA findet die Zielsequenz, Cas9 schneidet neben der PAM-Sequenz",
+        "Reparatur durch Endverknüpfung (Knockout) oder mit DNA-Vorlage (gezielte Änderung)",
+        "Risiko: Off-target-Schnitte",
+        "Gene Drive: CRISPR-Element kopiert sich aufs homologe Chromosom → Vererbung an fast alle Nachkommen"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Bewerten"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Chancen",
+        "Risiken"
+      ],
+      "zeilen": [
+        [
+          "Medikamente (Insulin, EPO)",
+          "Auskreuzen in Wildpflanzen"
+        ],
+        [
+          "Höhere Erträge, weniger Pflanzenschutzmittel",
+          "Resistente Schädlinge und Unkräuter"
+        ],
+        [
+          "Anpassung an Trockenheit, bessere Nährstoffe",
+          "Folgen für Ökosysteme schwer rückholbar"
+        ],
+        [
+          "Therapie von Erbkrankheiten",
+          "Abhängigkeit durch Patente"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Deskriptiv: was ist (überprüfbar); normativ: was sein soll (Wertung)",
+        "Argument: Werteaussage + Sachinformation → pro oder contra"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Rechtliche und ethische Fragen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Gentechnikgesetz: regelt Labore, Freisetzung und Sicherheitsstufen; Schutz von Mensch und Umwelt, Koexistenz mit gentechnikfreier Landwirtschaft",
+        "Lebensmittel aus GVO brauchen in der EU Zulassung und Kennzeichnung (zufällige Anteile bis 0,9 % ausgenommen)",
+        "Embryonenschutzgesetz: keine Veränderung der menschlichen Keimbahn",
+        "Patente: Schutz für Erfindungen vs. Abhängigkeit von Landwirten, Kritik an „Patenten auf Leben“",
+        "Aktuell: EU-Verordnung 2026/1388 zu neuen genomischen Techniken, anwendbar ab Mitte 2028. NGT-1-Pflanzen (wenige, auch durch Züchtung mögliche Änderungen) werden konventionellen weitgehend gleichgestellt (Saatgut bleibt gekennzeichnet), für NGT-2 gilt weiter das Gentechnikrecht",
+        "Ethische Werte: Gesundheit, Umweltschutz, Selbstbestimmung, Gerechtigkeit, Verantwortung für künftige Generationen"
+      ]
     }
   ]
 }

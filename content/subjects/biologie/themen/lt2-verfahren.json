@@ -36,6 +36,245 @@
       "Anregungen: genetischer Fingerabdruck, Nachweis von Erregern, Riesenchromosomen"
     ]
   },
-  "karten": [],
-  "aufgaben": []
+  "karten": [
+    {
+      "id": "lt2-verfahren-k01",
+      "frage": "Wozu dienen Spülmittel, Salz und Alkohol bei der DNA-Isolierung?",
+      "antwort": "Spülmittel löst die Membranen, Salz schirmt die negativen Ladungen der DNA ab, kalter Alkohol fällt die DNA als weiße Fäden aus.",
+      "quelle": "Lehrplan Biologie Sek II, S. 37 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-verfahren-k02",
+      "frage": "Warum verwendet man bei der DNA-Isolierung Protease und Wärme?",
+      "antwort": "Die Protease baut Proteine (z. B. Histone, DNasen) ab; Erwärmen auf etwa 60 °C inaktiviert DNA-abbauende Enzyme.",
+      "quelle": "Lehrplan Biologie Sek II, S. 37 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-verfahren-k03",
+      "frage": "Eine doppelsträngige DNA enthält 30 % Adenin. Wie groß sind die Anteile von T, G und C?",
+      "antwort": "T = 30 %, G = C = 20 % (Chargaff: A = T, G = C).",
+      "quelle": "Lehrplan Biologie Sek II, S. 37 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-verfahren-k04",
+      "frage": "Welche Befunde führten zum Doppelhelix-Modell?",
+      "antwort": "Chargaffs Basenverhältnisse (A = T, G = C) und Rosalind Franklins Röntgenbeugungsbilder; daraus bauten Watson und Crick 1953 das Modell.",
+      "quelle": "Lehrplan Biologie Sek II, S. 37 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-verfahren-k05",
+      "frage": "Wie liest man aus einem Gel ab, ob jemand homozygot oder heterozygot ist?",
+      "antwort": "Nur eine Fragmentgröße: homozygot. Beide Allelgrößen: heterozygot. Die Größe liest man am Marker ab.",
+      "quelle": "Lehrplan Biologie Sek II, S. 37 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-verfahren-k06",
+      "frage": "Wie funktioniert der genetische Fingerabdruck?",
+      "antwort": "Mehrere STR-Orte (kurze Wiederholungen) werden per PCR vervielfältigt und nach Länge getrennt. Das Muster ist praktisch einmalig (außer bei eineiigen Zwillingen).",
+      "quelle": "Lehrplan Biologie Sek II, S. 37 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-verfahren-k07",
+      "frage": "Warum stoppt ein ddNTP bei der Sanger-Sequenzierung die Synthese?",
+      "antwort": "Ihm fehlt die OH-Gruppe am 3'-C-Atom. Die Polymerase kann kein weiteres Nukleotid anhängen.",
+      "quelle": "Lehrplan Biologie Sek II, S. 37 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-verfahren-k08",
+      "frage": "Was sind Puffs an Riesenchromosomen?",
+      "antwort": "Aufgelockerte Abschnitte, in denen die DNA gerade transkribiert wird; ein sichtbarer Hinweis auf Genaktivität.",
+      "quelle": "Lehrplan Biologie Sek II, S. 37 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-verfahren-k09",
+      "frage": "Wie weist man mit PCR einen Erreger nach?",
+      "antwort": "Primer, die nur zur DNA des Erregers passen: Nur wenn sie vorhanden ist, entsteht ein Produkt. Bei RNA-Viren zuerst reverse Transkription (RT-PCR).",
+      "quelle": "Lehrplan Biologie Sek II, S. 37 – nicht in deinen Notizen, ergänzt"
+    }
+  ],
+  "aufgaben": [
+    {
+      "id": "lt2-verfahren-a01",
+      "titel": "Genotypen aus dem Gel (Restriktionsverdau)",
+      "schwierigkeit": 2,
+      "aufgabe": "Ein 158 bp langes PCR-Produkt wird mit einem Restriktionsenzym behandelt. Nur das mutierte Allel a wird geschnitten (111 bp + 47 bp). Die Krankheit ist autosomal-rezessiv. Bestimme die Genotypen der Personen 1 bis 3.",
+      "schritte": [
+        {
+          "titel": "Banden zuordnen",
+          "inhalt": "158 bp = Allel A (ungeschnitten); 111 und 47 bp = Allel a (geschnitten, zusammen 158 bp)."
+        },
+        {
+          "titel": "Personen",
+          "inhalt": "1 hat alle drei Banden: Aa. 2 nur 158 bp: AA. 3 nur 111 und 47 bp: aa."
+        }
+      ],
+      "ergebnis": "1: Aa (Überträger), 2: AA, 3: aa (betroffen)",
+      "quelle": "Lehrplan Biologie Sek II, S. 37 – nicht in deinen Notizen, ergänzt",
+      "bild": "bio-stammbaum/gel-restriktion.svg"
+    },
+    {
+      "id": "lt2-verfahren-a02",
+      "titel": "Vaterschaft mit einem STR-Ort",
+      "schwierigkeit": 2,
+      "aufgabe": "An einem STR-Ort werden Mutter, Kind und zwei Männer untersucht. Wer kann nicht der Vater sein, und was lässt sich über den anderen sagen?",
+      "schritte": [
+        {
+          "titel": "Von der Mutter",
+          "inhalt": "Das Kind hat 800 und 500 bp. Die 500-bp-Bande stammt von der Mutter (1200/500)."
+        },
+        {
+          "titel": "Vom Vater",
+          "inhalt": "Die 800-bp-Bande muss vom Vater kommen."
+        },
+        {
+          "titel": "Männer",
+          "inhalt": "Mann A (1200/300) hat kein 800-bp-Allel: ausgeschlossen. Mann B (800/300) kommt infrage."
+        }
+      ],
+      "ergebnis": "A ist ausgeschlossen; B ist möglich, bewiesen ist es erst mit vielen STR-Orten.",
+      "quelle": "Lehrplan Biologie Sek II, S. 37 – nicht in deinen Notizen, ergänzt",
+      "bild": "bio-stammbaum/gel-vaterschaft.svg"
+    }
+  ],
+  "lernzettel": [
+    {
+      "art": "h2",
+      "text": "DNA-Isolierung"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Schritt",
+        "Zweck"
+      ],
+      "zeilen": [
+        [
+          "Material zerkleinern (z. B. Tomate, Zwiebel)",
+          "Zellen und Zellwände aufbrechen"
+        ],
+        [
+          "Spülmittel",
+          "löst Zell- und Kernmembranen"
+        ],
+        [
+          "Kochsalz",
+          "schirmt die negativen Ladungen der DNA ab, sie kann verklumpen"
+        ],
+        [
+          "Erwärmen auf ca. 60 °C",
+          "hemmt DNA-abbauende Enzyme"
+        ],
+        [
+          "Protease (z. B. Ananassaft)",
+          "baut Proteine ab"
+        ],
+        [
+          "Filtrieren",
+          "entfernt Zelltrümmer"
+        ],
+        [
+          "Eiskalten Alkohol vorsichtig überschichten",
+          "DNA ist darin unlöslich und fällt als Fäden aus"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Modellierung der DNA-Struktur"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Chargaff: A = T und G = C (in doppelsträngiger DNA)",
+        "Rosalind Franklin: Röntgenbeugung zeigt eine Helix",
+        "Watson und Crick (1953): Doppelhelix, antiparallel, komplementär",
+        "Modelle zeigen die Struktur, vereinfachen aber Größe, Abstände und Bindungen"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "PCR"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Ansatz: Matrizen-DNA, zwei Primer, Taq-Polymerase, dNTPs, Puffer",
+        "95 °C Denaturierung → ca. 55 °C Annealing → 72 °C Elongation",
+        "n Zyklen → etwa 2ⁿ Kopien",
+        "Anwendungen: Erregernachweis, Gendiagnostik, genetischer Fingerabdruck"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Gelelektrophorese"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "DNA ist negativ geladen → wandert zum Pluspol",
+        "Kurze Fragmente wandern weiter",
+        "Größenmarker zum Ablesen der Länge; gefärbt wird mit DNA-Farbstoff",
+        "Genotypen ablesen: eine Bande je Allelgröße. Eine Größe = homozygot, zwei Größen = heterozygot",
+        "Mit Restriktionsenzym: Schneidet es nur ein Allel, zerfällt dessen Bande in zwei kleinere; die Summe ergibt die ursprüngliche Länge"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Genetischer Fingerabdruck"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Untersucht werden kurze Wiederholungen (STR), deren Anzahl von Mensch zu Mensch verschieden ist",
+        "PCR mehrerer STR-Orte, dann Auftrennung nach Länge",
+        "Vaterschaft: Jede Bande des Kindes stammt von Mutter oder Vater"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "DNA-Sequenzierung (Sanger)"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "PCR-ähnlicher Ansatz mit normalen dNTPs und wenigen ddNTPs",
+        "ddNTP hat keine 3'-OH-Gruppe → Kettenabbruch",
+        "Fragmente nach Länge trennen, Farbmarkierung ablesen → Sequenz des neuen Strangs (komplementär zur Matrize)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Restriktionsenzyme und Ligase im Modell"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Papierstreifen mit Basenfolge: Erkennungssequenz suchen, versetzt schneiden (Schere = Restriktionsenzym), mit Klebeband verbinden (= Ligase)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Stammbaumanalyse"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Siehe Lernzettel „Vielfalt und Vererbung“ und das Set „Stammbäume“"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Riesenchromosomen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "In Speicheldrüsen von Zuckmücken- oder Fruchtfliegenlarven: viele Chromatiden nebeneinander (Polytänie)",
+        "Bandenmuster; „Puffs“ = aufgelockerte Abschnitte, die gerade transkribiert werden"
+      ]
+    }
+  ]
 }

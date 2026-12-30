@@ -324,6 +324,396 @@
         "→ 3 Genotypen im Verhältnis 1 : 2 : 1",
         "in F₂: 2 Phänotypen: Grün, Rosa (3 : 1)"
       ]
+    },
+    {
+      "art": "h2",
+      "text": "Stammbaumanalyse"
+    },
+    {
+      "art": "text",
+      "text": "Symbole: Quadrat = Mann, Kreis = Frau, ausgefüllt = betroffen. Vorgehen: erst dominant oder rezessiv, dann autosomal oder gonosomal. Immer mit konkreten Personen begründen."
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Beobachtung",
+        "Folgerung"
+      ],
+      "zeilen": [
+        [
+          "Gesunde Eltern haben ein betroffenes Kind",
+          "rezessiv"
+        ],
+        [
+          "Betroffene Eltern haben ein gesundes Kind",
+          "dominant"
+        ],
+        [
+          "Rezessiv: betroffene Tochter mit gesundem Vater",
+          "autosomal (nicht X-chromosomal)"
+        ],
+        [
+          "Rezessiv: betroffene Mutter mit gesundem Sohn",
+          "autosomal"
+        ],
+        [
+          "Dominant: betroffener Vater mit gesunder Tochter",
+          "autosomal (nicht X-chromosomal)"
+        ],
+        [
+          "Dominant: betroffener Sohn mit gesunder Mutter",
+          "autosomal"
+        ],
+        [
+          "Vor allem Männer betroffen, Übertragung über gesunde Frauen",
+          "wahrscheinlich X-chromosomal-rezessiv"
+        ],
+        [
+          "Betroffener Vater: alle Töchter betroffen, kein Sohn",
+          "wahrscheinlich X-chromosomal-dominant"
+        ],
+        [
+          "Nur Männer, jeder Sohn eines Betroffenen betroffen",
+          "wahrscheinlich Y-chromosomal"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Ausschließen kann man sicher. Für X-chromosomale Erbgänge gibt es meist nur Hinweise → „am wahrscheinlichsten“ schreiben",
+        "Ist das Merkmal selten, tragen angeheiratete Personen das Allel in der Regel nicht"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Wahrscheinlichkeiten"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Eltern",
+        "Risiko für ein Kind"
+      ],
+      "zeilen": [
+        [
+          "Aa × Aa (autosomal-rezessiv)",
+          "25 % betroffen, 50 % Überträger"
+        ],
+        [
+          "Aa × aa",
+          "50 %"
+        ],
+        [
+          "Aa × aa (autosomal-dominant, ein Elternteil heterozygot betroffen)",
+          "50 %"
+        ],
+        [
+          "Konduktorin × gesunder Mann (X-rezessiv)",
+          "50 % der Söhne betroffen, 50 % der Töchter Überträgerinnen"
+        ],
+        [
+          "Betroffener Mann × gesunde Frau ohne Allel (X-rezessiv)",
+          "alle Kinder gesund, alle Töchter Überträgerinnen"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Gesundes Geschwisterkind zweier heterozygoter Eltern: Mit 2/3 ist es Überträger (aa ist ausgeschlossen, es bleiben AA, Aa, Aa)",
+        "Mehrere unabhängige Bedingungen: Wahrscheinlichkeiten multiplizieren"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Chromosomen- und Genommutationen"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Ebene",
+        "Was ändert sich?",
+        "Nachweis"
+      ],
+      "zeilen": [
+        [
+          "Genmutation",
+          "Basensequenz eines Gens",
+          "Sequenzierung, PCR"
+        ],
+        [
+          "Chromosomenmutation",
+          "Bau einzelner Chromosomen",
+          "Karyogramm (Bandenmuster)"
+        ],
+        [
+          "Genommutation",
+          "Anzahl der Chromosomen",
+          "Karyogramm"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Chromosomenmutationen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Deletion: ein Stück geht verloren (Katzenschrei-Syndrom: am kurzen Arm von Chromosom 5)",
+        "Duplikation: ein Stück liegt doppelt vor (Material für neue Gene in der Evolution)",
+        "Inversion: ein Stück wird um 180° gedreht wieder eingebaut",
+        "Translokation: ein Stück wird auf ein nicht homologes Chromosom übertragen; balanciert = nichts fehlt, Träger meist gesund, aber Risiko für die Kinder"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Genommutationen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Aneuploidie: einzelne Chromosomen fehlen (Monosomie) oder sind zu viel (Trisomie)",
+        "Ursache: Non-Disjunction, d. h. homologe Chromosomen (Meiose 1) oder Schwesterchromatiden (Meiose 2) trennen sich nicht",
+        "Trisomie 21 (Down-Syndrom): meist freie Trisomie; selten Translokationstrisomie oder Mosaik (Fehler erst in einer Mitose); Risiko steigt mit dem Alter der Mutter",
+        "Weitere: Trisomie 18 und 13; gonosomal: Turner (X0), Klinefelter (XXY), XXX, XYY",
+        "Polyploidie: ganze Chromosomensätze vervielfacht; bei Pflanzen häufig (Weizen ist hexaploid)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Modifikation"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Änderung des Phänotyps durch Umweltbedingungen, ohne Änderung der DNA-Sequenz → nicht vererbt",
+        "Reaktionsnorm: genetisch festgelegter Bereich, in dem sich ein Merkmal ausprägen kann",
+        "fließend (z. B. Licht- und Schattenblätter) oder umschlagend (z. B. Blütenfarbe der Chinesischen Primel)"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Polygene Vererbung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Mehrere Gene wirken auf ein Merkmal, ihre Wirkungen addieren sich (additive Polygenie)",
+        "Ergebnis: viele Abstufungen, annähernd glockenförmige Verteilung (Körpergröße, Hautfarbe)",
+        "Meist wirkt zusätzlich die Umwelt mit (multifaktoriell), z. B. Diabetes Typ 2, Bluthochdruck"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Genetisch bedingte Erkrankungen"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Erkrankung",
+        "Erbgang",
+        "Ursache",
+        "Folgen"
+      ],
+      "zeilen": [
+        [
+          "Mukoviszidose",
+          "autosomal-rezessiv",
+          "Mutation im CFTR-Gen (Chlorid-Kanal), häufig ΔF508",
+          "zäher Schleim in Lunge und Verdauungstrakt"
+        ],
+        [
+          "Phenylketonurie",
+          "autosomal-rezessiv",
+          "Enzym Phenylalaninhydroxylase defekt",
+          "Phenylalanin reichert sich an; Neugeborenenscreening, Diät"
+        ],
+        [
+          "Sichelzellanämie",
+          "rezessiv, auf Molekülebene kodominant",
+          "Glu → Val im β-Globin",
+          "verformte Erythrozyten; Heterozygote sind besser vor Malaria geschützt"
+        ],
+        [
+          "Chorea Huntington",
+          "autosomal-dominant",
+          "zu viele CAG-Wiederholungen (Chromosom 4)",
+          "Nervenzellen sterben, Beginn meist erst im Erwachsenenalter"
+        ],
+        [
+          "Marfan-Syndrom",
+          "autosomal-dominant",
+          "Fibrillin-Gen",
+          "Bindegewebsschwäche (ein Gen, viele Merkmale: Polyphänie)"
+        ],
+        [
+          "Rot-Grün-Sehschwäche",
+          "X-chromosomal-rezessiv",
+          "Gene für Zapfen-Pigmente",
+          "vor allem Männer"
+        ],
+        [
+          "Hämophilie A",
+          "X-chromosomal-rezessiv",
+          "Gerinnungsfaktor VIII fehlt",
+          "Blutgerinnung gestört"
+        ]
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Gentest und Beratung"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Gentest: diagnostisch (bei Beschwerden), prädiktiv (vor Ausbruch), Überträgertest (Familienplanung), vorgeburtlich",
+        "Genetische Beratung: Stammbaum erheben, Risiko berechnen, Möglichkeiten und Grenzen erklären; ergebnisoffen, die Person entscheidet selbst",
+        "Gendiagnostikgesetz: nur mit Einwilligung; Recht auf Wissen und auf Nichtwissen; Beratung vor und nach prädiktiven Tests; Arbeitgeber dürfen grundsätzlich keine Tests verlangen"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Vorgeburtliche Diagnostik"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Nicht invasiv: Ultraschall; NIPT (DNA-Stücke der Plazenta im Blut der Mutter) → nur Wahrscheinlichkeit, auffälliges Ergebnis muss bestätigt werden",
+        "Invasiv: Chorionzottenbiopsie (ab ca. 11. Woche), Fruchtwasseruntersuchung (ab ca. 15. Woche) → Karyogramm und Gentests; kleines Fehlgeburtsrisiko",
+        "Präimplantationsdiagnostik (PID): Untersuchung von Embryonen aus künstlicher Befruchtung vor dem Einsetzen; in Deutschland nur ausnahmsweise (hohes Risiko einer schweren Erbkrankheit oder Fehl-/Totgeburt), mit Ethikkommission"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Gentherapie"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "",
+        "Somatische Gentherapie",
+        "Keimbahntherapie"
+      ],
+      "zeilen": [
+        [
+          "Zielzellen",
+          "Körperzellen",
+          "Keimzellen, Zygote, früher Embryo"
+        ],
+        [
+          "Vererbung",
+          "nicht an Nachkommen",
+          "an alle Nachkommen"
+        ],
+        [
+          "Rechtslage",
+          "erlaubt, streng geprüft",
+          "in Deutschland verboten (Embryonenschutzgesetz)"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "ex vivo: Zellen entnehmen, außerhalb verändern, zurückgeben; in vivo: Genfähre direkt in den Körper",
+        "Genfähren: meist unschädlich gemachte Viren. Retro-/Lentiviren bauen die DNA ins Genom ein (dauerhaft, Risiko: Krebs durch Einbau an falscher Stelle); adeno-assoziierte Viren (AAV) bleiben meist außerhalb des Genoms",
+        "Ansätze: intaktes Gen zusätzlich einbringen (Substitution), defektes Gen korrigieren (CRISPR), schädliches Gen stilllegen (RNAi)",
+        "Probleme: Immunreaktion, begrenzte Dauer der Wirkung, sehr hohe Kosten, bisher nur für wenige, meist monogene Krankheiten"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Stammzellforschung"
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "Typ",
+        "Kann werden zu",
+        "Beispiel"
+      ],
+      "zeilen": [
+        [
+          "totipotent",
+          "allen Zellen inkl. Plazenta, ganzer Organismus",
+          "Zygote bis etwa 8-Zell-Stadium"
+        ],
+        [
+          "pluripotent",
+          "allen Körperzellen, aber kein ganzer Organismus",
+          "embryonale Stammzellen (Blastocyste), iPS-Zellen"
+        ],
+        [
+          "multipotent",
+          "mehreren Zelltypen einer Linie",
+          "adulte Stammzellen, z. B. Blutstammzellen"
+        ]
+      ]
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "iPS-Zellen: ausdifferenzierte Körperzellen werden durch bestimmte Transkriptionsfaktoren wieder pluripotent (Yamanaka); kein Embryo nötig, patienteneigen",
+        "Ethik: Bei embryonalen Stammzellen wird der Embryo zerstört. In Deutschland ist ihre Gewinnung verboten, Import und Forschung nur ausnahmsweise (Stammzellgesetz)",
+        "Risiko: Pluripotente Zellen können Tumoren bilden"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Krebs"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Krebszellen: teilen sich unkontrolliert, ignorieren Stoppsignale, umgehen den Zelltod (Apoptose), wachsen ins Gewebe ein, können Metastasen bilden",
+        "Entsteht durch mehrere Mutationen nacheinander in derselben Zelllinie → Risiko steigt mit dem Alter"
+      ]
+    },
+    {
+      "art": "tabelle",
+      "kopf": [
+        "",
+        "Proto-Onkogen → Onkogen",
+        "Anti-Onkogen (Tumorsuppressorgen)"
+      ],
+      "zeilen": [
+        [
+          "Normale Aufgabe",
+          "fördert die Zellteilung („Gaspedal“)",
+          "bremst den Zellzyklus, repariert oder löst Apoptose aus („Bremse“)"
+        ],
+        [
+          "Mutation",
+          "Funktionsgewinn: dauerhaft aktiv",
+          "Funktionsverlust"
+        ],
+        [
+          "Betroffene Allele",
+          "eines reicht (dominant)",
+          "meist beide (rezessiv auf Zellebene)"
+        ],
+        [
+          "Beispiel",
+          "ras",
+          "p53, RB, BRCA1"
+        ]
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Personalisierte Medizin"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Behandlung wird nach den genetischen Merkmalen von Patient oder Tumor ausgewählt",
+        "Trastuzumab: Antikörper nur bei Brustkrebs mit zu vielen HER2-Rezeptoren",
+        "Imatinib: hemmt das BCR-ABL-Protein (entsteht durch Translokation 9;22) bei chronischer myeloischer Leukämie",
+        "Pharmakogenetik: Enzymvarianten bestimmen, wie schnell jemand ein Medikament abbaut → Dosis anpassen"
+      ]
     }
   ],
   "karten": [
@@ -428,6 +818,329 @@
       "frage": "Was besagt die 2. Mendelsche Regel (Spaltungsregel)?",
       "antwort": "Kreuzt man die F₁ untereinander, spaltet die F₂ auf: dominant-rezessiv im Phänotyp 3 : 1, im Genotyp 1 : 2 : 1.",
       "quelle": "Bio-LK-Zusammenfassung, S. 30"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s01",
+      "frage": "Stammbaum 1: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "Autosomal-rezessiv.\n\n• Rezessiv: 1 und 2 sind gesund, haben aber die betroffene Tochter 4.\n• Autosomal: Bei X-rezessivem Erbgang müsste der Vater 1 betroffen sein.\n\n1 und 2 sind heterozygot (Aa). Ein weiteres Kind ist mit 25 % betroffen.",
+      "frageBild": "bio-stammbaum/stammbaum-01.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s02",
+      "frage": "Stammbaum 2: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "Autosomal-dominant.\n\n• Dominant: Die betroffenen Eltern 1 und 2 haben die gesunde Tochter 3.\n• Autosomal: Bei X-dominantem Erbgang müsste jede Tochter des betroffenen Vaters 1 betroffen sein.\n\n1 und 2 sind heterozygot (Aa). Ein weiteres Kind ist mit 75 % betroffen.",
+      "frageBild": "bio-stammbaum/stammbaum-02.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s03",
+      "frage": "Stammbaum 3: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "X-chromosomal-rezessiv.\n\n• Rezessiv: 1 und 2 sind gesund, haben aber den betroffenen Sohn 3.\n• X-chromosomal (am wahrscheinlichsten): Nur Männer sind betroffen, die Übertragung läuft über gesunde Frauen (4 → 7).\n\n4 ist Konduktorin. Ein weiterer Sohn von 4 und 5 ist mit 50 % betroffen, eine Tochter nicht.",
+      "frageBild": "bio-stammbaum/stammbaum-03.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s04",
+      "frage": "Stammbaum 4: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "Autosomal-rezessiv.\n\n• Rezessiv: 5 und 6 sind gesund, haben aber die betroffene Tochter 8.\n• Autosomal: Der Vater 5 einer betroffenen Tochter ist gesund, X-rezessiv ist damit ausgeschlossen.\n\n5 und 6 sind heterozygot. 5 hat das Allel von seinem betroffenen Vater 1.",
+      "frageBild": "bio-stammbaum/stammbaum-04.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s05",
+      "frage": "Stammbaum 5: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "X-chromosomal-dominant.\n\n• Dominant (am wahrscheinlichsten): Betroffene in jeder Generation.\n• X-chromosomal: Der betroffene Vater 3 hat nur betroffene Töchter (7 und 9) und einen gesunden Sohn (8). Er gibt sein X an jede Tochter, an keinen Sohn.\n\nAutosomal-dominant ist nicht ausgeschlossen, aber weniger wahrscheinlich.",
+      "frageBild": "bio-stammbaum/stammbaum-05.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s06",
+      "frage": "Stammbaum 6: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "Autosomal-dominant.\n\n• Dominant: Die betroffenen Eltern 4 und 5 haben die gesunde Tochter 7.\n• Autosomal: 7 ist gesund, obwohl ihr Vater 4 betroffen ist. X-dominant ist damit ausgeschlossen.",
+      "frageBild": "bio-stammbaum/stammbaum-06.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s07",
+      "frage": "Stammbaum 7: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "X-chromosomal-rezessiv.\n\n• Rezessiv: 4 und 5 sind gesund, haben aber betroffene Söhne (7 und 9).\n• X-chromosomal (am wahrscheinlichsten): Nur Männer betroffen. Der Großvater 1 gibt sein X an die Tochter 4 (Konduktorin), diese an die Enkel. Sein Sohn 3 ist gesund.",
+      "frageBild": "bio-stammbaum/stammbaum-07.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s08",
+      "frage": "Stammbaum 8: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "Autosomal-rezessiv.\n\n• Rezessiv: 1 und 2 sind gesund und haben den betroffenen Sohn 6.\n• Autosomal: 7 ist betroffen, ihr Vater 3 aber gesund.\n• Passend dazu: Die betroffenen Eltern 6 und 7 (aa × aa) haben nur betroffene Kinder.",
+      "frageBild": "bio-stammbaum/stammbaum-08.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s09",
+      "frage": "Stammbaum 9: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "Autosomal-dominant.\n\n• Dominant (am wahrscheinlichsten): Betroffene in jeder Generation, obwohl jeweils nur ein Elternteil betroffen ist.\n• Autosomal: Vererbung vom Vater auf den Sohn (1 → 3 → 7). Ein Sohn bekommt vom Vater das Y-, nicht das X-Chromosom.\n• 8 ist eine gesunde Tochter des betroffenen Vaters 3, spricht also auch gegen X-dominant.",
+      "frageBild": "bio-stammbaum/stammbaum-09.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s10",
+      "frage": "Stammbaum 10: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "Y-chromosomal.\n\n• Nur Männer sind betroffen.\n• Jeder Sohn eines betroffenen Vaters ist betroffen (1 → 4, 6 → 8, 10, 11), keine Tochter.\n\nY-chromosomale Erbgänge sind selten und in Klausuren eher die Ausnahme. Autosomal-dominant ist nicht ausgeschlossen, aber weniger wahrscheinlich.",
+      "frageBild": "bio-stammbaum/stammbaum-10.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s11",
+      "frage": "Stammbaum 11: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "X-chromosomal-rezessiv.\n\n• Rezessiv: 3 und 4 sind gesund, haben aber den betroffenen Sohn 7.\n• X-chromosomal (am wahrscheinlichsten): Nur Männer betroffen, Übertragung vom Großvater 1 über die gesunde Tochter 3 auf den Enkel 7.\n\nDie Töchter 6 und 8 sind jeweils mit 50 % Konduktorinnen.",
+      "frageBild": "bio-stammbaum/stammbaum-11.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s12",
+      "frage": "Stammbaum 12: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "Autosomal-rezessiv.\n\n• Rezessiv: 7 und 8 sind gesund, haben aber die betroffene Tochter 9.\n• Autosomal: Der Vater 7 der betroffenen Tochter ist gesund.\n\n7 und 8 sind Cousin und Cousine. Verwandte tragen eher dasselbe seltene Allel von gemeinsamen Vorfahren (hier 1 oder 2).",
+      "frageBild": "bio-stammbaum/stammbaum-12.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s13",
+      "frage": "Stammbaum 13: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "Autosomal-dominant.\n\n• Dominant: Die betroffenen Eltern 3 und 4 haben gesunde Kinder (7 und 9).\n• Autosomal: 9 ist eine gesunde Tochter des betroffenen Vaters 3. Bei X-dominantem Erbgang wäre sie betroffen.",
+      "frageBild": "bio-stammbaum/stammbaum-13.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s14",
+      "frage": "Stammbaum 14: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "X-chromosomal-dominant.\n\n• Dominant (am wahrscheinlichsten): Betroffene in jeder Generation.\n• X-chromosomal: Alle Töchter des betroffenen Vaters 1 sind betroffen, alle Söhne gesund.\n• X-rezessiv geht nicht: Die betroffene Mutter 4 hat den gesunden Sohn 9.\n\nAutosomal-dominant ist nicht ausgeschlossen, aber bei diesem Muster weniger wahrscheinlich.",
+      "frageBild": "bio-stammbaum/stammbaum-14.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s15",
+      "frage": "Stammbaum 15: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "X-chromosomal-rezessiv.\n\n• Rezessiv: 1 und 2 sind gesund, haben aber den betroffenen Sohn 5.\n• X-chromosomal (am wahrscheinlichsten): Nur Männer betroffen. Die gesunden Schwestern 3 und 6 haben beide betroffene Söhne, sind also Konduktorinnen.",
+      "frageBild": "bio-stammbaum/stammbaum-15.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s16",
+      "frage": "Stammbaum 16: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "Autosomal-dominant.\n\n• Dominant (am wahrscheinlichsten): Betroffene in jeder Generation. Rezessiv ginge nur, wenn die angeheirateten 1 und 3 beide Überträger wären.\n• Autosomal: Der Sohn 9 hat eine gesunde Mutter 3. Ein X-Allel für ein dominantes Merkmal könnte er nur von ihr bekommen.",
+      "frageBild": "bio-stammbaum/stammbaum-16.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s17",
+      "frage": "Stammbaum 17: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "Autosomal-rezessiv.\n\n• Rezessiv: 3 und 4 sind gesund, haben aber die betroffene Tochter 7.\n• Autosomal: Der Vater 3 der betroffenen Tochter ist gesund.\n\n4 und 5 sind sicher heterozygot, weil ihre Mutter 2 betroffen ist (aa).",
+      "frageBild": "bio-stammbaum/stammbaum-17.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s18",
+      "frage": "Stammbaum 18: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "X-chromosomal-rezessiv.\n\n• Rezessiv: 5 und 6 sind gesund, haben aber den betroffenen Sohn 9.\n• X-chromosomal (am wahrscheinlichsten): Autosomal ginge nur, wenn auch der angeheiratete 6 Überträger wäre.\n• Die betroffene Frau 7 widerspricht dem nicht: Sie hat je ein betroffenes X vom Vater 4 und von der Konduktorin 3.\n\nWeitere Kinder von 3 und 4 sind mit 50 % betroffen, Söhne wie Töchter.",
+      "frageBild": "bio-stammbaum/stammbaum-18.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s19",
+      "frage": "Stammbaum 19: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "X-chromosomal-dominant.\n\n• Dominant (am wahrscheinlichsten): Betroffene in jeder Generation.\n• X-chromosomal: Beide Töchter von 1 sind betroffen, der Sohn 5 ist gesund.\n• Die heterozygoten Frauen 4 und 6 geben das Allel an Söhne und Töchter mit je 50 % weiter.\n\nAutosomal-dominant ist nicht ausgeschlossen, aber weniger wahrscheinlich.",
+      "frageBild": "bio-stammbaum/stammbaum-19.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-s20",
+      "frage": "Stammbaum 20: Welcher Erbgang liegt am wahrscheinlichsten vor? Begründe.",
+      "antwort": "X-chromosomal-rezessiv.\n\n• Rezessiv: 6 und 7 sind gesund, haben aber den betroffenen Sohn 8.\n• X-chromosomal (am wahrscheinlichsten, wenn das Merkmal selten ist): Dann muss nur die Mutter 6 das Allel tragen. Autosomal müsste auch der angeheiratete 7 Überträger sein.\n\nMit nur einer betroffenen Person ist X-chromosomal nicht beweisbar. Schreib das in der Klausur dazu.",
+      "frageBild": "bio-stammbaum/stammbaum-20.svg",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Unterlagen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k18",
+      "frage": "Woran erkennst du im Stammbaum sicher, ob ein Erbgang dominant oder rezessiv ist?",
+      "antwort": "Gesunde Eltern mit betroffenem Kind → rezessiv. Betroffene Eltern mit gesundem Kind → dominant.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k19",
+      "frage": "Wann kannst du bei einem rezessiven Erbgang X-chromosomal ausschließen?",
+      "antwort": "Wenn eine Tochter betroffen, ihr Vater aber gesund ist (oder eine betroffene Mutter einen gesunden Sohn hat).",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k20",
+      "frage": "Wann kannst du bei einem dominanten Erbgang X-chromosomal ausschließen?",
+      "antwort": "Wenn ein betroffener Vater eine gesunde Tochter hat (oder ein betroffener Sohn eine gesunde Mutter).",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k21",
+      "frage": "Zwei heterozygote Eltern (autosomal-rezessiv) haben ein gesundes Kind. Mit welcher Wahrscheinlichkeit ist es Überträger?",
+      "antwort": "2/3. Weil das Kind gesund ist, fällt aa weg; es bleiben AA, Aa und Aa.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k22",
+      "frage": "Nenne die vier Arten von Chromosomenmutationen.",
+      "antwort": "Deletion (Stück fehlt), Duplikation (doppelt), Inversion (um 180° gedreht), Translokation (auf ein nicht homologes Chromosom übertragen).",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k23",
+      "frage": "Worin unterscheiden sich Gen-, Chromosomen- und Genommutation?",
+      "antwort": "Genmutation: Basensequenz eines Gens. Chromosomenmutation: Bau eines Chromosoms. Genommutation: Anzahl der Chromosomen.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k24",
+      "frage": "Was ist Non-Disjunction, und was folgt daraus?",
+      "antwort": "Homologe Chromosomen (Meiose 1) oder Schwesterchromatiden (Meiose 2) trennen sich nicht. Es entstehen Keimzellen mit n+1 oder n−1 Chromosomen, nach der Befruchtung Trisomie oder Monosomie.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k25",
+      "frage": "Welche Formen der Trisomie 21 gibt es?",
+      "antwort": "Freie Trisomie (häufigste, Non-Disjunction), Translokationstrisomie (zusätzliches Chromosom-21-Material hängt an einem anderen Chromosom, familiär möglich), Mosaik (Fehler in einer frühen Mitose).",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k26",
+      "frage": "Nenne gonosomale Genommutationen.",
+      "antwort": "Turner-Syndrom (X0), Klinefelter-Syndrom (XXY), Triple-X (XXX), XYY.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k27",
+      "frage": "Was ist polygene Vererbung? Woran erkennst du sie?",
+      "antwort": "Mehrere Gene beeinflussen ein Merkmal und addieren sich. Es gibt viele Abstufungen mit annähernd glockenförmiger Verteilung, z. B. Körpergröße oder Hautfarbe.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k28",
+      "frage": "Mukoviszidose: Erbgang, Ursache, Folge?",
+      "antwort": "Autosomal-rezessiv. Mutation im CFTR-Gen: Der Chlorid-Kanal ist defekt, dadurch zäher Schleim in Lunge und Verdauungstrakt.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k29",
+      "frage": "Chorea Huntington: Erbgang, Ursache, Besonderheit?",
+      "antwort": "Autosomal-dominant. Zu viele CAG-Wiederholungen im Huntingtin-Gen. Die Krankheit bricht meist erst im Erwachsenenalter aus, oft nach der Familiengründung.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k30",
+      "frage": "Phenylketonurie: Ursache und Behandlung?",
+      "antwort": "Autosomal-rezessiv. Das Enzym Phenylalaninhydroxylase ist defekt, Phenylalanin reichert sich an und schädigt das Gehirn. Neugeborenenscreening und phenylalaninarme Diät verhindern die Schäden.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k31",
+      "frage": "Warum ist das Sichelzell-Allel in Malariagebieten so häufig?",
+      "antwort": "Heterozygote sind kaum krank, aber besser vor Malaria geschützt (Heterozygotenvorteil). Die Selektion hält das Allel im Genpool.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k32",
+      "frage": "Welche Arten von Gentests gibt es?",
+      "antwort": "Diagnostisch (Ursache von Beschwerden), prädiktiv (vor Ausbruch), Überträgertest (Familienplanung), vorgeburtlich und Präimplantationsdiagnostik.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k33",
+      "frage": "Was leistet eine genetische Beratung?",
+      "antwort": "Sie erhebt den Stammbaum, berechnet Risiken, erklärt Aussagekraft und Folgen eines Tests und berät ergebnisoffen. Die Entscheidung trifft die beratene Person.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k34",
+      "frage": "Was sind die wichtigsten Regeln des Gendiagnostikgesetzes?",
+      "antwort": "Test nur mit Einwilligung, Recht auf Wissen und Nichtwissen, Arztvorbehalt, Beratung bei prädiktiven Tests, Schutz vor Benachteiligung (z. B. durch Arbeitgeber).",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k35",
+      "frage": "Wann ist die Präimplantationsdiagnostik in Deutschland erlaubt?",
+      "antwort": "Nur ausnahmsweise: bei hohem Risiko für eine schwere Erbkrankheit oder wenn eine Fehl- oder Totgeburt wahrscheinlich ist; mit Beratung, Zustimmung einer Ethikkommission und an zugelassenen Zentren.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k36",
+      "frage": "Was ist der Unterschied zwischen NIPT und Fruchtwasseruntersuchung?",
+      "antwort": "NIPT: Bluttest der Mutter, ohne Eingriffsrisiko, liefert nur eine Wahrscheinlichkeit. Fruchtwasseruntersuchung: invasiv, kleines Fehlgeburtsrisiko, Diagnose anhand kindlicher Zellen.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k37",
+      "frage": "Was ist der Unterschied zwischen ex-vivo- und in-vivo-Gentherapie?",
+      "antwort": "Ex vivo: Zellen entnehmen, im Labor verändern, zurückgeben (z. B. Blutstammzellen). In vivo: Die Genfähre wird direkt in den Körper gebracht (z. B. ins Auge).",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k38",
+      "frage": "Warum nutzt man Viren als Genfähren, und welche Risiken gibt es?",
+      "antwort": "Viren schleusen Erbmaterial effizient in Zellen ein. Krankmachende Gene werden entfernt und das Therapiegen eingesetzt. Risiken: Immunreaktion; beim Einbau ins Genom können Gene gestört oder Onkogene aktiviert werden.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k39",
+      "frage": "Was bedeuten totipotent, pluripotent und multipotent?",
+      "antwort": "Totipotent: ganzer Organismus möglich (Zygote). Pluripotent: alle Körperzelltypen (embryonale Stammzellen, iPS). Multipotent: mehrere Zelltypen einer Linie (z. B. Blutstammzellen).",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k40",
+      "frage": "Was sind iPS-Zellen, und welchen ethischen Vorteil haben sie?",
+      "antwort": "Körperzellen, die durch bestimmte Transkriptionsfaktoren wieder pluripotent gemacht wurden. Es wird kein Embryo zerstört, und sie stammen vom Patienten selbst.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k41",
+      "frage": "Welche Eigenschaften haben Krebszellen?",
+      "antwort": "Unkontrollierte Teilung, unabhängig von Wachstumssignalen, ignorieren Stoppsignale, entgehen der Apoptose, wachsen in Gewebe ein und bilden Metastasen; oft aktive Telomerase.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k42",
+      "frage": "Was ist ein Onkogen?",
+      "antwort": "Ein mutiertes Proto-Onkogen, das die Zellteilung dauerhaft antreibt (Funktionsgewinn), z. B. ras. Ein verändertes Allel genügt.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k43",
+      "frage": "Was ist ein Anti-Onkogen (Tumorsuppressorgen)?",
+      "antwort": "Ein Gen, das den Zellzyklus bremst, DNA-Reparatur veranlasst oder Apoptose auslöst, z. B. p53. Meist müssen beide Allele ausfallen (Zwei-Treffer-Hypothese).",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-k44",
+      "frage": "Was bedeutet personalisierte Medizin bei Krebs? Beispiel?",
+      "antwort": "Die Therapie richtet sich nach den Mutationen des Tumors, z. B. Trastuzumab nur bei HER2-positivem Brustkrebs. Vorteil: gezielter; Grenze: wirkt nur bei passendem Merkmal, Resistenzen möglich.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
     }
   ],
   "aufgaben": [
@@ -492,6 +1205,108 @@
       ],
       "ergebnis": "46/92 → 23/46 → 23/23",
       "quelle": "Bio-LK-Zusammenfassung, S. 19"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-a04",
+      "titel": "Risiko im Stammbaum berechnen",
+      "schwierigkeit": 3,
+      "aufgabe": "Mukoviszidose (autosomal-rezessiv): Lena ist gesund, ihr Bruder ist erkrankt, ihre Eltern sind gesund. Lenas Partner Tom ist gesund und nachweislich Überträger. Wie wahrscheinlich ist es, dass ihr erstes Kind erkrankt?",
+      "schritte": [
+        {
+          "titel": "Eltern",
+          "inhalt": "Der Bruder ist aa, also sind beide Eltern Aa."
+        },
+        {
+          "titel": "Lena",
+          "inhalt": "Sie ist gesund: Mit 2/3 ist sie Überträgerin."
+        },
+        {
+          "titel": "Kind",
+          "inhalt": "Sind beide Aa, erkrankt das Kind mit 1/4."
+        },
+        {
+          "titel": "Multiplizieren",
+          "inhalt": "2/3 · 1 · 1/4 = 1/6"
+        }
+      ],
+      "ergebnis": "1/6 ≈ 17 %",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-a05",
+      "titel": "Trisomie durch Meiosefehler",
+      "schwierigkeit": 2,
+      "aufgabe": "Bei der Eizellbildung trennen sich in der 1. Reifeteilung die homologen Chromosomen 21 nicht. Beschreibe die Folgen für die Keimzellen und ein daraus entstehendes Kind.",
+      "schritte": [
+        {
+          "titel": "Meiose 1",
+          "inhalt": "Beide homologen Chromosomen 21 wandern in dieselbe Zelle (Non-Disjunction)."
+        },
+        {
+          "titel": "Meiose 2",
+          "inhalt": "Die Schwesterchromatiden trennen sich normal: Die Eizelle hat entweder 24 Chromosomen (zwei Chromosomen 21) oder 22 (keines)."
+        },
+        {
+          "titel": "Befruchtung",
+          "inhalt": "Mit einem normalen Spermium: 47 Chromosomen (Trisomie 21) oder 45 (Monosomie 21, nicht lebensfähig)."
+        }
+      ],
+      "ergebnis": "Freie Trisomie 21 (47 Chromosomen) oder Monosomie 21",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-vielfalt-vererbung-a06",
+      "titel": "Gentherapie bewerten",
+      "schwierigkeit": 3,
+      "aufgabe": "Eine Netzhauterkrankung kann künftig durch eine somatische Gentherapie behandelt werden (Kosten ca. 900 000 €, erst leichte Verbesserungen in Studien). Stelle den Entscheidungskonflikt mit je zwei Pro- und Contra-Argumenten dar und urteile.",
+      "schritte": [
+        {
+          "titel": "Aufbau eines Arguments",
+          "inhalt": "Werteaussage (normativ) + Sachinformation (deskriptiv) → Schlussfolgerung pro oder contra."
+        },
+        {
+          "titel": "Pro",
+          "inhalt": "Gesundheit soll gefördert werden; die Therapie kann das Sehen verbessern. Selbstbestimmung/Teilhabe ist wichtig; besseres Sehen erleichtert Alltag und Berufswahl."
+        },
+        {
+          "titel": "Contra",
+          "inhalt": "Schaden soll vermieden werden; Langzeitfolgen sind unbekannt. Mittel sollen gerecht verteilt werden; die Kosten sind sehr hoch und der Nutzen bisher klein."
+        },
+        {
+          "titel": "Urteil",
+          "inhalt": "Werte abwägen und gewichten, Bedingungen nennen (z. B. Aufklärung, Studienlage, Alter)."
+        }
+      ],
+      "ergebnis": "Ein begründetes Urteil; beide Richtungen sind möglich, wenn die Werte offen gewichtet werden.",
+      "quelle": "Lehrplan Biologie Sek II, S. 36 – nicht in deinen Notizen, ergänzt"
+    }
+  ],
+  "sets": [
+    {
+      "id": "stammbaum",
+      "titel": "Stammbäume",
+      "karten": [
+        "lt2-vielfalt-vererbung-s01",
+        "lt2-vielfalt-vererbung-s02",
+        "lt2-vielfalt-vererbung-s03",
+        "lt2-vielfalt-vererbung-s04",
+        "lt2-vielfalt-vererbung-s05",
+        "lt2-vielfalt-vererbung-s06",
+        "lt2-vielfalt-vererbung-s07",
+        "lt2-vielfalt-vererbung-s08",
+        "lt2-vielfalt-vererbung-s09",
+        "lt2-vielfalt-vererbung-s10",
+        "lt2-vielfalt-vererbung-s11",
+        "lt2-vielfalt-vererbung-s12",
+        "lt2-vielfalt-vererbung-s13",
+        "lt2-vielfalt-vererbung-s14",
+        "lt2-vielfalt-vererbung-s15",
+        "lt2-vielfalt-vererbung-s16",
+        "lt2-vielfalt-vererbung-s17",
+        "lt2-vielfalt-vererbung-s18",
+        "lt2-vielfalt-vererbung-s19",
+        "lt2-vielfalt-vererbung-s20"
+      ]
     }
   ]
 }

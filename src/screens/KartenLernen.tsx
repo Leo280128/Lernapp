@@ -292,6 +292,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
               <h1 className="mt-6 text-xl leading-snug font-medium whitespace-pre-line text-balance sm:text-2xl">
                 <Text>{seite.frage}</Text>
               </h1>
+              <Bild pfad={karte.frageBild} />
             </motion.div>
 
             {/* Rückseite */}
@@ -334,6 +335,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
                     }}
                   />
                 </div>
+                <Bild pfad={karte.frageBild} />
                 <div className="mt-4 border-t border-line pt-5 leading-relaxed whitespace-pre-line">
                   <Text>{seite.antwort}</Text>
                   {karte.formel && <Formel tex={karte.formel} className="mt-3" />}

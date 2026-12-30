@@ -350,6 +350,19 @@
       ]
     },
     {
+      "art": "h3",
+      "text": "Positive Regulation: Aktivatoren bei Bakterien"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Negativ: Ein Repressor verhindert die Transkription (lac- und trp-Operon)",
+        "Positiv: Ein Aktivator bindet am oder beim Promotor und hilft der RNA-Polymerase → mehr Transkription",
+        "Beispiel Quorum Sensing: Erst wenn viele Bakterien genug Signalstoff (AHL) bilden, bindet AHL an den Regulator; dieser aktiviert die Gene (auch das für die AHL-Synthase → Selbstverstärkung)",
+        "Material genau lesen: Nicht jede Regulation ist ein Operon mit Repressor"
+      ]
+    },
+    {
       "art": "h2",
       "text": "Genregulation in Eukaryoten"
     },
@@ -411,6 +424,18 @@
         "Insertion = Einfügung eines/mehrerer Basenpaare",
         "– → bei Deletion oder Insertion (nicht durch drei teilbare Anzahl) wird das Leseraster verschoben, Rasterschub entsteht",
         "Mutagene Faktoren: physikalische/chemische Faktoren, die die Erbinformation verändern (z. B. UV- und Röntgenstrahlung, Basenanaloga, Inhaltsstoffe des Tabakrauchs); zusätzlich spontane Mutationen, z. B. Replikationsfehler"
+      ]
+    },
+    {
+      "art": "h3",
+      "text": "Spleißstellen-Mutationen"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Mutation an der Grenze von Exon und Intron → das Spleißosom erkennt die Stelle nicht",
+        "Folge: Intron bleibt in der mRNA oder ein Exon wird mit ausgeschnitten",
+        "→ andere oder fehlende Aminosäuren, oft Rasterschub oder vorzeitiges Stoppcodon → meist funktionsloses Protein"
       ]
     }
   ],
@@ -750,6 +775,33 @@
       "frage": "Was sind Mutagene? Nenne Beispiele.",
       "antwort": "Physikalische oder chemische Faktoren, die die Erbinformation verändern, z. B. UV- und Röntgenstrahlung, Basenanaloga und Inhaltsstoffe des Tabakrauchs. Daneben gibt es spontane Mutationen, z. B. Replikationsfehler.",
       "quelle": "Bio-LK-Zusammenfassung, S. 28"
+    },
+    {
+      "id": "lt2-molekulargenetik-k52",
+      "frage": "Was ist der Unterschied zwischen positiver und negativer Genregulation?",
+      "antwort": "Negativ: Ein Repressor verhindert die Transkription. Positiv: Ein Aktivator fördert die Bindung der RNA-Polymerase und steigert die Transkription.",
+      "quelle": "Lehrplan Biologie Sek II, S. 34 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k53",
+      "frage": "Wie regelt ein Aktivator beim Quorum Sensing die Gene?",
+      "antwort": "Bei hoher Zelldichte gibt es viel Signalstoff (AHL). AHL bindet an den Regulator, der seine Konformation ändert, am Promotor bindet und die Transkription steigert, auch die der AHL-Synthase (Selbstverstärkung).",
+      "quelle": "Lehrplan Biologie Sek II, S. 34 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
+    },
+    {
+      "id": "lt2-molekulargenetik-k54",
+      "frage": "Welche Folgen kann eine Spleißstellen-Mutation haben?",
+      "antwort": "Ein Intron bleibt in der mRNA oder ein Exon geht verloren. Oft Rasterschub oder vorzeitiges Stopp, das Protein ist verändert oder funktionslos.",
+      "quelle": "Lehrplan Biologie Sek II, S. 34 – nicht in deinen Notizen, ergänzt",
+      "tags": [
+        "LF"
+      ]
     }
   ],
   "aufgaben": [
@@ -779,7 +831,7 @@
       "id": "lt2-molekulargenetik-a02",
       "titel": "Mutation einordnen",
       "schwierigkeit": 2,
-      "aufgabe": "In der mRNA 5'-AUG CCU GAA GGC-3' wird (a) das erste A von GAA durch U ersetzt, (b) das C an Position 5 deletiert. Beschreibe die Folgen.",
+      "aufgabe": "In der mRNA 5'-AUG CCU GAA GGC-3' wird (a) das G von GAA durch U ersetzt, (b) das C an Position 5 deletiert. Beschreibe die Folgen.",
       "schritte": [
         {
           "titel": "(a) Substitution",

@@ -201,6 +201,7 @@ export default function ThemaSeite() {
                     </svg>
                   </summary>
                   <div className="pt-3 pl-5 text-muted">
+                    <Bild pfad={k.frageBild} />
                     <Text className="whitespace-pre-line">{k.antwort}</Text>
                     {k.formel && <Formel tex={k.formel} className="text-ink" />}
                     <Bild pfad={k.bild} />

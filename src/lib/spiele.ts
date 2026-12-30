@@ -259,7 +259,8 @@ export interface Vorrat {
 
 /** `englisch`: Lückensätze gibt es nur für deutsche Texte. */
 export function vorratAus(karten: Karte[], englisch: boolean): Vorrat {
-  const brauchbar = karten.filter((k) => !k.antwort.includes('$') && !k.frage.includes('$'))
+  // Karten mit Bild in der Frage ergeben ohne das Bild keinen Sinn.
+  const brauchbar = karten.filter((k) => !k.frageBild && !k.antwort.includes('$') && !k.frage.includes('$'))
   return {
     karten: brauchbar,
     begriffe: brauchbar.flatMap((k) => begriffVon(k) ?? []),
