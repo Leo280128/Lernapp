@@ -6,121 +6,147 @@
   "lernzettel": [
     {
       "art": "h2",
-      "text": "Supplement: The Elizabethan Age"
-    },
-    {
-      "art": "text",
-      "text": "SUPPLEMENT (+): This page is not from your course folder. There you only have the entry for 1583."
-    },
-    {
-      "art": "text",
-      "text": "Period: reign of Elizabeth I, 1558 to 1603. Often called a \"Golden Age\"."
-    },
-    {
-      "art": "h3",
-      "text": "Politics and religion"
+      "text": "Overview"
     },
     {
       "art": "liste",
       "punkte": [
-        "Starting point: country torn between Catholics and Protestants after Henry VIII, Edward VI and Mary I",
-        "Religious Settlement (1559): Protestant Church of England restored, Elizabeth is Supreme Governor → compromise, but Catholics still faced pressure",
-        "Virgin Queen: never married → kept her independence and turned her image into propaganda (\"Gloriana\")",
-        "Spanish Armada (1588): defeat of the Spanish fleet, helped by storms → national pride, naval confidence"
+        "Golden Age: 1558 to 1603, Elizabeth I",
+        "Renaissance: change in literature and theatre, influence of Shakespeare",
+        "Expansion: the English explore the world and found colonies (exploration, colonies)",
+        "Social and religious change",
+        "Conflict: Protestants against Catholics",
+        "Religious Settlement (1559): Church of England under Elizabeth I"
       ]
     },
     {
-      "art": "h3",
-      "text": "Exploration and the roots of the Empire"
+      "art": "h2",
+      "text": "World view"
     },
     {
       "art": "liste",
       "punkte": [
-        "Sea captains like Francis Drake explored, traded and raided Spanish ships",
-        "Attempted colony at Roanoke (1580s) failed, East India Company founded in 1600"
+        "New: the sun as the centre (heliocentric world view, Copernicus 1543)",
+        "Still disputed: most people keep believing that the earth is the centre (geocentric)",
+        "Result: tension between the old and the new world view",
+        "Question: what is the role of man?",
+        "Hierarchy: Great Chain of Being",
+        "Society held on to old medieval legends, ideas of man and principles"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Great Chain of Being"
+    },
+    {
+      "art": "bild",
+      "bild": "en-lernzettel/chain-of-being.png",
+      "text": "Great Chain of Being: God, angels, king, educated man, animals, plants, stones"
+    },
+    {
+      "art": "bild",
+      "bild": "en-lernzettel/mensch-seele-koerper.png",
+      "text": "Man: soul → angels, body → earth"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Security: through a fixed rank",
+        "Chaos: through a disruption of order",
+        "King: at the top of humankind, God’s representative (divine right of kings)",
+        "Man: soul → angels, body → earth"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Literature"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Themes: order, chaos, human emotions",
+        "Chaos: caused by breaking the Chain of Being",
+        "Death of the king: chaos in nature, because God’s order is violated",
+        "Evidence: Macbeth (Act 2, Scene 4): after Duncan’s murder it is dark during the day and his horses eat each other"
       ]
     },
     {
       "art": "text",
-      "text": "→ Link: first steps towards the British Empire, colonialism and the slave trade"
-    },
-    {
-      "art": "h3",
-      "text": "Culture"
-    },
-    {
-      "art": "liste",
-      "punkte": [
-        "Theatre: first permanent playhouse in London 1576, later the Globe (1599). Rich and poor watched the same plays",
-        "William Shakespeare (1564 to 1616): power, ambition, love, identity",
-        "Female roles were played by boys → link to gender issues"
-      ]
-    },
-    {
-      "art": "h3",
-      "text": "Society"
-    },
-    {
-      "art": "liste",
-      "punkte": [
-        "Strict hierarchy (Chain of Being), monarch on top. A woman on the throne was an exception in a patriarchal society",
-        "Population growth, poverty and vagrancy → Poor Laws (1601)"
-      ]
-    },
-    {
-      "art": "h3",
-      "text": "Was it really a Golden Age?"
-    },
-    {
-      "art": "tabelle",
-      "kopf": [
-        "Yes",
-        "No"
-      ],
-      "zeilen": [
-        [
-          "stability after religious chaos",
-          "persecution of Catholics, plots and executions"
-        ],
-        [
-          "flourishing theatre and literature",
-          "poverty and bad harvests in the 1590s"
-        ],
-        [
-          "national pride, exploration",
-          "beginnings of slave trading and colonialism"
-        ]
-      ]
-    },
-    {
-      "art": "text",
-      "text": "Use in the exam: Elizabeth I as a starting point for national identity, Empire, monarchy today, women in power"
+      "text": "Note: Macbeth was written around 1606, so already under James I (Jacobean Age)."
     }
   ],
   "karten": [
     {
-      "id": "en2-elizabethan-k01",
-      "frage": "When did Elizabeth I reign, and what is the period often called? (+)",
-      "antwort": "1558 to 1603, often called a \"Golden Age\".",
-      "quelle": "Lernzettel Englisch Abi, The Elizabethan Age"
+      "id": "en2-elizabethan-k13",
+      "frage": "Elizabethan Age: when was it, who reigned and what else is it called?",
+      "antwort": "1558 to 1603 under Elizabeth I, also called the “Golden Age”.",
+      "quelle": "Elizabethan Age (own document)"
     },
     {
-      "id": "en2-elizabethan-k02",
-      "frage": "What was the Religious Settlement of 1559? (+)",
-      "antwort": "The Protestant Church of England was restored with Elizabeth as Supreme Governor – a compromise, but Catholics still faced pressure.",
-      "quelle": "Lernzettel Englisch Abi, The Elizabethan Age"
+      "id": "en2-elizabethan-k14",
+      "frage": "What changes in the Elizabethan Age because of the Renaissance?",
+      "antwort": "Literature and theatre change; Shakespeare has a great influence.",
+      "quelle": "Elizabethan Age (own document)"
     },
     {
-      "id": "en2-elizabethan-k03",
-      "frage": "Why does the Spanish Armada (1588) matter? (+)",
-      "antwort": "Defeat of the Spanish fleet, helped by storms → national pride, naval confidence.",
-      "quelle": "Lernzettel Englisch Abi, The Elizabethan Age"
+      "id": "en2-elizabethan-k15",
+      "frage": "Elizabethan Age: what does expansion stand for?",
+      "antwort": "The English explore the world and found colonies (exploration, colonies).",
+      "quelle": "Elizabethan Age (own document)"
     },
     {
-      "id": "en2-elizabethan-k04",
-      "frage": "The Elizabethan Age – Was it really a Golden Age? (+)",
-      "antwort": "Yes: stability, flourishing theatre and literature, national pride, exploration\nNo: persecution of Catholics, poverty and bad harvests, beginnings of slave trading and colonialism",
-      "quelle": "Lernzettel Englisch Abi, The Elizabethan Age"
+      "id": "en2-elizabethan-k16",
+      "frage": "Which religious conflict shapes the Elizabethan Age, and what does the Religious Settlement (1559) establish?",
+      "antwort": "Protestants against Catholics. Religious Settlement: Church of England under Elizabeth I.",
+      "quelle": "Elizabethan Age (own document)"
+    },
+    {
+      "id": "en2-elizabethan-k17",
+      "frage": "Elizabethan Age: what do “heliocentric” and “geocentric” world view mean?",
+      "antwort": "New: the sun is the centre (heliocentric, Copernicus 1543). Most people still believe the earth is the centre (geocentric).",
+      "quelle": "Elizabethan Age (own document)"
+    },
+    {
+      "id": "en2-elizabethan-k18",
+      "frage": "What are the consequences of the new world view in the Elizabethan Age?",
+      "antwort": "Tension between the old and new world view and the question of the role of man. Society still holds on to medieval legends, ideas of man and principles.",
+      "quelle": "Elizabethan Age (own document)"
+    },
+    {
+      "id": "en2-elizabethan-k19",
+      "frage": "Great Chain of Being: name the ranks from top to bottom.",
+      "antwort": "God → angels → king → educated man → animals → plants → stones",
+      "quelle": "Elizabethan Age (own document)"
+    },
+    {
+      "id": "en2-elizabethan-k20",
+      "frage": "Great Chain of Being: what brings security, what brings chaos?",
+      "antwort": "Security through a fixed rank; chaos through a disruption of order.",
+      "quelle": "Elizabethan Age (own document)"
+    },
+    {
+      "id": "en2-elizabethan-k21",
+      "frage": "What is the king’s position in the Great Chain of Being?",
+      "antwort": "He is at the top of humankind and is God’s representative (divine right of kings).",
+      "quelle": "Elizabethan Age (own document)"
+    },
+    {
+      "id": "en2-elizabethan-k22",
+      "frage": "Great Chain of Being: where does man stand with soul and body?",
+      "antwort": "His soul links him to the angels, his body belongs to the earth.",
+      "quelle": "Elizabethan Age (own document)"
+    },
+    {
+      "id": "en2-elizabethan-k23",
+      "frage": "What are the themes of Elizabethan literature, and what causes chaos there?",
+      "antwort": "Order, chaos and human emotions. Chaos is caused by breaking the Chain of Being.",
+      "quelle": "Elizabethan Age (own document)"
+    },
+    {
+      "id": "en2-elizabethan-k24",
+      "frage": "How does Macbeth show that killing the king violates God’s order?",
+      "antwort": "Act 2, Scene 4: after Duncan’s murder it is dark during the day and his horses eat each other.\nNote: written around 1606, so already Jacobean Age (James I).",
+      "quelle": "Elizabethan Age (own document)"
     }
   ],
   "aufgaben": []
