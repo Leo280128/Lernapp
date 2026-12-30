@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="1200" height="680" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222">
+<rect width="600" height="340" fill="#fff"/>
+<rect x="40" y="10" width="545" height="289" fill="#f9b078"/>
+<path d="M40 38 C80 49 120 62 160 72 C210 82 255 86 290 86 C340 86 370 76 420 66 C480 56 540 53 585 51 L585 299 L40 299 Z" fill="#fede85"/>
+<path d="M40 65 C60 65 100 68 150 84 C200 101 245 150 290 188 C335 224 380 236 430 250 C490 265 545 272 585 276 L585 299 L40 299 Z" fill="#bbd661"/>
+<g stroke="#8fb3b0" stroke-width="1" opacity="0.6"><line x1="40" x2="585" y1="299.0" y2="299.0"/><line x1="40" x2="585" y1="270.1" y2="270.1"/><line x1="40" x2="585" y1="241.2" y2="241.2"/><line x1="40" x2="585" y1="212.3" y2="212.3"/><line x1="40" x2="585" y1="183.4" y2="183.4"/><line x1="40" x2="585" y1="154.5" y2="154.5"/><line x1="40" x2="585" y1="125.6" y2="125.6"/><line x1="40" x2="585" y1="96.7" y2="96.7"/><line x1="40" x2="585" y1="67.8" y2="67.8"/><line x1="40" x2="585" y1="38.9" y2="38.9"/><line x1="40" x2="585" y1="10.0" y2="10.0"/></g>
+<text x="30" y="15" text-anchor="end">100</text><text x="30" y="159" text-anchor="end">50</text><text x="30" y="304" text-anchor="end">0</text>
+<text x="56" y="321" text-anchor="middle">1800</text><text x="311" y="321" text-anchor="middle">1950</text><text x="567" y="321" text-anchor="middle">2100</text>
+<text x="46" y="23">Beschäftigte in %</text>
+<text x="579" y="294" text-anchor="end">Zeit</text>
+<g font-size="17" text-anchor="middle"><text x="273" y="56">Sekundärer Sektor</text><text x="444" y="202">Tertiärer Sektor</text><text x="153" y="232">Primärer Sektor</text></g>
+</svg>

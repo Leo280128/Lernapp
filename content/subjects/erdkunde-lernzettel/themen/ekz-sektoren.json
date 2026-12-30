@@ -30,7 +30,7 @@
     },
     {
       "art": "bild",
-      "bild": "ek-lernzettel/wirtschaft-1.png"
+      "bild": "ek-lernzettel/wirtschaft-1.svg"
     },
     {
       "art": "text",
@@ -116,7 +116,7 @@
       "id": "ekz-sektoren-02",
       "frage": "Kernaussage und Ursachen im Sektorenmodell nach Fourastié?",
       "antwort": "Kernaussage: Der Schwerpunkt der Beschäftigung verschiebt sich vom primären über den sekundären zum tertiären Sektor.\nUrsachen:\n• Mechanisierung und Automatisierung steigern die Produktivität → Arbeitskräfte werden frei\n• Höheres Einkommen und mehr Freizeit → mehr Nachfrage nach Dienstleistungen\n• Mehr Arbeitsteilung → mehr Koordination nötig",
-      "bild": "ek-lernzettel/wirtschaft-1.png",
+      "bild": "ek-lernzettel/wirtschaft-1.svg",
       "quelle": "EK Abi Wirtschaft (Lernzettel)",
       "tags": [
         "Wirtschaft",
