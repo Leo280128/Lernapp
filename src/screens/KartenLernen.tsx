@@ -10,7 +10,7 @@ import { SetKnopf } from '../components/SetWahl'
 import { Bild, knopfPrimaer, knopfSekundaer, NichtGefunden, Punkt, StufenKnoepfe } from '../components/ui'
 import { aktuelleAuswahl } from '../lib/auswahl'
 import { aktualisiereInhalt, findeFach, kartenItems } from '../lib/content'
-import { angefangen, beendeDurchgang, frageVonVorn, merkeDurchgang, rundenKey } from '../lib/durchgang'
+import { angefangen, beendeDurchgang, frageVonVorn, merkeDurchgang, rundenKey, useAngefangen } from '../lib/durchgang'
 import { aendereKarte, loescheKarte } from '../lib/eigene'
 import { datumVon, proTag, logStore } from '../lib/log'
 import { zieleStore } from '../lib/einstellungen'
@@ -20,6 +20,7 @@ import { istFaellig, jetzt } from '../lib/wiederholung'
 import { aktuellerStand, bewerten, stufeVon } from '../lib/progress'
 import { lernReihenfolge } from '../lib/queue'
 import { findeSetIn, nimmAusSet, setsStore, standImSet, standKey } from '../lib/sets'
+import { gleicheAb } from '../lib/sync'
 import { STUFEN } from '../lib/stufen'
 import { itemId, type Fach, type LernItem } from '../types'
 
@@ -125,6 +126,9 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const [gesehen, setGesehen] = useState(false)
   const [bearbeiten, setBearbeiten] = useState(false)
   const [ergebnis, setErgebnis] = useState(anfang.ergebnis)
+  // Zeitstempel des Durchgangs, den diese Ansicht zuletzt selbst gesehen oder geschrieben hat.
+  const gespeichert = useAngefangen(key)
+  const bekannt = useRef(gespeichert?.t)
 
   const item = stapel[pos]
   const karte = item?.art === 'karte' ? item.karte : undefined
@@ -180,7 +184,21 @@ function Lernrunde({ fach }: { fach: Fach }) {
     const begonnen = pos > 0 || ergebnis[1] + ergebnis[2] + ergebnis[3] > 0
     if (begonnen && pos < stapel.length) merkeDurchgang(key, { stapel: stapel.map(itemId), pos, ergebnis })
     else beendeDurchgang(key)
+    bekannt.current = angefangen(key)?.t
   }, [key, stapel, pos, ergebnis])
+
+  // Ist ein anderes Gerät inzwischen weiter, springt die offene Runde dorthin.
+  useEffect(gleicheAb, [])
+  useEffect(() => {
+    if (!gespeichert || gespeichert.t === bekannt.current || bearbeiten) return
+    bekannt.current = gespeichert.t
+    const neu = beginne(key, fach, themaId, modus, setId)
+    setStapel(neu.stapel)
+    setPos(neu.pos)
+    setErgebnis(neu.ergebnis)
+    setOffen(false)
+    setGesehen(false)
+  }, [gespeichert, bearbeiten, key, fach, themaId, modus, setId])
 
   useEffect(() => {
     function taste(e: KeyboardEvent) {

@@ -245,6 +245,11 @@ export async function syncen(): Promise<void> {
 
 // ---- Auslöser ------------------------------------------------------------
 
+/** Sofort nachsehen, was auf dem Server liegt. */
+export function gleicheAb() {
+  if (holeZugang()) void syncen()
+}
+
 let gestartet = false
 let verzoegerung: ReturnType<typeof setTimeout> | undefined
 
@@ -264,11 +269,20 @@ export function starteSync() {
   beiAenderung(() => {
     if (!holeZugang()) return
     clearTimeout(verzoegerung)
-    verzoegerung = setTimeout(() => void syncen(), 2500)
+    verzoegerung = setTimeout(hochladen, 2500)
   })
+  function hochladen() {
+    clearTimeout(verzoegerung)
+    verzoegerung = undefined
+    void syncen()
+  }
+  // Beim Verlassen der App nicht auf die Wartezeit warten, sonst fehlen die letzten Karten.
+  const beimVerlassen = () => verzoegerung !== undefined && hochladen()
+  window.addEventListener('pagehide', beimVerlassen)
   // Beim Zurückkehren in die App und beim Wiederkommen des Netzes.
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible' && holeZugang()) void syncen()
+    if (document.visibilityState === 'hidden') beimVerlassen()
+    else gleicheAb()
   })
   window.addEventListener('online', () => holeZugang() && void syncen())
   // Falls die App lange offen liegt: ab und zu nachsehen, was das andere Gerät gemacht hat.
