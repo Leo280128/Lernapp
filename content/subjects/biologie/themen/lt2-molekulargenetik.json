@@ -911,5 +911,73 @@
       "ergebnis": "Die Replikation ist semikonservativ: Jede neue Doppelhelix enthält einen alten und einen neuen Strang.",
       "quelle": "Bio-LK-Zusammenfassung, S. 21"
     }
+  ],
+  "sets": [
+    {
+      "id": "teil-1",
+      "titel": "Molekulargenetik 1: DNA bis Proteine",
+      "karten": [
+        "lt2-molekulargenetik-k01",
+        "lt2-molekulargenetik-k02",
+        "lt2-molekulargenetik-k03",
+        "lt2-molekulargenetik-k04",
+        "lt2-molekulargenetik-k05",
+        "lt2-molekulargenetik-k06",
+        "lt2-molekulargenetik-k07",
+        "lt2-molekulargenetik-k08",
+        "lt2-molekulargenetik-k09",
+        "lt2-molekulargenetik-k10",
+        "lt2-molekulargenetik-k11",
+        "lt2-molekulargenetik-k12",
+        "lt2-molekulargenetik-k13",
+        "lt2-molekulargenetik-k14",
+        "lt2-molekulargenetik-k15",
+        "lt2-molekulargenetik-k16",
+        "lt2-molekulargenetik-k17",
+        "lt2-molekulargenetik-k18",
+        "lt2-molekulargenetik-k19",
+        "lt2-molekulargenetik-k20",
+        "lt2-molekulargenetik-k21",
+        "lt2-molekulargenetik-k22",
+        "lt2-molekulargenetik-k23",
+        "lt2-molekulargenetik-k24",
+        "lt2-molekulargenetik-k25",
+        "lt2-molekulargenetik-k26",
+        "lt2-molekulargenetik-k27",
+        "lt2-molekulargenetik-k28",
+        "lt2-molekulargenetik-k29"
+      ]
+    },
+    {
+      "id": "teil-2",
+      "titel": "Molekulargenetik 2: Mutation und Regulation",
+      "karten": [
+        "lt2-molekulargenetik-k30",
+        "lt2-molekulargenetik-k31",
+        "lt2-molekulargenetik-k32",
+        "lt2-molekulargenetik-k33",
+        "lt2-molekulargenetik-k34",
+        "lt2-molekulargenetik-k35",
+        "lt2-molekulargenetik-k36",
+        "lt2-molekulargenetik-k37",
+        "lt2-molekulargenetik-k38",
+        "lt2-molekulargenetik-k39",
+        "lt2-molekulargenetik-k40",
+        "lt2-molekulargenetik-k48",
+        "lt2-molekulargenetik-k49",
+        "lt2-molekulargenetik-k50",
+        "lt2-molekulargenetik-k51",
+        "lt2-molekulargenetik-k41",
+        "lt2-molekulargenetik-k42",
+        "lt2-molekulargenetik-k43",
+        "lt2-molekulargenetik-k44",
+        "lt2-molekulargenetik-k45",
+        "lt2-molekulargenetik-k46",
+        "lt2-molekulargenetik-k47",
+        "lt2-molekulargenetik-k52",
+        "lt2-molekulargenetik-k53",
+        "lt2-molekulargenetik-k54"
+      ]
+    }
   ]
 }
