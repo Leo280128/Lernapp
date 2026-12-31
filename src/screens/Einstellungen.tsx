@@ -9,6 +9,7 @@ import { alleItems, entfernteKarten, faecher } from '../lib/content'
 import { stelleKarteWiederHer, useEigene } from '../lib/eigene'
 import { setzeZiele, useZiele } from '../lib/einstellungen'
 import { exportieren, importieren, stufeVon, useProgress, zuruecksetzen } from '../lib/progress'
+import { SCHRIFTGROESSEN, setzeSchrift, useSchrift } from '../lib/schrift'
 import { itemId } from '../types'
 
 export default function Einstellungen() {
@@ -17,6 +18,7 @@ export default function Einstellungen() {
   const [meldung, setMeldung] = useState<{ ok: boolean; text: string } | null>(null)
   const entfernt = entfernteKarten(useEigene())
   const ziele = useZiele()
+  const schrift = useSchrift()
   // Zurücksetzen bietet nur Themen an, in denen es etwas zurückzusetzen gibt.
   const bewertet = faecher.flatMap((fach) => {
     const themen = fach.themen.flatMap((t) => {
@@ -82,6 +84,27 @@ export default function Einstellungen() {
       </section>
 
       <ThemeSchalter />
+
+      <section className="mt-12">
+        <h2 className="font-medium">Schriftgröße der Karteikarten</h2>
+        <div role="radiogroup" aria-label="Schriftgröße der Karteikarten" className="mt-4 flex flex-wrap gap-2">
+          {SCHRIFTGROESSEN.map((g) => (
+            <button
+              key={g.faktor}
+              type="button"
+              role="radio"
+              aria-checked={schrift === g.faktor}
+              onClick={() => setzeSchrift(g.faktor)}
+              className={`rounded-full border px-3.5 py-1.5 text-sm transition ${schrift === g.faktor ? 'border-ink bg-ink text-bg' : 'border-line text-muted hover:text-ink'}`}
+            >
+              {g.name}
+            </button>
+          ))}
+        </div>
+        <p className="mt-4 rounded-2xl border border-line bg-surface p-5 leading-relaxed" style={{ fontSize: `${schrift}rem` }}>
+          So groß steht der Text auf deinen Karten.
+        </p>
+      </section>
 
       <SyncPanel />
 

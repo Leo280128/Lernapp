@@ -8,7 +8,7 @@ import { FachTitel } from '../components/Navigation'
 import { Karte3D, Karte3DEintrag, Karte3DRaster } from '../components/Karte3D'
 import { RundenLink, RundenStand, VonVorn } from '../components/RundenStart'
 import { Balken, knopfPrimaer, knopfSekundaer, Legende, NichtGefunden, Seite } from '../components/ui'
-import { umschalten, useAuswahl } from '../lib/auswahl'
+import { setzeAuswahl, umschalten, useAuswahl } from '../lib/auswahl'
 import { checklisteVon } from '../lib/checkliste'
 import { alleItems, findeFach, kartenItems } from '../lib/content'
 import { legeThemaAn } from '../lib/eigene'
@@ -223,6 +223,27 @@ export default function Uebersicht() {
 
         {fach.themen.length === 0 && <p className="mt-8 text-muted">Noch keine Themen angelegt.</p>}
         <ThemaNeu fach={fach.id} />
+
+        {fach.themen.length > 0 && (
+          <div className="mt-10 -mb-6 flex flex-wrap justify-end gap-2">
+            <button
+              type="button"
+              onClick={() => setzeAuswahl(fach, fach.themen)}
+              disabled={auswahl.length === fach.themen.length}
+              className={`${knopfSekundaer} disabled:opacity-40`}
+            >
+              Alle auswählen
+            </button>
+            <button
+              type="button"
+              onClick={() => setzeAuswahl(fach, [])}
+              disabled={auswahl.length === 0}
+              className={`${knopfSekundaer} disabled:opacity-40`}
+            >
+              Alle abwählen
+            </button>
+          </div>
+        )}
 
         {phasen.map(([bereich, themen]) => {
           const gebiete = gruppiere(themen, sachgebiet)

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { motion, MotionConfig, useMotionValue, useTransform, type MotionStyle } from 'framer-motion'
 import { RotateCcw } from 'lucide-react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
@@ -16,6 +16,7 @@ import { datumVon, proTag, logStore } from '../lib/log'
 import { zieleStore } from '../lib/einstellungen'
 import { hatMarke, notizenStore } from '../lib/notizen'
 import { istRueckwaerts, richtungStore } from '../lib/richtung'
+import { useSchrift } from '../lib/schrift'
 import { istFaellig, jetzt } from '../lib/wiederholung'
 import { aktuellerStand, bewerten, stufeVon } from '../lib/progress'
 import { lernReihenfolge } from '../lib/queue'
@@ -126,6 +127,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const [gesehen, setGesehen] = useState(false)
   const [bearbeiten, setBearbeiten] = useState(false)
   const [ergebnis, setErgebnis] = useState(anfang.ergebnis)
+  const schrift = useSchrift()
   // Zeitstempel des Durchgangs, den diese Ansicht zuletzt selbst gesehen oder geschrieben hat.
   const gespeichert = useAngefangen(key)
   const bekannt = useRef(gespeichert?.t)
@@ -280,7 +282,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
       onVonVorn={pos > 0 && !bearbeiten ? () => frageVonVorn() && neueRunde() : undefined}
     >
       <MotionConfig reducedMotion="user">
-        <div className="flex flex-1 flex-col pb-2" style={{ perspective: '1600px' }}>
+        <div className="flex flex-1 flex-col pb-2" style={{ perspective: '1600px', '--karten-schrift': schrift } as CSSProperties}>
           {/* key: neue Karte = neues Element, damit sie nie sichtbar zurückdreht und die nächste Antwort verrät */}
           <DrehKarte key={`${pos}-${karte.id}`} offen={offen}>
             {(vorne, hinten) => (
@@ -307,7 +309,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
                   </span>
                 )}
               </div>
-              <h1 className="mt-6 text-xl leading-snug font-medium whitespace-pre-line text-balance sm:text-2xl">
+              <h1 className="mt-6 text-[length:calc(1.25rem*var(--karten-schrift))] leading-snug font-medium whitespace-pre-line text-balance sm:text-[length:calc(1.5rem*var(--karten-schrift))]">
                 <Text>{seite.frage}</Text>
               </h1>
               <Bild pfad={karte.frageBild} />
@@ -334,7 +336,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
               ) : (
                 <>
                 <div className="flex flex-wrap items-start">
-                  <p className="w-0 flex-1 text-xs leading-snug whitespace-pre-line text-muted">
+                  <p className="w-0 flex-1 text-[length:calc(0.75rem*var(--karten-schrift))] leading-snug whitespace-pre-line text-muted">
                     <Text>{seite.frage}</Text>
                   </p>
                   <KartenMenue
@@ -354,7 +356,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
                   />
                 </div>
                 <Bild pfad={karte.frageBild} />
-                <div className="mt-4 border-t border-line pt-5 leading-relaxed whitespace-pre-line">
+                <div className="mt-4 border-t border-line pt-5 text-[length:calc(1rem*var(--karten-schrift))] leading-relaxed whitespace-pre-line">
                   <Text>{seite.antwort}</Text>
                   {karte.formel && <Formel tex={karte.formel} className="mt-3" />}
                   <Bild pfad={karte.bild} />
