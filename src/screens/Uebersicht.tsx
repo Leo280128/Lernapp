@@ -224,35 +224,35 @@ export default function Uebersicht() {
         {fach.themen.length === 0 && <p className="mt-8 text-muted">Noch keine Themen angelegt.</p>}
         <ThemaNeu fach={fach.id} />
 
-        {fach.themen.length > 0 && (
-          <div className="mt-10 -mb-6 flex flex-wrap justify-end gap-2">
-            <button
-              type="button"
-              onClick={() => setzeAuswahl(fach, fach.themen)}
-              disabled={auswahl.length === fach.themen.length}
-              className={`${knopfSekundaer} disabled:opacity-40`}
-            >
-              Alle auswählen
-            </button>
-            <button
-              type="button"
-              onClick={() => setzeAuswahl(fach, [])}
-              disabled={auswahl.length === 0}
-              className={`${knopfSekundaer} disabled:opacity-40`}
-            >
-              Alle abwählen
-            </button>
-          </div>
-        )}
-
         {phasen.map(([bereich, themen]) => {
           const gebiete = gruppiere(themen, sachgebiet)
           const grundlagenPhase = themen.every((t) => t.grundlagen)
+          const alleAn = themen.every((t) => gewaehlt.has(t.id))
+          // Nur die Themen dieses Abschnitts umschalten, die übrige Auswahl bleibt.
+          const schalteAbschnitt = () => {
+            const hier = new Set(themen.map((t) => t.id))
+            setzeAuswahl(fach, alleAn ? auswahl.filter((t) => !hier.has(t.id)) : [...auswahl, ...themen])
+          }
           return (
             <section key={bereich} className="mt-12">
-              <h2 className="text-xl font-semibold tracking-tight">
-                {grundlagenPhase ? 'Einführungsphase · Grundlagen üben' : bereich}
-              </h2>
+              <div className="flex items-center justify-between gap-3">
+                <h2 className="text-xl font-semibold tracking-tight">
+                  {grundlagenPhase ? 'Einführungsphase · Grundlagen üben' : bereich}
+                </h2>
+                <button
+                  type="button"
+                  role="checkbox"
+                  aria-checked={alleAn}
+                  aria-label={`Alle Themen in ${bereich} lernen`}
+                  title={alleAn ? 'Alle abwählen' : 'Alle auswählen'}
+                  onClick={schalteAbschnitt}
+                  className={`mr-4 grid size-8 shrink-0 cursor-pointer place-items-center rounded-full ring-1 transition ${
+                    alleAn ? 'bg-ink text-bg ring-ink' : 'text-transparent ring-muted/50 hover:ring-muted'
+                  }`}
+                >
+                  <Check className="size-4" strokeWidth={3} />
+                </button>
+              </div>
               {grundlagenPhase && (
                 <p className="mt-1 text-sm text-muted">
                   Nicht direkt Abi-Stoff, aber gut zum Wiederholen. Mit dem Häkchen lernst du sie mit.
