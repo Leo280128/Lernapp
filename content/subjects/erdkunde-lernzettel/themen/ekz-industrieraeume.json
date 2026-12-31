@@ -18,7 +18,11 @@
     },
     {
       "art": "text",
-      "text": "→ Sichert Wettbewerbsfähigkeit und Wachstum, verdrängt aber alte Industriezweige."
+      "text": "→ Sichert Wettbewerbsfähigkeit, bewirkt wirtschaftlichen Aufschwung, verdrängt aber alte Industriezweige."
+    },
+    {
+      "art": "text",
+      "text": "Globalisierung ohne Entwicklung von Transport und IKT nicht möglich"
     },
     {
       "art": "h2",
@@ -26,11 +30,11 @@
     },
     {
       "art": "bild",
-      "bild": "ek-lernzettel/wirtschaft-4.png"
+      "bild": "ek-lernzettel/wirtschaft-4.svg"
     },
     {
       "art": "text",
-      "text": "Kernaussage: Basisinnovationen lösen Wellen von Auf- und Abschwung aus (40 bis 60 Jahre, zuletzt kürzer)."
+      "text": "Kernaussage: Basisinnovationen (Innovationen, die alle Bereiche einer Volkswirtschaft betreffen) lösen Wellen von Auf- und Abschwung aus (40 bis 60 Jahre, zuletzt kürzer)."
     },
     {
       "art": "text",
@@ -38,7 +42,7 @@
     },
     {
       "art": "text",
-      "text": "Räumliche Folge: Neue Zentren entstehen, alte verlieren: England → Deutschland, USA → Japan → global"
+      "text": "Räumliche Folge: Neue Wirtschaftsräume entstehen, alte verlieren an Bedeutung"
     },
     {
       "art": "text",
@@ -79,7 +83,7 @@
         [
           "Arbeit",
           "Einfache Einzelschritte",
-          "Gruppenarbeit, höher qualifiziert"
+          "Höher qualifiziert"
         ]
       ]
     },
@@ -106,10 +110,6 @@
     {
       "art": "text",
       "text": "Industrie 4.0: Vernetzte Smart Factory, Maschinen und Roboter steuern sich weitgehend selbst → schneller und flexibler"
-    },
-    {
-      "art": "text",
-      "text": "Nachhaltige Produktion: European Green Deal, Klimaneutralität der EU bis 2050"
     },
     {
       "art": "h2",
@@ -208,7 +208,7 @@
     {
       "id": "ekz-industrieraeume-01",
       "frage": "Produkt- und Prozessinnovation: Was ist der Unterschied?",
-      "antwort": "Produktinnovation: Neues oder verbessertes Produkt\nProzessinnovation: Neues Verfahren oder neue Organisation\n→ Sichert Wettbewerbsfähigkeit und Wachstum, verdrängt aber alte Industriezweige.",
+      "antwort": "Produktinnovation: Neues oder verbessertes Produkt\nProzessinnovation: Neues Verfahren oder neue Organisation\n→ Sichert Wettbewerbsfähigkeit, bewirkt wirtschaftlichen Aufschwung, verdrängt aber alte Industriezweige.\nGlobalisierung ohne Entwicklung von Transport und IKT nicht möglich",
       "quelle": "EK Abi Wirtschaft (Lernzettel)",
       "tags": [
         "Wirtschaft",
@@ -218,8 +218,8 @@
     {
       "id": "ekz-industrieraeume-02",
       "frage": "Erkläre die Theorie der langen Wellen (Kondratjew).",
-      "antwort": "Kernaussage: Basisinnovationen lösen Wellen von Auf- und Abschwung aus (40 bis 60 Jahre, zuletzt kürzer).\nPhasen: Aufschwung → Rezession → Depression → Erholung\nRäumliche Folge: Neue Zentren entstehen, alte verlieren: England → Deutschland, USA → Japan → global",
-      "bild": "ek-lernzettel/wirtschaft-4.png",
+      "antwort": "Kernaussage: Basisinnovationen (Innovationen, die alle Bereiche einer Volkswirtschaft betreffen) lösen Wellen von Auf- und Abschwung aus (40 bis 60 Jahre, zuletzt kürzer).\nPhasen: Aufschwung → Rezession → Depression → Erholung\nRäumliche Folge: Neue Wirtschaftsräume entstehen, alte verlieren an Bedeutung",
+      "bild": "ek-lernzettel/wirtschaft-4.svg",
       "quelle": "EK Abi Wirtschaft (Lernzettel)",
       "tags": [
         "Wirtschaft",
@@ -239,7 +239,7 @@
     {
       "id": "ekz-industrieraeume-04",
       "frage": "Vergleiche Fordismus und Postfordismus.",
-      "antwort": "Produktion:\n• Fordismus (früher): Fließband, starre Maschinen\n• Postfordismus (heute): Flexibel, computergesteuert\n\nProdukte:\n• Fordismus (früher): Wenige, standardisiert\n• Postfordismus (heute): Viele Varianten\n\nFertigungstiefe:\n• Fordismus (früher): Hoch\n• Postfordismus (heute): Gering, viele Zulieferer\n\nLager:\n• Fordismus (früher): Groß\n• Postfordismus (heute): Klein, just in time\n\nArbeit:\n• Fordismus (früher): Einfache Einzelschritte\n• Postfordismus (heute): Gruppenarbeit, höher qualifiziert",
+      "antwort": "Produktion:\n• Fordismus (früher): Fließband, starre Maschinen\n• Postfordismus (heute): Flexibel, computergesteuert\n\nProdukte:\n• Fordismus (früher): Wenige, standardisiert\n• Postfordismus (heute): Viele Varianten\n\nFertigungstiefe:\n• Fordismus (früher): Hoch\n• Postfordismus (heute): Gering, viele Zulieferer\n\nLager:\n• Fordismus (früher): Groß\n• Postfordismus (heute): Klein, just in time\n\nArbeit:\n• Fordismus (früher): Einfache Einzelschritte\n• Postfordismus (heute): Höher qualifiziert",
       "quelle": "EK Abi Wirtschaft (Lernzettel)",
       "tags": [
         "Wirtschaft",

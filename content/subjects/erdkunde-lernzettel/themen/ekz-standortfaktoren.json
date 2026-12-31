@@ -10,11 +10,11 @@
     },
     {
       "art": "text",
-      "text": "Kernaussage: Der optimale Standort liegt am Transportkostenminimalpunkt."
+      "text": "Kernaussage: Das Unternehmen wählt den Standort, an dem die Transportkosten der Rohstoffe und des Produktes zum Absatzmarkt am geringsten sind: der Transportkostenminimalpunkt."
     },
     {
       "art": "bild",
-      "bild": "ek-lernzettel/wirtschaft-2.png"
+      "bild": "ek-lernzettel/wirtschaft-2.svg"
     },
     {
       "art": "liste",
@@ -80,15 +80,7 @@
     },
     {
       "art": "text",
-      "text": "→ Entscheidend ist die Gewichtung je nach Branche, z.B. per Nutzwertanalyse (Punktebewertung)."
-    },
-    {
-      "art": "text",
-      "text": "Maßstab: Staat und Kontinent (Recht, Steuern, Stabilität) → Region (Arbeits- und Absatzmarkt) → Gemeinde (Grundstücke)"
-    },
-    {
-      "art": "text",
-      "text": "Globalisierung: Billiger Transport und Internet → weltweite Standortwahl"
+      "text": "Globalisierung: Billiger Transport und Internet → weltweite Standortwahl möglich"
     },
     {
       "art": "h2",
@@ -96,20 +88,20 @@
     },
     {
       "art": "bild",
-      "bild": "ek-lernzettel/wirtschaft-3.png"
+      "bild": "ek-lernzettel/wirtschaft-3.svg"
+    },
+    {
+      "art": "text",
+      "text": "Das Produkt durchläuft folgende 4 Phasen:"
     },
     {
       "art": "liste",
       "punkte": [
-        "Einführung: hohe Ausgaben für Entwicklung und Werbung → Verlust, Standort im Ballungsraum",
-        "Wachstum: Nachfrage und Gewinn steigen, Standort im Umland",
+        "Einführung: hohe Ausgaben für Entwicklung und Werbung → Verlust",
+        "Wachstum: Nachfrage und Gewinn steigen",
         "Reife: Massenproduktion, höchster Gewinn, Rationalisierung",
         "Schrumpfung: Nachfrage sinkt → Verlagerung in Billiglohnländer oder neues Produkt"
       ]
-    },
-    {
-      "art": "text",
-      "text": "→ Produktion wandelt sich von humankapitalintensiv zu sachkapital- und arbeitsintensiv."
     },
     {
       "art": "text",
@@ -120,8 +112,8 @@
     {
       "id": "ekz-standortfaktoren-01",
       "frage": "Kernaussage der Industriestandorttheorie nach Weber?",
-      "antwort": "Kernaussage: Der optimale Standort liegt am Transportkostenminimalpunkt.\n→ Je mehr Gewichtsverlust, desto näher am Rohstoff. Je weniger, desto näher am Absatzmarkt.",
-      "bild": "ek-lernzettel/wirtschaft-2.png",
+      "antwort": "Kernaussage: Das Unternehmen wählt den Standort, an dem die Transportkosten der Rohstoffe und des Produktes zum Absatzmarkt am geringsten sind: der Transportkostenminimalpunkt.\n→ Je mehr Gewichtsverlust, desto näher am Rohstoff. Je weniger, desto näher am Absatzmarkt.",
+      "bild": "ek-lernzettel/wirtschaft-2.svg",
       "quelle": "EK Abi Wirtschaft (Lernzettel)",
       "tags": [
         "Wirtschaft",
@@ -161,17 +153,7 @@
     {
       "id": "ekz-standortfaktoren-05",
       "frage": "Was sind Agglomerationsvorteile?",
-      "antwort": "Kostenvorteile durch die Nähe zu Betrieben gleicher oder anderer Branchen (Zulieferer, Fachkräfte, Kooperation)\n→ Entscheidend ist die Gewichtung je nach Branche, z.B. per Nutzwertanalyse (Punktebewertung).",
-      "quelle": "EK Abi Wirtschaft (Lernzettel)",
-      "tags": [
-        "Wirtschaft",
-        "Lernzettel"
-      ]
-    },
-    {
-      "id": "ekz-standortfaktoren-06",
-      "frage": "Standortwahl: Welche Maßstabsebenen gibt es?",
-      "antwort": "Staat und Kontinent (Recht, Steuern, Stabilität) → Region (Arbeits- und Absatzmarkt) → Gemeinde (Grundstücke)",
+      "antwort": "Kostenvorteile durch die Nähe zu Betrieben gleicher oder anderer Branchen (Zulieferer, Fachkräfte, Kooperation)",
       "quelle": "EK Abi Wirtschaft (Lernzettel)",
       "tags": [
         "Wirtschaft",
@@ -181,8 +163,8 @@
     {
       "id": "ekz-standortfaktoren-07",
       "frage": "Beschreibe den Produktlebenszyklus.",
-      "antwort": "• Einführung: hohe Ausgaben für Entwicklung und Werbung → Verlust, Standort im Ballungsraum\n• Wachstum: Nachfrage und Gewinn steigen, Standort im Umland\n• Reife: Massenproduktion, höchster Gewinn, Rationalisierung\n• Schrumpfung: Nachfrage sinkt → Verlagerung in Billiglohnländer oder neues Produkt\n→ Produktion wandelt sich von humankapitalintensiv zu sachkapital- und arbeitsintensiv.\nKritik: Nicht jedes Produkt durchläuft alle Phasen, Dauer kaum vorhersehbar.",
-      "bild": "ek-lernzettel/wirtschaft-3.png",
+      "antwort": "• Einführung: hohe Ausgaben für Entwicklung und Werbung → Verlust\n• Wachstum: Nachfrage und Gewinn steigen\n• Reife: Massenproduktion, höchster Gewinn, Rationalisierung\n• Schrumpfung: Nachfrage sinkt → Verlagerung in Billiglohnländer oder neues Produkt\nKritik: Nicht jedes Produkt durchläuft alle Phasen, Dauer kaum vorhersehbar.",
+      "bild": "ek-lernzettel/wirtschaft-3.svg",
       "quelle": "EK Abi Wirtschaft (Lernzettel)",
       "tags": [
         "Wirtschaft",

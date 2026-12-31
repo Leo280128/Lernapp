@@ -38,24 +38,7 @@
     },
     {
       "art": "text",
-      "text": "Verbundwirtschaft: Hütte, Stahl- und Walzwerk liegen nah beieinander → Roheisen bleibt heiß → spart Kosten"
-    },
-    {
-      "art": "text",
       "text": "Monostruktur: Ein Industriezweig beherrscht die Region (Ruhrgebiet 1960: ca. 28 % der Beschäftigten) → krisenanfällig"
-    },
-    {
-      "art": "h3",
-      "text": "STANDORTWANDEL DER STAHLINDUSTRIE"
-    },
-    {
-      "art": "liste",
-      "punkte": [
-        "18. Jh.: Erzbasis (Erz, Holzkohle, Wasser), z.B. Siegerland",
-        "19. Jh.: Kohlebasis, z.B. Ruhrgebiet",
-        "20. Jh.: nasse Hütten an Küsten und Wasserstraßen, z.B. Bremen, Duisburg",
-        "Ende 20. Jh.: internationale Arbeitsteilung, Verhüttung teils in Rohstoffländern (z.B. Brasilien)"
-      ]
     },
     {
       "art": "h3",
@@ -107,7 +90,7 @@
     },
     {
       "art": "text",
-      "text": "Krise: Internationalisierung → Bekleidung wird wegen niedriger Löhne v.a. nach Asien verlagert, Textil folgt als Zulieferer"
+      "text": "Krise: Internationalisierung der produzierenden Wirtschaft → Bekleidung wird wegen niedriger Löhne v.a. nach Asien verlagert, Textil folgt als Zulieferer"
     },
     {
       "art": "text",
@@ -145,8 +128,8 @@
     },
     {
       "id": "ekz-industriestandorte-03",
-      "frage": "Was sind Montanindustrie und Verbundwirtschaft?",
-      "antwort": "Bergbau sowie Eisen- und Stahlindustrie mit Zulieferern und Abnehmern.\nVerbundwirtschaft: Hütte, Stahl- und Walzwerk liegen nah beieinander → Roheisen bleibt heiß → spart Kosten",
+      "frage": "Was ist die Montanindustrie?",
+      "antwort": "Bergbau sowie Eisen- und Stahlindustrie mit Zulieferern und Abnehmern.",
       "quelle": "EK Abi Wirtschaft (Lernzettel)",
       "tags": [
         "Wirtschaft",
@@ -157,16 +140,6 @@
       "id": "ekz-industriestandorte-04",
       "frage": "Was ist eine Monostruktur?",
       "antwort": "Ein Industriezweig beherrscht die Region (Ruhrgebiet 1960: ca. 28 % der Beschäftigten) → krisenanfällig",
-      "quelle": "EK Abi Wirtschaft (Lernzettel)",
-      "tags": [
-        "Wirtschaft",
-        "Lernzettel"
-      ]
-    },
-    {
-      "id": "ekz-industriestandorte-05",
-      "frage": "Beschreibe den Standortwandel der Stahlindustrie.",
-      "antwort": "• 18. Jh.: Erzbasis (Erz, Holzkohle, Wasser), z.B. Siegerland\n• 19. Jh.: Kohlebasis, z.B. Ruhrgebiet\n• 20. Jh.: nasse Hütten an Küsten und Wasserstraßen, z.B. Bremen, Duisburg\n• Ende 20. Jh.: internationale Arbeitsteilung, Verhüttung teils in Rohstoffländern (z.B. Brasilien)",
       "quelle": "EK Abi Wirtschaft (Lernzettel)",
       "tags": [
         "Wirtschaft",
@@ -206,7 +179,7 @@
     {
       "id": "ekz-industriestandorte-09",
       "frage": "Textil und Bekleidung: Unterschied und Krise?",
-      "antwort": "Textil: Stoffe herstellen, kapitalintensiv. Bekleidung: Nähen, arbeitsintensiv\nKrise: Internationalisierung → Bekleidung wird wegen niedriger Löhne v.a. nach Asien verlagert, Textil folgt als Zulieferer\n→ Folgen vor Ort: Niedriglöhne, lange Arbeitszeiten (z.B. Bangladesch)",
+      "antwort": "Textil: Stoffe herstellen, kapitalintensiv. Bekleidung: Nähen, arbeitsintensiv\nKrise: Internationalisierung der produzierenden Wirtschaft → Bekleidung wird wegen niedriger Löhne v.a. nach Asien verlagert, Textil folgt als Zulieferer\n→ Folgen vor Ort: Niedriglöhne, lange Arbeitszeiten (z.B. Bangladesch)",
       "quelle": "EK Abi Wirtschaft (Lernzettel)",
       "tags": [
         "Wirtschaft",
