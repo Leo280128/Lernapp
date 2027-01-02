@@ -4,7 +4,7 @@
 //
 // Eigene Themen eintragen: Themen-ID → Sachgebiet.
 // Farben: slate, blue, teal, violet, amber, rose (siehe Karte3D.tsx).
-// Themen ohne Eintrag landen im Sachgebiet ihres "bereich" (grau).
+// Themen ohne Eintrag landen im Sachgebiet ihres "bereich" (Farbe siehe unten, sonst grau).
 import type { KartenThema } from '../components/Karte3D'
 
 interface Sachgebiet {
@@ -47,6 +47,28 @@ const OPTIK: Record<string, Sachgebiet> = {
   'lt5-verfahren': LT5,
 }
 
+// Alle anderen Fächer: eine Farbe pro "bereich", Nachbarn verschieden.
+const BEREICH_FARBE: Record<string, KartenThema> = {
+  // Erdkunde und Erdkunde alt
+  'Wirtschaft': 'amber',
+  'Stadt und Land': 'teal',
+  'Ressourcen': 'rose',
+  'Raumplanung': 'blue',
+  'Geofaktoren · Klima': 'blue',
+  'Raum und Gesellschaft': 'violet',
+  'Ökozonen und ihre Nutzung': 'teal',
+  // Englisch
+  'Writing · Linking Words': 'blue',
+  'Analysis · Stylistic Devices': 'violet',
+  'Prüfung & Skills': 'slate',
+  'United Kingdom': 'rose',
+  'USA': 'amber',
+  'Society, Science & Media': 'teal',
+  'Colonial & postcolonial stories': 'amber',
+  'Detective stories': 'violet',
+  'Comparing': 'blue',
+}
+
 export function themenOptik(id: string, bereich: string): Sachgebiet {
-  return OPTIK[id] ?? { titel: bereich, thema: 'slate' }
+  return OPTIK[id] ?? { titel: bereich, thema: BEREICH_FARBE[bereich] ?? 'slate' }
 }
