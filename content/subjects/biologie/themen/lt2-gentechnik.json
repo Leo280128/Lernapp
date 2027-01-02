@@ -74,23 +74,22 @@
         "lt2-gentechnik-k25",
         "lt2-gentechnik-k26",
         "lt2-gentechnik-k27",
-        "lt2-gentechnik-k28",
+        "lt2-gentechnik-k52",
+        "lt2-gentechnik-k53",
+        "lt2-gentechnik-k54",
+        "lt2-gentechnik-k55",
+        "lt2-gentechnik-k56",
+        "lt2-gentechnik-k57",
+        "lt2-gentechnik-k39",
+        "lt2-gentechnik-k58",
         "lt2-gentechnik-k29",
-        "lt2-gentechnik-k30",
-        "lt2-gentechnik-k31",
+        "lt2-gentechnik-k59",
         "lt2-gentechnik-k32",
-        "lt2-gentechnik-k33",
         "lt2-gentechnik-k34",
         "lt2-gentechnik-k35",
         "lt2-gentechnik-k36",
         "lt2-gentechnik-k37",
         "lt2-gentechnik-k38",
-        "lt2-gentechnik-k39",
-        "lt2-gentechnik-k40",
-        "lt2-gentechnik-k41",
-        "lt2-gentechnik-k42",
-        "lt2-gentechnik-k43",
-        "lt2-gentechnik-k44",
         "lt2-gentechnik-k45",
         "lt2-gentechnik-k46",
         "lt2-gentechnik-k47",
@@ -103,19 +102,16 @@
       "id": "crispr-cas",
       "titel": "CRISPR-Cas",
       "karten": [
-        "lt2-gentechnik-k28",
+        "lt2-gentechnik-k52",
+        "lt2-gentechnik-k53",
+        "lt2-gentechnik-k54",
+        "lt2-gentechnik-k55",
+        "lt2-gentechnik-k56",
+        "lt2-gentechnik-k57",
         "lt2-gentechnik-k39",
-        "lt2-gentechnik-k40",
-        "lt2-gentechnik-k41",
+        "lt2-gentechnik-k58",
         "lt2-gentechnik-k29",
-        "lt2-gentechnik-k42",
-        "lt2-gentechnik-k30",
-        "lt2-gentechnik-k31",
-        "lt2-gentechnik-k32",
-        "lt2-gentechnik-k33",
-        "lt2-gentechnik-k43",
-        "lt2-gentechnik-k44",
-        "lt2-gentechnik-k34"
+        "lt2-gentechnik-k59"
       ]
     }
   ],
@@ -283,39 +279,69 @@
       "quelle": "GoodNotes: Kursarbeit Gentechnik"
     },
     {
-      "id": "lt2-gentechnik-k28",
-      "frage": "Woher stammt CRISPR-Cas, und welche Aufgabe hat es in Bakterien?",
-      "antwort": "CRISPR-Cas kommt nur bei Bakterien (und Archaeen) vor und dient der Abwehr von Phagen – es funktioniert wie ein Immungedächtnis. Im CRISPR-Abschnitt wechseln sich gleiche, palindromische Wiederholungen (Repeats) mit Stücken früherer Phagen-DNA (Spacer) ab; dazu kommen Cas-Gene, ein eigener Promotor und die tracrRNA. Dringt der Phage erneut ein, erkennt die Spacer-RNA seine DNA und Cas schneidet sie.",
-      "quelle": "GoodNotes: Bio 12 (Mitschrift)"
+      "id": "lt2-gentechnik-k52",
+      "frage": "Wie ist die CRISPR-DNA eines Bakteriums aufgebaut? (Nur LF)",
+      "antwort": "Aus vielen Repeats (palindromische Wiederholungssequenzen), die durch spezifische Spacer voneinander getrennt sind.",
+      "quelle": "Lernblatt CRISPR-Cas"
+    },
+    {
+      "id": "lt2-gentechnik-k53",
+      "frage": "Was sind die Spacer in der CRISPR-DNA? (Nur LF)",
+      "antwort": "DNA-Überreste von früher eingedrungenen Viren.",
+      "quelle": "Lernblatt CRISPR-Cas"
+    },
+    {
+      "id": "lt2-gentechnik-k54",
+      "frage": "Was passiert, wenn ein Virus seine DNA in ein Bakterium injiziert? (Nur LF)",
+      "antwort": "Das Bakterium erkennt die Virus-DNA durch eine entsprechende Spacer-Sequenz. Daraufhin wird die CRISPR-DNA in CRISPR-RNA (crRNA) transkribiert.",
+      "quelle": "Lernblatt CRISPR-Cas"
+    },
+    {
+      "id": "lt2-gentechnik-k55",
+      "frage": "Was enthält eine crRNA? (Nur LF)",
+      "antwort": "Die spezifische Sequenz zur Virus-DNA (vom Spacer) und die palindromische Wiederholungssequenz (vom Repeat).",
+      "quelle": "Lernblatt CRISPR-Cas"
+    },
+    {
+      "id": "lt2-gentechnik-k56",
+      "frage": "Was bindet an die crRNA? (Nur LF)",
+      "antwort": "Eine weitere RNA, die tracrRNA, und ein Protein: die Nuklease Cas9.",
+      "quelle": "Lernblatt CRISPR-Cas"
+    },
+    {
+      "id": "lt2-gentechnik-k57",
+      "frage": "Wie stoppt der RNA-Cas9-Komplex das Virus? (Nur LF)",
+      "antwort": "Er bindet an die spezifische Ziel-DNA im eingedrungenen Virusgenom. Cas9 schneidet beide Stränge, die Virus-DNA ist inaktiviert und die Viren vermehren sich in der Zelle nicht mehr.",
+      "quelle": "Lernblatt CRISPR-Cas"
+    },
+    {
+      "id": "lt2-gentechnik-k39",
+      "frage": "Wie läuft die CRISPR-Abwehr in Bakterien in vier Schritten ab? (Nur LF)",
+      "antwort": "1. CRISPR-DNA: Repeats, getrennt durch Spacer aus früher eingedrungenen Viren.\n2. Erkennen: Ein Virus injiziert seine DNA, der passende Spacer erkennt sie; die CRISPR-DNA wird in crRNA transkribiert.\n3. Komplex: tracrRNA und Cas9 binden an die crRNA.\n4. Abwehr: Der Komplex bindet an die Virus-DNA, Cas9 schneidet beide Stränge.",
+      "quelle": "Lernblatt CRISPR-Cas"
+    },
+    {
+      "id": "lt2-gentechnik-k58",
+      "frage": "Welche RNA stellt man für die Anwendung von CRISPR-Cas9 im Labor her, und was kann man damit erreichen? (Nur LF)",
+      "antwort": "Eine RNA mit jeder gewünschten Zielsequenz und der Cas9-Bindungssequenz. So kann jedes beliebige Gen spezifisch inaktiviert werden.",
+      "quelle": "Lernblatt CRISPR-Cas"
     },
     {
       "id": "lt2-gentechnik-k29",
       "frage": "Wie wird CRISPR-Cas9 im Labor angewendet? (Nur LF)",
-      "antwort": "1. RNA mit gewünschter Zielsequenz und Cas9-Bindungssequenz herstellen.\n2. RNA und Cas9 in die Zelle einschleusen.\n3. Cas9 zerschneidet die Ziel-DNA (neben der PAM-Sequenz).\n4. Reparatur mit einer Reparatursequenz, die die gewünschte Veränderung trägt → gezielte Mutation. Ohne Vorlage wird das Gen meist ausgeschaltet.",
-      "quelle": "GoodNotes: Bio 12 (Mitschrift)"
+      "antwort": "1. RNA mit Zielsequenz und Cas9-Bindungssequenz herstellen.\n2. RNA und Cas9 in die Zelle mit der Ziel-DNA einschleusen.\n3. Cas9 zerschneidet die Ziel-DNA.\n4. Reparatur mit einer Reparatursequenz.",
+      "quelle": "Lernblatt CRISPR-Cas"
     },
     {
-      "id": "lt2-gentechnik-k30",
-      "frage": "Welche Vorteile hat CRISPR-Cas9 gegenüber älteren gentechnischen Methoden? (Nur LF)",
-      "antwort": "Sehr präzise (Schnitt an genau gewählter Stelle), schnell, günstig, mehrere Gene gleichzeitig veränderbar und in fast allen Organismen einsetzbar. Für monogenetische Erkrankungen besonders geeignet, weil nur ein Gen verändert werden muss.",
-      "quelle": "GoodNotes: Hausaufgabe „CRISPR-Cas9 gegen HIV“ (Abituraufgabe Berlin 2021)"
-    },
-    {
-      "id": "lt2-gentechnik-k31",
-      "frage": "Welche Risiken hat CRISPR-Cas9? (Nur LF)",
-      "antwort": "Off-target-Effekte: Auch falsche, gesunde Gene können erkannt und geschnitten werden – das kann neue Erkrankungen auslösen. Eingriffe an Embryonen (Keimbahn) werden an alle Nachkommen vererbt. Langzeitfolgen sind unbekannt, und der Einsatz beim Menschen ist ethisch umstritten.",
-      "quelle": "GoodNotes: Hausaufgabe „CRISPR-Cas9 gegen HIV“ (Abituraufgabe Berlin 2021)"
+      "id": "lt2-gentechnik-k59",
+      "frage": "Wie erzeugt man mit CRISPR-Cas9 eine spezifische Mutation? (Nur LF)",
+      "antwort": "Nach dem Schnitt durch Cas9 nutzt man bei der Reparatur eine kurze Reparatursequenz mit der gewünschten Veränderung. Sie wird an der Schnittstelle eingebaut.",
+      "quelle": "Lernblatt CRISPR-Cas"
     },
     {
       "id": "lt2-gentechnik-k32",
       "frage": "Was ist die CCR5-Δ32-Mutation, und warum schützt sie vor HIV?",
       "antwort": "Eine Deletion von 32 Basen im CCR5-Gen. Sie verschiebt das Leseraster. Dem Rezeptor fehlen die membrandurchdringenden Bereiche, er bleibt im Cytoplasma und gelangt nicht an die Zelloberfläche. HIV braucht CCR5 als Co-Rezeptor zum Andocken – homozygote Träger (gut 1 % der Europäer) sind deshalb weitgehend resistent.",
-      "quelle": "GoodNotes: Hausaufgabe „CRISPR-Cas9 gegen HIV“ (Abituraufgabe Berlin 2021)"
-    },
-    {
-      "id": "lt2-gentechnik-k33",
-      "frage": "Warum könnte man mit CRISPR-Cas9 gegen HIV vorgehen, und was spricht dagegen? (Nur LF)",
-      "antwort": "Dafür: Die CCR5-Δ32-Mutation ist monogenetisch – CRISPR müsste nur ein Gen gezielt verändern; behandelte Menschen wären HIV-resistent. Dagegen: Off-target-Risiken, unbekannte Langzeitfolgen, CCR5 schützt auch vor anderen Infektionen, und Eingriffe an Embryonen sind ethisch hoch umstritten.",
       "quelle": "GoodNotes: Hausaufgabe „CRISPR-Cas9 gegen HIV“ (Abituraufgabe Berlin 2021)"
     },
     {
@@ -346,42 +372,6 @@
       "id": "lt2-gentechnik-k38",
       "frage": "Was ist der Unterschied zwischen deskriptiven und normativen Aussagen beim Bewerten?",
       "antwort": "Deskriptiv: beschreibt, was ist – überprüfbar („Bt-Mais bildet ein Gift gegen den Maiszünsler.“).\nNormativ: sagt, was sein soll – enthält eine Wertung („Bt-Mais sollte verboten werden.“).\nBeim Bewerten trennt man beides und begründet normative Urteile mit Werten (z.B. Gesundheit, Naturschutz, Freiheit).",
-      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
-    },
-    {
-      "id": "lt2-gentechnik-k39",
-      "frage": "Wie läuft die CRISPR-Abwehr in Bakterien in vier Schritten ab? (Nur LF)",
-      "antwort": "1. CRISPR-DNA: Repeats, getrennt durch Spacer aus früher eingedrungenen Viren.\n2. Erkennen: Ein Virus injiziert seine DNA, der passende Spacer erkennt sie; die CRISPR-DNA wird in pre-crRNA transkribiert.\n3. crRNA: Die pre-crRNA wird zerlegt; jede crRNA enthält Spacer- und Repeat-Sequenz. tracrRNA und Cas9 binden daran.\n4. Abwehr: Der Komplex bindet an die Virus-DNA, Cas9 schneidet beide Stränge – die Viren können sich nicht vermehren.",
-      "quelle": "GoodNotes: Bio 12 (Mitschrift), ergänzt"
-    },
-    {
-      "id": "lt2-gentechnik-k40",
-      "frage": "Woraus besteht die Leit-RNA (guide RNA) bei CRISPR-Cas9? (Nur LF)",
-      "antwort": "Aus der crRNA, deren etwa 20 Basen komplementär zur Ziel-DNA sind und die Schnittstelle bestimmen, und der tracrRNA, die als Gerüst Cas9 bindet. Im Labor werden beide zu einer einzigen Leit-RNA verbunden. Will man ein anderes Gen verändern, tauscht man nur die 20 Basen aus.",
-      "quelle": "GoodNotes: Bio 12 (Mitschrift), ergänzt"
-    },
-    {
-      "id": "lt2-gentechnik-k41",
-      "frage": "Was ist die PAM-Sequenz, und warum ist sie wichtig? (Nur LF)",
-      "antwort": "Eine kurze Basenfolge direkt neben der Zielsequenz (bei Cas9: NGG). Cas9 schneidet nur, wenn diese PAM vorhanden ist. In Bakterien schützt das den eigenen CRISPR-Abschnitt: Die gespeicherten Spacer haben keine PAM und werden deshalb nicht geschnitten.",
-      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
-    },
-    {
-      "id": "lt2-gentechnik-k42",
-      "frage": "Wie repariert die Zelle den Schnitt von Cas9, und was folgt daraus? (Nur LF)",
-      "antwort": "Nicht-homologe Endverknüpfung: Die Enden werden einfach wieder verbunden, oft mit kleinen Insertionen oder Deletionen – Rasterschub, das Gen wird ausgeschaltet (Knockout).\nHomologe Reparatur: Ist eine DNA-Vorlage dabei, wird nach ihr repariert – so kann man gezielt Basen austauschen oder ein Gen einfügen.",
-      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
-    },
-    {
-      "id": "lt2-gentechnik-k43",
-      "frage": "Wie wird CRISPR-Cas9 schon zur Therapie eingesetzt? (Nur LF)",
-      "antwort": "Somatisch bei Sichelzellanämie und β-Thalassämie: Blutstammzellen werden entnommen, außerhalb des Körpers mit CRISPR-Cas9 verändert, sodass sie wieder fetales Hämoglobin bilden, und dem Patienten zurückgegeben. Die Therapie ist seit 2023/24 zugelassen. Die Veränderung wird nicht vererbt.",
-      "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
-    },
-    {
-      "id": "lt2-gentechnik-k44",
-      "frage": "Was geschah 2018 bei den „CRISPR-Babys“, und warum war das so umstritten? (Nur LF)",
-      "antwort": "Der Forscher He Jiankui veränderte in China mit CRISPR-Cas9 das CCR5-Gen von Embryonen, um HIV-Resistenz zu erzeugen; Zwillinge wurden geboren. Es war ein Eingriff in die Keimbahn ohne medizinische Notwendigkeit, mit unklaren Off-target-Folgen und ohne ausreichende Aufklärung. Er wurde weltweit verurteilt, He kam ins Gefängnis.",
       "quelle": "Lehrplan Biologie Sek II, S. 35 – nicht in deinen Notizen, ergänzt"
     },
     {
