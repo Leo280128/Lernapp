@@ -285,13 +285,13 @@
     {
       "id": "lt2-gentechnik-k28",
       "frage": "Woher stammt CRISPR-Cas, und welche Aufgabe hat es in Bakterien?",
-      "antwort": "CRISPR-Cas kommt nur bei Bakterien (und Archaeen) vor und dient der Abwehr von Phagen – es funktioniert wie ein Immungedächtnis. Im CRISPR-Abschnitt wechseln sich gleiche Wiederholungen (Repeats) mit Stücken früherer Phagen-DNA (Spacer) ab; dazu kommen Cas-Gene, ein eigener Promotor und die tracrRNA. Dringt der Phage erneut ein, erkennt die Spacer-RNA seine DNA und Cas schneidet sie.",
+      "antwort": "CRISPR-Cas kommt nur bei Bakterien (und Archaeen) vor und dient der Abwehr von Phagen – es funktioniert wie ein Immungedächtnis. Im CRISPR-Abschnitt wechseln sich gleiche, palindromische Wiederholungen (Repeats) mit Stücken früherer Phagen-DNA (Spacer) ab; dazu kommen Cas-Gene, ein eigener Promotor und die tracrRNA. Dringt der Phage erneut ein, erkennt die Spacer-RNA seine DNA und Cas schneidet sie.",
       "quelle": "GoodNotes: Bio 12 (Mitschrift)"
     },
     {
       "id": "lt2-gentechnik-k29",
-      "frage": "Wie funktioniert CRISPR-Cas9 als Genschere? (Nur LF)",
-      "antwort": "Eine Leit-RNA (guide RNA) ist komplementär zur Zielsequenz und führt das Enzym Cas9 dorthin. Cas9 schneidet die DNA neben einer kurzen PAM-Sequenz in beiden Strängen. Die Zelle repariert den Bruch: Entweder fehlerhaft durch Verknüpfen der Enden (das Gen wird ausgeschaltet) oder genau nach einer mitgelieferten DNA-Vorlage (gezieltes Verändern oder Einfügen).",
+      "frage": "Wie wird CRISPR-Cas9 im Labor angewendet? (Nur LF)",
+      "antwort": "1. RNA mit gewünschter Zielsequenz und Cas9-Bindungssequenz herstellen.\n2. RNA und Cas9 in die Zelle einschleusen.\n3. Cas9 zerschneidet die Ziel-DNA (neben der PAM-Sequenz).\n4. Reparatur mit einer Reparatursequenz, die die gewünschte Veränderung trägt → gezielte Mutation. Ohne Vorlage wird das Gen meist ausgeschaltet.",
       "quelle": "GoodNotes: Bio 12 (Mitschrift)"
     },
     {
@@ -350,8 +350,8 @@
     },
     {
       "id": "lt2-gentechnik-k39",
-      "frage": "Wie läuft die CRISPR-Abwehr in Bakterien in drei Schritten ab? (Nur LF)",
-      "antwort": "1. Speichern: Nach einem Phagenbefall baut das Bakterium ein Stück Phagen-DNA als neuen Spacer in seinen CRISPR-Abschnitt ein – das „Gedächtnis“.\n2. Ablesen: Der CRISPR-Abschnitt wird transkribiert und in einzelne crRNAs zerschnitten (mithilfe der tracrRNA und einer RNase).\n3. Abwehr: Dringt derselbe Phage erneut ein, bindet die passende crRNA mit Cas an seine DNA, und Cas zerschneidet sie.",
+      "frage": "Wie läuft die CRISPR-Abwehr in Bakterien in vier Schritten ab? (Nur LF)",
+      "antwort": "1. CRISPR-DNA: Repeats, getrennt durch Spacer aus früher eingedrungenen Viren.\n2. Erkennen: Ein Virus injiziert seine DNA, der passende Spacer erkennt sie; die CRISPR-DNA wird in pre-crRNA transkribiert.\n3. crRNA: Die pre-crRNA wird zerlegt; jede crRNA enthält Spacer- und Repeat-Sequenz. tracrRNA und Cas9 binden daran.\n4. Abwehr: Der Komplex bindet an die Virus-DNA, Cas9 schneidet beide Stränge – die Viren können sich nicht vermehren.",
       "quelle": "GoodNotes: Bio 12 (Mitschrift), ergänzt"
     },
     {
@@ -605,13 +605,38 @@
     },
     {
       "art": "h2",
-      "text": "Genome Editing"
+      "text": "CRISPR-Cas: Abwehr im Bakterium (Nur LF)"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/crispr-abwehr.svg",
+      "text": "CRISPR-Abwehr in vier Schritten: CRISPR-DNA, Erkennen und Transkription, crRNA mit tracrRNA und Cas9, Schneiden der Virus-DNA"
     },
     {
       "art": "liste",
       "punkte": [
-        "CRISPR-Cas9: Leit-RNA findet die Zielsequenz, Cas9 schneidet neben der PAM-Sequenz",
-        "Reparatur durch Endverknüpfung (Knockout) oder mit DNA-Vorlage (gezielte Änderung)",
+        "1. Bakterien besitzen CRISPR-Sequenzen: palindromische Wiederholungen (Repeats), getrennt durch Spacer – DNA-Überreste früher eingedrungener Viren",
+        "2. Befällt ein Virus die Zelle und injiziert seine DNA, wird diese über den passenden Spacer erkannt; die CRISPR-DNA wird in CRISPR-RNA transkribiert (pre-crRNA)",
+        "3. Die pre-crRNA wird in einzelne crRNAs zerlegt: jede enthält eine virusspezifische Sequenz und die Wiederholungssequenz. Daran binden die tracrRNA und die Nuklease Cas9",
+        "4. Der RNA-Cas9-Komplex bindet an die Zielsequenz im Virusgenom, Cas9 schneidet beide Stränge – das Virus ist inaktiviert, seine Vermehrung gestoppt"
+      ]
+    },
+    {
+      "art": "h2",
+      "text": "Anwendung der Technologie (Genome Editing)"
+    },
+    {
+      "art": "bild",
+      "bild": "bio-lernzettel/crispr-anwendung.svg",
+      "text": "Anwendung im Labor: Labor-RNA, Schnitt durch Cas9, Reparatur mit Reparatursequenz"
+    },
+    {
+      "art": "liste",
+      "punkte": [
+        "Im Labor stellt man eine RNA mit beliebiger Zielsequenz und der Cas9-Bindungssequenz her – so lässt sich jedes Gen gezielt inaktivieren",
+        "RNA und Cas9 in die Zelle einschleusen (die Ziel-DNA liegt dort schon)",
+        "Cas9 zerschneidet die Ziel-DNA neben der PAM-Sequenz",
+        "Bei der Reparatur gibt man eine kurze Reparatursequenz mit der gewünschten Veränderung dazu → gezielte Mutation; ohne Vorlage werden die Enden nur verbunden (Knockout)",
         "Risiko: Off-target-Schnitte",
         "Gene Drive: CRISPR-Element kopiert sich aufs homologe Chromosom → Vererbung an fast alle Nachkommen"
       ]
