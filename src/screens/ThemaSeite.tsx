@@ -159,6 +159,11 @@ export default function ThemaSeite() {
                     Nur Schwache ({schwacheKarten})
                   </RundenLink>
                 )}
+                {vKarten[0] > 0 && (
+                  <RundenLink fach={fach} runde={{ thema: thema.id, nur: 'neu' }} weiter={(k, n) => `Neue: weiter (${k}/${n})`} className={knopfSekundaer}>
+                    Nur Neue ({vKarten[0]})
+                  </RundenLink>
+                )}
                 {thema.karten.length >= 4 && (
                   <Link to={`/${fach.id}/spielen?thema=${thema.id}`} className={knopfSekundaer}>
                     Spielen

@@ -25,11 +25,11 @@ import { gleicheAb } from '../lib/sync'
 import { STUFEN } from '../lib/stufen'
 import { itemId, type Fach, type LernItem } from '../types'
 
-/** Karten pro Runde bei fälligen, schwachen und gemerkten Karten. Ausgewählte
+/** Karten pro Runde bei fälligen, schwachen, neuen und gemerkten Karten. Ausgewählte
  *  Themen und Sets werden dagegen immer ganz gelernt. */
 const RUNDE = 20
 
-type Modus = 'alle' | 'schwach' | 'faellig' | 'marken' | 'set'
+type Modus = 'alle' | 'schwach' | 'neu' | 'faellig' | 'marken' | 'set'
 
 function baueStapel(fach: Fach, themaId: string | null, modus: Modus, setId: string | null): LernItem[] {
   const stand = aktuellerStand()
@@ -43,6 +43,7 @@ function baueStapel(fach: Fach, themaId: string | null, modus: Modus, setId: str
   const themen = themaId ? fach.themen.filter((t) => t.id === themaId) : aktuelleAuswahl(fach)
   let items = kartenItems(themen)
   if (modus === 'schwach') items = items.filter((i) => [1, 2].includes(stufeVon(stand, itemId(i))))
+  if (modus === 'neu') items = items.filter((i) => stufeVon(stand, itemId(i)) === 0)
   if (modus === 'faellig') items = items.filter((i) => istFaellig(stand[itemId(i)]))
   if (modus === 'marken') items = kartenItems(fach.themen).filter((i) => hatMarke(notizenStore.get(), itemId(i)))
   const stapel = lernReihenfolge(items, stand)
@@ -112,7 +113,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
   const themaId = sp.get('thema')
   const nur = sp.get('nur')
   const setId = sp.get('set')
-  const modus: Modus = setId ? 'set' : nur === 'schwach' || nur === 'faellig' || nur === 'marken' ? nur : 'alle'
+  const modus: Modus = setId ? 'set' : nur === 'schwach' || nur === 'neu' || nur === 'faellig' || nur === 'marken' ? nur : 'alle'
   const zurueck = setId ? `/${fach.id}/sets/${setId}` : themaId ? `/${fach.id}/${themaId}` : `/${fach.id}`
 
   // Reihenfolge wird nur zu Beginn einer Runde festgelegt, nicht nach jeder Bewertung.
@@ -423,6 +424,7 @@ function Lernrunde({ fach }: { fach: Fach }) {
 const LEER: Record<Modus, [string, string]> = {
   alle: ['Hier gibt es noch keine Karten.', ''],
   schwach: ['Keine schwachen Karten mehr.', 'Alles auf „sicher“ oder noch neu.'],
+  neu: ['Keine neuen Karten mehr.', 'Jede Karte hier hast du schon einmal bewertet.'],
   faellig: ['Nichts fällig.', 'Alle Wiederholungen für heute sind erledigt.'],
   marken: ['Noch nichts gemerkt.', 'Setze bei einer Karte das Lesezeichen, dann taucht sie hier auf.'],
   set: ['Das Set ist leer.', ''],
