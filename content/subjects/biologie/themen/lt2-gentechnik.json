@@ -98,7 +98,13 @@
         "lt2-gentechnik-k47",
         "lt2-gentechnik-k49",
         "lt2-gentechnik-k50",
-        "lt2-gentechnik-k51"
+        "lt2-gentechnik-k51",
+        "lt2-gentechnik-k63",
+        "lt2-gentechnik-k64",
+        "lt2-gentechnik-k65",
+        "lt2-gentechnik-k66",
+        "lt2-gentechnik-k67",
+        "lt2-gentechnik-k68"
       ]
     },
     {
@@ -135,6 +141,20 @@
         "lt2-gentechnik-k21",
         "lt2-gentechnik-k62",
         "lt2-gentechnik-k22"
+      ]
+    },
+    {
+      "id": "rna-interferenz",
+      "titel": "RNA-Interferenz",
+      "karten": [
+        "lt2-gentechnik-k63",
+        "lt2-gentechnik-k64",
+        "lt2-gentechnik-k65",
+        "lt2-gentechnik-k66",
+        "lt2-gentechnik-k67",
+        "lt2-gentechnik-k68",
+        "lt2-gentechnik-k26",
+        "lt2-gentechnik-k27"
       ]
     }
   ],
@@ -462,6 +482,42 @@
       "frage": "Wie funktioniert die Blau-Weiß-Selektion?",
       "antwort": "Das Fremdgen wird ins lacZ-Gen des Plasmids eingebaut. Auf Nährboden mit X-Gal spalten Bakterien mit intaktem lacZ den Farbstoff: blaue Kolonien (leeres Plasmid). Ist lacZ durch das Fremdgen unterbrochen, bleiben die Kolonien weiß (rekombinantes Plasmid). Ein Antibiotikum sortiert gleichzeitig Bakterien ohne Plasmid aus.",
       "quelle": "Von der KI ergänzt (allgemeines Fachwissen) – nicht in deinen Notizen"
+    },
+    {
+      "id": "lt2-gentechnik-k63",
+      "frage": "Was ist RNA-Interferenz (RNAi)?",
+      "antwort": "Die Stilllegung eines Gens nach der Transkription (posttranskriptionales Gene Silencing): Kurze RNA-Stücke führen dazu, dass die passende mRNA zerschnitten und abgebaut wird. Das Protein entsteht nicht.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 27–28"
+    },
+    {
+      "id": "lt2-gentechnik-k64",
+      "frage": "RNAi, Schritt 1: Woher kommt die doppelsträngige RNA, und was macht der Dicer?",
+      "antwort": "Die dsRNA gelangt meist von außen in den Organismus, z. B. durch ein RNA-Virus. Die Endonuklease Dicer schneidet sie in kurze siRNAs.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 27–28"
+    },
+    {
+      "id": "lt2-gentechnik-k65",
+      "frage": "RNAi, Schritt 2: Was passiert mit der siRNA im RISC-Komplex?",
+      "antwort": "Die siRNA wird auf den Enzymkomplex RISC übertragen. Das Protein Ago2 trennt die beiden Stränge und baut den „passenger Strang“ ab. Der Leitstrang bleibt im RISC.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 27–28"
+    },
+    {
+      "id": "lt2-gentechnik-k66",
+      "frage": "RNAi, Schritt 3: Wie wird die Ziel-mRNA gefunden und zerstört?",
+      "antwort": "RISC bindet mit dem Leitstrang an die komplementäre Sequenz der mRNA. Ago2 zerschneidet die mRNA, die Fragmente werden abgebaut – sie kann nicht translatiert werden.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 27–28"
+    },
+    {
+      "id": "lt2-gentechnik-k67",
+      "frage": "Wie kann sich die RNA-Interferenz in Pflanzen und Fadenwürmern ausbreiten?",
+      "antwort": "Eine RNA-abhängige RNA-Polymerase macht aus mRNA-Fragmenten neue dsRNA. Diese wird in andere Zellen transportiert, wo der Prozess weiterläuft. Beim Menschen passiert das nicht.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 27–28"
+    },
+    {
+      "id": "lt2-gentechnik-k68",
+      "frage": "Was sind miRNAs, und wie wirken sie?",
+      "antwort": "microRNAs werden vom eigenen Genom codiert und regulieren körpereigene Gene, oft indem sie die Translation hemmen.",
+      "quelle": "Bio-LK-Zusammenfassung, S. 27–28"
     }
   ],
   "aufgaben": [
