@@ -64,7 +64,10 @@
         "lt2-gentechnik-k22",
         "lt2-gentechnik-k23",
         "lt2-gentechnik-k24",
-        "lt2-gentechnik-k48"
+        "lt2-gentechnik-k48",
+        "lt2-gentechnik-k60",
+        "lt2-gentechnik-k61",
+        "lt2-gentechnik-k62"
       ]
     },
     {
@@ -112,6 +115,26 @@
         "lt2-gentechnik-k58",
         "lt2-gentechnik-k29",
         "lt2-gentechnik-k59"
+      ]
+    },
+    {
+      "id": "rekombinante-plasmide",
+      "titel": "Rekombinante Plasmide",
+      "karten": [
+        "lt2-gentechnik-k18",
+        "lt2-gentechnik-k60",
+        "lt2-gentechnik-k19",
+        "lt2-gentechnik-k17",
+        "lt2-gentechnik-k13",
+        "lt2-gentechnik-k14",
+        "lt2-gentechnik-k15",
+        "lt2-gentechnik-k16",
+        "lt2-gentechnik-k03",
+        "lt2-gentechnik-k61",
+        "lt2-gentechnik-k20",
+        "lt2-gentechnik-k21",
+        "lt2-gentechnik-k62",
+        "lt2-gentechnik-k22"
       ]
     }
   ],
@@ -421,6 +444,24 @@
       "frage": "Was ändert die neue EU-Verordnung zu neuen genomischen Techniken (2026)?",
       "antwort": "NGT-1-Pflanzen mit wenigen, auch durch Züchtung möglichen Änderungen werden konventionellen weitgehend gleichgestellt (Saatgut bleibt gekennzeichnet). NGT-2 fällt weiter unter das Gentechnikrecht. Anwendbar ab Mitte 2028.",
       "quelle": "Verordnung (EU) 2026/1388, nach BMLUK (bmluk.gv.at) – nicht in deinen Notizen, ergänzt"
+    },
+    {
+      "id": "lt2-gentechnik-k60",
+      "frage": "Was ist ein rekombinantes Plasmid?",
+      "antwort": "Ein Plasmid, in das ein fremdes Gen eingebaut wurde: Es wird mit einem Restriktionsenzym geöffnet, das Fremdgen lagert sich an den klebrigen Enden an und die DNA-Ligase verknüpft beides zu einem geschlossenen Ring.",
+      "quelle": "Von der KI ergänzt (allgemeines Fachwissen) – nicht in deinen Notizen"
+    },
+    {
+      "id": "lt2-gentechnik-k61",
+      "frage": "Welche drei Sorten von Bakterien liegen nach der Transformation vor?",
+      "antwort": "1. Bakterien ohne Plasmid (die meisten).\n2. Bakterien mit leerem Plasmid (es hat sich ohne Fremdgen wieder geschlossen).\n3. Bakterien mit rekombinantem Plasmid – nur diese will man.\nDeshalb braucht man eine Selektion.",
+      "quelle": "Von der KI ergänzt (allgemeines Fachwissen) – nicht in deinen Notizen"
+    },
+    {
+      "id": "lt2-gentechnik-k62",
+      "frage": "Wie funktioniert die Blau-Weiß-Selektion?",
+      "antwort": "Das Fremdgen wird ins lacZ-Gen des Plasmids eingebaut. Auf Nährboden mit X-Gal spalten Bakterien mit intaktem lacZ den Farbstoff: blaue Kolonien (leeres Plasmid). Ist lacZ durch das Fremdgen unterbrochen, bleiben die Kolonien weiß (rekombinantes Plasmid). Ein Antibiotikum sortiert gleichzeitig Bakterien ohne Plasmid aus.",
+      "quelle": "Von der KI ergänzt (allgemeines Fachwissen) – nicht in deinen Notizen"
     }
   ],
   "aufgaben": [
